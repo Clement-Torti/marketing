@@ -3,6 +3,8 @@ import { $, $$, typo, esc, brut, norm, dire, taire, telecharger, gommette } from
 import { A, quiz, carteFaces, editerCV, apercuCV, tableauNiveaux } from './activites.js';
 import { ROLES, promptRole, blocIA, rendreRetour } from './tutrice.js';
 
+import * as sync from './sync.js';
+
 const page = $('#page');
 let modules, contenus = {}, menage = [];
 
@@ -31,7 +33,8 @@ function accueil() {
   const enCours = S.pos[s.id] > 0;
   const examen = modules.find(y => etatModule(y).examen);
   const alerte = !stockageOk ? '<p>Ce navigateur n’enregistre pas vos progrès. Quittez la navigation privée ou libérez de l’espace.</p>'
-    : Object.keys(S.fait).length >= 2 && (!S.sauvegarde || ecart(S.sauvegarde, auj) >= 7) ? '<p>Vos progrès n’existent que dans ce navigateur. <a href="#/reglages">Faire une copie de sauvegarde</a></p>' : '';
+    : sync.etat.erreur ? `<p>${esc(sync.etat.erreur)} <a href="#/reglages">Voir les réglages</a></p>`
+    : !sync.connecte() && Object.keys(S.fait).length >= 2 && (!S.sauvegarde || ecart(S.sauvegarde, auj) >= 7) ? '<p>Vos progrès n’existent que dans ce navigateur. <a href="#/reglages">Faire une copie de sauvegarde</a></p>' : '';
   page.innerHTML = `
   <h1>${S.prenom ? `Bonjour ${brut(S.prenom)}` : 'Bonjour'}</h1>
   <p class="date">${esc(enLettres(auj))}</p>
@@ -166,14 +169,37 @@ function portfolio() {
   if (S.travaux.cv) editerCV($('.zone-cv', page));
 }
 
+// ---------- Connexion à Google Sheets ----------
+const champsSync = `<label for="adr">Adresse de la feuille</label><input id="adr" type="url" autocomplete="off" spellcheck="false" placeholder="https://script.google.com/macros/s/…/exec"><label for="cle">Clé</label><input id="cle" type="password" autocomplete="off"><p class="souci" role="alert"></p><button class="btn grand">Connecter</button>`;
+function brancherSync(form, apres) {
+  form.onsubmit = async ev => {
+    ev.preventDefault();
+    const b = $('.btn', form), souci = $('.souci', form); b.disabled = true; b.textContent = 'Connexion…'; souci.textContent = '';
+    const erreur = await sync.connecter($('#adr', form).value, $('#cle', form).value);
+    if (!form.isConnected) return;
+    if (erreur) { souci.textContent = erreur; b.disabled = false; b.textContent = 'Connecter'; } else apres();
+  };
+}
+function bienvenue() {
+  page.innerHTML = `<h1 tabindex="-1">Bienvenue</h1><p class="chapo">Avant d’ouvrir le cahier, reliez-le à votre feuille Google. Vos progrès y seront enregistrés et vous les retrouverez sur un autre ordinateur.</p>
+  <form class="connexion">${champsSync}</form><p class="petit">L’adresse et la clé restent dans ce navigateur. Vous ne les saisirez qu’une fois.</p><p><button class="btn clair sans">Continuer sans feuille Google</button></p>`;
+  brancherSync($('form', page), router);
+  $('.sans', page).onclick = () => { sync.sansCompte(); router(); };
+}
+
 // ---------- Réglages ----------
 function reglages() {
   page.innerHTML = `<h1 tabindex="-1">Réglages</h1>
-  <section><h2>Mon prénom</h2><label for="pre">Il s’affiche seulement dans ce navigateur</label><input id="pre" value="${brut(S.prenom)}" autocomplete="given-name"></section>
-  <section><h2>Ma sauvegarde</h2><p>Vos progrès sont enregistrés dans ce navigateur, sur cet ordinateur. Téléchargez une copie chaque semaine et gardez-la dans un dossier sûr. Elle contient aussi votre CV.</p><p>${S.sauvegarde ? `Dernière copie : ${esc(enLettres(S.sauvegarde))}.` : 'Aucune copie pour le moment.'}</p>
+  <section><h2>Mon prénom</h2><label for="pre">Il s’affiche sur la page d’accueil</label><input id="pre" value="${brut(S.prenom)}" autocomplete="given-name"></section>
+  <section><h2>Ma feuille Google</h2>${sync.connecte() ? `<p>${esc(sync.etat.erreur || 'Vos progrès, vos textes et votre CV sont enregistrés dans votre feuille Google.')}</p><button class="btn synchro">Synchroniser maintenant</button> <button class="btn clair deco">Déconnecter ce navigateur</button><p role="status" class="etat-sync"></p>` : `<form class="connexion">${champsSync}</form>`}</section>
+  <section><h2>Copie dans un fichier</h2><p>${sync.connecte() ? 'Une sécurité de plus, si vous le souhaitez.' : 'Vos progrès n’existent que dans ce navigateur. Téléchargez une copie chaque semaine et gardez-la dans un dossier sûr.'} Le fichier contient aussi votre CV.</p><p>${S.sauvegarde ? `Dernière copie : ${esc(enLettres(S.sauvegarde))}.` : 'Aucune copie pour le moment.'}</p>
   <button class="btn exp">Télécharger une copie</button> <label class="btn clair fichier">Restaurer une copie<input type="file" accept=".json,application/json"></label><p role="status" class="etat"></p></section>
-  <section><h2>Recommencer à zéro</h2><p>Efface vos progrès, vos travaux et votre CV dans ce navigateur.</p><button class="btn clair eff">Tout effacer</button></section>`;
+  <section><h2>Recommencer à zéro</h2><p>Efface vos progrès, vos travaux et votre CV dans ce navigateur, et le déconnecte. Votre feuille Google n’est pas modifiée.</p><button class="btn clair eff">Tout effacer</button></section>`;
   const etat = $('.etat', page);
+  if (sync.connecte()) {
+    $('.synchro', page).onclick = async ev => { ev.target.disabled = true; await sync.maintenant(); if (!ev.target.isConnected) return; ev.target.disabled = false; $('.etat-sync', page).textContent = sync.etat.erreur || 'Tout est synchronisé.'; };
+    $('.deco', page).onclick = () => { if (confirm('Déconnecter ce navigateur ? Vos progrès restent ici et dans la feuille Google.')) { sync.oublier(); sync.sansCompte(); reglages(); } };
+  } else brancherSync($('.connexion', page), reglages);
   $('#pre', page).oninput = ev => { S.prenom = ev.target.value.trim().slice(0, 40); garder(); };
   $('.exp', page).onclick = () => { telecharger(`cahier-${jour()}.json`, exporter(), 'application/json'); etat.textContent = 'Copie téléchargée.'; };
   $('[type=file]', page).onchange = async ev => {
@@ -181,7 +207,7 @@ function reglages() {
     try { const t = await f.text(); if (Object.keys(S.fait).length && !confirm('Remplacer les progrès actuels par cette copie ?')) return; importer(t); reglages(); $('.etat', page).textContent = 'Copie restaurée.'; }
     catch { etat.textContent = 'Ce fichier n’est pas une copie valide. Rien n’a changé.'; }
   };
-  $('.eff', page).onclick = () => { if (confirm('Effacer définitivement tous vos progrès et vos travaux ?')) { effacer(); location.hash = '#/'; } };
+  $('.eff', page).onclick = () => { if (confirm('Effacer définitivement tous vos progrès et vos travaux ?')) { sync.oublier(); effacer(); location.hash = '#/'; } };
 }
 function introuvable(t = 'Cette page n’existe pas.') { page.innerHTML = `<h1 tabindex="-1">Page introuvable</h1><p>${esc(t)}</p><a class="btn" href="#/">Retour à aujourd’hui</a>`; }
 
@@ -192,6 +218,8 @@ new MutationObserver(l => l.forEach(m => m.addedNodes.forEach(n => n.nodeType ==
 const ROUTES = { '': accueil, seance, correction, reviser, parcours, examen, bureau, tutrice, lexique, portfolio, reglages };
 function router() {
   nettoyer();
+  if (!sync.aChoisi()) { bienvenue(); document.title = 'Bienvenue | Cahier Brumelle'; haut(); return; }
+  sync.integrer();
   const [r, a] = location.hash.replace(/^#\/?/, '').split('/');
   $$('.onglets a').forEach(x => { const h = x.getAttribute('href').slice(2), ici = h === r || (h === '' && ['seance', 'reviser', 'correction'].includes(r)); ici ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'); });
   (Object.hasOwn(ROUTES, r) ? ROUTES[r] : introuvable)(a);
@@ -204,6 +232,9 @@ try {
   const lire = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f); return r.json(); };
   modules = await lire('data/modules.json');
   await Promise.all(modules.filter(m => m.pret).map(async m => { contenus[m.id] = await lire(`data/${m.id}.json`); }));
+  const voyant = $('#synchro'); sync.etat.suivre = () => { voyant.textContent = sync.etat.texte; };
+  if (sync.connecte()) page.innerHTML = '<p>Récupération de vos progrès…</p>';
+  await sync.demarrer();
   addEventListener('hashchange', router);
   router();
   navigator.storage?.persist?.();

@@ -28,6 +28,7 @@ main{background:linear-gradient(var(--marge),var(--marge)) 56px 0/2px 100% no-re
 .onglets{position:sticky;top:32px;display:grid;gap:6px;padding-top:26px}
 .onglets a{background:var(--c);text-decoration:none;font-weight:600;font-size:16px;padding:11px 14px;border-radius:12px 0 0 12px;margin-left:14px;transition:margin .15s}
 .onglets a:hover{margin-left:6px}
+#synchro{font-size:14px;margin:8px 10px 0 16px}.connexion{max-width:620px;margin-bottom:22px}.connexion .btn{margin-top:4px}
 .onglets a[aria-current]{margin-left:0;font-weight:800}
 
 /* Boutons et champs */
@@ -157,6 +158,7 @@ main>section{margin-bottom:34px}
   .cahier{display:block;padding:12px 10px 40px}
   .onglets{position:static;display:flex;gap:4px;padding:0 6px;overflow-x:auto}
   .onglets a,.onglets a:hover,.onglets a[aria-current]{flex:none;margin:0;border-radius:10px 10px 0 0;padding:11px 13px;white-space:nowrap}
+  #synchro{display:none}
   .onglets a[aria-current]{box-shadow:inset 0 4px 0 var(--encre)}
   main{border-radius:12px;padding:24px 18px 36px 32px;background-position:14px 0}
   .jour{grid-template-columns:minmax(0,1fr);gap:36px}

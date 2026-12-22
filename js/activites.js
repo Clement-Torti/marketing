@@ -308,7 +308,7 @@ export function apercuCV() {
 }
 export function editerCV(el, maj) {
   const c = S.travaux.cv.champs ||= {};
-  el.innerHTML = `<p>Remplissez chaque partie : le CV se construit à côté. Votre nom et vos coordonnées restent dans ce navigateur et ne sont pas ajoutés au message pour l’IA.</p><div class="atelier"><form>${CV.map(([k, n, r, ph]) => `<label for="cv-${k}">${n}</label>${r > 1 ? `<textarea id="cv-${k}" name="${k}" rows="${r}" placeholder="${brut(ph)}">${brut(c[k])}</textarea>` : `<input id="cv-${k}" name="${k}" value="${brut(c[k])}" placeholder="${brut(ph)}">`}`).join('')}</form><div><div class="apercu">${apercuCV()}</div><button class="btn clair imp">Imprimer ou enregistrer en PDF</button></div></div>`;
+  el.innerHTML = `<p>Remplissez chaque partie : le CV se construit à côté. Votre nom et vos coordonnées ne sont pas ajoutés au message pour l’IA.</p><div class="atelier"><form>${CV.map(([k, n, r, ph]) => `<label for="cv-${k}">${n}</label>${r > 1 ? `<textarea id="cv-${k}" name="${k}" rows="${r}" placeholder="${brut(ph)}">${brut(c[k])}</textarea>` : `<input id="cv-${k}" name="${k}" value="${brut(c[k])}" placeholder="${brut(ph)}">`}`).join('')}</form><div><div class="apercu">${apercuCV()}</div><button class="btn clair imp">Imprimer ou enregistrer en PDF</button></div></div>`;
   $('form', el).onsubmit = ev => ev.preventDefault();
   $('form', el).oninput = ev => { c[ev.target.name] = ev.target.value; S.travaux.cv.date = jour(); garder(); $('.apercu', el).innerHTML = apercuCV(); maj?.(); };
   $('.imp', el).onclick = () => print();

@@ -1,4 +1,4 @@
-// État de l'apprenante : tout reste dans ce navigateur.
+// État de l'apprenante, enregistré dans ce navigateur (et dans Google Sheets si js/sync.js est connecté).
 const CLE = 'brumelle.v1';
 const vide = () => ({
   v: 1, prenom: '', fait: {}, pos: {}, diag: {}, autoeval: {}, cartes: {}, travaux: {},
@@ -12,16 +12,19 @@ function charger() {
   try { return Object.assign(vide(), JSON.parse(localStorage.getItem(CLE) || '{}')); }
   catch { return vide(); }
 }
+let avertir = () => { };
+export const surChangement = f => { avertir = f; };
 export function garder() {
   try { localStorage.setItem(CLE, JSON.stringify(S)); stockageOk = true; }
   catch { stockageOk = false; }
+  avertir();
 }
 export function exporter() {
   S.sauvegarde = jour(); garder();
   return JSON.stringify(S, null, 1);
 }
-export function importer(texte) {
-  const d = JSON.parse(texte);
+export const importer = texte => remplacer(JSON.parse(texte));
+export function remplacer(d) {
   const objet = x => !!x && typeof x === 'object' && !Array.isArray(x);
   const modele = vide();
   if (!objet(d) || d.v !== 1) throw new Error('format');
