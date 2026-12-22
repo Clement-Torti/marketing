@@ -1,0 +1,213 @@
+import { S, garder, stockageOk, exporter, importer, effacer, jour, ecart, enLettres, cartesDues, ajouterCarte } from './store.js';
+import { $, $$, typo, esc, brut, norm, dire, taire, telecharger, gommette } from './outils.js';
+import { A, quiz, carteFaces, editerCV, apercuCV, tableauNiveaux } from './activites.js';
+import { ROLES, promptRole, blocIA, rendreRetour } from './tutrice.js';
+
+const page = $('#page');
+let modules, contenus = {}, menage = [];
+
+const PHASES = [['rappel', 'Rappel', 8], ['lecon', 'Leçon', 9], ['mission', 'Mission', 14], ['tutrice', 'Tutrice', 7], ['bilan', 'Bilan', 2]];
+const seances = () => Object.values(contenus).flatMap(m => m.seances.map(s => ({ s, m })));
+const carte = id => { for (const m of Object.values(contenus)) { const c = m.cartes.find(c => c.id === id); if (c) return c; } };
+const finModule = m => m.seances.every(s => S.fait[s.id]) ? m.seances.map(s => S.fait[s.id]).sort().at(-1) : null;
+const pret = m => modules.find(x => x.id === m.id);
+
+function etatModule(x) {
+  const m = contenus[x.id]; if (!m) return { t: 'En préparation' };
+  const ex = S.examens[x.id], fin = finModule(m), n = m.seances.filter(s => S.fait[s.id]).length;
+  if (ex?.acquis) return { t: `Acquis, confirmé ${enLettres(ex.date)}`, c: 'acquis' };
+  if (!fin) return { t: n ? `${n} séance${n > 1 ? 's' : ''} sur ${m.seances.length}` : 'À commencer' };
+  const le = ex ? jour(7, ex.date) : jour(30, fin);
+  return le <= jour() ? { t: 'Examen de mémoire disponible', examen: true } : { t: `Terminé. Examen de mémoire ${enLettres(le)}` };
+}
+
+// ---------- Aujourd'hui ----------
+function accueil() {
+  const tout = seances(), suite = tout.find(x => !S.fait[x.s.id]), auj = jour();
+  const faitAuj = tout.filter(x => S.fait[x.s.id] === auj).at(-1);
+  const dues = cartesDues().liste.length;
+  const m = (suite || tout.at(-1)).m, mod = pret(m);
+  const x = suite || tout.at(-1), s = x.s, i = m.seances.indexOf(s);
+  const enCours = S.pos[s.id] > 0;
+  const examen = modules.find(y => etatModule(y).examen);
+  const alerte = !stockageOk ? '<p>Ce navigateur n’enregistre pas vos progrès. Quittez la navigation privée ou libérez de l’espace.</p>'
+    : Object.keys(S.fait).length >= 2 && (!S.sauvegarde || ecart(S.sauvegarde, auj) >= 7) ? '<p>Vos progrès n’existent que dans ce navigateur. <a href="#/reglages">Faire une copie de sauvegarde</a></p>' : '';
+  page.innerHTML = `
+  <h1>${S.prenom ? `Bonjour ${brut(S.prenom)}` : 'Bonjour'}</h1>
+  <p class="date">${esc(enLettres(auj))}</p>
+  ${alerte ? `<aside class="postit large">${alerte}</aside>` : ''}
+  <div class="jour">
+    <div class="couverture ${s.couleur}">
+      <div class="etiquette"><p>${esc(mod.titre)}</p><h2>${suite ? esc(s.titre) : 'Module terminé'}</h2><p>${suite ? `${esc(s.jour)}, séance ${i + 1} sur ${m.seances.length}` : esc(etatModule(mod).t)}</p></div>
+      ${gommette(s.gommette, 'blanc')}
+      ${suite ? `<p class="resume">${esc(s.resume)}</p><a class="btn grand" href="#/seance/${s.id}">${enCours ? 'Reprendre la séance' : faitAuj ? 'Prendre de l’avance' : 'Commencer la séance'}</a><p class="petit">Environ 40 minutes. Vous pouvez vous arrêter et reprendre.</p>`
+        : `<p class="resume">Bravo pour cette semaine. Continuez vos cartes chaque jour : le module suivant arrive bientôt.</p><a class="btn grand" href="#/portfolio">Voir mes travaux</a>`}
+    </div>
+    <div class="marge">
+      ${faitAuj && suite ? `<section><h2>C’est fait pour aujourd’hui</h2><p>La prochaine séance est prévue demain. Une nuit entre deux séances aide à retenir.</p></section>` : ''}
+      <section><h2>La semaine</h2><ol class="semaine">${m.seances.map(y => `<li class="${S.fait[y.id] ? 'ok' : y === s ? 'ici' : ''}">${S.fait[y.id] ? gommette(y.gommette, y.couleur) : `<span class="vide ${y.couleur}"></span>`}<span><b>${esc(y.jour)}</b> ${esc(y.titre)}</span></li>`).join('')}</ol></section>
+      <section><h2>Mes rappels</h2><p>${dues ? `<strong>${dues} carte${dues > 1 ? 's' : ''}</strong> à revoir aujourd’hui.` : 'Aucune carte à revoir aujourd’hui.'}</p>${dues ? `<a class="btn clair" href="#/reviser">Seulement mes cartes</a>` : ''}</section>
+      ${S.attente.length ? `<section><h2>Corrections en attente</h2><ul class="liens">${S.attente.map(id => { const z = etape(id); return z ? `<li><a href="#/correction/${id}">${esc(z.e.titre)}</a></li>` : ''; }).join('')}</ul></section>` : ''}
+      ${examen ? `<section><h2>Examen de mémoire</h2><p>${esc(examen.titre)}</p><a class="btn clair" href="#/examen/${examen.id}">Passer l’examen</a></section>` : ''}
+    </div>
+  </div>`;
+}
+function etape(id) { for (const { s, m } of seances()) { const e = s.etapes.find(e => e.id === id); if (e) return { e, s, m }; } }
+
+// ---------- Séance ----------
+function seance(id) {
+  const x = seances().find(x => x.s.id === id); if (!x) return introuvable();
+  const { s, m } = x; let n = Math.min(S.pos[id] || 0, s.etapes.length - 1);
+  const aller = k => {
+    nettoyer(); n = k; S.pos[id] = k; garder();
+    const e = s.etapes[n], ordre = PHASES.map(p => p[0]), ici = ordre.indexOf(e.phase);
+    page.innerHTML = `<div class="seance ${s.couleur}"><div class="phases">${PHASES.map((p, i) => `<div style="flex:${p[2] + 5}" class="${p[0] === e.phase ? 'ici' : s.etapes.findLastIndex(z => z.phase === p[0]) < n ? 'ok' : ''}" ${i === ici ? 'aria-current="step"' : ''}><b>${p[1]}</b><span>${p[2]} min</span></div>`).join('')}</div>
+      <p class="petit fil">${esc(s.titre)}, étape ${n + 1} sur ${s.etapes.length}</p><h1 tabindex="-1">${esc(e.titre)}</h1><div class="act"></div>
+      <div class="pied"><button class="btn clair prec" ${n ? '' : 'hidden'}>Étape précédente</button><span class="petit pourquoi" role="status"></span><button class="btn clair tard" hidden>Garder pour demain</button><button class="btn grand suiv" disabled>Continuer</button></div></div>`;
+    const suiv = $('.suiv', page), pq = $('.pourquoi', page);
+    $('.prec', page).onclick = () => aller(n - 1);
+    suiv.onclick = () => aller(n + 1);
+    monter($('.act', page), e, {
+      module: m, seance: s, carte,
+      ok: focus => { suiv.disabled = false; pq.textContent = ''; if (focus) suiv.focus({ preventScroll: true }); },
+      attendre: t => { suiv.disabled = true; pq.textContent = t; },
+      plusTard: f => { const b = $('.tard', page); b.hidden = !f; b.onclick = () => { f(); aller(n + 1); }; },
+      finir: () => { $('.prec', page).hidden = true; suiv.outerHTML = '<a class="btn grand" href="#/">Fermer le cahier</a>'; }
+    });
+    haut();
+  };
+  aller(n);
+}
+function monter(el, e, ctx) { A[e.type](el, e, { nettoyer: f => menage.push(f), ok() { }, attendre() { }, plusTard() { }, finir() { }, carte, ...ctx }); }
+function nettoyer() { taire(); menage.splice(0).forEach(f => f()); }
+function haut() { scrollTo(0, 0); $('h1', page)?.focus({ preventScroll: true }); }
+
+function correction(id) {
+  const x = etape(id); if (!x) return introuvable();
+  page.innerHTML = `<h1 tabindex="-1">${esc(x.e.titre)}</h1><div class="act"></div>`;
+  monter($('.act', page), x.e, { module: x.m, seance: x.s });
+}
+function reviser() {
+  page.innerHTML = '<h1 tabindex="-1">Mes cartes du jour</h1><div class="act"></div><div class="pied"><a class="btn clair" href="#/">Retour à aujourd’hui</a></div>';
+  monter($('.act', page), { type: 'cartes' }, {});
+}
+
+// ---------- Parcours ----------
+function parcours() {
+  page.innerHTML = `<h1 tabindex="-1">Mon parcours</h1><p class="chapo">Dix cahiers en 24 semaines. À la semaine 12, vous êtes prête pour un premier poste. Un module devient « acquis » si vous vous en souvenez encore 30 jours après.</p>
+  <ol class="cahiers">${modules.map((x, i) => {
+    const m = contenus[x.id], e = etatModule(x), c = ['menthe', 'peche', 'ciel', 'lilas', 'rose', 'citron'][i % 6];
+    return `<li class="${m ? '' : 'futur'}"><div class="dos ${c}"><b>${i}</b></div><div><p class="petit">${x.sem[0] === x.sem[1] ? `Semaine ${x.sem[0]}` : `Semaines ${x.sem[0]} à ${x.sem[1]}`}</p><h2>${esc(x.titre)}</h2><p>${esc(x.but)}</p><p><strong>À la fin :</strong> ${esc(x.livrable)}</p>
+      <p class="tampon ${e.c || ''}">${esc(e.t)}</p>${e.examen ? `<a class="btn" href="#/examen/${x.id}">Passer l’examen</a>` : ''}
+      ${m ? `<ul class="liens">${m.seances.map((s, k) => { const ouvert = S.fait[s.id] || k === 0 || S.fait[m.seances[k - 1].id]; return `<li>${ouvert ? `<a href="#/seance/${s.id}">${esc(s.jour)} : ${esc(s.titre)}</a>` : `<span>${esc(s.jour)} : ${esc(s.titre)}</span>`}${S.fait[s.id] ? ' (terminée)' : ''}</li>`; }).join('')}</ul>${finModule(m) ? `<details><summary>Mon point de départ</summary>${tableauNiveaux(m)}</details>` : ''}` : ''}</div></li>`;
+  }).join('')}</ol>`;
+}
+function examen(id) {
+  const x = modules.find(m => m.id === id), m = contenus[id];
+  if (!m || !etatModule(x).examen) return introuvable('Cet examen n’est pas encore ouvert.');
+  page.innerHTML = `<h1 tabindex="-1">Examen de mémoire</h1><p class="chapo">${esc(x.titre)}. ${m.examen.length} questions, sans vos notes. Il faut 80 % pour valider.</p><div class="act"></div>`;
+  quiz($('.act', page), m.examen, { reprise: false, fin: (j, n, rates) => {
+    const acquis = j / n >= 0.8;
+    S.examens[id] = { acquis, note: j / n, date: jour() };
+    rates.forEach(q => { ajouterCarte(q.c); S.cartes[q.c].due = jour(1); }); garder();
+    $('.act', page).innerHTML = `<div class="verdict ${acquis ? 'juste' : 'faux'}"><b>${j} sur ${n}.</b> ${acquis ? 'Ce module est acquis : vous vous en souvenez vraiment.' : `Les ${n - j} points oubliés reviennent dans vos cartes dès demain. Nouvel essai dans une semaine.`}</div><a class="btn" href="#/parcours">Voir mon parcours</a>`;
+  } });
+}
+
+// ---------- Bureau ----------
+function bureau() {
+  const recus = seances().flatMap(({ s }) => s.etapes.filter(e => e.document || e.type === 'tableur' || (e.type === 'ecoute' && e.texte)).map(e => ({ s, e }))).filter(x => S.fait[x.s.id] || (S.pos[x.s.id] || 0) >= x.s.etapes.indexOf(x.e) && S.pos[x.s.id] !== undefined);
+  const vus = new Set();
+  const l = recus.filter(x => { const k = x.e.document?.objet || x.e.id; return !vus.has(k) && vus.add(k); });
+  const envois = Object.entries(S.travaux).filter(([k, t]) => k !== 'cv' && t.v1);
+  page.innerHTML = `<h1 tabindex="-1">Le bureau Brumelle</h1><p class="chapo">Tout ce que vous recevez et envoyez pendant les missions se range ici.</p>
+  <div class="bureau"><section><h2>Reçus</h2>${l.length ? l.map(({ s, e }) => e.document ? message(e.document.de, e.document.objet, e.document.texte) : e.type === 'ecoute' ? message('Karim Haddad', 'Message vocal, Casa Verde', S.fait[s.id] ? e.texte : 'La transcription apparaît quand la séance est terminée.') : `<article class="mail"><header><b>Claire Muller</b><span>${esc(e.titre)}</span></header><p><button class="btn clair" data-csv="${e.id}">Télécharger ${esc(e.fichier)}</button></p></article>`).join('') : '<p>Votre boîte est vide. Le premier message arrive pendant la séance de lundi.</p>'}</section>
+  <section><h2>Envoyés</h2>${envois.length ? envois.map(([, t]) => message('Vous', t.nom, t.v2 || t.v1)).join('') : '<p>Vos réponses apparaîtront ici après votre première mission.</p>'}</section></div>
+  <section class="equipe"><h2>L’équipe</h2><dl><div><dt>Claire Muller</dt><dd>Responsable commerciale et marketing. Elle aime les réponses courtes, avec des chiffres.</dd></div><div><dt>Karim Haddad</dt><dd>Commercial, France et Espagne. Il lit ses messages entre deux rendez-vous.</dd></div><div><dt>Inès Roth</dt><dd>Logistique. Donnez-lui toujours la référence, la quantité et la date.</dd></div></dl></section>`;
+  $$('[data-csv]', page).forEach(b => b.onclick = () => { const { e } = etape(b.dataset.csv); telecharger(e.fichier, '\ufeff' + [e.colonnes, ...e.lignes].map(l => l.join(';')).join('\r\n'), 'text/csv;charset=utf-8'); });
+}
+const message = (de, objet, texte) => `<details class="mail"><summary><b>${esc(de)}</b><span>${esc(objet)}</span></summary>${texte.split('\n\n').map(p => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('')}</details>`;
+
+// ---------- Tutrice ----------
+function tutrice(id) {
+  const r = ROLES.find(r => r.id === id);
+  if (r) {
+    page.innerHTML = `<p class="petit"><a href="#/tutrice">Toutes les demandes</a></p><h1 tabindex="-1">${esc(r.nom)}</h1><p class="chapo">${esc(r.aide)}</p><form><label for="dem">${esc(r.champ)}</label><textarea id="dem" rows="6" class="seyes" placeholder="${brut(r.ex)}"></textarea><button class="btn">Préparer le message</button><p class="souci" role="status"></p></form><div class="ia"></div>`;
+    $('form', page).onsubmit = ev => {
+      ev.preventDefault(); const t = $('#dem', page).value;
+      if (!t.trim()) { $('.souci', page).textContent = 'Écrivez d’abord votre demande.'; return; }
+      $('.souci', page).textContent = '';
+      blocIA($('.ia', page), { prompt: promptRole(r, t), criteres: r.corr?.criteres, titre: r.nom, sansRetour: !r.corr });
+      $('.ia', page).scrollIntoView({ behavior: 'smooth' });
+    };
+    return;
+  }
+  page.innerHTML = `<h1 tabindex="-1">Ma tutrice</h1><p class="chapo">Choisissez ce dont vous avez besoin. La plateforme prépare le message, vous le collez dans votre IA, puis vous rapportez la réponse.</p>
+  <ul class="demandes">${ROLES.map((r, i) => `<li class="${['menthe', 'peche', 'ciel', 'lilas', 'rose', 'citron', 'menthe'][i]}"><a href="#/tutrice/${r.id}"><b>${esc(r.nom)}</b><span>${esc(r.aide)}</span></a></li>`).join('')}</ul>
+  <h2>Corrections reçues</h2>${S.histo.length ? S.histo.map(h => `<details class="mail"><summary><b>${esc(h.titre)}</b><span>${esc(enLettres(h.date))}</span></summary>${rendreRetour({ ...h.retour, cartes: [] }, h.criteres)}</details>`).join('') : '<p>Vos corrections s’enregistreront ici.</p>'}`;
+}
+
+// ---------- Lexique ----------
+function lexique() {
+  const mots = Object.keys(S.cartes).map(id => ({ id, c: carte(id) })).filter(x => x.c?.t).sort((a, b) => a.c.t.replace(/^(une?|la|le) /, '').localeCompare(b.c.t.replace(/^(une?|la|le) /, ''), 'fr'));
+  page.innerHTML = `<h1 tabindex="-1">Mon lexique</h1><p class="chapo">${mots.length ? `${mots.length} mots et expressions rencontrés jusqu’ici.` : 'Les mots de chaque séance s’ajoutent ici quand vous la terminez.'}</p>${mots.length ? `<label for="ch">Chercher un mot</label><input id="ch" type="search" autocomplete="off"><dl class="lexique">${mots.map(({ c }) => `<div data-m="${brut(norm(c.t + ' ' + c.def))}"><dt>${esc(c.t)} <button class="son" aria-label="Écouter « ${brut(c.t)} »"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11"/></svg></button></dt><dd>${esc(c.def)}<br><em>${esc(c.ex)}</em></dd></div>`).join('')}</dl><p class="rien" hidden>Aucun mot trouvé.</p>` : ''}`;
+  $$('.son', page).forEach((b, i) => b.onclick = () => dire(`${mots[i].c.t}. ${mots[i].c.ex}`));
+  const ch = $('#ch', page);
+  if (ch) ch.oninput = () => { let n = 0; $$('.lexique > div', page).forEach(d => { d.hidden = !d.dataset.m.includes(norm(ch.value)); if (!d.hidden) n++; }); $('.rien', page).hidden = n > 0; };
+}
+
+// ---------- Portfolio ----------
+function portfolio() {
+  const l = Object.entries(S.travaux).filter(([k, t]) => k !== 'cv' && t.v1);
+  page.innerHTML = `<h1 tabindex="-1">Mon portfolio</h1><p class="chapo">Vos travaux, avant et après correction. En entretien, précisez que Brumelle est une entreprise fictive.</p>
+  ${l.map(([, t]) => `<article class="travail"><h2>${esc(t.nom)}</h2><p class="tampon ${t.v2 ? 'acquis' : ''}">${t.v2 ? 'Version 2' : 'Version 1, à corriger'}</p><div class="versions"><details ${t.v2 ? '' : 'open'}><summary>Version 1</summary><p class="texte">${brut(t.v1)}</p></details>${t.v2 ? `<div><p class="texte">${brut(t.v2)}</p></div>` : ''}</div></article>`).join('') || (S.travaux.cv ? '' : '<p>Votre premier travail arrivera ici pendant la séance de lundi.</p>')}
+  ${S.travaux.cv ? '<article class="travail"><h2>Mon CV</h2><div class="zone-cv"></div></article>' : ''}
+  ${S.plan.objectif ? `<article class="travail"><h2>Mon plan</h2><dl class="plan"><div><dt>Objectif pour la semaine 12</dt><dd>${brut(S.plan.objectif)}</dd></div><div><dt>Mon moment pour étudier</dt><dd>${brut(S.plan.moment)}</dd></div><div><dt>Si je rate un jour</dt><dd>${brut(S.plan.si)}</dd></div></dl></article>` : ''}`;
+  if (S.travaux.cv) editerCV($('.zone-cv', page));
+}
+
+// ---------- Réglages ----------
+function reglages() {
+  page.innerHTML = `<h1 tabindex="-1">Réglages</h1>
+  <section><h2>Mon prénom</h2><label for="pre">Il s’affiche seulement dans ce navigateur</label><input id="pre" value="${brut(S.prenom)}" autocomplete="given-name"></section>
+  <section><h2>Ma sauvegarde</h2><p>Vos progrès sont enregistrés dans ce navigateur, sur cet ordinateur. Téléchargez une copie chaque semaine et gardez-la dans un dossier sûr. Elle contient aussi votre CV.</p><p>${S.sauvegarde ? `Dernière copie : ${esc(enLettres(S.sauvegarde))}.` : 'Aucune copie pour le moment.'}</p>
+  <button class="btn exp">Télécharger une copie</button> <label class="btn clair fichier">Restaurer une copie<input type="file" accept=".json,application/json"></label><p role="status" class="etat"></p></section>
+  <section><h2>Recommencer à zéro</h2><p>Efface vos progrès, vos travaux et votre CV dans ce navigateur.</p><button class="btn clair eff">Tout effacer</button></section>`;
+  const etat = $('.etat', page);
+  $('#pre', page).oninput = ev => { S.prenom = ev.target.value.trim().slice(0, 40); garder(); };
+  $('.exp', page).onclick = () => { telecharger(`cahier-${jour()}.json`, exporter(), 'application/json'); etat.textContent = 'Copie téléchargée.'; };
+  $('[type=file]', page).onchange = async ev => {
+    const f = ev.target.files[0]; if (!f) return;
+    try { const t = await f.text(); if (Object.keys(S.fait).length && !confirm('Remplacer les progrès actuels par cette copie ?')) return; importer(t); reglages(); $('.etat', page).textContent = 'Copie restaurée.'; }
+    catch { etat.textContent = 'Ce fichier n’est pas une copie valide. Rien n’a changé.'; }
+  };
+  $('.eff', page).onclick = () => { if (confirm('Effacer définitivement tous vos progrès et vos travaux ?')) { effacer(); location.hash = '#/'; } };
+}
+function introuvable(t = 'Cette page n’existe pas.') { page.innerHTML = `<h1 tabindex="-1">Page introuvable</h1><p>${esc(t)}</p><a class="btn" href="#/">Retour à aujourd’hui</a>`; }
+
+// Espaces insécables dans les textes écrits directement dans le code
+const finesse = r => { const w = document.createTreeWalker(r, NodeFilter.SHOW_TEXT); for (let t; (t = w.nextNode());) { if (t.parentElement?.closest('textarea,pre,.texte,.cv')) continue; const v = typo(t.data); if (v !== t.data) t.data = v; } };
+new MutationObserver(l => l.forEach(m => m.addedNodes.forEach(n => n.nodeType === 1 && finesse(n)))).observe(page, { childList: true, subtree: true });
+
+const ROUTES = { '': accueil, seance, correction, reviser, parcours, examen, bureau, tutrice, lexique, portfolio, reglages };
+function router() {
+  nettoyer();
+  const [r, a] = location.hash.replace(/^#\/?/, '').split('/');
+  $$('.onglets a').forEach(x => { const h = x.getAttribute('href').slice(2), ici = h === r || (h === '' && ['seance', 'reviser', 'correction'].includes(r)); ici ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'); });
+  (Object.hasOwn(ROUTES, r) ? ROUTES[r] : introuvable)(a);
+  document.title = `${$('h1', page)?.textContent || 'Aujourd’hui'} | Cahier Brumelle`;
+  $('.onglets [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  haut();
+}
+
+try {
+  const lire = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f); return r.json(); };
+  modules = await lire('data/modules.json');
+  await Promise.all(modules.filter(m => m.pret).map(async m => { contenus[m.id] = await lire(`data/${m.id}.json`); }));
+  addEventListener('hashchange', router);
+  router();
+  navigator.storage?.persist?.();
+} catch (err) {
+  console.error(err);
+  page.innerHTML = '<h1>Le cahier ne s’ouvre pas</h1><p>Vérifiez votre connexion, puis rechargez la page.</p>';
+}

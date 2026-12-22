@@ -1,0 +1,311 @@
+{
+  "id": "m0",
+  "competences": {
+    "ecrit": {"nom": "Français écrit", "suite": "Module 1, puis à chaque mission"},
+    "oral": {"nom": "Compréhension orale", "suite": "Module 1 : téléphone"},
+    "chiffres": {"nom": "Chiffres et tableur", "suite": "Module 4 : Excel et chiffres"},
+    "metier": {"nom": "Vie de bureau et commandes", "suite": "Modules 2 et 3"},
+    "marketing": {"nom": "Marketing", "suite": "Modules 6 à 8"}
+  },
+  "seances": [
+    {
+      "id": "m0s1", "jour": "Lundi", "titre": "Bienvenue chez Brumelle", "couleur": "menthe", "gommette": "tasse",
+      "resume": "Découvrir l’entreprise, la méthode, et répondre à votre premier e-mail.",
+      "etapes": [
+        {"id": "s1a", "phase": "rappel", "type": "info", "titre": "Votre premier jour",
+          "texte": [
+            "Pendant 24 semaines, vous travaillez chez **Brumelle**, une entreprise alsacienne qui fabrique des infusions. Elle compte 25 salariés. Elle vend aux particuliers sur son site, et aux épiceries, hôtels et boutiques en France et en Espagne.",
+            "Vous arrivez comme **assistante commerciale**. L’entreprise est fictive, mais les situations ressemblent à celles d’un vrai bureau.",
+            "## Trois personnes à connaître",
+            "- **Claire Muller**, votre responsable. Précise, chaleureuse, souvent pressée.\n- **Karim Haddad**, commercial. Il est sur la route et écrit des messages très courts.\n- **Inès Roth**, logistique. Elle prépare les colis et déteste les informations incomplètes.",
+            "> Cette première semaine sert à voir ce que vous savez déjà. Une erreur n’est pas un problème : elle indique ce qu’il faut travailler."
+          ]},
+        {"id": "s1b", "phase": "rappel", "type": "autoeval", "titre": "Avant de commencer : comment vous sentez-vous ?",
+          "consigne": "Répondez vite, sans trop réfléchir. Vendredi, vous comparerez avec vos résultats."},
+        {"id": "s1c", "phase": "lecon", "type": "quiz", "diag": true, "titre": "Lire un e-mail de travail",
+          "document": {"de": "Claire Muller", "objet": "Ton arrivée lundi", "texte": "Bonjour et bienvenue parmi nous !\n\nJe serai en rendez-vous jusqu’à 10 h 30. En attendant, Inès t’accueille et te montre ton poste. Peux-tu en profiter pour lire le livret d’accueil ? Tu n’as pas besoin de tout retenir.\n\nNous faisons un point à 11 h, toi et moi. D’ici là, envoie-moi un court message pour te présenter : je le transmettrai à l’équipe, sauf à Karim, qui te connaît déjà.\n\nBonne matinée,\nClaire"},
+          "q": [
+            {"s": "ecrit", "q": "Qui accueille la nouvelle salariée ?", "o": ["Inès", "Claire", "Karim"], "e": "« Inès t’accueille » : Claire est en rendez-vous."},
+            {"s": "ecrit", "q": "« D’ici là » veut dire :", "o": ["avant 11 h", "après 11 h", "à cet endroit"], "e": "« D’ici là » = entre maintenant et le moment cité. C’est donc une échéance."},
+            {"s": "metier", "q": "« Nous faisons un point » veut dire :", "o": ["nous parlons ensemble de la situation", "nous terminons la phrase", "nous faisons une pause"], "e": "« Faire un point » est très courant au bureau : une courte discussion pour voir où on en est."},
+            {"s": "ecrit", "q": "À qui Claire ne va-t-elle pas transmettre le message ?", "o": ["À Karim", "À Inès", "À toute l’équipe"], "e": "« Sauf à Karim » : tout le monde le reçoit, excepté lui."},
+            {"s": "ecrit", "q": "Qu’est-ce qui est obligatoire avant 11 h ?", "o": ["Envoyer un message de présentation", "Mémoriser le livret d’accueil", "Appeler Karim"], "e": "« Envoie-moi » est une demande directe. Pour le livret, « tu n’as pas besoin de tout retenir »."}
+          ]},
+        {"id": "s1d", "phase": "lecon", "type": "info", "titre": "Comment retenir pour longtemps",
+          "texte": [
+            "Relire donne l’impression de savoir. Mais ce qui fixe un souvenir, c’est l’effort de ==le retrouver sans regarder==.",
+            "## Ici, vous ferez toujours trois choses",
+            "- **Répondre avant de voir la solution.** Même si vous hésitez.\n- **Revoir au bon moment.** Une carte revient demain, puis quelques jours plus tard, puis dans plusieurs semaines.\n- **Refaire.** Chaque travail a une version 1, une correction, puis une version 2.",
+            "## Une séance type",
+            "Rappel, leçon courte, mission, tutrice, bilan. Environ 40 minutes. Si vous avez moins de temps, gardez la correction pour le lendemain, ==mais ne sautez jamais le rappel==.",
+            "> Exemple : demain, on vous demandera le mot pour « date limite ». Si vous cherchez dix secondes avant de trouver, c’est parfait : c’est cet effort qui compte."
+          ]},
+        {"id": "s1e", "phase": "lecon", "type": "tri", "titre": "Cinq mots pour parler de vos progrès",
+          "consigne": "Associez chaque situation au bon mot.",
+          "cats": ["un acquis", "une lacune", "un objectif", "une échéance"],
+          "items": [
+            {"t": "Je sais déjà écrire un e-mail simple.", "c": 0, "e": "Un acquis = quelque chose que l’on maîtrise déjà."},
+            {"t": "Je ne connais pas les formules d’Excel.", "c": 1, "e": "Une lacune = une connaissance qui manque."},
+            {"t": "Je veux tenir une conversation téléphonique de cinq minutes.", "c": 2, "e": "Un objectif = le résultat visé."},
+            {"t": "Mon CV doit être prêt vendredi soir.", "c": 3, "e": "Une échéance = une date limite."},
+            {"t": "Le devis part au plus tard mardi à midi.", "c": 3, "e": "« Au plus tard » annonce toujours une échéance."}
+          ]},
+        {"id": "s1f", "phase": "mission", "type": "redaction", "titre": "Répondre à Claire", "travail": "presentation", "nom": "Message de présentation",
+          "document": {"de": "Claire Muller", "objet": "Ton arrivée lundi", "texte": "D’ici là, envoie-moi un court message pour te présenter : je le transmettrai à l’équipe."},
+          "consigne": "Écrivez votre message de présentation à l’équipe, en 60 à 120 mots. Dites qui vous êtes, ce que vous avez fait avant, ce que vous ferez chez Brumelle, et terminez par une phrase aimable. N’indiquez pas de nom de famille ni d’adresse.",
+          "min": 60, "max": 120,
+          "verifs": ["Une salutation au début", "Mon parcours en une ou deux phrases", "Mon rôle chez Brumelle", "Une formule de fin"],
+          "depart": "Objet : \n\nBonjour à tous,\n\n",
+          "modele": "Objet : Bonjour de la nouvelle assistante commerciale\n\nBonjour à tous,\n\nJe rejoins Brumelle aujourd’hui comme assistante commerciale. J’ai étudié le marketing, puis j’ai créé des contenus pour les réseaux sociaux. L’espagnol est ma langue maternelle : je suivrai donc une partie de nos clients en Espagne.\n\nLes premiers jours, je vais surtout observer et poser des questions. Merci d’avance pour votre patience !\n\nJe serai ravie de vous rencontrer autour d’une infusion.\n\nÀ très bientôt,"},
+        {"id": "s1g", "phase": "tutrice", "type": "tutrice", "titre": "Votre première correction", "travail": "presentation", "premiere": true,
+          "sujet": "message de présentation à une nouvelle équipe, 60 à 120 mots",
+          "criteres": {"clarte": "Clarté", "ton": "Ton professionnel", "structure": "Structure", "francais": "Français"}},
+        {"id": "s1h", "phase": "bilan", "type": "bilan", "titre": "Bilan",
+          "points": ["Une échéance est une date limite ; « d’ici là » en annonce souvent une.", "« Faire un point » = discuter brièvement de la situation.", "On retient en cherchant la réponse, pas en relisant."]}
+      ]
+    },
+    {
+      "id": "m0s2", "jour": "Mardi", "titre": "Écouter, parler, écrire", "couleur": "peche", "gommette": "oiseau",
+      "resume": "Comprendre un message vocal, noter des chiffres et écrire un e-mail clair.",
+      "etapes": [
+        {"id": "s2r", "phase": "rappel", "type": "cartes", "titre": "Rappel du jour"},
+        {"id": "s2a", "phase": "rappel", "type": "libre", "titre": "De mémoire", "consigne": "Sans regarder la séance d’hier : qui sont Claire, Karim et Inès ? Que fait chacun chez Brumelle ?",
+          "reponse": "Claire Muller est votre responsable. Karim Haddad est commercial, souvent sur la route. Inès Roth s’occupe de la logistique et prépare les colis."},
+        {"id": "s2b", "phase": "lecon", "type": "ecoute", "diag": true, "titre": "Un message vocal de Karim",
+          "consigne": "Écoutez une première fois sans rien écrire. Réécoutez ensuite pour prendre des notes.",
+          "texte": "Salut, c’est Karim. Je sors de chez Casa Verde, à Barcelone. Ils veulent soixante-quinze boîtes de verveine-menthe, pas soixante-cinq comme prévu. Il faudrait les livrer avant le dix-huit. Est-ce que tu peux rappeler Lucia pour confirmer ? Son numéro, c’est le zéro six, trente-neuf, quatre-vingt-dix-huit, quarante et un, vingt-sept. Merci, à plus tard !",
+          "q": [
+            {"s": "oral", "q": "Combien de boîtes le client veut-il finalement ?", "o": ["75", "65", "60"], "e": "« Soixante-quinze, pas soixante-cinq comme prévu. » Soixante-quinze = 60 + 15."},
+            {"s": "oral", "q": "Pour quand ?", "o": ["avant le 18", "après le 18", "le 8"], "e": "« Avant le dix-huit » : c’est l’échéance de livraison."},
+            {"s": "oral", "q": "Que devez-vous faire ?", "o": ["Rappeler Lucia pour confirmer", "Rappeler Karim", "Envoyer une facture"], "e": "« Est-ce que tu peux rappeler Lucia pour confirmer ? »"},
+            {"s": "oral", "q": "Écrivez le numéro de téléphone.", "r": ["06 39 98 41 27", "0639984127"], "e": "Quatre-vingt-dix-huit = 98. En France, on dicte les numéros deux chiffres par deux chiffres."}
+          ]},
+        {"id": "s2c", "phase": "lecon", "type": "info", "titre": "Un e-mail professionnel en cinq blocs",
+          "texte": [
+            "Au bureau, on lit vite. Un bon e-mail se comprend ==en dix secondes==.",
+            "- **L’objet** annonce le sujet : « Casa Verde : commande modifiée ».\n- **La salutation** : « Bonjour Inès, ».\n- **L’essentiel dès la première phrase** : ce qui a changé ou ce que vous demandez.\n- **Les détails utiles** : chiffres, dates, noms.\n- **La demande et la fin** : « Peux-tu me confirmer avant 16 h ? Merci, ».",
+            "## Trois pièges quand on parle espagnol",
+            "- On met une virgule après la salutation : « Bonjour Inès, » et non deux points.\n- « J’attends **votre** réponse », sans préposition. Pas « j’attends pour ».\n- « Beaucoup **de** clients », jamais « beaucoup des clients » quand on parle en général.",
+            "> À éviter : « Je t’écris car il y a eu un petit changement avec un client… »\n> Mieux : « Casa Verde veut 75 boîtes au lieu de 65. »"
+          ]},
+        {"id": "s2d", "phase": "lecon", "type": "ordre", "titre": "Remettre l’e-mail en ordre", "consigne": "Touchez les blocs dans l’ordre où ils doivent apparaître.",
+          "items": ["Objet : Livraison Hôtel du Parc reportée à jeudi", "Bonjour Inès,", "L’Hôtel du Parc souhaite être livré jeudi au lieu de mercredi.", "Cela concerne la commande CMD-1043, 25 boîtes de Nuit calme.", "Peux-tu me confirmer que c’est possible avant midi ?", "Merci et bonne journée,"],
+          "e": "Le changement vient en premier, les détails ensuite, la demande à la fin : c’est ce qu’Inès doit retenir."},
+        {"id": "s2e", "phase": "lecon", "type": "dictee", "diag": true, "titre": "Dictée de bureau", "consigne": "Écoutez, puis écrivez la phrase. Vous pouvez réécouter autant de fois que nécessaire.",
+          "phrases": ["Je vous rappelle avant la fin de la journée.", "Pouvez-vous me confirmer la date de livraison ?", "Le client attend sa facture depuis lundi."]},
+        {"id": "s2f", "phase": "mission", "type": "redaction", "titre": "Prévenir Inès", "travail": "email-ines", "nom": "E-mail à la logistique",
+          "consigne": "Après le message de Karim, prévenez Inès, qui prépare la commande de Casa Verde. Donnez le changement, les chiffres, l’échéance, et une demande claire. De 40 à 90 mots.",
+          "aide": "Karim : Casa Verde, Barcelone. 75 boîtes de verveine-menthe au lieu de 65. Livraison avant le 18. Lucia doit encore confirmer.",
+          "min": 40, "max": 90,
+          "verifs": ["Un objet précis", "Le changement dès la première phrase", "Les bons chiffres et la date", "Une seule demande claire"],
+          "depart": "Objet : \n\nBonjour Inès,\n\n",
+          "modele": "Objet : Casa Verde : 75 boîtes au lieu de 65\n\nBonjour Inès,\n\nCasa Verde souhaite 75 boîtes de verveine-menthe au lieu de 65. La livraison à Barcelone doit arriver avant le 18.\n\nJ’appelle Lucia ce matin pour confirmer cette quantité. Peux-tu vérifier d’ici midi que nous avons assez de stock ?\n\nMerci et bonne journée,"},
+        {"id": "s2g", "phase": "mission", "type": "oral", "titre": "Rappeler Lucia… en français", "consigne": "Vous tombez sur le répondeur. Laissez un message de 20 à 30 secondes : qui vous êtes, pourquoi vous appelez, ce que vous attendez, votre numéro (03 53 01 22 40).",
+          "modele": "Bonjour Lucia, je suis l’assistante commerciale de Brumelle. Je vous appelle au sujet de votre commande de verveine-menthe. Pouvez-vous me confirmer que vous souhaitez bien soixante-quinze boîtes ? Vous pouvez me rappeler au zéro trois, cinquante-trois, zéro un, vingt-deux, quarante. Je répète : zéro trois, cinquante-trois, zéro un, vingt-deux, quarante. Merci et bonne journée.",
+          "grille": ["J’ai dit qui je suis et le nom de l’entreprise", "On comprend la raison de l’appel", "J’ai dit les chiffres lentement, et je les ai répétés", "J’ai fait des pauses entre les idées"]},
+        {"id": "s2h", "phase": "tutrice", "type": "tutrice", "titre": "Corriger votre e-mail", "travail": "email-ines",
+          "sujet": "e-mail interne à la logistique pour annoncer un changement de quantité (75 boîtes au lieu de 65, livraison avant le 18)",
+          "criteres": {"objet": "Objet", "essentiel": "L’essentiel en premier", "exactitude": "Chiffres exacts", "francais": "Français"}},
+        {"id": "s2i", "phase": "bilan", "type": "bilan", "titre": "Bilan",
+          "points": ["Un e-mail : objet, salutation, essentiel, détails, demande.", "Au téléphone, on répète toujours les chiffres.", "« Beaucoup de », et non « beaucoup des », quand on parle en général."]}
+      ]
+    },
+    {
+      "id": "m0s3", "jour": "Mercredi", "titre": "Faire parler les chiffres", "couleur": "ciel", "gommette": "soleil",
+      "resume": "Lire un tableau de commandes, calculer, et repérer une erreur.",
+      "etapes": [
+        {"id": "s3r", "phase": "rappel", "type": "cartes", "titre": "Rappel du jour"},
+        {"id": "s3a", "phase": "rappel", "type": "libre", "titre": "De mémoire", "consigne": "Quels sont les cinq blocs d’un e-mail professionnel, dans l’ordre ?",
+          "reponse": "L’objet, la salutation, l’essentiel dès la première phrase, les détails utiles, puis la demande et la formule de fin."},
+        {"id": "s3b", "phase": "lecon", "type": "quiz", "diag": true, "titre": "Où en êtes-vous avec les chiffres ?",
+          "intro": "Sans calculatrice si possible. Si vous ne savez pas, choisissez quand même : essayer aide à retenir la réponse.",
+          "q": [
+            {"s": "chiffres", "q": "Un client commande 40 boîtes à 4,50 €. Quel est le montant ?", "o": ["180 €", "160 €", "184,50 €"], "e": "40 × 4,50 = 180."},
+            {"s": "chiffres", "q": "Les ventes passent de 200 à 250. Elles augmentent de :", "o": ["25 %", "50 %", "20 %"], "e": "(250 − 200) ÷ 200 = 0,25. On divise toujours par la valeur de départ."},
+            {"s": "chiffres", "q": "Quelle formule additionne les cellules de C2 à C10 ?", "o": ["=SOMME(C2:C10)", "=TOTAL(C2;C10)", "=C2+C10"], "e": "Les deux points signifient « jusqu’à ». =C2+C10 n’additionne que deux cellules."},
+            {"s": "chiffres", "q": "Dans un tableur, à quoi sert un filtre ?", "o": ["À n’afficher que certaines lignes", "À supprimer des lignes", "À corriger les erreurs"], "e": "Un filtre masque des lignes, il ne les efface pas."},
+            {"s": "chiffres", "q": "En France, « 1 250,50 » se lit :", "o": ["mille deux cent cinquante virgule cinquante", "un virgule vingt-cinq", "douze mille cinq cent cinq"], "e": "L’espace sépare les milliers, la virgule sépare les décimales."}
+          ]},
+        {"id": "s3c", "phase": "lecon", "type": "info", "titre": "Trois calculs qui servent chaque semaine",
+          "texte": [
+            "## La part",
+            "Combien représente l’Espagne dans nos ventes ? ==Partie ÷ total × 100.==",
+            "> 300 € sur 1 200 € : 300 ÷ 1 200 = 0,25, soit 25 %.",
+            "## L’évolution",
+            "Avons-nous progressé ? ==(Nouveau − ancien) ÷ ancien × 100.==",
+            "> De 800 € à 1 000 € : 200 ÷ 800 = 0,25, soit + 25 %.",
+            "## Le panier moyen",
+            "Combien dépense-t-on par commande ? ==Total ÷ nombre de commandes.==",
+            "> 900 € pour 6 commandes : panier moyen de 150 €.",
+            "## Le réflexe avant tout calcul",
+            "Regardez les données : une ligne en double, une date bizarre, un montant vide. ==Un calcul juste sur un tableau faux donne un résultat faux.=="
+          ]},
+        {"id": "s3d", "phase": "mission", "type": "tableur", "diag": true, "titre": "Les commandes de décembre",
+          "consigne": "Claire vous écrit : « Peux-tu me sortir les chiffres de décembre ? Attention, je crois qu’une ligne a été saisie deux fois. » Téléchargez le fichier et ouvrez-le dans Excel ou Google Sheets, ou travaillez avec le tableau ci-dessous.",
+          "fichier": "commandes-decembre.csv",
+          "colonnes": ["Commande", "Client", "Pays", "Produit", "Quantité", "Prix (€)", "Montant (€)"],
+          "lignes": [
+            ["CMD-1041", "Épicerie Lutz", "France", "Tisane des Vosges", "40", "4,50", "180"],
+            ["CMD-1042", "Casa Verde", "Espagne", "Verveine-menthe", "60", "4,00", "240"],
+            ["CMD-1043", "Hôtel du Parc", "France", "Nuit calme", "25", "5,20", "130"],
+            ["CMD-1044", "Té y Más", "Espagne", "Tisane des Vosges", "80", "4,50", "360"],
+            ["CMD-1045", "Bio Neudorf", "France", "Verveine-menthe", "30", "4,00", "120"],
+            ["CMD-1046", "Casa Verde", "Espagne", "Nuit calme", "50", "5,20", "260"],
+            ["CMD-1047", "Hôtel du Parc", "France", "Tisane des Vosges", "20", "4,50", "90"],
+            ["CMD-1048", "Herboristería Sol", "Espagne", "Verveine-menthe", "100", "4,00", "400"],
+            ["CMD-1048", "Herboristería Sol", "Espagne", "Verveine-menthe", "100", "4,00", "400"],
+            ["CMD-1049", "Épicerie Lutz", "France", "Nuit calme", "35", "5,20", "182"],
+            ["CMD-1050", "Té y Más", "Espagne", "Nuit calme", "40", "5,20", "208"],
+            ["CMD-1051", "Bio Neudorf", "France", "Tisane des Vosges", "24", "4,50", "108"]
+          ],
+          "champs": [
+            {"l": "Quel numéro de commande apparaît deux fois ?", "r": 1048, "tol": 0, "prefixe": "CMD-", "e": "La commande CMD-1048 apparaît sur deux lignes identiques."},
+            {"l": "Total des ventes de décembre, sans le doublon", "r": 2278, "tol": 0.5, "u": "€", "pieges": [{"v": 2678, "m": "Vous avez compté CMD-1048 deux fois. Retirez une ligne, puis recalculez."}], "e": "2 678 € avec le doublon, moins 400 € = 2 278 €."},
+            {"l": "Total des ventes en Espagne", "r": 1468, "tol": 0.5, "u": "€", "pieges": [{"v": 1868, "m": "Il reste 400 € de trop : la commande en double est espagnole."}], "e": "240 + 360 + 260 + 400 + 208 = 1 468 €."},
+            {"l": "Part de l’Espagne dans les ventes", "r": 64.44, "tol": 0.6, "u": "%", "pieges": [{"v": 0.64, "m": "Le calcul est bon. Multipliez par 100 pour obtenir un pourcentage."}], "e": "1 468 ÷ 2 278 × 100 = 64,4 %."},
+            {"l": "Panier moyen", "r": 207.09, "tol": 0.6, "u": "€", "pieges": [{"v": 189.83, "m": "Vous avez divisé par 12 lignes. Combien y a-t-il de commandes sans le doublon ?"}], "e": "2 278 ÷ 11 commandes = 207,09 €."},
+            {"l": "Évolution par rapport à novembre (2 000 €)", "r": 13.9, "tol": 0.2, "u": "%", "pieges": [{"v": 12.2, "m": "Vous avez divisé par décembre. On divise par la valeur de départ : novembre."}], "e": "(2 278 − 2 000) ÷ 2 000 × 100 = 13,9 %."}
+          ]},
+        {"id": "s3e", "phase": "mission", "type": "redaction", "titre": "Écrire à Claire ce que disent les chiffres", "travail": "synthese", "nom": "Synthèse des commandes",
+          "consigne": "Un tableau ne suffit pas : Claire veut une phrase qui explique. Donnez le total, l’évolution, la part de l’Espagne, et signalez l’erreur trouvée. De 50 à 100 mots.",
+          "aide": "Total : 2 278 €. Novembre : 2 000 €, soit + 13,9 %. Espagne : 1 468 €, soit 64,4 %. Doublon : CMD-1048.",
+          "min": 50, "max": 100,
+          "verifs": ["Le résultat principal dès le début", "Des chiffres avec leur unité", "Le doublon signalé", "Ce que j’en conclus, ou ce que je propose"],
+          "depart": "Objet : \n\nBonjour Claire,\n\n",
+          "modele": "Objet : Ventes de décembre : 2 278 €, en hausse de 13,9 %\n\nBonjour Claire,\n\nLes ventes de décembre atteignent 2 278 €, contre 2 000 € en novembre, soit une hausse de 13,9 %. L’Espagne représente près des deux tiers du total (1 468 €).\n\nTu avais raison : la commande CMD-1048 était saisie deux fois. J’ai retiré le doublon de mon calcul. Veux-tu que je le corrige aussi dans le fichier d’origine ?\n\nBonne journée,"},
+        {"id": "s3f", "phase": "tutrice", "type": "tutrice", "titre": "Corriger votre synthèse", "travail": "synthese",
+          "sujet": "synthèse de ventes pour une responsable. Données exactes : total 2 278 €, novembre 2 000 €, hausse 13,9 %, Espagne 1 468 € soit 64,4 %, doublon CMD-1048",
+          "criteres": {"exactitude": "Chiffres exacts", "essentiel": "L’essentiel en premier", "analyse": "Explication", "francais": "Français"}},
+        {"id": "s3g", "phase": "bilan", "type": "bilan", "titre": "Bilan",
+          "points": ["Part = partie ÷ total. Évolution = (nouveau − ancien) ÷ ancien.", "Panier moyen = total ÷ nombre de commandes.", "On cherche les doublons avant de calculer."]}
+      ]
+    },
+    {
+      "id": "m0s4", "jour": "Jeudi", "titre": "Le métier, vu de l’intérieur", "couleur": "lilas", "gommette": "feuille",
+      "resume": "Trier une matinée d’e-mails et retrouver vos bases de marketing.",
+      "etapes": [
+        {"id": "s4r", "phase": "rappel", "type": "cartes", "titre": "Rappel du jour"},
+        {"id": "s4a", "phase": "rappel", "type": "libre", "titre": "De mémoire", "consigne": "Les ventes passent de 500 € à 600 €. Quelle est l’évolution en pourcentage ? Écrivez aussi le calcul.",
+          "reponse": "(600 − 500) ÷ 500 × 100 = 20 %. On divise par la valeur de départ."},
+        {"id": "s4b", "phase": "lecon", "type": "quiz", "diag": true, "titre": "Ce que vous connaissez déjà",
+          "intro": "Vos études sont peut-être loin, et le vocabulaire change d’une langue à l’autre. Voyons ce qui reste.",
+          "q": [
+            {"s": "marketing", "q": "La « cible » d’une campagne, c’est :", "o": ["les personnes à qui elle s’adresse", "le résultat à atteindre", "le concurrent principal"], "e": "En espagnol : el público objetivo. Le résultat à atteindre, c’est l’objectif."},
+            {"s": "marketing", "q": "Une boutique en ligne qui vend à des hôtels fait du :", "o": ["B2B", "B2C", "C2C"], "e": "B2B = d’entreprise à entreprise. Brumelle fait du B2B et du B2C."},
+            {"s": "marketing", "q": "« Fidéliser » un client, c’est :", "o": ["lui donner envie de revenir", "le trouver pour la première fois", "lui faire payer sa facture"], "e": "Trouver un nouveau client, c’est « prospecter » ou « acquérir »."},
+            {"s": "marketing", "q": "1 000 personnes reçoivent un e-mail, 250 l’ouvrent. Le taux d’ouverture est de :", "o": ["25 %", "250 %", "4 %"], "e": "250 ÷ 1 000 × 100 = 25 %. C’est un calcul de part, comme hier."},
+            {"s": "metier", "q": "Quel document envoie-t-on avant que le client accepte un prix ?", "o": ["un devis", "une facture", "un bon de livraison"], "e": "Le devis propose un prix. La facture demande le paiement."},
+            {"s": "metier", "q": "Un « SAV », c’est :", "o": ["le service après-vente", "un site d’achat en vente", "un salarié à valider"], "e": "Le SAV traite les problèmes après l’achat : produit cassé, retard, retour."}
+          ]},
+        {"id": "s4c", "phase": "lecon", "type": "info", "titre": "Que fait une assistante commerciale ?",
+          "texte": [
+            "Le commercial vend. L’assistante commerciale fait en sorte que ==ce qui est promis arrive vraiment==. On dit aussi « assistante ADV », pour administration des ventes.",
+            "## La vie d’une commande",
+            "- **Le devis** : on propose un prix.\n- **Le bon de commande** : le client accepte.\n- **Le bon de livraison** : il accompagne les colis.\n- **La facture** : on demande le paiement.",
+            "## Ce qu’on attend de vous",
+            "- **Être fiable** : noter, relancer, ne rien oublier.\n- **Prévenir tôt** : un retard annoncé est mieux accepté qu’un retard découvert.\n- **Savoir trier** : tout le monde dit que c’est urgent.",
+            "## Urgent ou important ?",
+            "Posez deux questions : ==que se passe-t-il si j’attends demain ?== et ==qui est bloqué ?==",
+            "> Un camion part à 11 h avec une mauvaise adresse : tout de suite. Une demande de catalogue : dans la journée."
+          ]},
+        {"id": "s4d", "phase": "mission", "type": "tri", "titre": "9 h 05 : six messages vous attendent", "skill": "metier",
+          "consigne": "Vous avez une réunion à 11 h. Décidez quand traiter chaque message.",
+          "cats": ["Avant 11 h", "Aujourd’hui", "Cette semaine"],
+          "items": [
+            {"t": "**Inès** : « Le transporteur passe à 10 h 30. L’adresse de l’Hôtel du Parc est incomplète, je ne peux pas étiqueter. »", "c": 0, "e": "Inès est bloquée et le camion passe à 10 h 30. C’est la première urgence."},
+            {"t": "**Casa Verde** : « Trois boîtes sont arrivées cassées. Que proposez-vous ? »", "c": 1, "e": "Un client mécontent attend une réponse dans la journée. Il faut d’abord vérifier la commande."},
+            {"t": "**Claire** : « Il me faut le total de décembre pour la réunion de 11 h. »", "c": 0, "e": "L’échéance est claire : avant la réunion."},
+            {"t": "**Salon Bio Alsace** : « Recevez notre programme de juin. »", "c": 2, "e": "Rien n’est bloqué, et le salon est dans plusieurs mois."},
+            {"t": "**Karim** : « Dès que tu peux : un devis pour Té y Más, je les vois demain matin. »", "c": 1, "e": "« Dès que tu peux » semble vague, mais le rendez-vous est demain matin : le devis part aujourd’hui."},
+            {"t": "**Comptabilité** : « Merci de classer les factures de novembre d’ici vendredi. »", "c": 2, "e": "« D’ici vendredi » : vous avez du temps, à condition de le noter."}
+          ]},
+        {"id": "s4e", "phase": "mission", "type": "redaction", "titre": "Expliquer à Karim", "travail": "karim", "nom": "Expliquer la fidélisation",
+          "consigne": "Karim vous dit : « Moi, je cherche de nouveaux clients. Pourquoi écrire à ceux qu’on a déjà ? » Répondez-lui avec vos mots, sans terme compliqué, et avec un exemple chez Brumelle. De 50 à 110 mots.",
+          "min": 50, "max": 110,
+          "verifs": ["Une réponse directe à sa question", "Un exemple concret chez Brumelle", "Des mots simples", "Un ton de collègue, pas de professeur"],
+          "depart": "Salut Karim,\n\n",
+          "modele": "Salut Karim,\n\nBonne question ! Un client qui nous connaît déjà a moins besoin d’être convaincu : il a goûté nos infusions et il sait que nous livrons à l’heure.\n\nPrends Casa Verde. Ils commandent de la verveine-menthe. Si je leur écris au bon moment pour leur proposer Nuit calme, je peux augmenter leur commande avec un seul message.\n\nTes nouveaux clients restent indispensables. Mais si nous ne nous occupons pas d’eux ensuite, tu devras toujours recommencer à zéro.\n\nÀ demain,"},
+        {"id": "s4f", "phase": "tutrice", "type": "tutrice", "titre": "Karim a-t-il compris ?", "travail": "karim",
+          "sujet": "expliquer à un collègue commercial, sans jargon, pourquoi il faut fidéliser les clients existants",
+          "criteres": {"idee": "Idée juste", "exemple": "Exemple concret", "simplicite": "Simplicité", "francais": "Français"}},
+        {"id": "s4g", "phase": "bilan", "type": "bilan", "titre": "Bilan",
+          "points": ["Devis, bon de commande, bon de livraison, facture.", "Pour trier : que se passe-t-il si j’attends, et qui est bloqué ?", "Fidéliser = donner envie de revenir. Prospecter = chercher de nouveaux clients."]}
+      ]
+    },
+    {
+      "id": "m0s5", "jour": "Vendredi", "titre": "Mon plan et mon CV", "couleur": "rose", "gommette": "etoile",
+      "resume": "Mélanger ce que vous avez vu, écrire votre CV et fixer votre plan.",
+      "etapes": [
+        {"id": "s5r", "phase": "rappel", "type": "cartes", "titre": "Rappel du jour"},
+        {"id": "s5a", "phase": "rappel", "type": "quiz", "titre": "Tout mélanger", "intro": "Les sujets de la semaine reviennent dans le désordre. Une question ratée revient à la fin.",
+          "q": [
+            {"q": "Quel mot désigne une date limite ?", "r": ["échéance", "une échéance", "l'échéance"], "e": "Une échéance. On dit aussi « un délai » pour la durée disponible."},
+            {"q": "De 400 € à 500 €, l’évolution est de :", "o": ["+ 25 %", "+ 20 %", "+ 100 %"], "e": "100 ÷ 400 = 25 %."},
+            {"q": "Quelle phrase est correcte ?", "o": ["Nous avons beaucoup de commandes.", "Nous avons beaucoup des commandes.", "Nous avons beaucoup commandes."], "e": "« Beaucoup de » + nom, sans article."},
+            {"q": "Quel document accompagne les colis ?", "o": ["le bon de livraison", "le devis", "la facture"], "e": "Le bon de livraison permet de vérifier ce qui arrive."},
+            {"q": "Dans un e-mail à une collègue pressée, la première phrase donne :", "o": ["le changement ou la demande", "le contexte complet", "des excuses"], "e": "L’essentiel d’abord, les détails ensuite."},
+            {"q": "Avant de calculer un total, on vérifie :", "o": ["les doublons et les cases vides", "la couleur des colonnes", "la date de l’ordinateur"], "e": "Un tableau faux donne un résultat faux."}
+          ]},
+        {"id": "s5b", "phase": "lecon", "type": "info", "titre": "Le CV à la française",
+          "texte": [
+            "Un recruteur parcourt un CV en quelques secondes. Il doit trouver tout de suite ==le poste visé, vos langues et votre expérience==.",
+            "## Les règles",
+            "- **Une page**, l’expérience la plus récente en premier.\n- **Un titre** : le poste visé, comme dans l’offre.\n- **Pas nécessaire** : âge, situation familiale, nationalité. La photo est facultative.\n- **Des verbes et des résultats** : « Créé 40 vidéos en 6 mois », plutôt que « Responsable de contenu ».",
+            "## Votre expérience de création de contenu compte",
+            "Elle prouve que vous savez tenir un calendrier, écrire pour un public et suivre des résultats. ==N’écrivez que des chiffres vrais==, que vous pourrez expliquer en entretien.",
+            "## Un diplôme obtenu à l’étranger",
+            "Donnez le titre original, puis une explication courte entre parenthèses. N’écrivez pas « équivalent à » tant que vous n’avez pas d’attestation.",
+            "> Espagnol : langue maternelle. Français : B2, courant à l’oral et à l’écrit. Anglais : notions.\n> Être honnête sur l’anglais vaut mieux qu’une surprise en entretien."
+          ]},
+        {"id": "s5c", "phase": "mission", "type": "cv", "titre": "Votre CV, version 1"},
+        {"id": "s5e", "phase": "mission", "type": "plan", "titre": "Votre plan personnel"},
+        {"id": "s5d", "phase": "tutrice", "type": "tutrice", "titre": "Faire relire votre CV", "travail": "cv",
+          "sujet": "CV d’une page pour un premier poste d’assistante commerciale bilingue français-espagnol en France. Le nom et les coordonnées ont été retirés volontairement",
+          "criteres": {"lisibilite": "Lisibilité", "resultats": "Verbes et résultats", "adequation": "Lien avec le poste", "francais": "Français"}},
+        {"id": "s5f", "phase": "bilan", "type": "bilan", "titre": "Bilan de la semaine",
+          "points": ["Un CV : une page, un titre, des verbes et des résultats vrais.", "Mon plan : ce que je sais déjà, ce que je dois travailler, et quand.", "Le module se confirme dans 30 jours, par un examen de mémoire."]}
+      ]
+    }
+  ],
+  "cartes": [
+    {"id": "c01", "s": "m0s1", "t": "une échéance", "def": "La date limite pour faire quelque chose.", "ex": "L’échéance est fixée au 18."},
+    {"id": "c02", "s": "m0s1", "t": "un acquis", "def": "Une compétence que l’on maîtrise déjà.", "ex": "L’espagnol est un acquis solide."},
+    {"id": "c03", "s": "m0s1", "t": "une lacune", "def": "Une connaissance qui manque et qu’il faut travailler.", "ex": "J’ai des lacunes en Excel."},
+    {"id": "c04", "s": "m0s1", "t": "faire un point", "def": "Discuter brièvement pour voir où en est le travail.", "ex": "On fait un point à 11 h ?"},
+    {"id": "c05", "s": "m0s1", "t": "d’ici là", "def": "Expression : entre maintenant et le moment dont on vient de parler.", "ex": "La réunion est jeudi. D’ici là, prépare les chiffres."},
+    {"id": "c06", "s": "m0s1", "t": "transmettre", "def": "Faire passer un message ou un document à une autre personne.", "ex": "Je transmets votre demande à ma responsable."},
+    {"id": "c07", "s": "m0s2", "q": "Citez les cinq blocs d’un e-mail professionnel.", "a": "Objet, salutation, essentiel, détails, demande et formule de fin."},
+    {"id": "c08", "s": "m0s2", "q": "Complétez : « Nous avons beaucoup ___ clients en Espagne. »", "a": "de"},
+    {"id": "c09", "s": "m0s2", "t": "au lieu de", "def": "Expression : à la place de.", "ex": "75 boîtes au lieu de 65."},
+    {"id": "c10", "s": "m0s2", "t": "reporter", "def": "Déplacer un rendez-vous ou une livraison à une date plus tardive.", "ex": "La livraison est reportée à jeudi."},
+    {"id": "c11", "s": "m0s2", "t": "au sujet de", "def": "Expression utilisée au téléphone pour dire de quoi on veut parler.", "ex": "Je vous appelle au sujet de votre commande."},
+    {"id": "c12", "s": "m0s2", "q": "Écrivez en chiffres : quatre-vingt-dix-huit, soixante-quinze.", "a": "98 et 75"},
+    {"id": "c13", "s": "m0s3", "q": "Comment calcule-t-on une évolution en pourcentage ?", "a": "(Nouveau − ancien) ÷ ancien × 100"},
+    {"id": "c14", "s": "m0s3", "t": "le panier moyen", "def": "Le montant dépensé, en moyenne, à chaque commande.", "ex": "Le panier moyen est de 207 €."},
+    {"id": "c15", "s": "m0s3", "t": "un doublon", "def": "Une information enregistrée deux fois par erreur.", "ex": "J’ai supprimé un doublon dans le fichier."},
+    {"id": "c16", "s": "m0s3", "q": "Quelle formule Excel additionne les cellules de C2 à C10 ?", "a": "=SOMME(C2:C10)"},
+    {"id": "c17", "s": "m0s3", "t": "une hausse", "def": "Une augmentation. Le contraire d’une baisse.", "ex": "Les ventes sont en hausse de 13,9 %."},
+    {"id": "c18", "s": "m0s4", "t": "un devis", "def": "Le document qui propose un prix avant l’achat.", "ex": "Je vous envoie le devis aujourd’hui."},
+    {"id": "c19", "s": "m0s4", "t": "un bon de livraison", "def": "Le document qui accompagne les colis.", "ex": "Signez le bon de livraison, s’il vous plaît."},
+    {"id": "c20", "s": "m0s4", "t": "la cible", "def": "Les personnes à qui s’adresse une campagne.", "ex": "Notre cible : les hôtels indépendants."},
+    {"id": "c21", "s": "m0s4", "t": "fidéliser", "def": "Donner à un client l’envie de revenir.", "ex": "Une bonne réponse du SAV fidélise."},
+    {"id": "c22", "s": "m0s4", "q": "Tout semble urgent. Quelles deux questions vous posez-vous ?", "a": "Que se passe-t-il si j’attends ? Qui est bloqué ?"},
+    {"id": "c23", "s": "m0s4", "t": "relancer", "def": "Recontacter quelqu’un qui n’a pas répondu ou pas payé.", "ex": "Je relance le client demain matin."},
+    {"id": "c24", "s": "m0s5", "q": "Sur un CV français, citez deux informations qui ne sont pas nécessaires.", "a": "L’âge, la situation familiale, la nationalité (deux au choix). La photo est facultative."},
+    {"id": "c25", "s": "m0s5", "q": "Transformez « Responsable de contenu » en phrase de CV plus forte.", "a": "Un verbe et un résultat vrai, par exemple : « Créé 40 vidéos en 6 mois »."}
+  ],
+  "examen": [
+    {"c": "c01", "q": "Quel mot désigne une date limite ?", "r": ["échéance", "une échéance", "l'échéance"], "e": "Une échéance."},
+    {"c": "c04", "q": "« On fait un point demain ? » Que propose votre collègue ?", "o": ["Une courte discussion sur l’avancement", "Une pause", "Une correction de texte"], "e": "Faire un point = voir où on en est."},
+    {"c": "c05", "q": "« Le client vient lundi. D’ici là, vérifie le stock. » Quand vérifiez-vous ?", "o": ["Avant lundi", "Lundi", "Après lundi"], "e": "D’ici là = avant ce moment."},
+    {"c": "c08", "q": "Complétez : « Il y a beaucoup ___ retards. »", "r": ["de"], "e": "Beaucoup de + nom."},
+    {"c": "c10", "q": "Un mot pour « déplacer à une date plus tardive » :", "r": ["reporter"], "e": "Reporter un rendez-vous, une livraison."},
+    {"c": "c07", "q": "Où place-t-on l’information principale dans un e-mail ?", "o": ["Dans la première phrase", "Juste avant la signature", "Après le contexte"], "e": "L’essentiel d’abord."},
+    {"c": "c13", "q": "Les ventes passent de 1 000 € à 1 150 €. Évolution en % ?", "r": ["15", "15 %", "+15", "+15 %"], "e": "150 ÷ 1 000 = 15 %."},
+    {"c": "c14", "q": "1 200 € pour 8 commandes. Quel est le panier moyen, en euros ?", "r": ["150", "150 €"], "e": "1 200 ÷ 8 = 150 €."},
+    {"c": "c18", "q": "Un client demande un prix avant de commander. Vous envoyez :", "r": ["un devis", "devis", "le devis"], "e": "Le devis propose un prix."},
+    {"c": "c21", "q": "Quel verbe veut dire « donner à un client l’envie de revenir » ?", "r": ["fidéliser", "le fidéliser"], "e": "Fidéliser."},
+    {"c": "c22", "q": "Quel message traitez-vous d’abord ?", "o": ["Une collègue bloquée, le camion part dans une heure", "Un programme de salon pour juin", "Un classement à finir vendredi"], "e": "Quelqu’un est bloqué, et attendre a une conséquence immédiate."},
+    {"c": "c23", "q": "Un client n’a pas répondu à votre devis. Que faites-vous ?", "o": ["Je le relance", "Je le reporte", "Je le transmets"], "e": "Relancer = recontacter."}
+  ]
+}
