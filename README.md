@@ -17,9 +17,9 @@ Después, abrir http://localhost:8000
 - `js/activites.js`: tipos de actividad. `js/tutrice.js`: prompts y lectura de respuestas de la IA.
 - `js/store.js`: progreso en `localStorage` y repasos espaciados (FSRS-5).
 
-- `js/sync.js` y `apps-script/Code.gs`: guardado en Google Sheets. La URL `/exec` y la clave se escriben al abrir el sitio por primera vez; nunca van en el código.
+- `js/sync.js` y `apps-script/Code.gs`: guardado en Google Sheets. La URL `/exec` se escribe al abrir el sitio por primera vez; nunca va en el código.
 
-Para instalar el guardado: pegar `Code.gs` en el Apps Script de una hoja de Google, ejecutar `configurar` (muestra la clave en el registro) y publicarlo como aplicación web, ejecutada como «Yo» y accesible para «Cualquier usuario».
+Para instalar el guardado: pegar `Code.gs` en el Apps Script de una hoja de Google y publicarlo como aplicación web, ejecutada como «Yo» y accesible para «Cualquier usuario».
 
 El sitio es público: no escribir datos personales en estos archivos.
 

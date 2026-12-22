@@ -1,11 +1,12 @@
 // Synchronisation avec Google Sheets (apps-script/Code.gs).
-// L'adresse et la clé sont saisies par l'utilisatrice et restent dans ce navigateur.
+// L'adresse /exec est saisie par l'utilisatrice et reste dans ce navigateur.
 import { S, garder, remplacer, surChangement } from './store.js';
 
 const CLE = 'brumelle.sync';
 const ADRESSE = /^https:\/\/script\.google\.com\/(macros|a\/macros\/[^/\s]+|a\/[^/\s]+\/macros)\/s\/[\w-]+\/exec$/;
 let c = {}, minuterie, enCours = null, change = 0, recu = null, delai = 4000;
 try { c = JSON.parse(localStorage.getItem(CLE) || '{}'); } catch { /* première visite */ }
+delete c.cle;
 const noter = () => { try { localStorage.setItem(CLE, JSON.stringify(c)); } catch { /* stockage indisponible */ } };
 
 export const etat = { texte: '', erreur: '', suivre() { } };
@@ -16,7 +17,7 @@ export const sansCompte = () => { c = { sans: true }; noter(); dire(''); };
 export const oublier = () => { clearTimeout(minuterie); c = {}; recu = null; localStorage.removeItem(CLE); dire(''); };
 
 const MESSAGES = {
-  clave: 'La clé n’est pas reconnue. Copiez-la à nouveau, sans espace.',
+  clave: 'Votre feuille utilise l’ancien script, avec une clé. Remplacez-le par la nouvelle version de Code.gs.',
   ocupado: 'La feuille est occupée. Nouvel essai dans un instant.',
   tamano: 'Vos données sont trop volumineuses pour la feuille.',
   reseau: 'La feuille ne répond pas. Vérifiez la connexion, l’adresse, et l’accès « Tout le monde » dans Apps Script.'
@@ -27,19 +28,18 @@ async function appeler(cfg, corps, options = {}) {
   let r;
   try {
     // Texte simple et sans cookies : évite la requête préalable que Apps Script ne gère pas.
-    r = await fetch(cfg.url, { method: 'POST', body: JSON.stringify({ clave: cfg.cle, ...corps }), credentials: 'omit', referrerPolicy: 'no-referrer', signal: AbortSignal.timeout(20000), ...options });
+    r = await fetch(cfg.url, { method: 'POST', body: JSON.stringify(corps), credentials: 'omit', referrerPolicy: 'no-referrer', signal: AbortSignal.timeout(20000), ...options });
     r = await r.json();
   } catch { throw new Error('reseau'); }
   if (!r.ok && r.error !== 'conflicto') throw new Error(r.error);
   return r;
 }
 
-export async function connecter(url, cle) {
-  url = url.trim(); cle = cle.trim();
+export async function connecter(url) {
+  url = url.trim();
   if (!ADRESSE.test(url)) return 'Cette adresse n’est pas complète. Elle commence par https://script.google.com/ et se termine par /exec.';
-  if (!cle) return 'Écrivez aussi votre clé.';
   try {
-    const cfg = { url, cle, version: 0, sale: true };
+    const cfg = { url, version: 0, sale: true };
     const r = await appeler(cfg, { accion: 'cargar' });
     if (r.estado) remplacer(fusion(S, r.estado));
     c = { ...cfg, version: r.version }; noter();
@@ -86,7 +86,7 @@ export function envoyer(options) {
   }).catch(e => {
     if (cfg !== c) return;
     dire('Non synchronisé', message(e.message));
-    if (e.message !== 'clave') { delai = Math.min(delai * 2, 300000); programmer(); }
+    delai = Math.min(delai * 2, 300000); programmer();
   }).finally(() => { enCours = null; });
   return enCours;
 }

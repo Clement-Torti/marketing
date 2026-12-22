@@ -1,7 +1,7 @@
 /**
  * Cahier Brumelle: guarda el progreso en esta hoja de cálculo.
- * 1. Ejecuta configurar() una vez. La clave aparece en el registro de ejecución.
- * 2. Implementa el script como aplicación web.
+ * Implementa el script como aplicación web: ejecutar como «Yo», acceso «Cualquier usuario».
+ * Quien tenga la URL /exec puede leer y cambiar el progreso: no la publiques.
  */
 const HOJA_ESTADO = 'Estado';
 const HOJA_COPIAS = 'Copias';
@@ -10,21 +10,14 @@ const TROZO = 40000;        // una celda admite 50 000 caracteres
 const MAXIMO = 2000000;     // tamaño máximo del progreso
 const DIAS_COPIA = 14;
 
-function configurar() {
-  [HOJA_ESTADO, HOJA_COPIAS, HOJA_RESUMEN].forEach(hoja_);
-  const p = PropertiesService.getScriptProperties();
-  if (!p.getProperty('CLAVE')) p.setProperty('CLAVE', Utilities.getUuid());
-  console.log('Clave: ' + p.getProperty('CLAVE'));
-}
-
 function doGet() {
   return json_({ ok: true, servicio: 'Cahier Brumelle' });
 }
 
 /**
  * Cuerpo esperado, en JSON:
- *   { clave, accion: 'cargar' }
- *   { clave, accion: 'guardar', version, estado }
+ *   { accion: 'cargar' }
+ *   { accion: 'guardar', version, estado }
  * "version" es la última que recibió el navegador (0 si nunca sincronizó).
  */
 function doPost(e) {
@@ -35,10 +28,9 @@ function doPost(e) {
     return json_({ ok: false, error: 'formato' });
   }
 
-  const p = PropertiesService.getScriptProperties();
-  const clave = p.getProperty('CLAVE');
-  if (!d || !clave || d.clave !== clave) return json_({ ok: false, error: 'clave' });
+  if (!d) return json_({ ok: false, error: 'formato' });
 
+  const p = PropertiesService.getScriptProperties();
   const lock = LockService.getScriptLock();
   if (!lock.tryLock(15000)) return json_({ ok: false, error: 'ocupado' });
 

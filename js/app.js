@@ -170,19 +170,19 @@ function portfolio() {
 }
 
 // ---------- Connexion à Google Sheets ----------
-const champsSync = `<label for="adr">Adresse de la feuille</label><input id="adr" type="url" autocomplete="off" spellcheck="false" placeholder="https://script.google.com/macros/s/…/exec"><label for="cle">Clé</label><input id="cle" type="password" autocomplete="off"><p class="souci" role="alert"></p><button class="btn grand">Connecter</button>`;
+const champsSync = `<label for="adr">Adresse de la feuille</label><input id="adr" type="url" autocomplete="off" spellcheck="false" placeholder="https://script.google.com/macros/s/…/exec"><p class="souci" role="alert"></p><button class="btn grand">Connecter</button>`;
 function brancherSync(form, apres) {
   form.onsubmit = async ev => {
     ev.preventDefault();
     const b = $('.btn', form), souci = $('.souci', form); b.disabled = true; b.textContent = 'Connexion…'; souci.textContent = '';
-    const erreur = await sync.connecter($('#adr', form).value, $('#cle', form).value);
+    const erreur = await sync.connecter($('#adr', form).value);
     if (!form.isConnected) return;
     if (erreur) { souci.textContent = erreur; b.disabled = false; b.textContent = 'Connecter'; } else apres();
   };
 }
 function bienvenue() {
   page.innerHTML = `<h1 tabindex="-1">Bienvenue</h1><p class="chapo">Avant d’ouvrir le cahier, reliez-le à votre feuille Google. Vos progrès y seront enregistrés et vous les retrouverez sur un autre ordinateur.</p>
-  <form class="connexion">${champsSync}</form><p class="petit">L’adresse et la clé restent dans ce navigateur. Vous ne les saisirez qu’une fois.</p><p><button class="btn clair sans">Continuer sans feuille Google</button></p>`;
+  <form class="connexion">${champsSync}</form><p class="petit">L’adresse reste dans ce navigateur. Vous ne la saisirez qu’une fois.</p><p><button class="btn clair sans">Continuer sans feuille Google</button></p>`;
   brancherSync($('form', page), router);
   $('.sans', page).onclick = () => { sync.sansCompte(); router(); };
 }
