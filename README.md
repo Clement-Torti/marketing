@@ -1,4 +1,4 @@
-# Cahier Brumelle
+# Brumelle
 
 Sitio estático (HTML, CSS y JavaScript, sin compilación) para GitHub Pages. El contenido de aprendizaje está en francés.
 
@@ -23,4 +23,6 @@ Para instalar el guardado: pegar `Code.gs` en el Apps Script de una hoja de Goog
 
 El sitio es público: no escribir datos personales en estos archivos.
 
-Tipografías: Figtree y Playwrite FR Moderne (SIL Open Font License).
+- `js/dessins.js`: ilustraciones SVG (color plano, borde desplazado, grano y trazos).
+
+Tipografías: Figtree y Caveat Brush (SIL Open Font License).

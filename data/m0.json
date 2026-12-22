@@ -9,7 +9,7 @@
   },
   "seances": [
     {
-      "id": "m0s1", "jour": "Lundi", "titre": "Bienvenue chez Brumelle", "couleur": "menthe", "gommette": "tasse",
+      "id": "m0s1", "jour": "Lundi", "titre": "Bienvenue chez Brumelle", "couleur": "bleu", "gommette": "tasse",
       "resume": "Découvrir l’entreprise, la méthode, et répondre à votre premier e-mail.",
       "etapes": [
         {"id": "s1a", "phase": "rappel", "type": "info", "titre": "Votre premier jour",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "m0s2", "jour": "Mardi", "titre": "Écouter, parler, écrire", "couleur": "peche", "gommette": "oiseau",
+      "id": "m0s2", "jour": "Mardi", "titre": "Écouter, parler, écrire", "couleur": "rose", "gommette": "oiseau",
       "resume": "Comprendre un message vocal, noter des chiffres et écrire un e-mail clair.",
       "etapes": [
         {"id": "s2r", "phase": "rappel", "type": "cartes", "titre": "Rappel du jour"},
@@ -111,7 +111,7 @@
       ]
     },
     {
-      "id": "m0s3", "jour": "Mercredi", "titre": "Faire parler les chiffres", "couleur": "ciel", "gommette": "soleil",
+      "id": "m0s3", "jour": "Mercredi", "titre": "Faire parler les chiffres", "couleur": "rouge", "gommette": "soleil",
       "resume": "Lire un tableau de commandes, calculer, et repérer une erreur.",
       "etapes": [
         {"id": "s3r", "phase": "rappel", "type": "cartes", "titre": "Rappel du jour"},
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "id": "m0s4", "jour": "Jeudi", "titre": "Le métier, vu de l’intérieur", "couleur": "lilas", "gommette": "feuille",
+      "id": "m0s4", "jour": "Jeudi", "titre": "Le métier, vu de l’intérieur", "couleur": "jaune", "gommette": "feuille",
       "resume": "Trier une matinée d’e-mails et retrouver vos bases de marketing.",
       "etapes": [
         {"id": "s4r", "phase": "rappel", "type": "cartes", "titre": "Rappel du jour"},
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "m0s5", "jour": "Vendredi", "titre": "Mon plan et mon CV", "couleur": "rose", "gommette": "etoile",
+      "id": "m0s5", "jour": "Vendredi", "titre": "Mon plan et mon CV", "couleur": "vert", "gommette": "etoile",
       "resume": "Mélanger ce que vous avez vu, écrire votre CV et fixer votre plan.",
       "etapes": [
         {"id": "s5r", "phase": "rappel", "type": "cartes", "titre": "Rappel du jour"},

@@ -61,12 +61,3 @@ export function dire(texte, vitesse = 0.95) {
   synth.speak(u);
 }
 export const taire = () => synth?.cancel();
-
-const forme = {
-  tasse: '<path d="M14 26h30v12a13 13 0 0 1-13 13h-4a13 13 0 0 1-13-13z"/><path d="M44 30h4a6 6 0 0 1 0 12h-5M23 19c-3-4 3-6 0-10M33 19c-3-4 3-6 0-10" fill="none"/>',
-  oiseau: '<path d="M10 36c0-12 9-18 18-18 7 0 11 4 12 9l10 3-9 4c-1 10-8 16-17 16-8 0-14-5-14-14z"/><path d="M20 34c5 6 11 6 15 1" fill="none"/><circle cx="33" cy="26" r="1.6" fill="currentColor"/>',
-  soleil: '<circle cx="30" cy="30" r="11"/><path d="M30 8v6M30 46v6M8 30h6M46 30h6M14.500 14.500l4 4M41.500 41.500l4 4M45.500 14.500l-4 4M18.500 41.500l-4 4" fill="none"/>',
-  feuille: '<path d="M12 48C8 24 24 10 50 10c0 26-12 42-34 38"/><path d="M12 50c8-14 16-22 28-30" fill="none"/>',
-  etoile: '<path d="M30 8l6.500 14.500L52 24 40.500 34.500 44 50 30 42 16 50l3.500-15.500L8 24l15.500-1.500z"/>'
-};
-export const gommette = (nom, couleur) => `<svg class="gommette ${couleur}" viewBox="0 0 60 60" aria-hidden="true"><g stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round">${forme[nom]}</g></svg>`;

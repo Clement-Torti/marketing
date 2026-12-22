@@ -1,6 +1,7 @@
 // Chaque activité reçoit (el, e, ctx) et appelle ctx.ok() quand on peut continuer.
 import { S, garder, jour, enLettres, noter, cartesDues, ajouterCarte } from './store.js';
-import { $, $$, esc, brut, md, norm, mots, melanger, nombres, telecharger, dire, voixOk, gommette } from './outils.js';
+import { $, $$, esc, brut, md, norm, mots, melanger, nombres, telecharger, dire, voixOk } from './outils.js';
+import { dessin } from './dessins.js';
 import { promptCorrection, blocIA } from './tutrice.js';
 
 const diag = (id, s, ok) => { if (s && !S.diag[id]) { S.diag[id] = { s, ok: !!ok }; garder(); } };
@@ -65,7 +66,7 @@ export const A = {
   },
 
   ecoute(el, e, ctx) {
-    el.innerHTML = `<p>${esc(e.consigne)}</p>${boutonsVoix()}<label for="notes" class="petit">Vos notes</label><textarea id="notes" rows="3" class="seyes"></textarea><div class="zone"></div>`;
+    el.innerHTML = `<p>${esc(e.consigne)}</p>${boutonsVoix()}<label for="notes" class="petit">Vos notes</label><textarea id="notes" rows="3" class="ecrire"></textarea><div class="zone"></div>`;
     brancherVoix(el, () => e.texte);
     quiz($('.zone', el), e.q, { cle: e.id, diagnostic: e.diag, fin: (j, n) => {
       $('.zone', el).innerHTML = `<div class="verdict juste"><b>${j} sur ${n} du premier coup.</b> Réécoutez maintenant en suivant le texte.</div><aside class="postit"><p>${esc(e.texte)}</p></aside>`; ctx.ok(true); } });
@@ -75,7 +76,7 @@ export const A = {
     let n = 0;
     const une = () => {
       const p = e.phrases[n];
-      el.innerHTML = `<p>${esc(e.consigne)}</p><p class="petit">Phrase ${n + 1} sur ${e.phrases.length}</p>${boutonsVoix()}<form><label for="dic" class="petit">Ce que vous entendez</label><textarea id="dic" rows="2" class="seyes" spellcheck="false"></textarea><button class="btn">Vérifier</button><div role="status"></div></form>`;
+      el.innerHTML = `<p>${esc(e.consigne)}</p><p class="petit">Phrase ${n + 1} sur ${e.phrases.length}</p>${boutonsVoix()}<form><label for="dic" class="petit">Ce que vous entendez</label><textarea id="dic" rows="2" class="ecrire" spellcheck="false"></textarea><button class="btn">Vérifier</button><div role="status"></div></form>`;
       brancherVoix(el, () => p);
       $('form', el).onsubmit = ev => {
         ev.preventDefault();
@@ -152,7 +153,7 @@ export const A = {
   },
 
   libre(el, e, ctx) {
-    el.innerHTML = `<p>${esc(e.consigne)}</p><form><textarea rows="4" class="seyes" aria-label="Votre réponse"></textarea><button class="btn">Comparer</button></form><div role="status"></div>`;
+    el.innerHTML = `<p>${esc(e.consigne)}</p><form><textarea rows="4" class="ecrire" aria-label="Votre réponse"></textarea><button class="btn">Comparer</button></form><div role="status"></div>`;
     $('form', el).onsubmit = ev => {
       ev.preventDefault();
       if (!$('textarea', el).value.trim()) { $('[role=status]', el).innerHTML = '<p class="souci">Écrivez au moins un mot, même si vous n’êtes pas sûre.</p>'; return; }
@@ -165,7 +166,7 @@ export const A = {
     const t = S.travaux[e.travail] ||= { nom: e.nom, module: ctx.module.id, v1: e.depart, date: jour() };
     const fige = !!t.v2;
     el.innerHTML = `${doc(e.document)}<p>${esc(e.consigne)}</p>${e.aide ? `<aside class="postit"><p>${esc(e.aide)}</p></aside>` : ''}
-      <label for="texte" class="petit">${fige ? 'Votre version 1 (la version 2 est dans le portfolio)' : 'Votre version 1, enregistrée automatiquement'}</label><textarea id="texte" rows="12" class="seyes" ${fige ? 'readonly' : ''}>${brut(t.v1)}</textarea><p class="petit compte" role="status"></p>
+      <label for="texte" class="petit">${fige ? 'Votre version 1 (la version 2 est dans le portfolio)' : 'Votre version 1, enregistrée automatiquement'}</label><textarea id="texte" rows="12" class="ecrire" ${fige ? 'readonly' : ''}>${brut(t.v1)}</textarea><p class="petit compte" role="status"></p>
       <fieldset class="verifs"><legend>Relisez-vous</legend>${e.verifs.map(v => `<label><input type="checkbox"><span>${esc(v)}</span></label>`).join('')}</fieldset>
       <button class="btn clair voir">J’ai fini : voir un exemple</button><div class="modele"></div>`;
     const compter = () => {
@@ -247,7 +248,7 @@ export const A = {
     el.innerHTML = `${e.premiere ? `<div class="lecture-page">${md(['La plateforme n’est pas reliée à une IA. ==C’est vous qui faites passer les messages== : vous copiez, vous collez, vous rapportez la réponse.', '> L’IA peut se tromper. Si une correction vous semble étrange, demandez-lui la règle ou un exemple. Et ne lui donnez jamais de vraies données de clients : ici, tout est fictif.'])}</div>` : ''}<div class="ia"></div><div class="v2"></div>`;
     const ecrireV2 = () => {
       if (e.travail === 'cv') { $('.v2', el).innerHTML = '<h3>Votre version 2</h3><p>Appliquez les corrections directement dans votre CV.</p>'; const z = document.createElement('div'); $('.v2', el).append(z); editerCV(z, () => { S.travaux.cv.v2 = texteCV(); garder(); ctx.ok(); }); ctx.ok(); return; }
-      $('.v2', el).innerHTML = `<h3>Votre version 2</h3><p>Réécrivez avec l’indice et les corrections. C’est cette version qui entre dans votre portfolio.</p><label class="petit" for="v2">Version 2</label><textarea id="v2" rows="12" class="seyes">${brut(t.v2 || t.v1)}</textarea><button class="btn">Enregistrer la version 2</button><p role="status" class="petit"></p>`;
+      $('.v2', el).innerHTML = `<h3>Votre version 2</h3><p>Réécrivez avec l’indice et les corrections. C’est cette version qui entre dans votre portfolio.</p><label class="petit" for="v2">Version 2</label><textarea id="v2" rows="12" class="ecrire">${brut(t.v2 || t.v1)}</textarea><button class="btn">Enregistrer la version 2</button><p role="status" class="petit"></p>`;
       $('.v2 .btn', el).onclick = () => {
         const v = $('#v2', el).value;
         if (v.trim() === t.v1.trim()) { $('.v2 [role=status]', el).textContent = 'Le texte est identique à la version 1. Changez au moins une chose.'; return; }
@@ -280,7 +281,7 @@ export const A = {
   },
 
   bilan(el, e, ctx) {
-    el.innerHTML = `<p>Sans revenir en arrière : écrivez trois choses que vous voulez encore savoir dans un mois.</p><form><textarea rows="4" class="seyes" aria-label="Trois choses à retenir"></textarea><button class="btn">Terminer la séance</button><p class="souci" role="status"></p></form>`;
+    el.innerHTML = `<p>Sans revenir en arrière : écrivez trois choses que vous voulez encore savoir dans un mois.</p><form><textarea rows="4" class="ecrire" aria-label="Trois choses à retenir"></textarea><button class="btn">Terminer la séance</button><p class="souci" role="status"></p></form>`;
     $('form', el).onsubmit = ev => {
       ev.preventDefault();
       if (mots($('textarea', el).value) < 3) { $('.souci', el).textContent = 'Écrivez au moins quelques mots de mémoire.'; return; }
@@ -289,7 +290,7 @@ export const A = {
       nouvelles.forEach(c => ajouterCarte(c.id));
       if (premiere) S.fait[ctx.seance.id] = jour();
       delete S.pos[ctx.seance.id]; garder();
-      el.innerHTML = `<div class="fin">${gommette(ctx.seance.gommette, ctx.seance.couleur)}<div><h3>À comparer avec vos trois idées</h3><ul>${e.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div></div>
+      el.innerHTML = `<div class="fin"><div class="trophee ${ctx.seance.couleur}">${dessin(ctx.seance.gommette)}</div><div><h3>À comparer avec vos trois idées</h3><ul>${e.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div></div>
         <p>${nouvelles.length ? `${nouvelles.length} cartes entrent dans vos rappels. Elles reviendront à partir de ${esc(enLettres(jour(1)))}.` : 'Vos cartes suivent déjà leur calendrier.'}</p>`;
       ctx.finir();
     };
