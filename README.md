@@ -15,7 +15,7 @@ Después, abrir http://localhost:8000
 - `data/modules.json`: los diez módulos. `"pret": true` activa un módulo y carga `data/<id>.json`.
 - `data/m0.json` a `data/m9.json`: sesiones, tarjetas y examen de cada módulo (sesiones numeradas, sin días fijos). `docs/` explica el formato y el plan; `node outils/verifier.mjs` comprueba los archivos. En las preguntas, la primera opción es la correcta; el sitio las mezcla.
 - `js/activites.js` y `js/simulateurs.js`: tipos de actividad y simuladores (teléfono, chat, ERP, planning, segmentos, presupuesto). `js/tutrice.js`: prompts y lectura de respuestas de la IA.
-- `js/atelier/` y `css/atelier/`: programas simulados (Excel, Outlook, Teams, SAP, HubSpot, Brevo, Trello), tutoriales con cursor guiado y misiones. Contrato en `docs/guide-outils.md`. Son simulaciones para aprender, sin relación con sus editores.
+- `js/atelier/` y `css/atelier/`: programas simulados (Excel, Outlook, Teams, SAP, HubSpot, Brevo, Trello, Power BI, Google Ads, Meta Ads, Google Analytics), tutoriales con cursor guiado y misiones. Contrato en `docs/guide-outils.md`. Son simulaciones para aprender, sin relación con sus editores.
 - `js/store.js`: progreso en `localStorage` y repasos espaciados (FSRS-5).
 
 - `js/sync.js` y `apps-script/Code.gs`: guardado en Google Sheets. La URL `/exec` se escribe al abrir el sitio por primera vez; nunca va en el código.

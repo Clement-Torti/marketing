@@ -2077,7 +2077,7 @@
      "phase": "lecon",
      "type": "fiche",
      "titre": "Remplir la publicité Instagram",
-     "consigne": "Lisez les deux messages, puis préparez la publicité. Les deux collègues ne veulent pas tout à fait la même chose : à vous de trancher.",
+     "consigne": "Lisez les deux messages, puis préparez la publicité. Les deux collègues ne veulent pas tout à fait la même chose : à vous de trancher. À la prochaine séance, vous ferez ces réglages dans le logiciel.",
      "documents": [
       {
        "de": "Claire Muller",
@@ -2206,6 +2206,154 @@
       "La recherche répond à une demande ; le réseau social interrompt une personne.",
       "L’outil cherche exactement ce qu’on lui demande : l’objectif se choisit avant de lancer.",
       "Même budget et même durée, sinon on ne compare rien."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m8-meta-1",
+   "titre": "Une seule différence",
+   "couleur": "rose",
+   "gommette": "telephone",
+   "resume": "Créer une publicité Instagram dans Meta Ads, puis une deuxième que l’on pourra vraiment comparer.",
+   "etapes": [
+    {
+     "id": "m8-meta-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m8-meta-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire : les trois étages",
+     "consigne": "Une publicité Instagram se prépare sur trois étages. Nommez-les, et dites ce que chacun porte.",
+     "reponse": "La campagne porte l’objectif. L’ensemble de publicités porte l’audience, le budget et les dates. La publicité porte l’image ou la vidéo, le texte et le lien."
+    },
+    {
+     "id": "m8-meta-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le poste de commande",
+     "texte": [
+      "Vous avez préparé le test Instagram sur le papier : objectif, audience, budget, texte. Claire a dit oui. Il reste à le mettre en ligne, et c’est ==le moment où l’on dépense de l’argent réel==.",
+      "## Pas le bouton « Booster »",
+      "Dans l’application Instagram, un bouton permet de promouvoir une publication en trois gestes. C’est rapide, mais on contrôle moins de réglages. Les entreprises qui suivent leurs ventes utilisent le **Gestionnaire de publicités** de Meta, sur ordinateur. Il sert pour Instagram et pour Facebook.",
+      "## Ce que vous allez voir",
+      "- **Trois onglets**, un par étage : Campagnes, Ensembles de publicités, Publicités.\n- **Un interrupteur** par ligne, pour arrêter sans supprimer.\n- **Un brouillon** : rien ne part avant le bouton **Publier**.\n- **Un examen** : Meta vérifie chaque publicité avant de la montrer, souvent en moins d’un jour. On ne publie donc pas le matin pour le midi.",
+      "## Le piège du budget",
+      "Un budget **quotidien** se dépense chaque jour, jusqu’à la date de fin. ==Sans date de fin, personne n’arrête la dépense à votre place.== Un budget **global** fixe la somme totale, avec une fin obligatoire.",
+      "Si deux publicités se trouvent dans le même ensemble, elles partagent son budget. L’outil en pousse vite une plus que l’autre. Pour un test à dépense égale, chacune a donc son propre ensemble.",
+      "> Risqué : « 70 € par jour, on verra bien. »\n> Utile : « 5 € par jour du 11 au 24 mai, soit 70 € au plus. »"
+     ]
+    },
+    {
+     "id": "m8-meta-1d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Quel étage faut-il ouvrir ?",
+     "consigne": "Six demandes arrivent. À quel étage se trouve le réglage à changer ?",
+     "cats": [
+      "Campagne",
+      "Ensemble de publicités",
+      "Publicité"
+     ],
+     "items": [
+      {
+       "t": "« Finalement, on veut des ventes, pas des “j’aime”. »",
+       "c": 0,
+       "e": "L’objectif se choisit à l’étage de la campagne."
+      },
+      {
+       "t": "« Arrête la diffusion le 24 mai. »",
+       "c": 1,
+       "e": "Les dates vont avec le budget, dans l’ensemble."
+      },
+      {
+       "t": "« Il y a une faute dans le texte. »",
+       "c": 2,
+       "e": "Le texte appartient à la publicité."
+      },
+      {
+       "t": "« Ajoute les gens qui aiment la cuisine. »",
+       "c": 1,
+       "e": "L’audience se règle dans l’ensemble."
+      },
+      {
+       "t": "« Le clic ouvre l’accueil, pas la bonne page. »",
+       "c": 2,
+       "e": "Le lien fait partie de la publicité."
+      },
+      {
+       "t": "« Passe de 5 € à 4 € par jour. »",
+       "c": 1,
+       "e": "Dans notre test, chaque ensemble a son propre budget."
+      }
+     ]
+    },
+    {
+     "id": "m8-meta-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "meta",
+     "tuto": "meta-creer",
+     "titre": "Le reel, puis la photo",
+     "consigne": "Vous allez mettre en ligne le reel, étage par étage. Ensuite, sans aide, vous ajouterez la photo de la carafe. **Faites bien cette deuxième partie** : c’est elle qui rend le test utile."
+    },
+    {
+     "id": "m8-meta-1f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant de cliquer sur Publier",
+     "q": [
+      {
+       "q": "La photo est dans son propre ensemble, mais elle vise aussi la Belgique. Que vaut la comparaison ?",
+       "o": [
+        "Peu : deux choses changent à la fois",
+        "Autant : le budget reste identique",
+        "Plus : l’audience est plus grande"
+       ],
+       "e": "Si la photo vend plus, est-ce l’image ou la Belgique ? Une seule différence à la fois."
+      },
+      {
+       "q": "Karim met le reel et la photo dans le même ensemble, à 10 € par jour. Quel est le risque ?",
+       "o": [
+        "L’une peut prendre presque tout le budget",
+        "Meta refuse deux images par ensemble",
+        "Le budget est compté deux fois"
+       ],
+       "e": "L’outil favorise vite celle qui semble mieux marcher. À la fin, les dépenses ne sont plus comparables."
+      },
+      {
+       "q": "Une promotion commence vendredi à 9 h. Quand envoyez-vous la publicité ?",
+       "o": [
+        "Au moins deux jours avant, avec une date de début",
+        "Vendredi à 8 h 45, pour être sûre du texte",
+        "Vendredi à 9 h, quand la promotion est ouverte"
+       ],
+       "e": "L’examen prend souvent moins d’un jour, parfois plus. La date de début évite une diffusion trop tôt."
+      },
+      {
+       "q": "« 5 € par jour », sans date de fin. Vous partez deux mois en congé. Que se passe-t-il ?",
+       "o": [
+        "Environ 300 € dépensés sans contrôle",
+        "La publicité s’arrête après 30 jours",
+        "Meta demande un accord chaque semaine"
+       ],
+       "e": "5 € × 60 jours. Un petit montant quotidien devient une vraie somme si personne ne regarde."
+      }
+     ]
+    },
+    {
+     "id": "m8-meta-1z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Campagne : l’objectif. Ensemble : l’audience, l’argent, les dates. Publicité : l’image, le texte, le lien.",
+      "Un budget quotidien a toujours une date de fin, et je lis le total avant de publier.",
+      "Pour comparer, je duplique et je ne change qu’une seule chose."
      ]
     }
    ]
@@ -2438,6 +2586,124 @@
       "On compare le coût par commande à une limite fixée avant le test.",
       "Une moyenne peut cacher une bonne publicité à côté d’une mauvaise.",
       "On coupe ce qui coûte sans vendre, on déplace l’argent, puis on vérifie."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m8-meta-2",
+   "titre": "Appliquer la décision",
+   "couleur": "rouge",
+   "gommette": "cible",
+   "resume": "Couper la photo, prolonger le reel, puis corriger la publicité préparée trop vite par Karim.",
+   "etapes": [
+    {
+     "id": "m8-meta-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m8-meta-2b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire : la décision",
+     "consigne": "Claire a choisi quoi faire des deux publicités Instagram. Qu’est-ce qui s’arrête, qu’est-ce qui continue, et pour combien ?",
+     "reponse": "La photo s’arrête : 70 € pour une commande. Le reel continue deux semaines avec 70 €, et un point au milieu."
+    },
+    {
+     "id": "m8-meta-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Agir sans casser le test",
+     "texte": [
+      "Claire a décidé. Tant que rien n’est changé dans l’outil, ==sa décision n’existe pas==. Vous retournez donc dans Meta Ads.",
+      "## Trois mots du tableau",
+      "- **Couverture** : le nombre de personnes touchées.\n- **Impressions** : le nombre d’affichages. Une même personne peut compter plusieurs fois.\n- **Répétition** : impressions ÷ couverture. À 1,5, tout va bien. Quand elle monte et que les ventes baissent, les gens ont assez vu l’image.",
+      "La colonne **Résultats** dépend de l’objectif : ici des achats, ailleurs des « j’aime ». ==On ne compare jamais les résultats de deux campagnes qui n’ont pas le même objectif.==",
+      "## La main légère",
+      "Au début, l’outil teste à qui montrer la publicité : c’est la **phase d’apprentissage**. Si vous changez l’audience ou doublez le budget tous les matins, il recommence. On fixe un moment de contrôle, et entre deux contrôles on ne touche à rien, sauf erreur.",
+      "## Arrêter ou supprimer ?",
+      "On **désactive**. Les chiffres restent, et quelqu’un peut comprendre plus tard pourquoi on a arrêté.",
+      "> Trop vite : « J’ai supprimé la photo. »\n> Utile : « Photo désactivée le 24 mai : 70 € pour une commande. Reel prolongé jusqu’au 7 juin, 5 € par jour. »"
+     ]
+    },
+    {
+     "id": "m8-meta-2d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "meta",
+     "tuto": "meta-resultats",
+     "titre": "Couper et prolonger",
+     "consigne": "Vous connaissez déjà les chiffres. Cette fois, vous les retrouvez dans l’outil et vous appliquez la décision."
+    },
+    {
+     "id": "m8-meta-2e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "meta",
+     "mission": "meta-brouillon",
+     "titre": "La fête des Mères, version Karim",
+     "document": {
+      "de": "Claire Muller",
+      "objet": "Fête des Mères : au secours",
+      "texte": "La fête des Mères tombe le dimanche 30 mai. Karim a préparé une publicité pour la Tisane des Vosges. Peux-tu la reprendre et la publier aujourd’hui ?\n\nJe veux des commandes, en France, du 26 au 30 mai. J’ai 40 € en tout, pas un de plus. Le clic doit ouvrir www.brumelle.exemple/tisane-des-vosges.\n\nPour l’audience et le texte, tu connais notre règle : rien qui touche à la santé.\n\nClaire"
+     },
+     "consigne": "Vous travaillez seule. Les erreurs ne sont pas signalées : ouvrez chaque étage et comparez avec le message de Claire."
+    },
+    {
+     "id": "m8-meta-2f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Que faites-vous ?",
+     "q": [
+      {
+       "q": "Après deux jours, le reel n’a aucune commande. Le contrôle est prévu dans cinq jours. Que faites-vous ?",
+       "o": [
+        "Rien : deux jours ne suffisent pas pour juger",
+        "Je double le budget pour l’aider à démarrer",
+        "Je change l’audience et le texte tout de suite"
+       ],
+       "e": "À 5 € par jour, une commande toutes les trois ou quatre journées est normale ici. Changer trop tôt relance l’apprentissage."
+      },
+      {
+       "q": "La répétition passe de 1,5 à 6, et les ventes s’arrêtent. Quelle est la meilleure piste ?",
+       "o": [
+        "Proposer une nouvelle image",
+        "Augmenter le budget de moitié",
+        "Réduire encore l’audience"
+       ],
+       "e": "Les mêmes personnes voient la même image six fois. Plus d’argent ou moins de monde augmenterait encore la répétition."
+      },
+      {
+       "q": "Karim : « Ma campagne a 412 résultats, la tienne seulement 5. » Que répondez-vous ?",
+       "o": [
+        "La tienne compte des “j’aime”, la mienne des achats",
+        "La tienne a coûté beaucoup plus cher que la mienne",
+        "Tes résultats seront corrigés après l’examen"
+       ],
+       "e": "Le mot « Résultats » change de sens avec l’objectif. Il faut lire la petite ligne sous le chiffre."
+      },
+      {
+       "q": "La publicité de Karim aurait-elle vraiment coûté cher ?",
+       "o": [
+        "Oui : 40 € par jour, sans date de fin",
+        "Non : 40 € était la somme totale",
+        "Non : Meta l’aurait arrêtée le 30 mai"
+       ],
+       "e": "Le montant était juste, mais le mode et la date de fin ne l’étaient pas. On vérifie toujours les trois ensemble."
+      }
+     ]
+    },
+    {
+     "id": "m8-meta-2z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Le mot « Résultats » change avec l’objectif : je lis toujours ce qu’il compte.",
+      "Je désactive au lieu de supprimer, et j’écris pourquoi.",
+      "Entre deux contrôles, je ne touche à rien, sauf erreur."
      ]
     }
    ]
@@ -6071,6 +6337,39 @@
    "s": "m8-pub-2",
    "q": "Votre question est « est-ce que cela vend ? ». Quel objectif choisissez-vous pour une publicité sur un réseau social, et pourquoi pas « Interactions » ?",
    "a": "« Ventes ». L’outil cherche les personnes qui feront ce qu’on lui demande : avec « Interactions », il apporte des « j’aime »."
+  },
+  {
+   "id": "m8-meta-1-k1",
+   "s": "m8-meta-1",
+   "t": "un ensemble de publicités",
+   "def": "L’étage du milieu dans Meta Ads : il porte l’audience, le budget, les dates et les placements.",
+   "ex": "Le reel et la photo ont chacun leur ensemble, à 5 € par jour."
+  },
+  {
+   "id": "m8-meta-1-k2",
+   "s": "m8-meta-1",
+   "t": "un budget quotidien",
+   "def": "La somme dépensée chaque jour. Il faut une date de fin pour connaître le total.",
+   "ex": "Avec un budget quotidien de 5 € pendant 14 jours, nous dépensons 70 € au plus."
+  },
+  {
+   "id": "m8-meta-1-k3",
+   "s": "m8-meta-1",
+   "q": "Pourquoi dupliquer un ensemble de publicités au lieu d’en créer un nouveau ?",
+   "a": "Tous les réglages restent identiques. On change une seule chose, et la comparaison a du sens."
+  },
+  {
+   "id": "m8-meta-2-k1",
+   "s": "m8-meta-2",
+   "t": "la répétition",
+   "def": "Le nombre moyen de fois où une même personne a vu la publicité : impressions ÷ couverture.",
+   "ex": "La répétition dépasse 5 : il est temps de changer l’image."
+  },
+  {
+   "id": "m8-meta-2-k2",
+   "s": "m8-meta-2",
+   "q": "Une campagne a 412 résultats, une autre 5. La première est-elle meilleure ?",
+   "a": "On ne peut pas le dire. « Résultats » dépend de l’objectif : peut-être des « j’aime » d’un côté, des achats de l’autre."
   },
   {
    "id": "m8-powerbi-1-k1",
