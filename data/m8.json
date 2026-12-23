@@ -5783,7 +5783,8 @@
    "s": "m8s2",
    "t": "la ligne éditoriale",
    "def": "Le cadre qui fixe les sujets, le public et ce que la marque refuse de publier.",
-   "ex": "La fête des grands-mères n’entre pas dans nos rubriques."
+   "ex": "La fête des grands-mères n’entre pas dans nos rubriques.",
+   "memo": true
   },
   {
    "id": "m8c06",
@@ -5835,7 +5836,8 @@
    "s": "m8s4",
    "t": "le rétroplanning",
    "def": "La méthode qui part de la date finale et remonte jusqu’à la date de début.",
-   "ex": "Publication le 9, validation le 5, rédaction le 2."
+   "ex": "Publication le 9, validation le 5, rédaction le 2.",
+   "memo": true
   },
   {
    "id": "m8c14",
@@ -5880,7 +5882,8 @@
    "s": "m8s6",
    "t": "une allégation de santé",
    "def": "Tout message qui affirme ou suggère un lien entre un aliment et la santé.",
-   "ex": "« Favorise l’endormissement » sur une boîte d’infusion."
+   "ex": "« Favorise l’endormissement » sur une boîte d’infusion.",
+   "memo": true
   },
   {
    "id": "m8c21",
@@ -5912,7 +5915,8 @@
    "s": "m8s7",
    "t": "la balise titre",
    "def": "Le texte cliquable qui présente une page dans les résultats d’un moteur.",
-   "ex": "Infusion glacée : recette verveine-menthe | Brumelle."
+   "ex": "Infusion glacée : recette verveine-menthe | Brumelle.",
+   "memo": true
   },
   {
    "id": "m8c26",
@@ -5961,7 +5965,8 @@
    "id": "m8c33",
    "s": "m8s9",
    "q": "Quelles mentions signalent clairement un partenariat ?",
-   "a": "« Publicité », « Collaboration commerciale » ou une formule équivalente"
+   "a": "« Publicité », « Collaboration commerciale » ou une formule équivalente",
+   "memo": true
   },
   {
    "id": "m8c34",
@@ -6051,7 +6056,8 @@
    "s": "m8s13",
    "t": "anonymiser",
    "def": "Retirer tout ce qui permettrait de reconnaître une personne, pas seulement son nom.",
-   "ex": "« Une cliente professionnelle » à la place de « Carmen, à Séville »."
+   "ex": "« Une cliente professionnelle » à la place de « Carmen, à Séville ».",
+   "memo": true
   },
   {
    "id": "m8c48",
@@ -6127,7 +6133,8 @@
    "s": "m8s16",
    "t": "la condition de sortie",
    "def": "La règle qui arrête les messages pour une personne.",
-   "ex": "Elle a commandé, ou elle s’est désabonnée."
+   "ex": "Elle a commandé, ou elle s’est désabonnée.",
+   "memo": true
   },
   {
    "id": "m8c60",
@@ -6264,7 +6271,8 @@
    "s": "m8-pub-1",
    "t": "le CPC (coût par clic)",
    "def": "La somme payée chaque fois qu’une personne ouvre l’annonce, même si elle n’achète rien.",
-   "ex": "Avec 134,95 € pour 233 clics, notre CPC moyen est de 0,58 €."
+   "ex": "Avec 134,95 € pour 233 clics, notre CPC moyen est de 0,58 €.",
+   "memo": true
   },
   {
    "id": "m8-pub-1-k3",
@@ -6363,7 +6371,8 @@
    "s": "m8-meta-2",
    "t": "la répétition",
    "def": "Le nombre moyen de fois où une même personne a vu la publicité : impressions ÷ couverture.",
-   "ex": "La répétition dépasse 5 : il est temps de changer l’image."
+   "ex": "La répétition dépasse 5 : il est temps de changer l’image.",
+   "memo": true
   },
   {
    "id": "m8-meta-2-k2",
@@ -6427,7 +6436,8 @@
    "id": "m8-powerbi-3-k1",
    "s": "m8-powerbi-3",
    "q": "Carte, courbe, barres : à quelle question répond chacune ?",
-   "a": "La carte : combien ? La courbe : comment cela évolue-t-il ? Les barres : qui est devant ?"
+   "a": "La carte : combien ? La courbe : comment cela évolue-t-il ? Les barres : qui est devant ?",
+   "memo": true
   },
   {
    "id": "m8-powerbi-4-k2",

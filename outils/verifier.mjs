@@ -11,7 +11,7 @@ const dossier = new URL('../js/atelier/', import.meta.url), cacheF = {};
 const fichiers = o => cacheF[o] ||= fs.readdirSync(dossier).filter(f => f.startsWith(o)).map(f => fs.readFileSync(new URL(f, dossier), 'utf8'));
 // Fiches : un bloc par séance, court, et relu chaque fois que la séance change (node outils/verifier.mjs --fiches-relues m3s2 …)
 const EMP = new URL('empreintes.json', import.meta.url), empreintes = fs.existsSync(EMP) ? JSON.parse(fs.readFileSync(EMP, 'utf8')) : {}, relues = cible[0] === '--fiches-relues' ? cible.splice(0).slice(1) : null;
-const empreinte = (m, s) => createHash('sha1').update(JSON.stringify([s.titre, s.etapes, m.cartes.filter(c => c.s === s.id)])).digest('hex').slice(0, 10);
+const empreinte = (m, s) => createHash('sha1').update(JSON.stringify([s.titre, s.etapes, m.cartes.filter(c => c.s === s.id).map(({ memo, ...c }) => c)])).digest('hex').slice(0, 10);
 const FK = { points: b => b.items, etapes: b => b.items, bulle: b => b.items, entonnoir: b => b.items, arbre: b => [b.centre, ...b.items], versus: b => [b.a.t, b.b.t, ...b.a.items, ...b.b.items], formule: b => [].concat(b.f, b.ex || []), mots: b => b.items.flat(), tableau: b => [...b.tetes, ...b.lignes.flat()] };
 function controlerFiches(m, E, W) {
   const vus = new Map(), ordre = m.seances.map(s => s.id);
@@ -78,7 +78,8 @@ for (const mod of mods) {
     if (!COUL.includes(s.couleur) || !GOM.includes(s.gommette) || !s.resume || !s.titre) E(s.id, 'couleur, gommette, resume ou titre');
     if (s.etapes.at(-1).type !== 'bilan') E(s.id, 'la séance doit finir par un bilan');
     if (s.id !== 'm0s1' && s.etapes[0].type !== 'cartes') E(s.id, 'la séance doit commencer par les cartes');
-    let p = 0; const n = m.cartes.filter(c => c.s === s.id).length; if (n < 2 || n > 6) W(s.id, `${n} cartes`);
+    let p = 0; const n = m.cartes.filter(c => c.s === s.id).length; if (n > 6) W(s.id, `${n} entrées de lexique`);
+    const par = m.cartes.filter(c => c.s === s.id && c.memo).length; if (par > 2) E(s.id, `${par} cartes à mémoriser, deux au maximum`);
     const nb = s.etapes.filter(e => e.type !== 'outil').length; if (nb < 6 || nb > 10) W(s.id, `${nb} étapes`);
     for (const e of s.etapes) {
       const ou = `${s.id}/${e.id}`; seul(ids, e.id, ou); types[e.type] = (types[e.type] || 0) + 1;
@@ -94,7 +95,7 @@ for (const mod of mods) {
   m.cartes.forEach(c => { seul(cartes, c.id, c.id); if (!m.seances.some(s => s.id === c.s)) E(c.id, 'séance inconnue'); if (!(c.t && c.def && c.ex) && !(c.q && c.a)) E(c.id, 'carte incomplète'); });
   if (m.examen.length < 10) E(mod.id, 'examen : 10 questions au moins');
   m.examen.forEach(q => { question(q, 'examen'); if (!m.cartes.some(c => c.id === q.c)) E('examen', `carte inconnue ${q.c}`); });
-  if (montrer) console.log(`${mod.id}: ${m.seances.length} séances, ${m.cartes.length} cartes, QCM où la bonne réponse est nettement plus longue : ${Math.round(longue / qcm * 100)} % (viser moins de 35 %)\n   ${Object.entries(types).map(([k, v]) => `${k} ${v}`).join(', ')}`);
+  if (montrer) console.log(`${mod.id}: ${m.seances.length} séances, ${m.cartes.length} entrées de lexique dont ${m.cartes.filter(c => c.memo).length} cartes à mémoriser, QCM où la bonne réponse est nettement plus longue : ${Math.round(longue / qcm * 100)} % (viser moins de 35 %)\n   ${Object.entries(types).map(([k, v]) => `${k} ${v}`).join(', ')}`);
 }
 console.log(erreurs ? `${erreurs} erreur(s)` : 'OK'); process.exitCode = erreurs ? 1 : 0;
 if (relues) fs.writeFileSync(EMP, JSON.stringify(empreintes, null, 1) + '\n');

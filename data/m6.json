@@ -3333,7 +3333,8 @@
    "s": "m6s1",
    "t": "la concurrence",
    "def": "L’ensemble des entreprises qui visent les mêmes clients que nous. Faux ami en espagnol.",
-   "ex": "La concurrence a baissé ses prix."
+   "ex": "La concurrence a baissé ses prix.",
+   "memo": true
   },
   {
    "id": "m6c02",
@@ -3435,7 +3436,8 @@
    "s": "m6s5",
    "t": "le positionnement",
    "def": "La place précise que l’on veut occuper dans l’esprit du public visé, face aux concurrents.",
-   "ex": "Notre positionnement : la fin de journée, sans abonnement."
+   "ex": "Notre positionnement : la fin de journée, sans abonnement.",
+   "memo": true
   },
   {
    "id": "m6c18",
@@ -3479,7 +3481,8 @@
    "id": "m6c24",
    "s": "m6s7",
    "q": "Quels sont les 4P, avec les mots utilisés en France ?",
-   "a": "Produit, prix, distribution, communication."
+   "a": "Produit, prix, distribution, communication.",
+   "memo": true
   },
   {
    "id": "m6c25",
@@ -3504,7 +3507,8 @@
    "id": "m6c28",
    "s": "m6s8",
    "q": "Comment calcule-t-on un taux de conversion en ligne ?",
-   "a": "Commandes ÷ visites × 100 (en vérifiant la définition de l’outil)."
+   "a": "Commandes ÷ visites × 100 (en vérifiant la définition de l’outil).",
+   "memo": true
   },
   {
    "id": "m6c29",
@@ -3530,7 +3534,8 @@
    "s": "m6s9",
    "t": "le coût d’acquisition client (CAC)",
    "def": "Ce que l’on dépense, en moyenne, pour gagner une personne qui n’avait jamais acheté.",
-   "ex": "Notre CAC est passé de 20 à 17 €."
+   "ex": "Notre CAC est passé de 20 à 17 €.",
+   "memo": true
   },
   {
    "id": "m6c33",
@@ -3627,7 +3632,8 @@
    "s": "m6-enquete-2",
    "t": "le NPS",
    "def": "Un score de recommandation, de − 100 à + 100 : part des notes 9 et 10 moins part des notes de 0 à 6.",
-   "ex": "48 % − 20 % = + 28."
+   "ex": "48 % − 20 % = + 28.",
+   "memo": true
   },
   {
    "id": "m6-enquete-2-k2",

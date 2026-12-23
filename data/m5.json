@@ -2587,7 +2587,8 @@
    "s": "m5s5",
    "t": "les prétentions salariales",
    "def": "Le salaire que l’on demande pour un poste.",
-   "ex": "Le recruteur vous pose la question au téléphone."
+   "ex": "Le recruteur vous pose la question au téléphone.",
+   "memo": true
   },
   {
    "id": "m5c18",

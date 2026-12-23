@@ -5688,14 +5688,16 @@
    "s": "m3s1",
    "t": "la confirmation de commande",
    "def": "Le document où le vendeur s’engage sur les produits, le prix et la date de livraison. On dit aussi ARC.",
-   "ex": "La date promise est sur la confirmation de commande."
+   "ex": "La date promise est sur la confirmation de commande.",
+   "memo": true
   },
   {
    "id": "m3c02",
    "s": "m3s1",
    "t": "un avoir",
    "def": "Un document qui annule tout ou partie d’une facture déjà envoyée.",
-   "ex": "Je vous envoie un avoir pour les deux boîtes manquantes."
+   "ex": "Je vous envoie un avoir pour les deux boîtes manquantes.",
+   "memo": true
   },
   {
    "id": "m3c03",
@@ -5713,7 +5715,8 @@
    "id": "m3c05",
    "s": "m3s2",
    "q": "Dans quel ordre calcule-t-on un total ? Citez les cinq lignes.",
-   "a": "Montant brut, remise, port, TVA, total TTC"
+   "a": "Montant brut, remise, port, TVA, total TTC",
+   "memo": true
   },
   {
    "id": "m3c06",
@@ -5733,13 +5736,15 @@
    "id": "m3c08",
    "s": "m3s2",
    "q": "Une facture d’infusions fait 105,50 € TTC. Comment retrouver le HT ?",
-   "a": "On divise par 1,055 : 100 € HT"
+   "a": "On divise par 1,055 : 100 € HT",
+   "memo": true
   },
   {
    "id": "m3c09",
    "s": "m3s3",
    "q": "Comment calcule-t-on le stock disponible ?",
-   "a": "Stock physique − stock réservé"
+   "a": "Stock physique − stock réservé",
+   "memo": true
   },
   {
    "id": "m3c10",
@@ -5777,13 +5782,15 @@
    "id": "m3c15",
    "s": "m3s4",
    "q": "Quel est le taux de TVA des infusions vendues en boîte en France ?",
-   "a": "5,5 %"
+   "a": "5,5 %",
+   "memo": true
   },
   {
    "id": "m3c16",
    "s": "m3s5",
    "q": "Que veulent dire les quatre lettres de STAR ?",
-   "a": "Situation, tâche, action, résultat"
+   "a": "Situation, tâche, action, résultat",
+   "memo": true
   },
   {
    "id": "m3c17",
@@ -5796,7 +5803,8 @@
    "s": "m3s6",
    "t": "le reliquat",
    "def": "La partie d’une commande qui reste à livrer.",
-   "ex": "Le reliquat de 40 boîtes arrivera le 19."
+   "ex": "Le reliquat de 40 boîtes arrivera le 19.",
+   "memo": true
   },
   {
    "id": "m3c19",
@@ -5822,7 +5830,8 @@
    "s": "m3s7",
    "t": "des réserves",
    "def": "Des remarques précises, écrites sur le bon de livraison avant de le signer.",
-   "ex": "Il a noté ses réserves : un carton sur cinq écrasé."
+   "ex": "Il a noté ses réserves : un carton sur cinq écrasé.",
+   "memo": true
   },
   {
    "id": "m3c23",
@@ -5841,7 +5850,8 @@
    "id": "m3c25",
    "s": "m3s7",
    "q": "Colis abîmé : dans quel délai protester par lettre recommandée auprès du transporteur ?",
-   "a": "Trois jours après la réception, hors jours fériés"
+   "a": "Trois jours après la réception, hors jours fériés",
+   "memo": true
   },
   {
    "id": "m3c26",
@@ -5887,7 +5897,8 @@
    "s": "m3s9",
    "t": "une mise en demeure",
    "def": "Une lettre formelle qui exige le paiement avant une date précise.",
-   "ex": "La mise en demeure est décidée par Paul et Claire."
+   "ex": "La mise en demeure est décidée par Paul et Claire.",
+   "memo": true
   },
   {
    "id": "m3c33",
@@ -5918,7 +5929,8 @@
    "id": "m3c37",
    "s": "m3s11",
    "q": "En Espagne, comment dit-on « devis », « commande », « bon de livraison » ?",
-   "a": "Presupuesto, pedido, albarán"
+   "a": "Presupuesto, pedido, albarán",
+   "memo": true
   },
   {
    "id": "m3c38",
@@ -5955,7 +5967,8 @@
    "id": "m3c43",
    "s": "m3s13",
    "q": "Citez les quatre conditions pour vendre sans TVA française à une entreprise espagnole.",
-   "a": "Client professionnel, numéro de TVA valide, marchandise sortie de France (avec preuve), vente déclarée"
+   "a": "Client professionnel, numéro de TVA valide, marchandise sortie de France (avec preuve), vente déclarée",
+   "memo": true
   },
   {
    "id": "m3c44",
@@ -5968,7 +5981,8 @@
    "id": "m3c45",
    "s": "m3s13",
    "q": "EXW et DAP : qui organise et paie le transport ?",
-   "a": "EXW : l’acheteur. DAP : le vendeur, jusqu’au lieu convenu."
+   "a": "EXW : l’acheteur. DAP : le vendeur, jusqu’au lieu convenu.",
+   "memo": true
   },
   {
    "id": "m3c46",
@@ -6019,7 +6033,8 @@
    "id": "xl18",
    "s": "m3-excel-1",
    "q": "Écrivez la formule du prix après une remise. Prix en B2, remise en C2 (5 %).",
-   "a": "=B2*(1-C2) : on garde ce qui reste, 95 %."
+   "a": "=B2*(1-C2) : on garde ce qui reste, 95 %.",
+   "memo": true
   },
   {
    "id": "xl19",
@@ -6031,7 +6046,8 @@
    "id": "xl20",
    "s": "m3-excel-1",
    "q": "Comment lit-on « 30 jours fin de mois », dans la version la plus courante ici ?",
-   "a": "On ajoute 30 jours à la date de facture, puis on va au dernier jour de ce mois. À vérifier dans les conditions de paiement."
+   "a": "On ajoute 30 jours à la date de facture, puis on va au dernier jour de ce mois. À vérifier dans les conditions de paiement.",
+   "memo": true
   },
   {
    "id": "m3-outlook-1-c1",
@@ -6070,7 +6086,8 @@
    "id": "m3-sap-1-c3",
    "s": "m3-sap-1",
    "q": "Dans les codes SAP, que veulent dire 01, 02 et 03 ?",
-   "a": "Créer, modifier, afficher"
+   "a": "Créer, modifier, afficher",
+   "memo": true
   },
   {
    "id": "m3-sap-2-c1",
@@ -6103,7 +6120,8 @@
    "id": "m3-sap-3-c2",
    "s": "m3-sap-3",
    "q": "Dans SAP, quelle touche affiche la liste des valeurs possibles d’un champ ?",
-   "a": "F4"
+   "a": "F4",
+   "memo": true
   },
   {
    "id": "m3-sap-3-c3",
@@ -6220,7 +6238,8 @@
    "s": "m3-nego-2",
    "t": "un acompte",
    "def": "Une partie du prix, payée au moment de la commande.",
-   "ex": "Pour une première commande, nous demandons un acompte de 30 %."
+   "ex": "Pour une première commande, nous demandons un acompte de 30 %.",
+   "memo": true
   },
   {
    "id": "m3-nego-2-c3",

@@ -3938,13 +3938,15 @@
    "id": "m2c04",
    "s": "m2s1",
    "q": "Mettez au bon mode : « Ce serait bien que tu (être) là à 9 h. »",
-   "a": "Ce serait bien que tu sois là à 9 h."
+   "a": "Ce serait bien que tu sois là à 9 h.",
+   "memo": true
   },
   {
    "id": "m2c05",
    "s": "m2s2",
    "q": "Citez les quatre morceaux d’une alerte utile.",
-   "a": "Le fait, la raison, la proposition, la question"
+   "a": "Le fait, la raison, la proposition, la question",
+   "memo": true
   },
   {
    "id": "m2c06",
@@ -3969,7 +3971,8 @@
    "s": "m2s3",
    "t": "l’ordre du jour",
    "def": "La liste des sujets prévus pour une réunion.",
-   "ex": "Le budget est à l’ordre du jour."
+   "ex": "Le budget est à l’ordre du jour.",
+   "memo": true
   },
   {
    "id": "m2c10",
@@ -3995,7 +3998,8 @@
    "id": "m2c13",
    "s": "m2s4",
    "q": "Dans un compte rendu, une action complète contient trois éléments. Lesquels ?",
-   "a": "Un nom, un verbe, une date"
+   "a": "Un nom, un verbe, une date",
+   "memo": true
   },
   {
    "id": "m2c14",
@@ -4125,14 +4129,16 @@
    "id": "m2c33",
    "s": "m2s9",
    "q": "Jours ouvrables ou jours ouvrés : lesquels comptent le samedi ?",
-   "a": "Les jours ouvrables"
+   "a": "Les jours ouvrables",
+   "memo": true
   },
   {
    "id": "m2c34",
    "s": "m2s9",
    "t": "le salaire brut",
    "def": "Le salaire avant de retirer les cotisations et l’impôt.",
-   "ex": "Dans une offre, c’est presque toujours lui qui est indiqué."
+   "ex": "Dans une offre, c’est presque toujours lui qui est indiqué.",
+   "memo": true
   },
   {
    "id": "m2c35",
@@ -4222,7 +4228,8 @@
    "s": "m2-outlook-1",
    "t": "un créneau",
    "def": "Un moment libre dans un agenda, avec un début et une fin.",
-   "ex": "Jeudi, il en reste un entre 14 h et 15 h."
+   "ex": "Jeudi, il en reste un entre 14 h et 15 h.",
+   "memo": true
   },
   {
    "id": "m2-outlook-1-c2",

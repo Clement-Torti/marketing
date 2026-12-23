@@ -33,7 +33,7 @@ CONSIGNES
 2. Cite 2 points forts précis.
 3. Choisis les 3 erreurs les plus utiles à corriger, avec la règle. S'il y en a moins, n'en invente pas.
 4. Ne réécris pas le texte entier : donne un seul indice pour la deuxième version.
-5. Crée de 1 à 3 cartes de révision sur ces erreurs.
+5. Crée au maximum une carte de révision, seulement si une règle mérite vraiment d'être apprise par cœur. Sinon, laisse la liste "cartes" vide.
 
 ${FIN(`{"notes":{${cles.map(k => `"${k}":0`).join(',')}},"points_forts":["",""],"erreurs":[{"extrait":"","correction":"","regle":""}],"indice":"",${CARTES}}`)}`;
 }
@@ -49,14 +49,14 @@ export const ROLES = [
     p: t => `Jouons la situation ci-dessous. Tu joues l'autre personne, de façon réaliste. Une seule réplique courte à la fois, puis tu attends ma réponse. Ne me corrige pas pendant le dialogue. Quand j'écris FIN, arrête le jeu et donne mon bilan : 2 réussites, 3 améliorations, 3 phrases utiles à retenir.\n\n<<<\n${t}\n>>>`, json: true, apresFin: true },
   { id: 'interroger', nom: 'Interroge-moi', aide: 'Un petit examen oral, une question à la fois.', champ: 'Sur quoi ?', ex: 'Le vocabulaire des commandes : devis, facture, relance…',
     p: t => `Interroge-moi sur le sujet ci-dessous : 6 questions, une à la fois, de plus en plus difficiles. Attends ma réponse, dis si elle est juste, explique en une phrase, puis continue. Après la sixième, ou quand j'écris FIN, donne le bilan.\n\n<<<\n${t}\n>>>`, json: true, apresFin: true },
-  { id: 'exercices', nom: 'Encore des exercices', aide: 'De nouvelles questions sur un point faible, ajoutées à vos cartes.', champ: 'Le point à travailler', ex: 'Calculer une évolution en pourcentage',
+  { id: 'exercices', nom: 'Encore des exercices', aide: 'Cinq questions sur un point faible. Chacune disparaît dès qu’elle est réussie.', champ: 'Le point à travailler', ex: 'Calculer une évolution en pourcentage',
     p: t => `Crée exactement 5 exercices courts et variés sur le point ci-dessous, du plus facile au plus difficile. Mets chaque exercice dans une carte : la question au recto, la réponse et une explication brève au verso.\n\n<<<\n${t}\n>>>`, json: true },
   { id: 'entretien', nom: 'Entretien d’embauche', aide: 'Collez une vraie offre et entraînez-vous.', champ: 'Le texte de l’offre, sans nom de recruteur', ex: '',
     p: t => `Tu es recruteuse en France. Fais-moi passer un entretien pour l'offre ci-dessous : 7 questions, une à la fois, dont une sur mon expérience courte et une sur mon niveau d'anglais. Attends chaque réponse sans la corriger. À la fin, ou quand j'écris FIN, donne le bilan : 2 points forts, 3 réponses à améliorer avec un exemple.\n\n<<<\n${t}\n>>>`, json: true, apresFin: true }
 ];
 export function promptRole(r, texte) {
   if (r.corr) return promptCorrection(r.corr, texte);
-  return `Tu es la tutrice d'une apprenante.\n${REGLES}\n\nCONTEXTE\n${profil()}\n\nDEMANDE\n${r.p(texte.trim())}\n\n${r.apresFin ? 'Seulement dans le message de bilan :\n' : ''}${FIN(`{${CARTES}}`)}`;
+  return `Tu es la tutrice d'une apprenante.\n${REGLES}\n\nCONTEXTE\n${profil()}\n\nDEMANDE\n${r.p(texte.trim())}\n\n${r.id === 'exercices' ? '' : 'Au maximum une carte, pour l\'essentiel à savoir par cœur. Sinon, laisse la liste "cartes" vide.\n\n'}${r.apresFin ? 'Seulement dans le message de bilan :\n' : ''}${FIN(`{${CARTES}}`)}`;
 }
 
 export const REPARER = `Ta réponse précédente ne contient pas un bloc JSON lisible. Renvoie uniquement ce bloc, avec exactement les mêmes clés et le même contenu, en JSON valide : guillemets droits autour des clés et des textes, aucun commentaire, aucune virgule finale, aucun texte avant ou après.`;
@@ -99,11 +99,11 @@ export function rendreRetour(d, criteres = {}) {
 }
 
 // Bloc complet : prompt, copie, collage, lecture. surRetour(d) est appelé après une lecture réussie.
-export function blocIA(el, { prompt, criteres, titre, surRetour, sansRetour }) {
+export function blocIA(el, { prompt, criteres, titre, surRetour, sansRetour, exercices }) {
   el.innerHTML = `<ol class="aller-retour">
     <li><h3>Copiez ce message</h3><pre class="prompt" tabindex="0" aria-label="Message pour l’IA">${brut(prompt)}</pre><button class="btn copie">Copier le message</button> <span class="etat" role="status"></span></li>
     <li><h3>Collez-le dans votre IA</h3><p>Ouvrez ChatGPT, Claude, Gemini ou une autre IA dans un nouvel onglet, collez le message et attendez la fin de la réponse.</p></li>
-    <li><h3>Rapportez toute la réponse ici</h3><label class="petit" for="reponse">${sansRetour ? 'Facultatif : pour ajouter les cartes à vos rappels' : 'Copiez la réponse entière, même la partie avec les accolades'}</label>
+    <li><h3>Rapportez toute la réponse ici</h3><label class="petit" for="reponse">${sansRetour ? exercices ? 'Pour ajouter les exercices à vos rappels' : 'Facultatif : pour garder l’essentiel dans vos rappels' : 'Copiez la réponse entière, même la partie avec les accolades'}</label>
     <textarea id="reponse" rows="6" class="colle"></textarea><button class="btn lire">Lire la réponse</button><div class="souci" role="alert"></div></li></ol><div class="lecture"></div>`;
   $('.copie', el).onclick = async () => { $('.etat', el).textContent = await copier(prompt, $('.prompt', el)); };
   $('.lire', el).onclick = () => {
@@ -117,8 +117,8 @@ export function blocIA(el, { prompt, criteres, titre, surRetour, sansRetour }) {
       if (b) b.onclick = async () => { $('span', souci).textContent = await copier(REPARER, $('pre', souci)); };
       return;
     }
-    const lot = Date.now().toString(36);
-    d.cartes.forEach((c, i) => ajouterCarte(`ia-${lot}-${i}`, { r: c.recto, v: c.verso }));
+    const lot = Date.now().toString(36); if (!exercices) d.cartes.length = Math.min(d.cartes.length, 1);
+    d.cartes.forEach((c, i) => ajouterCarte(`ia-${lot}-${i}`, { r: c.recto, v: c.verso, ...(exercices && { une: 1 }) }));
     S.histo.unshift({ date: jour(), titre, retour: d, criteres: criteres || {} });
     S.histo.length = Math.min(S.histo.length, 60);
     garder();

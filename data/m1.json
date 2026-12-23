@@ -3329,7 +3329,8 @@
    "s": "m1s1",
    "q": "Citez les quatre temps d’un appel.",
    "a": "Accueillir, écouter, reformuler, conclure",
-   "id": "d01"
+   "id": "d01",
+   "memo": true
   },
   {
    "s": "m1s1",
@@ -3356,7 +3357,8 @@
    "t": "l’arobase",
    "def": "Le nom du signe @ dans une adresse e-mail.",
    "ex": "contact, arobase, brumelle.",
-   "id": "d05"
+   "id": "d05",
+   "memo": true
   },
   {
    "s": "m1s2",
@@ -3420,7 +3422,8 @@
    "s": "m1s4",
    "q": "Quelle phrase demande le nom de la personne qui appelle ?",
    "a": "« C’est de la part de qui ? »",
-   "id": "d15"
+   "id": "d15",
+   "memo": true
   },
   {
    "s": "m1s5",
@@ -3440,7 +3443,8 @@
    "s": "m1s5",
    "q": "Que signifient CDI et CDD ?",
    "a": "Contrat à durée indéterminée, contrat à durée déterminée",
-   "id": "d18"
+   "id": "d18",
+   "memo": true
   },
   {
    "s": "m1s6",
@@ -3472,7 +3476,8 @@
    "s": "m1s7",
    "q": "« En raison de » ou « car » : lequel est suivi d’un nom ?",
    "a": "En raison de",
-   "id": "d23"
+   "id": "d23",
+   "memo": true
   },
   {
    "s": "m1s7",
@@ -3490,7 +3495,8 @@
    "s": "m1s8",
    "q": "« Depuis » ou « il y a » : « J’ai écrit ___ trois jours. »",
    "a": "il y a",
-   "id": "d26"
+   "id": "d26",
+   "memo": true
   },
   {
    "s": "m1s8",
@@ -3537,7 +3543,8 @@
    "t": "une pièce jointe",
    "def": "Un document envoyé avec un e-mail.",
    "ex": "Mon CV est en pièce jointe.",
-   "id": "d33"
+   "id": "d33",
+   "memo": true
   },
   {
    "s": "m1s10",
@@ -3563,7 +3570,8 @@
    "s": "m1s11",
    "q": "Un client est en colère. Quelle phrase remplace « Calmez-vous » ?",
    "a": "« Je comprends que ce soit gênant pour vous. »",
-   "id": "d37"
+   "id": "d37",
+   "memo": true
   },
   {
    "s": "m1s12",
@@ -3589,7 +3597,8 @@
    "s": "m1s13",
    "q": "« Parlez-moi de vous » : quelles sont les trois parties de la réponse ?",
    "a": "Hier, aujourd’hui, demain",
-   "id": "d41"
+   "id": "d41",
+   "memo": true
   },
   {
    "s": "m1s13",
@@ -3654,7 +3663,8 @@
    "id": "m1-outlook-2-c2",
    "s": "m1-outlook-2",
    "q": "Vous écrivez à trente clients qui ne se connaissent pas. Dans quel champ mettez-vous leurs adresses, et pourquoi ?",
-   "a": "En Cci : chacun reçoit le message sans voir les adresses des autres."
+   "a": "En Cci : chacun reçoit le message sans voir les adresses des autres.",
+   "memo": true
   },
   {
    "id": "m1-outlook-2-c3",

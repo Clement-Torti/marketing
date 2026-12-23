@@ -1,7 +1,7 @@
 // État de l'apprenante, enregistré dans ce navigateur (et dans Google Sheets si js/sync.js est connecté).
 const CLE = 'brumelle.v1';
 const vide = () => ({
-  v: 1, prenom: '', fait: {}, pos: {}, diag: {}, autoeval: {}, cartes: {}, travaux: {}, candidatures: {}, outils: {},
+  v: 1, prenom: '', fait: {}, pos: {}, diag: {}, autoeval: {}, cartes: {}, manques: {}, travaux: {}, candidatures: {}, outils: {},
   attente: [], histo: [], examens: {}, revues: {}, plan: {}, sauvegarde: null, visite: null
 });
 

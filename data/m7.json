@@ -6820,7 +6820,8 @@
    "id": "m7c14",
    "s": "m7s4",
    "q": "E-mail de promotion à un particulier qui n’a jamais acheté : que faut-il ?",
-   "a": "Son accord préalable, donné par une action claire."
+   "a": "Son accord préalable, donné par une action claire.",
+   "memo": true
   },
   {
    "id": "m7c15",
@@ -6838,7 +6839,8 @@
    "id": "m7c17",
    "s": "m7s5",
    "q": "Combien de temps la CNIL recommande-t-elle de garder un prospect silencieux ?",
-   "a": "Trois ans après la collecte ou le dernier contact venant de lui."
+   "a": "Trois ans après la collecte ou le dernier contact venant de lui.",
+   "memo": true
   },
   {
    "id": "m7c18",
@@ -6851,7 +6853,8 @@
    "id": "m7c19",
    "s": "m7s5",
    "q": "Quelqu’un demande ce que vous savez sur lui. Dans quel délai répondre, en principe ?",
-   "a": "Un mois au maximum."
+   "a": "Un mois au maximum.",
+   "memo": true
   },
   {
    "id": "m7c20",
@@ -6882,7 +6885,8 @@
    "id": "m7c24",
    "s": "m7s7",
    "q": "Que signifient les trois lettres de RFM ?",
-   "a": "Récence, fréquence, montant."
+   "a": "Récence, fréquence, montant.",
+   "memo": true
   },
   {
    "id": "m7c25",
@@ -6977,7 +6981,8 @@
    "s": "m7s11",
    "t": "le pré-en-tête",
    "def": "La courte phrase affichée après l’objet, avant l’ouverture.",
-   "ex": "Un pré-en-tête vide affiche parfois « Voir dans le navigateur »."
+   "ex": "Un pré-en-tête vide affiche parfois « Voir dans le navigateur ».",
+   "memo": true
   },
   {
    "id": "m7c40",
@@ -7003,7 +7008,8 @@
    "s": "m7s12",
    "t": "un appel à l’action (CTA)",
    "def": "Le bouton ou le lien qui dit au lecteur quoi faire.",
-   "ex": "« Je choisis mes trois boîtes » est plus précis que « Cliquez ici »."
+   "ex": "« Je choisis mes trois boîtes » est plus précis que « Cliquez ici ».",
+   "memo": true
   },
   {
    "id": "m7c44",
@@ -7029,7 +7035,8 @@
    "s": "m7s13",
    "t": "la délivrabilité",
    "def": "La capacité d’un e-mail à atteindre la boîte de réception.",
-   "ex": "Des adresses achetées abîment notre délivrabilité."
+   "ex": "Des adresses achetées abîment notre délivrabilité.",
+   "memo": true
   },
   {
    "id": "m7c48",
@@ -7059,7 +7066,8 @@
    "id": "m7c52",
    "s": "m7s14",
    "q": "En espagnol : « se désinscrire ».",
-   "a": "darse de baja"
+   "a": "darse de baja",
+   "memo": true
   },
   {
    "id": "m7c53",
@@ -7079,7 +7087,8 @@
    "s": "m7s15",
    "t": "le BAT (bon à tirer)",
    "def": "La dernière version à valider avant la diffusion.",
-   "ex": "Claire valide le BAT lundi."
+   "ex": "Claire valide le BAT lundi.",
+   "memo": true
   },
   {
    "id": "m7c56",
@@ -7142,7 +7151,8 @@
    "s": "m7s18",
    "t": "un test A/B",
    "def": "Comparer deux versions envoyées au même moment à deux groupes tirés au hasard.",
-   "ex": "Nous testons deux objets sur 600 clients."
+   "ex": "Nous testons deux objets sur 600 clients.",
+   "memo": true
   },
   {
    "id": "m7c66",
@@ -7167,13 +7177,15 @@
    "s": "m7s19",
    "t": "un groupe témoin",
    "def": "Des clients tirés au hasard qui ne reçoivent pas le message, pour comparer.",
-   "ex": "Sans groupe témoin, on ne connaît pas l’effet réel de la campagne."
+   "ex": "Sans groupe témoin, on ne connaît pas l’effet réel de la campagne.",
+   "memo": true
   },
   {
    "id": "m7c70",
    "s": "m7s19",
    "q": "Comment calcule-t-on le résultat d’une campagne ?",
-   "a": "Marge des commandes − dépenses de la campagne."
+   "a": "Marge des commandes − dépenses de la campagne.",
+   "memo": true
   },
   {
    "id": "m7c71",
@@ -7223,7 +7235,8 @@
    "s": "m7-hubspot-2",
    "t": "un lead",
    "def": "Une personne qui montre un intérêt réel, mais qui n’a encore rien commandé.",
-   "ex": "Nadia Ferrand demande un tarif : c’est un lead."
+   "ex": "Nadia Ferrand demande un tarif : c’est un lead.",
+   "memo": true
   },
   {
    "id": "m7hub2c",
@@ -7274,7 +7287,8 @@
    "s": "m7-hubspot-7",
    "t": "un pipeline",
    "def": "Le tableau des ventes en cours, rangées par phase.",
-   "ex": "Lundi, nous passons en revue le pipeline avec Claire."
+   "ex": "Lundi, nous passons en revue le pipeline avec Claire.",
+   "memo": true
   },
   {
    "id": "m7hub7b",

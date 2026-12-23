@@ -6300,7 +6300,8 @@
    "id": "m4c05",
    "s": "m4s2",
    "q": "Que change $J$1 par rapport à J1 quand on recopie une formule ?",
-   "a": "$J$1 reste fixe ; J1 se décale."
+   "a": "$J$1 reste fixe ; J1 se décale.",
+   "memo": true
   },
   {
    "id": "m4c06",
@@ -6332,7 +6333,8 @@
    "id": "m4c10",
    "s": "m4s3",
    "q": "Dans SOMME.SI, quels sont les trois éléments, dans l’ordre ?",
-   "a": "Où chercher, quoi chercher, quoi additionner."
+   "a": "Où chercher, quoi chercher, quoi additionner.",
+   "memo": true
   },
   {
    "id": "m4c11",
@@ -6350,7 +6352,8 @@
    "id": "m4c13",
    "s": "m4s4",
    "q": "Une part passe de 20 % à 25 %. Quelle phrase ?",
-   "a": "« Elle gagne 5 points. »"
+   "a": "« Elle gagne 5 points. »",
+   "memo": true
   },
   {
    "id": "m4c14",
@@ -6394,13 +6397,15 @@
    "id": "m4c20",
    "s": "m4s6",
    "q": "Quel mot termine une RECHERCHEV pour exiger le code exact ?",
-   "a": "FAUX"
+   "a": "FAUX",
+   "memo": true
   },
   {
    "id": "m4c21",
    "s": "m4s6",
    "q": "Que veut dire #N/A après une recherche ?",
-   "a": "La valeur cherchée n’a pas été trouvée."
+   "a": "La valeur cherchée n’a pas été trouvée.",
+   "memo": true
   },
   {
    "id": "m4c22",
@@ -6471,7 +6476,8 @@
    "id": "m4c32",
    "s": "m4s9",
    "q": "Citez les trois temps d’un commentaire de chiffres.",
-   "a": "Constat, cause possible, action."
+   "a": "Constat, cause possible, action.",
+   "memo": true
   },
   {
    "id": "m4c33",
@@ -6561,7 +6567,8 @@
    "id": "xl28",
    "s": "m4-excel-3",
    "q": "Quelles sont les trois parties de SI, dans l’ordre ?",
-   "a": "Le test, la valeur si c’est vrai, la valeur si c’est faux. Elles sont séparées par des points-virgules."
+   "a": "Le test, la valeur si c’est vrai, la valeur si c’est faux. Elles sont séparées par des points-virgules.",
+   "memo": true
   },
   {
    "id": "xl29",
@@ -6648,7 +6655,8 @@
    "id": "m4-marge-1-c2",
    "s": "m4-marge-1",
    "q": "Taux de marge, taux de marque : par quoi divise-t-on la marge dans chaque cas ?",
-   "a": "Taux de marge : par le prix de revient. Taux de marque : par le prix de vente HT."
+   "a": "Taux de marge : par le prix de revient. Taux de marque : par le prix de vente HT.",
+   "memo": true
   },
   {
    "id": "m4-marge-1-c3",

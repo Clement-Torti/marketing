@@ -123,7 +123,7 @@
      "texte": [
       "Relire donne l’impression de savoir. Mais ce qui fixe un souvenir, c’est l’effort de ==le retrouver sans regarder==.",
       "## Ici, vous ferez toujours trois choses",
-      "- **Répondre avant de voir la solution.** Même si vous hésitez.\n- **Revoir au bon moment.** Une carte revient le lendemain, puis quelques jours plus tard, puis dans plusieurs semaines.\n- **Refaire.** Chaque travail a une version 1, une correction, puis une version 2.",
+      "- **Répondre avant de voir la solution.** Même si vous hésitez.\n- **Revoir au bon moment.** L’essentiel devient une carte : elle revient le lendemain, puis quelques jours plus tard, puis dans plusieurs semaines.\n- **Refaire.** Chaque travail a une version 1, une correction, puis une version 2.",
       "## Une séance type",
       "Rappel, leçon courte, mission, tutrice, bilan. Environ 40 minutes. Si vous avez moins de temps, gardez la correction pour la prochaine fois, ==mais ne sautez jamais le rappel==.",
       "> Exemple : à la prochaine révision, on vous demandera le mot pour « date limite ». Si vous cherchez dix secondes avant de trouver, c’est parfait : c’est cet effort qui compte."
@@ -1387,7 +1387,8 @@
    "s": "m0s1",
    "t": "d’ici là",
    "def": "Expression : entre maintenant et le moment dont on vient de parler.",
-   "ex": "La réunion est jeudi. D’ici là, prépare les chiffres."
+   "ex": "La réunion est jeudi. D’ici là, prépare les chiffres.",
+   "memo": true
   },
   {
    "id": "c06",
@@ -1406,7 +1407,8 @@
    "id": "c08",
    "s": "m0s2",
    "q": "Complétez : « Nous avons beaucoup ___ clients en Espagne. »",
-   "a": "de"
+   "a": "de",
+   "memo": true
   },
   {
    "id": "c09",
@@ -1439,7 +1441,8 @@
    "id": "c13",
    "s": "m0s3",
    "q": "Comment calcule-t-on une évolution en pourcentage ?",
-   "a": "(Nouveau − ancien) ÷ ancien × 100"
+   "a": "(Nouveau − ancien) ÷ ancien × 100",
+   "memo": true
   },
   {
    "id": "c14",
@@ -1473,7 +1476,8 @@
    "s": "m0s4",
    "t": "un devis",
    "def": "Le document qui propose un prix avant l’achat.",
-   "ex": "Je vous envoie le devis aujourd’hui."
+   "ex": "Je vous envoie le devis aujourd’hui.",
+   "memo": true
   },
   {
    "id": "c19",
@@ -1507,7 +1511,8 @@
    "s": "m0s4",
    "t": "relancer",
    "def": "Recontacter quelqu’un qui n’a pas répondu ou pas payé.",
-   "ex": "Je relance le client demain matin."
+   "ex": "Je relance le client demain matin.",
+   "memo": true
   },
   {
    "id": "c24",

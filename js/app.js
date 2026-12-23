@@ -163,7 +163,7 @@ function examen(id) {
   quiz($('.act', page), m.examen, { cle: 'examen', reprise: false, fin: (j, n, rates) => {
     const acquis = j / n >= 0.8;
     S.examens[id] = { acquis, note: j / n, date: jour() };
-    rates.forEach(q => { ajouterCarte(q.c); S.cartes[q.c].due = jour(1); }); garder();
+    rates.forEach(q => { ajouterCarte(q.c); Object.assign(S.cartes[q.c], { due: jour(1), ex: 1 }); }); garder();
     $('.act', page).innerHTML = `<div class="verdict ${acquis ? 'juste' : 'faux'}"><b>${j} sur ${n}.</b> ${acquis ? 'Ce module est acquis : vous vous en souvenez vraiment.' : `Les ${n - j} points oubliés reviennent dans vos cartes dès demain. Nouvel essai dans une semaine.`}</div><a class="btn" href="#/parcours">Voir mon parcours</a>`;
   } });
 }
@@ -191,7 +191,7 @@ function tutrice(id) {
       ev.preventDefault(); const t = $('#dem', page).value;
       if (!t.trim()) { $('.souci', page).textContent = 'Écrivez d’abord votre demande.'; return; }
       $('.souci', page).textContent = '';
-      blocIA($('.ia', page), { prompt: promptRole(r, t), criteres: r.corr?.criteres, titre: r.nom, sansRetour: !r.corr });
+      blocIA($('.ia', page), { prompt: promptRole(r, t), criteres: r.corr?.criteres, titre: r.nom, sansRetour: !r.corr, exercices: r.id === 'exercices' });
       $('.ia', page).scrollIntoView({ behavior: 'smooth' });
     };
     return;
@@ -203,7 +203,8 @@ function tutrice(id) {
 
 // ---------- Lexique ----------
 function lexique() {
-  const mots = Object.keys(S.cartes).map(id => ({ id, c: carte(id) })).filter(x => x.c?.t).sort((a, b) => a.c.t.replace(/^(une?|la|le) /, '').localeCompare(b.c.t.replace(/^(une?|la|le) /, ''), 'fr'));
+  // Tous les mots des séances terminées, même ceux qui n'ont pas de carte à réviser
+  const vus = new Set(), mots = Object.values(contenus).flatMap(m => m.cartes).filter(c => c.t && (S.fait[c.s] || S.cartes[c.id]) && !vus.has(c.t) && vus.add(c.t)).map(c => ({ c })).sort((a, b) => a.c.t.replace(/^(une?|la|le) /, '').localeCompare(b.c.t.replace(/^(une?|la|le) /, ''), 'fr'));
   page.innerHTML = `<h1 tabindex="-1">Mon lexique</h1><p class="chapo">${mots.length ? `${mots.length} mots et expressions rencontrés jusqu’ici.` : 'Les mots de chaque séance s’ajoutent ici quand vous la terminez.'}</p>${mots.length ? `<label for="ch">Chercher un mot</label><input id="ch" type="search" autocomplete="off"><dl class="lexique">${mots.map(({ c }) => `<div data-m="${brut(norm(c.t + ' ' + c.def))}"><dt>${esc(c.t)} <button class="son" aria-label="Écouter « ${brut(c.t)} »"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11"/></svg></button></dt><dd>${esc(c.def)}<br><em>${esc(c.ex)}</em></dd></div>`).join('')}</dl><p class="rien" hidden>Aucun mot trouvé.</p>` : ''}`;
   $$('.son', page).forEach((b, i) => b.onclick = () => dire(`${mots[i].c.t}. ${mots[i].c.ex}`));
   const ch = $('#ch', page);
@@ -276,10 +277,15 @@ function candidatures() {
 function outils(id, tuto) { page.innerHTML = '<p>Un instant…</p>'; const ici = page.firstChild; import('./atelier/index.js').then(async m => { if (!ici.isConnected) return; await m.pageOutils(page, id, tuto, f => menage.push(f)); document.title = `${$('h1', page)?.textContent || 'Outils'} | Brumelle`; haut(); }).catch(e => { console.error(e); introuvable('Ce logiciel ne s’ouvre pas. Rechargez la page.'); }); }
 
 const ROUTES = { outils, candidatures, '': accueil, seance, fiche, correction, reviser, parcours, examen, bureau, tutrice, lexique, portfolio, reglages };
+// Seul l'essentiel se révise : les anciennes cartes en trop sortent des rappels (une question d'examen oubliée y reste)
+function alleger() {
+  const l = Object.keys(S.cartes).filter(id => id.startsWith('q-') || (carte(id) && !carte(id).memo && !S.cartes[id].ex));
+  if (l.length) { l.forEach(id => delete S.cartes[id]); garder(); }
+}
 function router() {
   nettoyer();
   if (!sync.aChoisi()) { bienvenue(); document.title = 'Bienvenue | Brumelle'; haut(); return; }
-  sync.integrer();
+  sync.integrer(); alleger();
   const [r, a, b] = location.hash.replace(/^#\/?/, '').split('/');
   $$('.menu a').forEach(x => { const h = x.getAttribute('href').slice(2), ici = h === r || (h === 'parcours' && r === 'fiche') || (h === '' && ['seance', 'reviser', 'correction'].includes(r)); ici ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'); });
   (Object.hasOwn(ROUTES, r) ? ROUTES[r] : introuvable)(a, b);

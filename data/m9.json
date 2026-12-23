@@ -3122,7 +3122,8 @@
    "s": "m9s3",
    "t": "le seuil de rentabilité",
    "def": "La quantité à vendre pour que la marge couvre exactement les dépenses",
-   "ex": "2 400 € de budget ÷ 3 € de marge par boîte = 800 boîtes."
+   "ex": "2 400 € de budget ÷ 3 € de marge par boîte = 800 boîtes.",
+   "memo": true
   },
   {
    "id": "m9c09",
@@ -3160,7 +3161,8 @@
    "id": "m9c14",
    "s": "m9s5",
    "q": "Comment dit-on « prix HT » et « livraison offerte » dans un texte commercial en Espagne ?",
-   "a": "« Precio sin IVA » et « portes gratuitos » (ou « envío gratuito »)."
+   "a": "« Precio sin IVA » et « portes gratuitos » (ou « envío gratuito »).",
+   "memo": true
   },
   {
    "id": "m9c15",
@@ -3209,7 +3211,8 @@
    "s": "m9s8",
    "t": "un biais de sélection",
    "def": "Une erreur d’interprétation : les deux groupes comparés étaient déjà différents avant l’action",
-   "ex": "Les échantillons sont partis chez les clients les plus actifs, qui auraient peut-être commandé de toute façon."
+   "ex": "Les échantillons sont partis chez les clients les plus actifs, qui auraient peut-être commandé de toute façon.",
+   "memo": true
   },
   {
    "id": "m9c23",
@@ -3259,7 +3262,8 @@
    "id": "m9-plan-1-k1",
    "s": "m9-plan-1",
    "q": "Force ou opportunité : quelle question permet de trancher ?",
-   "a": "Ce fait serait-il encore vrai si notre entreprise n’existait pas ? Oui : il est externe, donc une opportunité."
+   "a": "Ce fait serait-il encore vrai si notre entreprise n’existait pas ? Oui : il est externe, donc une opportunité.",
+   "memo": true
   },
   {
    "id": "m9-plan-1-k2",
@@ -3284,7 +3288,8 @@
    "id": "m9-hispano-1-k1",
    "s": "m9-hispano-1",
    "q": "À plusieurs clients de Mexico, écrit-on « vosotros » ou « ustedes » ?",
-   "a": "« Ustedes » : c’est le seul pluriel employé en Amérique, formel ou non."
+   "a": "« Ustedes » : c’est le seul pluriel employé en Amérique, formel ou non.",
+   "memo": true
   },
   {
    "id": "m9-hispano-1-k2",

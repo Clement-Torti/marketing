@@ -11,7 +11,7 @@ const ETAPES = [
   { p: '#/', titre: 'Une journée type', schema: [['soleil', 'Ouvrir « Aujourd’hui »', 'votre séance vous attend'], ['crayon', 'Relire votre fiche', 'dix secondes ou plus'], ['tasse', 'Faire la séance', 'environ 40 minutes'], ['etoile', 'Revoir vos cartes', 'les jours suivants']], t: 'Une séance à la fois, le jour que vous voulez. Une pause ne fait rien perdre.' },
   { p: '#/', c: '.affiche', t: '**Votre point de départ.** Cette page s’ouvre à chaque visite et propose toujours la bonne séance. Un seul bouton à retenir : « Commencer la séance ».' },
   { p: '#/', c: '.semaine', t: 'Voici les séances suivantes. Elles prennent leurs couleurs quand vous les terminez.' },
-  { p: '#/', c: '.suites section', t: '**Mes rappels.** Des questions courtes reviennent juste avant que vous les oubliiez. Vingt par jour au maximum, même après une absence.' },
+  { p: '#/', c: '.suites section', t: '**Mes rappels.** Quelques cartes, seulement pour ce qu’il faut savoir par cœur. Elles reviennent juste avant que vous les oubliiez.' },
   { p: '#/', c: menu('parcours'), va: '#/parcours', t: 'Voyons tout le programme. **Cliquez sur « Parcours ».**' },
   { p: '#/parcours', c: '.modules>li', t: 'Le programme compte **dix modules**. Après le module 5, vous êtes prête pour un premier poste. Suivez l’ordre proposé : chaque séance utilise les précédentes.' },
   { p: '#/parcours', c: '.sousmenu a[href="#/parcours/fiches"]', va: '#/parcours/fiches', t: 'Vos résumés sont juste à côté. **Cliquez sur « Mes fiches ».**' },

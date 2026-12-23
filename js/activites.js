@@ -15,7 +15,7 @@ export function carteFaces(id, ctx) {
 }
 
 // ---------- Quiz (réutilisé par l'écoute et l'examen) ----------
-export function quiz(el, liste, { cle, diagnostic, reprise = true, enCartes, fin }) {
+export function quiz(el, liste, { cle, diagnostic, reprise = true, suivi, fin }) {
   const file = liste.map((q, i) => ({ q, i, neuf: true }));
   let justes = 0; const rates = [];
   const suivante = () => {
@@ -30,7 +30,7 @@ export function quiz(el, liste, { cle, diagnostic, reprise = true, enCartes, fin
     f.onsubmit = ev => ev.preventDefault();
     if (q.dit) brancherVoix(f, () => q.dit);
     const juger = ok => {
-      if (neuf) { if (ok) justes++; else rates.push(q); if (diagnostic) diag(`${cle}.${i}`, q.s, ok); if (!ok && enCartes && !q.dit) ajouterCarte(`q-${q.cle || `${cle}.${i}`}`, { r: q.q + (q.o ? ` (${[...q.o].sort().join(' / ')})` : ''), v: `${q.o ? q.o[0] : q.r[0]}. ${q.e}` }); }
+      if (neuf) { if (ok) justes++; else rates.push(q); if (diagnostic) diag(`${cle}.${i}`, q.s, ok); if (suivi) { const k = q.cle || `${cle}.${i}`; if (ok) delete S.manques[k]; else S.manques[k] = 1; garder(); } }
       if (!ok && reprise) file.push({ q, i, neuf: false });
       $$('button,input', f).forEach(b => b.disabled = true);
       $('[role=status]', f).innerHTML = verdict(ok, (!ok && q.r ? `Réponse : ${q.r[0]}. ` : '') + q.e) + `<button type="button" class="btn suite">${file.length ? 'Question suivante' : 'Terminer'}</button>`;
@@ -66,12 +66,13 @@ export const A = {
   melange(el, e, ctx) {
     const poids = Object.fromEntries(ctx.tout().map(({ s, m }) => [s.id, m.id]));
     const reserve = melanger(ctx.tout().filter(({ s }) => S.fait[s.id] && s.id !== ctx.seance?.id).flatMap(({ s }) => s.etapes.filter(x => x.type === 'quiz' && !x.document && !x.documents).flatMap(x => x.q.map((q, i) => ({ ...q, s: undefined, cle: `${x.id}.${i}`, seance: s.id })))));
-    const par = {}; reserve.forEach(q => (par[poids[q.seance]] ||= []).push(q));
-    const tas = Object.values(par), choix = [];
+    // Les questions manquées reviennent ici en premier, au lieu de devenir des cartes
+    const par = {}; reserve.sort((a, b) => (S.manques[a.cle] || 0) - (S.manques[b.cle] || 0)).forEach(q => (par[poids[q.seance]] ||= []).push(q));
+    const tas = Object.values(par), choix = reserve.filter(q => S.manques[q.cle]).slice(0, Math.ceil((e.n || 8) / 2)); choix.forEach(q => { const t = par[poids[q.seance]]; t.splice(t.indexOf(q), 1); });
     while (choix.length < (e.n || 8) && tas.some(t => t.length)) for (const t of tas) if (t.length && choix.length < (e.n || 8)) choix.push(t.pop());
     if (!choix.length) { el.innerHTML = '<p>Rien à mélanger pour le moment.</p>'; return ctx.ok(); }
     el.innerHTML = '<p>Des questions de toutes vos séances, dans le désordre. C’est plus difficile, et c’est pour cela que ça marche.</p><div class="zone"></div>';
-    quiz($('.zone', el), melanger(choix), { cle: 'mel', enCartes: true, fin: (j, n) => { $('.zone', el).innerHTML = `<div class="verdict juste"><b>${j} sur ${n} du premier coup.</b> ${j === n ? 'Votre mémoire tient bon.' : 'Les questions manquées reviendront dans vos cartes.'}</div>`; ctx.ok(true); } });
+    quiz($('.zone', el), melanger(choix), { cle: 'mel', suivi: true, fin: (j, n) => { $('.zone', el).innerHTML = `<div class="verdict juste"><b>${j} sur ${n} du premier coup.</b> ${j === n ? 'Votre mémoire tient bon.' : 'Les questions manquées reviendront dans un prochain mélange.'}</div>`; ctx.ok(true); } });
   },
 
   info(el, e, ctx) { el.innerHTML = `<div class="lecture-page">${md(e.texte)}</div>`; ctx.ok(); },
@@ -86,7 +87,7 @@ export const A = {
 
   quiz(el, e, ctx) {
     el.innerHTML = `${e.intro ? `<p>${esc(e.intro)}</p>` : ''}${documents(e)}<div class="zone"></div>`;
-    quiz($('.zone', el), e.q, { cle: e.id, diagnostic: e.diag, enCartes: !e.document && !e.documents, fin: (j, n) => { $('.zone', el).innerHTML = `<div class="verdict juste"><b>${j} sur ${n} du premier coup.</b> ${j === n ? 'Rien à ajouter.' : 'Les questions manquées reviendront dans vos cartes.'}</div>`; ctx.ok(true); } });
+    quiz($('.zone', el), e.q, { cle: e.id, diagnostic: e.diag, suivi: !e.document && !e.documents, fin: (j, n) => { $('.zone', el).innerHTML = `<div class="verdict juste"><b>${j} sur ${n} du premier coup.</b> ${j === n ? 'Rien à ajouter.' : 'Les questions manquées reviendront dans un prochain mélange.'}</div>`; ctx.ok(true); } });
   },
 
   ecoute(el, e, ctx) {
@@ -243,6 +244,8 @@ export const A = {
   cartes(el, e, ctx) {
     const { liste, total } = cartesDues(); const file = liste.filter(i => carteFaces(i, ctx)).map(id => ({ id, neuf: true }));
     const n = file.length; let vues = 0;
+    // Pas de carte ce jour-là : trois questions des séances passées réveillent quand même la mémoire
+    if (!n && ctx.seance && !ctx.seance.etapes.some(x => x.type === 'melange') && Object.keys(S.fait).some(i => i !== ctx.seance.id)) return A.melange(el, { n: 3 }, ctx);
     const fin = () => {
       el.innerHTML = n ? `<div class="verdict juste"><b>${n} carte${n > 1 ? 's' : ''} revue${n > 1 ? 's' : ''}.</b> ${total > n ? `Les ${total - n} autres attendront demain : inutile de tout rattraper.` : 'Chacune reviendra juste avant que vous l’oubliiez.'}</div>`
         : `<div class="verdict juste"><b>Aucune carte à revoir aujourd’hui.</b> ${Object.keys(S.cartes).length ? 'Vos prochaines cartes arriveront dans les jours qui viennent.' : 'Les premières cartes arrivent le lendemain de votre première séance.'}</div>`;
@@ -262,7 +265,7 @@ export const A = {
         $('.dos', el).innerHTML = `<p class="verso">${esc(f.v)}</p>${f.ex ? `<p>${esc(f.ex)}</p>` : ''}<p class="petit">${pareil ? (f.v.toLowerCase().includes(rep.toLowerCase()) ? 'Votre réponse est juste.' : `Vous avez écrit : ${esc(rep)}. C’est le bon mot, vérifiez les accents.`) : rep ? `Vous avez écrit : ${esc(rep)}` : 'Vous n’avez rien écrit.'} ${x.neuf ? 'Comment était-ce ?' : ''}</p>
           <div class="juger">${x.neuf ? ['Oublié', 'Difficile', 'Bien', 'Facile'].map((t, i) => `<button type="button" data-g="${i + 1}">${t}</button>`).join('') : '<button type="button" data-g="0">Continuer</button>'}</div>`;
         $$('.juger button', el).forEach(b => b.onclick = () => {
-          const g = +b.dataset.g; if (g) { noter(S.cartes[x.id], g); if (g === 1) file.push({ id: x.id, neuf: false }); }
+          const g = +b.dataset.g; if (g) { noter(S.cartes[x.id], g); if (g === 1) file.push({ id: x.id, neuf: false }); else if (S.cartes[x.id].une && g > 2) { delete S.cartes[x.id]; garder(); } }
           suivante();
         });
         $(`.juger [data-g="${x.neuf ? (pareil ? 3 : 1) : 0}"]`, el).focus({ preventScroll: true });
@@ -315,12 +318,12 @@ export const A = {
       ev.preventDefault();
       if (mots($('textarea', el).value) < 3) { $('.souci', el).textContent = 'Écrivez au moins quelques mots de mémoire.'; return; }
       const premiere = !S.fait[ctx.seance.id];
-      const nouvelles = ctx.module.cartes.filter(c => c.s === ctx.seance.id && !S.cartes[c.id]);
+      const nouvelles = ctx.module.cartes.filter(c => c.memo && c.s === ctx.seance.id && !S.cartes[c.id]);
       nouvelles.forEach(c => ajouterCarte(c.id));
       if (premiere) S.fait[ctx.seance.id] = jour();
       delete S.pos[ctx.seance.id]; garder();
       el.innerHTML = `<div class="fin"><div class="trophee ${ctx.seance.couleur}">${dessin(ctx.seance.gommette)}</div><div><h3>À comparer avec vos trois idées</h3><ul>${e.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div></div>
-        <p>${nouvelles.length ? `${nouvelles.length} cartes entrent dans vos rappels. Elles reviendront à partir de ${esc(enLettres(jour(1)))}.` : 'Vos cartes suivent déjà leur calendrier.'}</p>`;
+        ${nouvelles.length ? `<p>À savoir par cœur : ${nouvelles.map(c => `<strong>${esc(c.t || c.q)}</strong>`).join(' et ')}. ${nouvelles.length > 1 ? 'Ces cartes reviendront' : 'Cette carte reviendra'} à partir de ${esc(enLettres(jour(1)))}.</p>` : ''}`;
       ctx.finir();
     };
   }

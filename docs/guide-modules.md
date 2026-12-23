@@ -58,7 +58,7 @@ Séance : `id` (`m2s1`), `titre` (court, vivant), `couleur` (bleu, rose, rouge, 
 - `candidature` : `consigne` (suivi des offres réelles).
 - `bilan` : `points` (3).
 
-Cartes : 3 à 5 par séance, 2 ou 3 le vendredi. `{"id":"m2c01","s":"m2s1","t":"un terme","def","ex"}` ou `{"id","s","q","a"}`. `def` ne contient pas le terme.
+`cartes` : les entrées du lexique, 2 à 5 par séance. ==Seules celles avec `"memo":true` deviennent des cartes à réviser== : ce qu'il faut vraiment savoir par cœur (formule, terme indispensable, délai légal). En moyenne une pour deux séances, jamais plus de deux ; beaucoup de séances n'en ont aucune. `{"id":"m2c01","s":"m2s1","t":"un terme","def","ex"}` ou `{"id","s","q","a"}`. `def` ne contient pas le terme.
 Examen : 12 à 16 questions (format quiz) + `"c":"m2c01"`, la carte à revoir en cas d'erreur. Formuler autrement que dans la carte.
 
 Typographie : apostrophe ’, guillemets « », espace avant : ; ? ! % €, pas de tiret long. Dans le JSON, échapper les guillemets droits.

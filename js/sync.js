@@ -111,7 +111,7 @@ export function fusion(a, b) {
   par('fait', (x, y) => x < y ? x : y);
   par('pos', Math.max); par('revues', Math.max);
   for (const i of Object.keys(r.pos)) if (r.fait[i]) delete r.pos[i];
-  par('diag', (x, y) => y);
+  par('diag', (x, y) => y); par('manques', x => x);
   par('autoeval', x => x); par('plan', (x, y) => x || y);
   par('cartes', (x, y) => (x.vu || '') === (y.vu || '') ? ((x.n || 0) >= (y.n || 0) ? x : y) : (x.vu || '') > (y.vu || '') ? x : y);
   par('examens', (x, y) => x.acquis !== y.acquis ? (x.acquis ? x : y) : x.date >= y.date ? x : y);
