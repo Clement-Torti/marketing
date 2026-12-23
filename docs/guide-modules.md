@@ -6,7 +6,7 @@ Un module = un fichier `data/mX.json`. Le moteur (js/) sait déjà tout afficher
 Une apprenante adulte hispanophone, avec des bases de marketing. **Bon B1 qui devient B2** au fil du parcours. Elle vise d'abord un poste d'assistante commerciale / ADV bilingue en France, puis le marketing CRM.
 - Français naturel, adulte, professionnel. Jamais bébé, jamais scolaire, pas de félicitations creuses. On explique les implicites culturels et le jargon, pas les évidences.
 - Modules 2-3 : B1+. Modules 4-6 : B1+/B2. Modules 7-9 : B2, avec un aperçu du vrai langage des équipes marketing.
-- Tout est en français. Exceptions : un document client en espagnol à traiter, et la production bilingue des modules 3, 7 et 9.
+- Tout est en français, titres et consignes compris. Exceptions : un document client en espagnol à traiter, et la production bilingue des modules 3, 7 et 9.
 - Aucune donnée personnelle, aucun vrai nom d'entreprise comme cliente. Téléphones fictifs : 06 39 98 xx xx et 03 53 01 xx xx. Adresses e-mail en `.exemple`.
 
 ## Ce qui fait la qualité
