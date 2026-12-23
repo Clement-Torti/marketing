@@ -1,0 +1,4310 @@
+{
+ "id": "m3",
+ "seances": [
+  {
+   "id": "m3s1",
+   "jour": "Lundi",
+   "titre": "Une vente, six documents",
+   "couleur": "orange",
+   "gommette": "colis",
+   "resume": "Savoir quel document envoyer, à quel moment, et ce qu’il prouve.",
+   "etapes": [
+    {
+     "id": "m3s1r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s1a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Au module 0, vous avez vu quatre documents qui suivent une commande. Lesquels, et à quoi sert chacun ?",
+     "reponse": "Le devis propose un prix. Le bon de commande montre que le client accepte. Le bon de livraison accompagne les colis. La facture demande le paiement. Aujourd’hui, on en ajoute deux : la confirmation de commande et l’avoir."
+    },
+    {
+     "id": "m3s1b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Chaque document répond à une question",
+     "texte": [
+      "L’administration des ventes (ADV), c’est le trajet entre « oui, je commande » et « c’est payé ». À chaque étape, un document laisse ==une preuve écrite==. Quand un client conteste, on ne discute pas : on ouvre le dossier.",
+      "- **Devis** : à quel prix, jusqu’à quand ? Il engage Brumelle si le client l’accepte pendant sa durée de validité.\n- **Bon de commande** (BC) : que veut le client ? C’est lui qui l’envoie. Un devis signé peut le remplacer.\n- **Confirmation de commande**, ou [[ARC|accusé de réception de commande]] : qu’allons-nous livrer, et quand ? C’est notre promesse.\n- **Bon de livraison** (BL) : qu’est-ce qui est vraiment arrivé ? Le client le signe, avec ses remarques s’il y en a.\n- **Facture** : combien doit-il, et pour quelle date ?\n- **Avoir** : que lui rend-on ? Il corrige une facture déjà envoyée.",
+      "## Le même numéro partout",
+      "Chez Brumelle, la commande CMD-1201 donne le BL-1201. La facture a son propre numéro, mais rappelle celui de la commande. ==Sans cette chaîne, personne ne peut retrouver l’erreur.==",
+      "## Le réflexe quand on vous dit « envoie la facture »",
+      "Demandez-vous où en est la vente. Un client qui hésite encore sur le prix a besoin d’un devis, pas d’une facture.",
+      "> « Je peux vous établir un devis dès aujourd’hui. Si les conditions vous conviennent, renvoyez-le-moi signé avec la mention “Bon pour accord” : cela vaudra commande. »"
+     ]
+    },
+    {
+     "id": "m3s1c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Quel document vous faut-il ?",
+     "consigne": "Chaque situation se règle avec un document. Lequel ouvrez-vous, ou lequel envoyez-vous ?",
+     "cats": [
+      "Devis",
+      "Confirmation de commande",
+      "Bon de livraison",
+      "Avoir"
+     ],
+     "items": [
+      {
+       "t": "M. Klein affirme qu’il n’a reçu que quatre cartons sur cinq.",
+       "c": 2,
+       "e": "Le bon de livraison signé dit combien de cartons ont été reçus, et si une remarque a été notée."
+      },
+      {
+       "t": "Une boutique veut présenter nos prix à son associé avant de décider.",
+       "c": 0,
+       "e": "Rien n’est encore vendu : on propose un prix, avec une durée de validité."
+      },
+      {
+       "t": "Le client a payé 60 boîtes, mais il en a renvoyé 4 avec notre accord.",
+       "c": 3,
+       "e": "La facture est déjà partie. On ne la modifie pas : on émet un avoir pour 4 boîtes."
+      },
+      {
+       "t": "« Vous m’aviez promis jeudi ! » Vous cherchez la date annoncée.",
+       "c": 1,
+       "e": "La date promise par Brumelle est sur la confirmation. Celle du bon de commande est seulement la date souhaitée par le client."
+      },
+      {
+       "t": "Mme Lutz a commandé hier par téléphone et veut être sûre que tout est noté.",
+       "c": 1,
+       "e": "Une commande orale se confirme toujours par écrit : quantités, prix, date."
+      },
+      {
+       "t": "Bio Neudorf demande si le tarif de l’an dernier est toujours valable.",
+       "c": 0,
+       "e": "Un nouveau devis fixe un prix et une date limite. Une réponse vague deviendrait une promesse."
+      }
+     ]
+    },
+    {
+     "id": "m3s1d",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "Karim veut « la facture de Lutz »",
+     "qui": "Karim Haddad, commercial",
+     "tours": [
+      {
+       "dit": "Salut ! Tu peux envoyer la facture à Mme Lutz ? 40 vosges + 20 nuit calme. Elle veut voir le prix avant de dire oui",
+       "o": [
+        "Si elle n’a pas encore dit oui, je lui prépare plutôt un devis. Ça te va ?",
+        "OK, j’envoie la facture ce matin, et si elle refuse le prix, on l’annulera ensemble.",
+        "Une facture, impossible. Regarde la procédure, s’il te plaît."
+       ],
+       "e": "Karim dit « facture », mais décrit un devis. Une facture émise ne s’efface pas : il faudrait un avoir pour l’annuler."
+      },
+      {
+       "dit": "Ah oui, un devis, pardon. Prix catalogue hein",
+       "o": [
+        "Entendu. Et la livraison : on est à 60 boîtes, donc offerte ?",
+        "Entendu. Je compte le port, comme pour les petites commandes ?",
+        "Entendu. Je mets 5 % de remise pour qu’elle signe ?"
+       ],
+       "e": "Dès 50 boîtes, la livraison est offerte : vous montrez que vous connaissez la règle. Une remise, elle, demande l’accord de Claire."
+      },
+      {
+       "dit": "Oui offerte. Elle est absente de vendredi à lundi, fais vite",
+       "o": [
+        "Il part ce matin, et je la rappelle jeudi si elle n’a pas répondu.",
+        "Je vais faire mon possible aujourd’hui, sinon je l’envoie lundi avec le reste.",
+        "Parfait, je le garde alors jusqu’à son retour, la semaine prochaine."
+       ],
+       "e": "Vous utilisez l’information cachée : à partir de vendredi, elle ne pourra plus signer. La relance doit donc tomber avant."
+      },
+      {
+       "dit": "Top. Elle va demander combien de temps le prix est bloqué, je dis quoi ?",
+       "o": [
+        "Jusqu’au 28 février, c’est écrit sur le devis.",
+        "Aussi longtemps qu’elle voudra, c’est une bonne cliente.",
+        "Dis-lui que ça dépend du stock du moment."
+       ],
+       "e": "Un devis porte une date de fin de validité. Sans elle, le client peut revenir six mois plus tard avec l’ancien prix."
+      }
+     ]
+    },
+    {
+     "id": "m3s1e",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Créer le devis DEV-301",
+     "consigne": "Saisissez le devis de Mme Lutz. Tout est dans les documents, sauf les calculs. TVA sur les infusions : **5,5 %**.",
+     "documents": [
+      {
+       "de": "Mme Lutz, Épicerie Lutz",
+       "objet": "Prix pour février",
+       "texte": "Bonjour,\n\nComme vu avec M. Haddad, je suis intéressée par 40 boîtes de tisane des Vosges et 20 boîtes de Nuit calme. Pouvez-vous m’envoyer votre meilleur prix, livraison comprise ?\n\nMerci d’envoyer le devis à compta@epicerie-lutz.exemple, c’est mon mari qui valide.\n\nN. Lutz"
+      },
+      {
+       "de": "Tarif Brumelle",
+       "objet": "Prix HT par boîte, valable en 2027",
+       "texte": "Tisane des Vosges : 4,50 €\nVerveine-menthe : 4,00 €\nNuit calme : 5,20 €\n\nLivraison : offerte dès 50 boîtes. En dessous, forfait de 12,00 € HT."
+      }
+     ],
+     "ecran": "ERP Brumelle · Nouveau devis · DEV-301",
+     "bouton": "Enregistrer le devis",
+     "champs": [
+      {
+       "l": "Client",
+       "r": [
+        "lutz"
+       ],
+       "e": "La fiche client existe déjà : on la sélectionne, on n’en crée pas une deuxième."
+      },
+      {
+       "l": "Envoyer le devis à",
+       "r": [
+        "compta@epicerie-lutz.exemple"
+       ],
+       "e": "Son mari valide : un devis envoyé à la mauvaise personne attend une semaine."
+      },
+      {
+       "l": "Total HT, tisane des Vosges",
+       "n": 180,
+       "u": "€",
+       "e": "40 × 4,50 = 180 €."
+      },
+      {
+       "l": "Total HT, Nuit calme",
+       "n": 104,
+       "u": "€",
+       "e": "20 × 5,20 = 104 €."
+      },
+      {
+       "l": "Frais de port",
+       "o": [
+        "0 € (60 boîtes)",
+        "12 € (deux produits)",
+        "12 € (moins de 50 boîtes par produit)"
+       ],
+       "e": "Le seuil de 50 boîtes concerne la commande entière, pas chaque produit."
+      },
+      {
+       "l": "Montant de la TVA",
+       "n": 15.62,
+       "u": "€",
+       "e": "284 € HT × 5,5 % = 15,62 €."
+      },
+      {
+       "l": "Total TTC",
+       "n": 299.62,
+       "u": "€",
+       "e": "284 + 15,62 = 299,62 €. « TTC » veut dire « toutes taxes comprises »."
+      }
+     ]
+    },
+    {
+     "id": "m3s1f",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Expliquer nos documents à une cliente",
+     "situation": "Tu es la gérante d’une petite boutique qui vient d’ouvrir. Tu commandes pour la première fois à un fournisseur et tu confonds les documents : tu demandes une facture avant d’acheter, tu ne sais pas pourquoi signer un bon de livraison, tu crois qu’un avoir est un remboursement immédiat. Pose-moi ces questions une par une. Je suis l’assistante commerciale de Brumelle et je dois t’expliquer simplement, sans te faire sentir ignorante."
+    },
+    {
+     "id": "m3s1g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Devis, bon de commande, confirmation, bon de livraison, facture, avoir.",
+      "La date souhaitée est sur le bon de commande ; la date promise est sur la confirmation.",
+      "Une facture émise ne se modifie pas : on la corrige avec un avoir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s2",
+   "jour": "Mardi",
+   "titre": "Du prix catalogue au total TTC",
+   "couleur": "bleu",
+   "gommette": "citron",
+   "resume": "Calculer une remise, un port et une TVA dans le bon ordre, sans se tromper devant un client.",
+   "etapes": [
+    {
+     "id": "m3s2r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s2m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "m3s2a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Cinq lignes, toujours dans le même ordre",
+     "texte": [
+      "Un total faux de trois euros semble sans importance. Mais le comptable du client bloque la facture, elle est payée avec un mois de retard, et vous avez trois e-mails de plus. ==L’ordre des lignes évite presque toutes ces erreurs.==",
+      "- **1. Montant brut** : quantité × prix unitaire.\n- **2. Remise** : elle s’applique aux produits, pas au transport.\n- **3. Port** : on l’ajoute après la remise, s’il y en a un.\n- **4. TVA** : elle se calcule sur le total HT, port compris. Pour nos infusions, 5,5 %.\n- **5. Total TTC** : ce que le client paie.",
+      "> Hôtel Les Tilleuls : 100 × 4,00 = 400 €. Remise de 5 % : − 20 €. Port offert. Total HT : 380 €. TVA : 20,90 €. **Total TTC : 400,90 €.**",
+      "## Parler prix à un professionnel",
+      "Entre entreprises, on annonce les prix ==hors taxes==, et on le dit : « 380 euros hors taxes ». Pour un particulier, on annonce toujours le prix TTC.",
+      "## Les mots que vous entendrez",
+      "- **Franco de port**, ou « franco » : livraison comprise. « Le franco est à 50 boîtes. »\n- **Une remise** : une réduction accordée sur le prix, par exemple 5 %.\n- **Un escompte** : une réduction pour un paiement en avance. Ce n’est pas une remise.\n- **Le prix net** : le prix après remise.",
+      "Retrouver le HT à partir du TTC ? On divise : 400,90 ÷ 1,055 = 380. Enlever 5,5 % du TTC donne un résultat faux."
+     ]
+    },
+    {
+     "id": "m3s2b",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Avec une calculatrice, sans hésiter",
+     "q": [
+      {
+       "q": "80 boîtes à 5,20 €, remise de 5 %. Quel est le total HT après remise ?",
+       "r": [
+        "395,20",
+        "395,20 €",
+        "395,2",
+        "395.20",
+        "395.2"
+       ],
+       "e": "80 × 5,20 = 416 €. Remise : 20,80 €. Net : 395,20 €. Plus rapide : 416 × 0,95."
+      },
+      {
+       "q": "Une commande de 50 € HT d’infusions, plus 12 € HT de port. Sur quel montant calcule-t-on la TVA ?",
+       "o": [
+        "62 €",
+        "50 €",
+        "65,41 €"
+       ],
+       "e": "Le port fait partie du prix de la vente : il entre dans le total HT, donc dans le calcul."
+      },
+      {
+       "q": "« On est franco à combien ? » Que demande ce client ?",
+       "o": [
+        "À partir de quand le port est offert",
+        "Quel est le prix en France",
+        "Combien de temps prend une livraison en France"
+       ],
+       "e": "« Franco » vient de « franco de port ». La réponse, chez Brumelle : « À partir de 50 boîtes. »"
+      },
+      {
+       "q": "Une facture d’infusions affiche 211 € TTC. Quel est le montant HT ?",
+       "o": [
+        "200 €",
+        "199,40 €",
+        "205,50 €"
+       ],
+       "e": "211 ÷ 1,055 = 200. Enlever 5,5 % de 211 donne 199,40 : l’erreur classique."
+      },
+      {
+       "q": "« Je vous paie sous huit jours si vous me faites un escompte. » Il demande :",
+       "o": [
+        "une réduction contre un paiement rapide",
+        "un délai de huit jours pour payer",
+        "une remise parce qu’il commande une grosse quantité"
+       ],
+       "e": "L’escompte récompense la rapidité du paiement. La remise récompense plutôt une quantité ou une fidélité."
+      }
+     ]
+    },
+    {
+     "id": "m3s2c",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Quarante-cinq boîtes, vraiment ?",
+     "travail": "m3-appel-klein",
+     "nom": "Appel : conseiller une quantité",
+     "qui": "M. Klein, Hôtel du Parc",
+     "ton": 0.8,
+     "debit": 1.08,
+     "tours": [
+      {
+       "dit": "Klein, bonjour. Il me faut quarante-cinq boîtes de verveine-menthe. Ça fait combien, tout compris ?",
+       "o": [
+        "Bonjour monsieur Klein. Je calcule : c’est bien 45, et livraison à l’hôtel ?",
+        "Bonjour monsieur Klein. Je vous envoie une facture ce matin, et vous verrez le total dessus.",
+        "Bonjour monsieur Klein. À peu près deux cents euros, je dirais."
+       ],
+       "e": "Vous confirmez les deux données dont dépend le prix, et vous gagnez dix secondes. « À peu près » devient souvent le prix que le client retient."
+      },
+      {
+       "dit": "Oui, à l’hôtel, comme d’habitude.",
+       "o": [
+        "Alors 180 € hors taxes, plus 12 € de port : 192 €. Le port est offert à 50 boîtes.",
+        "Alors 180 € hors taxes. Le port sera ajouté plus tard sur la facture.",
+        "Alors 192 €. Vous auriez dû commander cinquante boîtes."
+       ],
+       "e": "45 × 4,00 = 180 €, plus 12 €. Vous dites « hors taxes » et vous signalez le seuil, sans lui faire la leçon."
+      },
+      {
+       "dit": "Et à cinquante, ça me fait combien ?",
+       "o": [
+        "200 € hors taxes, livrés. Huit euros de plus, pour cinq boîtes de plus.",
+        "212 € hors taxes, port compris. C’est un peu plus cher.",
+        "200 € toutes taxes comprises, port offert : c’est vraiment une bonne affaire, monsieur Klein."
+       ],
+       "e": "50 × 4,00 = 200 €, port offert. L’écart est de 8 €, pour 20 € de produits. Le chiffre convainc mieux que l’adjectif."
+      },
+      {
+       "dit": "Bon. Mettez cinquante. Mais vous me faites cinq pour cent, hein ?",
+       "o": [
+        "Je transmets votre demande à Mme Muller et je vous réponds cet après-midi.",
+        "D’accord pour cinq pour cent, puisque vous êtes un client fidèle et que vous prenez cinquante boîtes.",
+        "Non, c’est interdit. La livraison offerte est déjà un cadeau."
+       ],
+       "e": "Une remise passe toujours par Claire. Vous donnez une personne et un moment : ce n’est ni un oui, ni une porte fermée."
+      },
+      {
+       "dit": "Bon, bon. Mais je ne peux pas attendre la semaine prochaine.",
+       "o": [
+        "Vous aurez ma réponse aujourd’hui, puis une confirmation écrite avec la date.",
+        "Ne vous inquiétez pas, tout sera livré après-demain sans problème.",
+        "Les délais ne dépendent pas de moi. Je vous donne le numéro de la logistique, vous verrez avec eux."
+       ],
+       "e": "Vous vous engagez sur ce que vous contrôlez : votre réponse. La date viendra après vérification du stock."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Quantité finale demandée",
+       "r": [
+        "50",
+        "cinquante"
+       ],
+       "e": "45 au début, 50 après votre conseil."
+      },
+      {
+       "l": "Produit",
+       "r": [
+        "verveine",
+        "verveine menthe"
+       ],
+       "e": "Verveine-menthe, à 4,00 € HT."
+      },
+      {
+       "l": "Total HT annoncé, sans remise",
+       "n": 200,
+       "u": "€",
+       "e": "50 × 4,00 €, livraison offerte."
+      },
+      {
+       "l": "À demander à Claire",
+       "r": [
+        "5",
+        "5 %",
+        "cinq",
+        "remise"
+       ],
+       "e": "Une remise de 5 %, avec une réponse promise pour cet après-midi."
+      }
+     ]
+    },
+    {
+     "id": "m3s2d",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Contrôler cinq devis avant l’envoi",
+     "consigne": "Karim a préparé cinq devis dans sa voiture. Claire vous demande de les vérifier. Règles : port offert dès 50 boîtes, sinon 12 € HT ; aucune remise sans son accord. Vous pouvez télécharger le fichier ou travailler avec le tableau.",
+     "fichier": "devis-karim.csv",
+     "colonnes": [
+      "Devis",
+      "Client",
+      "Produit",
+      "Boîtes",
+      "Prix HT (€)",
+      "Remise (%)",
+      "Accord de Claire",
+      "Port (€)"
+     ],
+     "lignes": [
+      [
+       "DEV-302",
+       "Hôtel Les Tilleuls",
+       "Verveine-menthe",
+       "100",
+       "4,00",
+       "5",
+       "oui",
+       "0"
+      ],
+      [
+       "DEV-303",
+       "Hôtel du Parc",
+       "Nuit calme",
+       "30",
+       "5,20",
+       "0",
+       "sans objet",
+       "12"
+      ],
+      [
+       "DEV-304",
+       "Bio Neudorf",
+       "Tisane des Vosges",
+       "60",
+       "4,50",
+       "10",
+       "oui",
+       "12"
+      ],
+      [
+       "DEV-305",
+       "Casa Verde",
+       "Nuit calme",
+       "80",
+       "5,20",
+       "5",
+       "en attente",
+       "0"
+      ],
+      [
+       "DEV-306",
+       "Épicerie Lutz",
+       "Verveine-menthe",
+       "20",
+       "4,00",
+       "0",
+       "sans objet",
+       "12"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Quel devis compte un port à tort ?",
+       "r": 304,
+       "tol": 0,
+       "prefixe": "DEV-",
+       "pieges": [
+        {
+         "v": 303,
+         "m": "30 boîtes : on est sous le seuil de 50, le port est normal."
+        },
+        {
+         "v": 306,
+         "m": "20 boîtes : on est sous le seuil de 50, le port est normal."
+        }
+       ],
+       "e": "DEV-304 : 60 boîtes, donc livraison offerte."
+      },
+      {
+       "l": "Quel devis ne peut pas encore partir, à cause de la remise ?",
+       "r": 305,
+       "tol": 0,
+       "prefixe": "DEV-",
+       "pieges": [
+        {
+         "v": 304,
+         "m": "10 %, c’est beaucoup, mais Claire a donné son accord. Regardez la colonne suivante."
+        }
+       ],
+       "e": "DEV-305 : la remise attend l’accord de Claire. Envoyée trop tôt, elle deviendrait une promesse."
+      },
+      {
+       "l": "Total HT de DEV-304, corrigé",
+       "r": 243,
+       "tol": 0.01,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 255,
+         "m": "Il reste les 12 € de port, qui ne devraient pas y être."
+        },
+        {
+         "v": 270,
+         "m": "C’est le montant brut. Appliquez la remise de 10 %."
+        },
+        {
+         "v": 241.8,
+         "m": "Vous avez appliqué la remise sur le port, qui devait disparaître."
+        },
+        {
+         "v": 253.8,
+         "m": "La remise ne s’applique pas au port. Et ici, il n’y a pas de port."
+        }
+       ],
+       "e": "60 × 4,50 = 270 €. Moins 10 % : 243 €. Port offert."
+      },
+      {
+       "l": "TVA de DEV-303 (5,5 %)",
+       "r": 9.24,
+       "tol": 0.01,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 8.58,
+         "m": "Vous avez oublié le port : il fait partie du total HT."
+        },
+        {
+         "v": 33.6,
+         "m": "C’est un calcul à 20 %. Les infusions sont à 5,5 %."
+        }
+       ],
+       "e": "30 × 5,20 = 156 €, plus 12 € de port : 168 € × 5,5 % = 9,24 €."
+      },
+      {
+       "l": "Total TTC de DEV-302",
+       "r": 400.9,
+       "tol": 0.01,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 422,
+         "m": "Vous avez oublié la remise de 5 %."
+        },
+        {
+         "v": 380,
+         "m": "C’est le total HT. Ajoutez la TVA."
+        }
+       ],
+       "e": "400 € − 20 € = 380 € HT. Avec 20,90 € de TVA : 400,90 €."
+      },
+      {
+       "l": "Total HT des cinq devis, une fois l’erreur corrigée",
+       "r": 1278.2,
+       "tol": 0.02,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 1290.2,
+         "m": "Il reste le port de DEV-304."
+        },
+        {
+         "v": 1346,
+         "m": "Vous avez additionné des montants sans remise."
+        }
+       ],
+       "e": "380 + 168 + 243 + 395,20 + 92 = 1 278,20 €."
+      }
+     ]
+    },
+    {
+     "id": "m3s2e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Signaler les deux problèmes à Karim",
+     "travail": "m3-note-devis",
+     "nom": "Contrôle des devis, message à Karim",
+     "consigne": "Karim envoie les devis dans une heure. Dites-lui ce qui bloque, ce que vous avez corrigé et ce que vous attendez de lui. Il lira sur son téléphone. De 40 à 80 mots.",
+     "amorces": [
+      "Trois devis sur cinq peuvent partir.",
+      "Sur DEV-304, …",
+      "DEV-305 est en attente de…"
+     ],
+     "min": 40,
+     "max": 80,
+     "verifs": [
+      "Ce qui peut partir tout de suite",
+      "Le port de DEV-304, avec le nouveau total",
+      "Pourquoi DEV-305 attend",
+      "Une seule action demandée à Karim"
+     ],
+     "depart": "Salut Karim,\n\n",
+     "modele": "Salut Karim,\n\nTrois devis peuvent partir : 302, 303 et 306.\n\nSur DEV-304 (Bio Neudorf), il y avait 12 € de port, mais ils prennent 60 boîtes. J’ai corrigé : le total est de 243 € HT.\n\nNe confirme pas encore les 5 % à Casa Verde (DEV-305) : Claire n’a pas validé la remise. Tu peux l’appeler ce matin ? Dès que j’ai son accord, je l’envoie à Lucia."
+    },
+    {
+     "id": "m3s2f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Karim peut-il agir en trente secondes ?",
+     "travail": "m3-note-devis",
+     "sujet": "message de chat à un commercial pressé après le contrôle de cinq devis. Données exactes : DEV-302, 303 et 306 corrects ; DEV-304 (Bio Neudorf, 60 boîtes) comptait 12 € de port à tort, total corrigé 243 € HT ; DEV-305 (Casa Verde) contient une remise de 5 % que Claire n’a pas encore validée, il ne doit pas partir",
+     "criteres": {
+      "exactitude": "Données exactes",
+      "action": "Action claire",
+      "ton": "Ton de collègue",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m3s2g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Brut, remise, port, TVA, TTC : toujours dans cet ordre.",
+      "Entre professionnels, on annonce un prix hors taxes, et on le précise.",
+      "Pour revenir du TTC au HT, on divise par 1,055."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s3",
+   "jour": "Mercredi",
+   "titre": "Vérifier avant de promettre",
+   "couleur": "vert",
+   "gommette": "theiere",
+   "resume": "Comparer la commande au devis et au stock, puis confirmer une date que Brumelle peut tenir.",
+   "etapes": [
+    {
+     "id": "m3s3r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s3a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "90 boîtes à 4,00 €, remise de 10 %. Écrivez les cinq lignes du calcul jusqu’au total TTC (TVA 5,5 %).",
+     "reponse": "Brut : 360 €. Remise : − 36 €, soit 324 €. Port : offert, 90 boîtes. TVA : 324 × 5,5 % = 17,82 €. Total TTC : 341,82 €."
+    },
+    {
+     "id": "m3s3b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le contrôle en quatre points",
+     "texte": [
+      "Le bon de commande arrive. La tentation : cliquer sur « Confirmer ». Or, une fois la confirmation partie, ==l’erreur du client devient la vôtre==. Prenez trois minutes et comparez.",
+      "- **Prix et remise** : le client a-t-il repris ceux du devis ?\n- **Produit et quantité** : même référence, même nombre ? Des boîtes ou des cartons ?\n- **Adresses** : celle de livraison est souvent différente de celle de facturation.\n- **Date** : pouvons-nous la tenir ? Cela dépend du stock et du transport.",
+      "## Stock physique, stock disponible",
+      "Inès a 140 boîtes sur l’étagère, mais 95 sont déjà promises à d’autres clients. Le stock **disponible** est de 45 boîtes. ==Disponible = physique − réservé.== C’est ce chiffre qui compte, pas ce que l’on voit dans l’entrepôt.",
+      "## Si quelque chose ne correspond pas",
+      "On ne corrige pas en silence et on ne refuse pas la commande. On écrit au client avec les deux informations, et on lui demande de choisir.",
+      "> « Votre bon de commande indique 4,00 € la boîte ; notre devis DEV-290 prévoyait 4,20 €. Pouvez-vous me confirmer que nous retenons le prix du devis ? »",
+      "Quand tout est clair, la confirmation reprend : le numéro, les produits, les prix, l’adresse et ==une date de livraison, pas une date de départ==. Le client ne sait pas combien de temps roule le camion."
+     ]
+    },
+    {
+     "id": "m3s3c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Peut-on promettre ?",
+     "q": [
+      {
+       "q": "Stock physique : 200 boîtes. Réservées : 130. Un client en veut 80 pour demain. Combien en avez-vous de disponibles ?",
+       "r": [
+        "70",
+        "70 boîtes",
+        "soixante-dix"
+       ],
+       "e": "200 − 130 = 70. Il manque 10 boîtes : on ne confirme pas 80 sans solution."
+      },
+      {
+       "q": "Le client écrit « livraison souhaitée le 9 ». Pour vous, le 9 est :",
+       "o": [
+        "une demande à vérifier",
+        "une date déjà acceptée",
+        "la date limite du devis"
+       ],
+       "e": "« Souhaitée » exprime une demande. Elle ne devient une promesse que dans votre confirmation."
+      },
+      {
+       "q": "Le départ a lieu mardi 9 et le transport prend 48 h. Que confirmez-vous au client ?",
+       "o": [
+        "Livraison le jeudi 11",
+        "Expédition le mardi 9",
+        "Livraison le mardi 9"
+       ],
+       "e": "Le client s’organise avec le jour où les cartons arrivent. « Expédition le 9 » lui fera attendre le camion deux jours trop tôt."
+      },
+      {
+       "q": "Le bon de commande indique un prix plus bas que le devis. Vous :",
+       "o": [
+        "demandez au client lequel est le bon, en citant le devis",
+        "appliquez le prix du devis sans rien dire au client",
+        "acceptez le prix du client, car l’écart est faible et la vente compte plus"
+       ],
+       "e": "Corriger en silence prépare un litige à la facture. Accepter, c’est donner une remise que personne n’a validée."
+      },
+      {
+       "q": "Une cliente commande « 6 cartons » d’un produit vendu à la boîte. Un carton contient 10 boîtes. Quelle quantité saisissez-vous dans l’ERP, en boîtes ?",
+       "r": [
+        "60",
+        "60 boîtes",
+        "soixante"
+       ],
+       "e": "6 × 10 = 60. Et on écrit les deux dans la confirmation : « 60 boîtes (6 cartons) »."
+      }
+     ]
+    },
+    {
+     "id": "m3s3d",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "Inès, tu as du stock ?",
+     "qui": "Inès Roth, logistique",
+     "tours": [
+      {
+       "dit": "",
+       "o": [
+        "Bonjour Inès, je peux promettre 60 boîtes de tisane des Vosges (CMD-1204) pour le 9 ?",
+        "Bonjour Inès, est-ce que tu as de la tisane des Vosges en stock ?",
+        "Bonjour Inès, Bio Neudorf est très pressé cette fois, il faut absolument que la commande arrive le 9 !"
+       ],
+       "e": "Référence, quantité, date : Inès peut répondre en une fois. « Tu as du stock ? » entraîne trois messages de plus."
+      },
+      {
+       "dit": "140 en stock",
+       "o": [
+        "140 au total, ou 140 disponibles ? Il y a peut-être des réservations.",
+        "Super, 140, c’est largement assez. Je confirme donc les 60 boîtes au client pour le 9.",
+        "Tu es sûre ? Hier, l’ERP affichait un autre chiffre."
+       ],
+       "e": "Inès a donné le stock physique. Votre question suivante évite de vendre des boîtes déjà promises."
+      },
+      {
+       "dit": "95 réservées pour l’Espagne. Donc 45 dispo. On en produit 200 vendredi",
+       "o": [
+        "Donc les 60 peuvent partir mardi 9. Livraison le 11, avec 48 h de route ?",
+        "Donc on envoie 45 boîtes demain, et le client attendra les autres.",
+        "Donc je prends 15 boîtes sur la commande de l’Espagne, et on les remplace vendredi, d’accord ?"
+       ],
+       "e": "Vous tirez la conclusion et la faites valider. Prendre sur la commande d’un autre client déplace le problème."
+      },
+      {
+       "dit": "Oui. Départ mardi matin, livré jeudi 11. Je réserve ?",
+       "o": [
+        "Oui, réserve 60 pour CMD-1204. J’annonce jeudi 11 au client.",
+        "Attends, je demande d’abord au client si jeudi lui va, et je te redis ça demain.",
+        "Oui, mais mets-en 80, on ne sait jamais avec ce client."
+       ],
+       "e": "Commande ferme, date réaliste : on réserve maintenant. Sinon, un collègue vendra ces boîtes avant ce soir."
+      }
+     ]
+    },
+    {
+     "id": "m3s3e",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Saisir la commande CMD-1204",
+     "consigne": "Saisissez la commande de Bio Neudorf. Comparez bien les trois documents : ils ne disent pas tous la même chose.",
+     "documents": [
+      {
+       "de": "DEV-304, corrigé",
+       "objet": "Bio Neudorf",
+       "texte": "60 boîtes de tisane des Vosges à 4,50 € HT\nRemise accordée par C. Muller : 10 %\nLivraison offerte\nTotal : 243,00 € HT\nPaiement à 30 jours, date de facture"
+      },
+      {
+       "de": "Bio Neudorf",
+       "objet": "Notre bon de commande n° 27-018",
+       "texte": "Suite à votre devis DEV-304, merci de nous livrer :\n\nTisane des Vosges, 60 boîtes, prix net 4,05 € HT\nLivraison souhaitée : mardi 9 février, avant 10 h\n\nLivraison : Bio Neudorf, dépôt, 14 rue des Tonneliers, 67400 Illkirch\nFacture : Bio Neudorf, 3 place du Marché, 67100 Strasbourg"
+      },
+      {
+       "de": "Inès Roth",
+       "objet": "CMD-1204",
+       "texte": "60 boîtes réservées. Départ mardi 9, livraison jeudi 11.\n\nLe camion passe à Illkirch entre 8 h et 10 h."
+      }
+     ],
+     "ecran": "ERP Brumelle · Commande client · CMD-1204",
+     "bouton": "Valider la commande",
+     "champs": [
+      {
+       "l": "Référence du client",
+       "r": [
+        "27-018"
+       ],
+       "e": "Son service comptable cherchera ce numéro sur la facture. Sans lui, la facture attend."
+      },
+      {
+       "l": "Prix net unitaire HT",
+       "n": 4.05,
+       "u": "€",
+       "e": "4,50 € − 10 % = 4,05 €. Le client a bien repris le devis."
+      },
+      {
+       "l": "Total HT",
+       "n": 243,
+       "u": "€",
+       "e": "60 × 4,05 = 243 €. Même total que le devis : on peut avancer."
+      },
+      {
+       "l": "Ville de livraison",
+       "r": [
+        "illkirch"
+       ],
+       "e": "On livre au dépôt. La boutique de Strasbourg reçoit seulement la facture."
+      },
+      {
+       "l": "Ville de facturation",
+       "r": [
+        "strasbourg"
+       ],
+       "e": "Deux adresses différentes : l’une pour le camion, l’autre pour le comptable."
+      },
+      {
+       "l": "Date de livraison confirmée",
+       "o": [
+        "Jeudi 11 février",
+        "Mardi 9 février",
+        "Vendredi 5 février"
+       ],
+       "e": "Le 9 est la date souhaitée, et le jour du départ. Le client reçoit ses cartons le 11."
+      }
+     ]
+    },
+    {
+     "id": "m3s3f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Confirmer, avec une mauvaise nouvelle dedans",
+     "travail": "m3-confirmation",
+     "nom": "Confirmation de commande",
+     "consigne": "Écrivez à Bio Neudorf pour confirmer CMD-1204. La date n’est pas celle qu’ils voulaient : ils doivent le voir tout de suite, pas le découvrir mardi. De 60 à 110 mots.",
+     "amorces": [
+      "Nous confirmons votre commande…",
+      "La livraison est prévue le…, au lieu du… souhaité.",
+      "Pourriez-vous me dire si… ?"
+     ],
+     "min": 60,
+     "max": 110,
+     "verifs": [
+      "Le numéro de commande et la référence du client",
+      "La date réelle, et l’écart avec la date souhaitée",
+      "Quantité, prix net, total HT",
+      "L’adresse de livraison"
+     ],
+     "depart": "Objet : \n\nBonjour,\n\n",
+     "modele": "Objet : Confirmation CMD-1204 : livraison le jeudi 11 février\n\nBonjour,\n\nMerci pour votre commande n° 27-018. Nous vous confirmons 60 boîtes de tisane des Vosges à 4,05 € net, soit 243 € HT, livraison offerte.\n\nVous souhaitiez être livrés le mardi 9. Notre prochaine production sort vendredi : vos boîtes arriveront le jeudi 11 février, entre 8 h et 10 h, à votre dépôt d’Illkirch.\n\nCette date vous convient-elle ? Si vous avez un besoin urgent mardi, appelez-moi : je peux vérifier une livraison partielle.\n\nCordialement,"
+    },
+    {
+     "id": "m3s3g",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "La confirmation tient-elle debout ?",
+     "travail": "m3-confirmation",
+     "sujet": "confirmation de commande à un magasin. Données exactes : CMD-1204, référence client 27-018, 60 boîtes de tisane des Vosges à 4,05 € net, 243 € HT, livraison offerte, dépôt d’Illkirch, livraison le jeudi 11 février entre 8 h et 10 h au lieu du mardi 9 souhaité",
+     "criteres": {
+      "exactitude": "Données exactes",
+      "date": "Changement de date visible",
+      "ton": "Ton professionnel",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m3s3h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Avant de confirmer : prix, quantité, adresses, date.",
+      "Stock disponible = stock physique − stock réservé.",
+      "On confirme une date de livraison, pas une date de départ."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s4",
+   "jour": "Jeudi",
+   "titre": "La facture qu’on ne peut plus effacer",
+   "couleur": "rose",
+   "gommette": "crayon",
+   "resume": "Contrôler une facture, repérer une mention manquante et créer un avoir.",
+   "etapes": [
+    {
+     "id": "m3s4r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s4m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "m3s4a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Facturer ce qui a été livré",
+     "texte": [
+      "La facture suit la livraison. ==On facture ce que le client a reçu, pas ce qu’il avait commandé.== Le bon de livraison signé fait la différence.",
+      "## Ce qu’une facture doit contenir",
+      "- Un **numéro unique**, dans une suite sans trou, et une date.\n- L’**identité** du vendeur et du client, avec leurs adresses, et les numéros de TVA quand ils sont exigés.\n- Pour chaque ligne : désignation, quantité, prix HT, remise, **taux de TVA**.\n- Les totaux **HT, TVA, TTC**.\n- La **date de paiement**, les conditions d’escompte, le taux des pénalités de retard et l’indemnité de 40 € pour frais de recouvrement.",
+      "Vous n’avez pas à réciter la loi : l’ERP remplit l’essentiel. Votre travail est de voir ce qui est faux ou ce qui manque.",
+      "## Une erreur après l’envoi ?",
+      "On ne supprime pas et on ne modifie pas une facture émise. On crée un [[avoir|document qui annule tout ou partie d’une facture]] qui ==cite le numéro et la date de la facture d’origine==, avec le montant HT et la TVA corrigés. Si tout est faux, l’avoir annule la facture entière, puis on refait une facture.",
+      "> « Vous trouverez ci-joint un avoir de 16,46 € TTC, qui correspond aux trois boîtes manquantes. Vous pouvez le déduire de votre prochain règlement. »",
+      "## À savoir en entretien",
+      "La **facture électronique** entre entreprises se généralise en France : toutes doivent déjà pouvoir en recevoir, et les PME devront en émettre à partir de septembre 2027, selon le calendrier officiel. Un simple PDF par e-mail ne suffira plus."
+     ]
+    },
+    {
+     "id": "m3s4b",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "Corriger une facture dans l’ordre",
+     "consigne": "M. Klein appelle : il manque deux boîtes, mais il a déjà reçu la facture. Remettez les actions dans l’ordre.",
+     "items": [
+      "Écouter le client et noter le numéro de facture",
+      "Vérifier la quantité notée sur le bon de livraison signé",
+      "Calculer le montant HT et la TVA des deux boîtes",
+      "Créer l’avoir en citant la facture d’origine",
+      "Envoyer l’avoir au client en expliquant comment le déduire",
+      "Vérifier que son paiement correspond au nouveau solde"
+     ],
+     "e": "On vérifie la preuve avant de calculer, et le dossier ne se ferme que lorsque le paiement est juste."
+    },
+    {
+     "id": "m3s4c",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "Contrôler une facture avant midi",
+     "consigne": "La facture du Comptoir d’Obernai part à midi. Comparez-la avec le dossier et touchez chaque erreur. Rappel : les infusions sont à 5,5 %.",
+     "documents": [
+      {
+       "de": "Dossier CMD-1202",
+       "objet": "Le Comptoir d’Obernai",
+       "texte": "Commande client n° C-552\nBL-1202 signé le 03/02/2027 : 70 boîtes reçues, aucune remarque\n\n70 boîtes de tisane des Vosges à 4,50 € HT, remise de 10 % validée par Claire, livraison offerte\nPaiement à 30 jours, date de facture\n\nFacturation : 8 rue des Pèlerins, 67210 Obernai\nLivraison : dépôt, 22 route de Boersch, 67210 Obernai"
+      }
+     ],
+     "texte": "BRUMELLE, facture n° FA-2027-039 du 04/02/2027\n\nClient : Le Comptoir d’Obernai, {{22 route de Boersch|8 rue des Pèlerins|C’est l’adresse du dépôt. La facture va à l’adresse de facturation ; l’adresse de livraison figure à part.}}, 67210 Obernai\n\nVotre commande : C-552. Bon de livraison : {{BL-1220|BL-1202|Deux chiffres inversés : le comptable du client ne retrouvera pas la livraison.}}\n\nTisane des Vosges : 70 boîtes à 4,50 € HT, remise 10 %\n\nTotal HT : 283,50 €\n\nTVA {{20 %|5,5 %|C’est le taux normal. Les infusions, produits alimentaires, sont au taux réduit de 5,5 %.}} : 15,59 €\n\nTotal TTC : {{290,99 €|299,09 €|283,50 + 15,59 = 299,09 €. Un total faux bloque le paiement : refaites toujours l’addition.}}\n\nÀ payer avant le {{06/04/2027|06/03/2027|Trente jours après le 4 février, c’est le 6 mars. Avril ferait deux mois.}}\n\nEscompte pour paiement anticipé : néant. En cas de retard : pénalités au taux prévu par nos conditions de vente et indemnité forfaitaire de {{14 €|40 €|L’indemnité pour frais de recouvrement entre professionnels est fixée à 40 €.}} pour frais de recouvrement."
+    },
+    {
+     "id": "m3s4d",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Deux boîtes en moins : l’avoir",
+     "consigne": "M. Klein a raison ou tort ? Vérifiez, puis saisissez l’avoir. Attention à ce qui doit être remboursé, et à ce qui ne doit pas l’être.",
+     "documents": [
+      {
+       "de": "M. Klein, Hôtel du Parc",
+       "objet": "Facture fausse",
+       "texte": "Il manque 2 boîtes et vous m’en facturez 40. Refaites-moi cette facture.\n\nKlein"
+      },
+      {
+       "de": "BL-1200",
+       "objet": "Hôtel du Parc, reçu le 02/02/2027",
+       "texte": "Commandé : 40 boîtes de Nuit calme\nReçu : 38 boîtes\n\nRemarque du client : « 2 boîtes manquantes ». Signé : le réceptionniste et le chauffeur."
+      },
+      {
+       "de": "FA-2027-038",
+       "objet": "Hôtel du Parc, facture du 02/02/2027",
+       "texte": "40 boîtes de Nuit calme à 5,20 € HT : 208,00 €\nPort : 12,00 €\nTotal HT : 220,00 €\nTVA 5,5 % : 12,10 €\nTotal TTC : 232,10 €"
+      }
+     ],
+     "ecran": "ERP Brumelle · Avoir client · AV-2027-006",
+     "bouton": "Émettre l’avoir",
+     "champs": [
+      {
+       "l": "Facture concernée",
+       "r": [
+        "fa-2027-038",
+        "2027-038",
+        "038"
+       ],
+       "e": "L’avoir doit renvoyer à la facture d’origine : son numéro et sa date."
+      },
+      {
+       "l": "Preuve à joindre au dossier",
+       "o": [
+        "Le bon de livraison signé",
+        "L’e-mail de réclamation de M. Klein",
+        "Le devis accepté"
+       ],
+       "e": "La remarque est écrite et signée par les deux parties. L’e-mail seul n’est qu’une affirmation."
+      },
+      {
+       "l": "Montant HT de l’avoir",
+       "n": 10.4,
+       "u": "€",
+       "e": "2 × 5,20 = 10,40 €. Le port reste dû : la livraison a bien eu lieu."
+      },
+      {
+       "l": "TVA de l’avoir",
+       "n": 0.57,
+       "u": "€",
+       "e": "10,40 × 5,5 % = 0,572, arrondi à 0,57 €."
+      },
+      {
+       "l": "Total TTC de l’avoir",
+       "n": 10.97,
+       "u": "€",
+       "e": "10,40 + 0,57 = 10,97 €."
+      },
+      {
+       "l": "Nouveau montant à payer par M. Klein",
+       "n": 221.13,
+       "u": "€",
+       "e": "232,10 − 10,97 = 221,13 €. C’est ce chiffre qu’il attend de vous."
+      }
+     ]
+    },
+    {
+     "id": "m3s4e",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Annoncer l’avoir à M. Klein",
+     "consigne": "M. Klein exige une nouvelle facture. Expliquez-lui en 25 secondes, sans jargon, pourquoi il reçoit un avoir et combien il doit payer. Dites les montants lentement.",
+     "modele": "Bonjour monsieur Klein, l’assistante commerciale de Brumelle. Vous avez raison : il manquait deux boîtes, c’est noté sur le bon de livraison. Je vous envoie un avoir de dix euros quatre-vingt-dix-sept. Vous gardez la première facture, et vous déduisez l’avoir. Il vous reste donc à payer deux cent vingt et un euros treize. Je vous écris tout cela dans l’e-mail. Bonne journée !",
+     "grille": [
+      "J’ai commencé par lui donner raison sur le fait vérifié",
+      "J’ai expliqué l’avoir sans mot technique",
+      "J’ai dit le montant final lentement",
+      "J’ai parlé moins de trente secondes"
+     ]
+    },
+    {
+     "id": "m3s4f",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Un comptable qui ne comprend pas",
+     "situation": "Tu es le comptable d’un hôtel. Tu as reçu une facture de 232,10 € TTC et un avoir de 10,97 € TTC de Brumelle. Tu veux une facture refaite, puis tu penses qu’on va te rembourser par virement, puis tu demandes pourquoi le port de 12 € n’est pas remboursé. Tu es sec mais raisonnable. Je suis l’assistante commerciale : je dois t’expliquer que tu paies 221,13 €."
+    },
+    {
+     "id": "m3s4g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "On facture ce qui a été livré ; le bon de livraison signé fait preuve.",
+      "Une facture émise se corrige par un avoir, qui cite la facture d’origine.",
+      "Avant l’envoi : adresse, références, taux de TVA, additions, date de paiement."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s5",
+   "jour": "Vendredi",
+   "titre": "Raconter une réussite, sans inventer",
+   "couleur": "jaune",
+   "gommette": "etoile",
+   "resume": "Mélanger la semaine, puis préparer un premier exemple solide pour vos entretiens.",
+   "etapes": [
+    {
+     "id": "m3s5r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s5a",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "La semaine, mélangée",
+     "q": [
+      {
+       "q": "Stock physique 90, réservé 35. Combien de boîtes pouvez-vous promettre ?",
+       "r": [
+        "55",
+        "55 boîtes",
+        "cinquante-cinq"
+       ],
+       "e": "90 − 35 = 55 boîtes disponibles."
+      },
+      {
+       "q": "Un client a payé une facture. Trois jours après, vous découvrez une ligne en trop. Vous envoyez :",
+       "o": [
+        "un avoir",
+        "une facture corrigée, avec le même numéro",
+        "un nouveau devis"
+       ],
+       "e": "Même payée, la facture reste. L’avoir rend la différence, à déduire ou à rembourser."
+      },
+      {
+       "q": "Quel montant sert de base au calcul de la TVA ?",
+       "o": [
+        "Le total HT après remise, port compris",
+        "Le total HT avant la remise et sans le port",
+        "Le montant des produits, sans le port"
+       ],
+       "e": "La remise baisse la base, le port l’augmente."
+      },
+      {
+       "q": "60 boîtes à 4,00 € avec 5 % de remise. Total HT ?",
+       "r": [
+        "228",
+        "228 €",
+        "228,00"
+       ],
+       "e": "240 € − 12 € = 228 €. Port offert : on dépasse 50 boîtes."
+      },
+      {
+       "q": "« C’est franco ? » Votre réponse la plus utile :",
+       "o": [
+        "« Oui, dès 50 boîtes. En dessous, 12 € HT. »",
+        "« Oui, nos produits sont fabriqués en France. »",
+        "« Non, nous livrons aussi en Espagne. »"
+       ],
+       "e": "Il demande si le port est compris. On donne le seuil et le prix en dessous."
+      },
+      {
+       "q": "Le client dit : « J’ai signé le bon de livraison sans regarder. » Pourquoi est-ce gênant ?",
+       "o": [
+        "Sans remarque écrite, le manque est difficile à prouver",
+        "Une signature sans remarque annule la garantie du produit",
+        "Il doit maintenant payer la facture le jour même"
+       ],
+       "e": "On peut encore l’aider, mais la preuve est plus faible. D’où le conseil : compter les colis avant de signer."
+      }
+     ]
+    },
+    {
+     "id": "m3s5b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "La méthode STAR, version honnête",
+     "texte": [
+      "« Donnez-moi un exemple. » Les recruteurs français utilisent beaucoup cette question. Ils ne veulent pas une qualité (« je suis organisée »), ils veulent ==une scène courte==.",
+      "- **Situation** : où, quand, avec qui ? Une phrase.\n- **Tâche** : que deviez-vous obtenir ? Une phrase.\n- **Action** : ce que ==vous== avez fait. C’est la moitié de la réponse. Dites « j’ai », pas « on a ».\n- **Résultat** : ce qui a changé, puis ce que vous avez appris.",
+      "## Et sans expérience en ADV ?",
+      "Prenez une vraie scène ailleurs : vos six mois de création de contenu, un stage, un projet d’études, un petit travail, une association. ==Une petite histoire vraie vaut mieux qu’une grande histoire inventée== : la deuxième question du recruteur (« Et le client, il a dit quoi ? ») fait tomber les histoires fausses.",
+      "Vous pouvez aussi citer votre formation, à condition de le dire : « Dans une simulation, j’ai contrôlé cinq devis et trouvé deux erreurs. »",
+      "## Avant, après",
+      "> « Je suis rigoureuse et j’aime travailler en équipe. »\n> « Pendant mes six mois de création de contenu, je publiais trois fois par semaine. Un visuel est arrivé la veille avec un mauvais prix. J’ai vérifié le tarif, prévenu la graphiste et décalé la publication de deux heures. Depuis, je relis chaque prix avant validation. »",
+      "Durée idéale : moins d’une minute. Au-delà, le recruteur ne retient que la fin."
+     ]
+    },
+    {
+     "id": "m3s5c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Quelle partie manque, ou laquelle est trop longue ?",
+     "consigne": "Des candidates répondent : « Parlez-moi d’une erreur que vous avez évitée. » Classez chaque phrase dans la méthode STAR.",
+     "cats": [
+      "Situation",
+      "Tâche",
+      "Action",
+      "Résultat"
+     ],
+     "items": [
+      {
+       "t": "« J’étais en stage dans une boutique en ligne, à Noël. »",
+       "c": 0,
+       "e": "Le lieu et le moment. Une phrase suffit."
+      },
+      {
+       "t": "« Je devais envoyer 40 colis avant 16 h. »",
+       "c": 1,
+       "e": "L’objectif, avec un chiffre et une limite."
+      },
+      {
+       "t": "« J’ai comparé chaque étiquette avec la liste des commandes. »",
+       "c": 2,
+       "e": "Un verbe précis à la première personne."
+      },
+      {
+       "t": "« Deux adresses inversées ont été corrigées à temps. »",
+       "c": 3,
+       "e": "Ce qui a changé grâce à l’action."
+      },
+      {
+       "t": "« J’ai prévenu ma responsable avant de rouvrir les cartons. »",
+       "c": 2,
+       "e": "Prévenir est aussi une action : elle montre du jugement."
+      },
+      {
+       "t": "« Depuis, je fais un contrôle avant de coller les étiquettes. »",
+       "c": 3,
+       "e": "Ce que vous avez appris fait partie du résultat. C’est souvent la phrase que l’on retient."
+      }
+     ]
+    },
+    {
+     "id": "m3s5d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Votre premier exemple STAR",
+     "travail": "m3-star-1",
+     "nom": "Exemple STAR : rigueur",
+     "consigne": "Choisissez une situation **vraie** où vous avez vérifié, organisé ou rattrapé quelque chose. Études, contenu, stage, vie associative : tout est permis, sauf inventer. Ne donnez pas de vrai nom d’entreprise ni de personne. De 70 à 130 mots.",
+     "aide": "Si rien ne vient : une date limite tenue de justesse, une erreur trouvée avant les autres, un planning que vous avez créé, une personne mécontente que vous avez aidée.",
+     "amorces": [
+      "C’était pendant…",
+      "Je devais… avant…",
+      "J’ai d’abord…, puis j’ai…",
+      "Résultat : … Depuis, je…"
+     ],
+     "min": 70,
+     "max": 130,
+     "verifs": [
+      "Une scène réelle, avec un moment précis",
+      "L’action occupe environ la moitié du texte",
+      "Je dis « j’ai », pas « on a »",
+      "Un résultat, et ce que j’ai appris"
+     ],
+     "depart": "",
+     "modele": "C’était pendant mes six mois de création de contenu. Je devais publier chaque semaine trois vidéos, mais les idées arrivaient toujours au dernier moment et je travaillais souvent le dimanche soir.\n\nJ’ai d’abord noté le temps que prenait chaque étape : écrire, filmer, monter. Ensuite, j’ai créé un tableau avec deux semaines d’avance et une date limite pour chaque étape. Enfin, j’ai gardé une vidéo de réserve pour les imprévus.\n\nRésultat : je n’ai manqué aucune publication pendant les trois derniers mois. J’ai appris qu’un planning sert surtout les jours où tout va mal."
+    },
+    {
+     "id": "m3s5e",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Le dire en moins d’une minute",
+     "consigne": "Notez un mot par lettre : S, T, A, R. Cachez votre texte, puis racontez votre exemple. À la deuxième prise, ralentissez sur l’action et marquez une pause avant le résultat.",
+     "modele": "C’était pendant mes six mois de création de contenu. Je devais publier trois vidéos par semaine, et j’étais toujours en retard. J’ai noté le temps de chaque étape. Ensuite, j’ai créé un tableau avec deux semaines d’avance. Résultat : aucune publication manquée pendant trois mois. Depuis, je prépare toujours une solution de réserve.",
+     "grille": [
+      "J’ai parlé moins d’une minute",
+      "L’action est la partie la plus longue",
+      "J’ai fait une pause avant le résultat",
+      "Rien n’est inventé"
+     ]
+    },
+    {
+     "id": "m3s5f",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Choisir deux offres et trouver la preuve demandée",
+     "consigne": "Ajoutez ou reprenez deux offres d’assistante commerciale ou ADV. Pour chacune, repérez l’exigence la plus importante (suivi des commandes, ERP, relance…) et notez, dans « Ce que j’ai déjà », l’exemple vrai que vous raconteriez."
+    },
+    {
+     "id": "m3s5g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan de la semaine",
+     "points": [
+      "Situation, tâche, action, résultat : l’action prend la moitié du temps.",
+      "Une petite histoire vraie résiste aux questions du recruteur.",
+      "Je sais suivre une commande du devis à l’avoir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s6",
+   "jour": "Lundi",
+   "titre": "Il n’y en a pas assez pour tout le monde",
+   "couleur": "rouge",
+   "gommette": "feuille",
+   "resume": "Gérer une rupture : trouver les clients touchés, proposer un choix et fixer une nouvelle date.",
+   "etapes": [
+    {
+     "id": "m3s6r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s6m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "m3s6a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Offrir un choix, pas un problème",
+     "texte": [
+      "Une rupture de stock arrive partout. Ce que le client juge, c’est ==le moment où il l’apprend== et ce qu’il peut encore décider. Avant d’appeler, préparez trois choses : la quantité disponible, la nouvelle date, deux solutions chiffrées.",
+      "## Les quatre solutions",
+      "- **Livraison partielle** : une partie maintenant, le [[reliquat|la quantité qui reste à livrer]] plus tard. Le deuxième transport est à notre charge.\n- **Produit de remplacement** : proposé, jamais envoyé sans accord. Annoncez aussi la différence de prix.\n- **Report** : tout livrer à la nouvelle date, si rien ne presse.\n- **Annulation** : elle reste possible. Un client libre de partir revient plus souvent.",
+      "## Poser la bonne question d’abord",
+      "==« De quelle quantité avez-vous besoin, et pour quel jour ? »== Un client qui a commandé 100 boîtes n’en a parfois besoin que de 40 cette semaine. Sans cette question, vous résolvez un problème qui n’existe pas.",
+      "## Une date que l’on tient",
+      "Prenez la date de production, ajoutez le transport, et ne donnez que le résultat. Si la date n’est pas certaine, dites-le : « La production est prévue le 17. Je vous confirme la livraison ce jour-là, avant midi. »",
+      "> « Je vous appelle parce que nous n’aurons pas les 100 boîtes jeudi. Je peux vous en livrer 60 à la date prévue. De combien avez-vous besoin cette semaine ? »",
+      "Après l’appel, écrivez. Ce qui a été dit à l’oral n’existe pas pour la logistique."
+     ]
+    },
+    {
+     "id": "m3s6b",
+     "phase": "mission",
+     "type": "segment",
+     "titre": "Qui faut-il prévenir ce matin ?",
+     "consigne": "Lundi 8 février, 9 h. Inès écrit : « Menthe bloquée chez le fournisseur. Plus de production de verveine-menthe avant le 17, donc aucune livraison possible avant le 19. » Voici les commandes ouvertes, une ligne par client.",
+     "objectif": "Trouvez les clients qui attendent de la verveine-menthe, dont les boîtes ne sont pas encore parties, et à qui nous avons promis une livraison avant le 19 février.",
+     "colonnes": [
+      {
+       "n": "Client"
+      },
+      {
+       "n": "Pays"
+      },
+      {
+       "n": "Produit"
+      },
+      {
+       "n": "Boîtes",
+       "num": true
+      },
+      {
+       "n": "Livraison promise (jour de février)",
+       "num": true
+      },
+      {
+       "n": "Statut"
+      }
+     ],
+     "lignes": [
+      [
+       "Hôtel Les Tilleuls",
+       "France",
+       "Verveine-menthe",
+       "100",
+       "11",
+       "À préparer"
+      ],
+      [
+       "Hôtel du Parc",
+       "France",
+       "Verveine-menthe",
+       "50",
+       "9",
+       "Expédiée"
+      ],
+      [
+       "Bio Neudorf",
+       "France",
+       "Tisane des Vosges",
+       "60",
+       "11",
+       "À préparer"
+      ],
+      [
+       "Casa Verde",
+       "Espagne",
+       "Nuit calme",
+       "80",
+       "16",
+       "À préparer"
+      ],
+      [
+       "Herboristería Sol",
+       "Espagne",
+       "Verveine-menthe",
+       "60",
+       "25",
+       "À préparer"
+      ],
+      [
+       "Épicerie Lutz",
+       "France",
+       "Nuit calme",
+       "20",
+       "9",
+       "Expédiée"
+      ],
+      [
+       "Le Comptoir d’Obernai",
+       "France",
+       "Verveine-menthe",
+       "25",
+       "12",
+       "À préparer"
+      ],
+      [
+       "Hôtel de la Cigogne",
+       "France",
+       "Tisane des Vosges",
+       "30",
+       "18",
+       "À préparer"
+      ],
+      [
+       "Boutique Fleur de thym",
+       "France",
+       "Verveine-menthe",
+       "15",
+       "10",
+       "Expédiée"
+      ],
+      [
+       "Gîte du Lac",
+       "France",
+       "Nuit calme",
+       "20",
+       "12",
+       "À préparer"
+      ],
+      [
+       "Tetería Luna",
+       "Espagne",
+       "Verveine-menthe",
+       "55",
+       "17",
+       "À préparer"
+      ],
+      [
+       "Marché d’Hélène",
+       "France",
+       "Verveine-menthe",
+       "20",
+       "26",
+       "À préparer"
+      ],
+      [
+       "Auberge du Ried",
+       "France",
+       "Tisane des Vosges",
+       "50",
+       "10",
+       "Expédiée"
+      ],
+      [
+       "Spa des Trois Sources",
+       "France",
+       "Verveine-menthe",
+       "40",
+       "18",
+       "À préparer"
+      ],
+      [
+       "La Botica Verde",
+       "Espagne",
+       "Tisane des Vosges",
+       "70",
+       "24",
+       "À préparer"
+      ],
+      [
+       "Épicerie du Canal",
+       "France",
+       "Verveine-menthe",
+       "50",
+       "9",
+       "Expédiée"
+      ],
+      [
+       "Maison Hirsch",
+       "France",
+       "Nuit calme",
+       "50",
+       "19",
+       "À préparer"
+      ],
+      [
+       "Café des Arts",
+       "France",
+       "Verveine-menthe",
+       "15",
+       "23",
+       "À préparer"
+      ]
+     ],
+     "solution": [
+      {
+       "c": 2,
+       "op": "=",
+       "v": "Verveine-menthe"
+      },
+      {
+       "c": 5,
+       "op": "=",
+       "v": "À préparer"
+      },
+      {
+       "c": 4,
+       "op": "<=",
+       "v": "18"
+      }
+     ],
+     "e": "Quatre clients : Les Tilleuls, Le Comptoir d’Obernai, Tetería Luna et le Spa des Trois Sources, soit 220 boîtes. Les commandes expédiées ne sont plus concernées, et celles promises après le 19 peuvent encore arriver à l’heure."
+    },
+    {
+     "id": "m3s6c",
+     "phase": "mission",
+     "type": "appel",
+     "sortant": true,
+     "titre": "Prévenir M. Vidal avant qu’il ne découvre",
+     "travail": "m3-appel-rupture",
+     "nom": "Appel : annoncer une rupture",
+     "intro": "CMD-1203 : 100 boîtes de verveine-menthe promises pour le jeudi 11. Inès en a **60**. Les 40 autres peuvent être livrées le **vendredi 19**.",
+     "qui": "M. Vidal, Hôtel Les Tilleuls",
+     "ton": 0.9,
+     "debit": 0.98,
+     "tours": [
+      {
+       "dit": "",
+       "o": [
+        "Bonjour monsieur Vidal, je vous appelle au sujet de votre livraison de jeudi. Avez-vous deux minutes ?",
+        "Bonjour monsieur Vidal, j’ai une très mauvaise nouvelle. Vous êtes assis ?",
+        "Bonjour monsieur Vidal, comment allez-vous ? Il paraît qu’il fait très froid à Colmar en ce moment, vous n’avez pas trop de neige ?"
+       ],
+       "e": "Vous annoncez le sujet dès la première phrase. Dramatiser l’inquiète ; bavarder lui donnera l’impression que vous cachiez le problème."
+      },
+      {
+       "dit": "Oui, allez-y. Il y a un souci ?",
+       "o": [
+        "Oui : nous n’avons que 60 boîtes sur 100 pour jeudi. De combien avez-vous besoin cette semaine ?",
+        "Oui, notre fournisseur de menthe est en rupture, parce que sa récolte a été mauvaise et qu’il a plusieurs usines à livrer.",
+        "Non, un petit contretemps, mais tout devrait normalement s’arranger très vite."
+       ],
+       "e": "Le fait, le chiffre, puis la question utile. L’histoire du fournisseur ne l’aide pas à s’organiser."
+      },
+      {
+       "dit": "Ah. J’ai un séminaire vendredi, avec quarante-cinq personnes. Il me faut une boîte par chambre, donc quarante-cinq.",
+       "o": [
+        "Alors les 60 de jeudi couvrent votre séminaire. Je vous livre les 40 autres le 19 ?",
+        "Alors je vous envoie 45 boîtes jeudi et je garde les 15 autres pour un client.",
+        "Alors je vous propose plutôt 100 boîtes de tisane des Vosges pour jeudi, vos clients aimeront aussi."
+       ],
+       "e": "Sa vraie urgence, c’est 45 boîtes. Avec 60, il est tranquille, et le reliquat devient un détail."
+      },
+      {
+       "dit": "Le 19, ça me va. Mais je paie deux livraisons, du coup ?",
+       "o": [
+        "Non, la deuxième est à notre charge. Vous serez facturé pour ce que vous recevez.",
+        "Je ne pense pas, mais il faudra vérifier quand vous recevrez la facture.",
+        "La deuxième seulement : elle fait moins de 50 boîtes, et notre règle prévoit 12 € dans ce cas."
+       ],
+       "e": "Le retard vient de nous : le client ne paie pas le deuxième transport. Et l’on facture ce qui est livré."
+      },
+      {
+       "dit": "Bon, très bien. Merci d’avoir appelé avant.",
+       "o": [
+        "Merci à vous. Je vous écris ce matin : 60 boîtes jeudi 11, 40 vendredi 19.",
+        "Merci à vous. Et je vous assure personnellement que ce genre de problème n’arrivera plus jamais.",
+        "Merci à vous. Rappelez-moi vendredi pour savoir si tout va bien."
+       ],
+       "e": "Vous récapitulez et vous écrivez. « Plus jamais » est une promesse que personne ne peut tenir."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Boîtes nécessaires pour le séminaire",
+       "r": [
+        "45",
+        "quarante-cinq"
+       ],
+       "e": "Une par chambre, pour vendredi."
+      },
+      {
+       "l": "Quantité livrée le jeudi 11",
+       "r": [
+        "60",
+        "soixante"
+       ],
+       "e": "Tout le stock disponible."
+      },
+      {
+       "l": "Reliquat à livrer",
+       "r": [
+        "40",
+        "quarante"
+       ],
+       "e": "100 − 60 = 40 boîtes."
+      },
+      {
+       "l": "Jour de la deuxième livraison",
+       "r": [
+        "19",
+        "vendredi 19",
+        "vendredi"
+       ],
+       "e": "Vendredi 19 février."
+      },
+      {
+       "l": "Qui paie le deuxième transport ?",
+       "r": [
+        "brumelle",
+        "nous"
+       ],
+       "e": "Brumelle, puisque la rupture vient de chez nous."
+      }
+     ]
+    },
+    {
+     "id": "m3s6d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Écrire ce qui vient d’être décidé",
+     "travail": "m3-mail-reliquat",
+     "nom": "E-mail : livraison en deux fois",
+     "consigne": "Confirmez l’accord à M. Vidal. Il transférera votre message à son réceptionniste : les deux livraisons doivent se lire d’un coup d’œil. De 55 à 100 mots.",
+     "amorces": [
+      "Comme convenu par téléphone, …",
+      "Première livraison : …",
+      "Deuxième livraison : …",
+      "Le second transport est…"
+     ],
+     "min": 55,
+     "max": 100,
+     "verifs": [
+      "Les deux dates et les deux quantités",
+      "Le numéro de commande",
+      "Le transport offert pour le reliquat",
+      "Une seule phrase d’excuse"
+     ],
+     "depart": "Objet : \n\nBonjour Monsieur Vidal,\n\n",
+     "modele": "Objet : CMD-1203 : livraison en deux fois, les 11 et 19 février\n\nBonjour Monsieur Vidal,\n\nComme convenu par téléphone, votre commande de 100 boîtes de verveine-menthe sera livrée ainsi :\n\n- jeudi 11 février : 60 boîtes, à temps pour votre séminaire ;\n- vendredi 19 février : les 40 boîtes restantes.\n\nLe second transport est à notre charge. Chaque livraison aura sa facture, avec votre remise de 5 %.\n\nNous vous prions de nous excuser pour ce changement, et vous remercions de votre compréhension.\n\nCordialement,"
+    },
+    {
+     "id": "m3s6e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Le réceptionniste comprendrait-il ?",
+     "travail": "m3-mail-reliquat",
+     "sujet": "e-mail de confirmation après un appel, livraison en deux fois. Données exactes : CMD-1203, 100 boîtes de verveine-menthe, 60 livrées le jeudi 11 février, 40 le vendredi 19 février, second transport à la charge de Brumelle",
+     "criteres": {
+      "exactitude": "Dates et quantités exactes",
+      "lisibilite": "Lisible d’un coup d’œil",
+      "ton": "Ton professionnel",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m3s6f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Avant d’appeler : quantité disponible, nouvelle date, deux solutions.",
+      "« De quelle quantité avez-vous besoin, et pour quel jour ? »",
+      "Le reliquat est ce qui reste à livrer ; ici, son transport est à notre charge."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s7",
+   "jour": "Mardi",
+   "titre": "Où est passé le camion ?",
+   "couleur": "jaune",
+   "gommette": "telephone",
+   "resume": "Suivre un colis en retard, informer le client et protéger ses droits si un carton arrive abîmé.",
+   "etapes": [
+    {
+     "id": "m3s7r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s7a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Un client attendait 80 boîtes demain. Vous n’en avez que 50. Quelle question posez-vous d’abord ? Quelles solutions préparez-vous ?",
+     "reponse": "« De quelle quantité avez-vous besoin, et pour quel jour ? » Solutions : livraison partielle avec un reliquat, produit de remplacement, report de toute la commande, ou annulation."
+    },
+    {
+     "id": "m3s7b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Entre l’entrepôt et le client",
+     "texte": [
+      "Les colis sont partis, mais la vente n’est pas finie. Pour le client, il n’y a pas « Brumelle » et « le transporteur » : ==il y a vous==.",
+      "## Quand le suivi ne bouge plus",
+      "- **Vérifiez** le numéro de suivi et l’adresse sur le BL.\n- **Appelez le transporteur** avec le numéro d’expédition. Demandez où sont les colis, pourquoi, et le prochain créneau.\n- **Prévenez le client** même sans réponse complète, avec l’heure de votre prochain message.",
+      "> « Votre colis est bloqué à l’agence de Mulhouse. Je n’ai pas encore de nouvelle date. Je vous rappelle avant 15 h, même si je n’ai rien de nouveau. »",
+      "## Un carton abîmé : que doit faire le client ?",
+      "Le client ne refuse pas toujours la livraison. Il écrit des [[réserves|remarques précises, écrites sur le bon de livraison avant de signer]] : combien de cartons, quel dommage. Puis il prend des photos et vous prévient le jour même.",
+      "« Sous réserve de déballage » ne prouve rien : c’est trop vague. ==« 1 carton sur 5 écrasé, 3 boîtes ouvertes » est utilisable.==",
+      "Entre professionnels, le Code de commerce demande aussi une ==protestation motivée au transporteur, par lettre recommandée, dans les trois jours== (hors jours fériés) qui suivent la réception. Sans elle, on risque de perdre son recours. C’est pourquoi vous ne gardez jamais une photo de carton écrasé dans votre boîte mail jusqu’à vendredi : vous la transmettez à Inès tout de suite."
+     ]
+    },
+    {
+     "id": "m3s7c",
+     "phase": "mission",
+     "type": "ecoute",
+     "titre": "Le transporteur laisse un message",
+     "consigne": "Mardi 9 février, 11 h 40. Il s’agit de la commande de M. Klein : 50 boîtes, 5 cartons, promise pour aujourd’hui. Notez tout avant de répondre.",
+     "de": "Agence de transport",
+     "texte": "Bonjour, c’est l’agence de transport de Mulhouse, pour l’expédition sept cent quarante-deux, zéro dix-neuf. Le camion est tombé en panne ce matin. On a récupéré les cinq cartons, mais il y en a un qui est écrasé sur le côté. On peut livrer demain, mercredi, entre dix heures et midi. Si votre client préfère jeudi, il faut nous le dire avant seize heures aujourd’hui. Vous pouvez me joindre au zéro trois, cinquante-trois, zéro un, soixante-huit, quatorze. Merci.",
+     "q": [
+      {
+       "q": "Quel est le numéro d’expédition ?",
+       "r": [
+        "742019",
+        "742 019",
+        "742-019"
+       ],
+       "e": "Sept cent quarante-deux (742), zéro dix-neuf (019)."
+      },
+      {
+       "q": "Dans quel état sont les cartons ?",
+       "o": [
+        "Un carton sur cinq est écrasé",
+        "Cinq cartons sont écrasés",
+        "Un carton a été perdu pendant le trajet"
+       ],
+       "e": "« Il y en a un qui est écrasé » : un seul, sur les cinq récupérés."
+      },
+      {
+       "q": "Quel créneau est proposé pour demain ?",
+       "o": [
+        "Entre 10 h et midi",
+        "Entre 2 h et midi",
+        "À partir de 16 h"
+       ],
+       "e": "« Entre dix heures et midi. » Seize heures, c’est l’heure limite pour demander jeudi."
+      },
+      {
+       "q": "Que doit-on faire avant 16 h ?",
+       "o": [
+        "Dire si le client préfère jeudi",
+        "Confirmer la livraison de demain",
+        "Envoyer une photo du carton"
+       ],
+       "e": "Sans réponse, la livraison aura lieu mercredi. L’appel n’est nécessaire que pour choisir jeudi."
+      },
+      {
+       "q": "Écrivez le numéro à rappeler.",
+       "r": [
+        "03 53 01 68 14",
+        "0353016814"
+       ],
+       "e": "68 = soixante-huit, 14 = quatorze."
+      }
+     ]
+    },
+    {
+     "id": "m3s7d",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "M. Klein a appelé avant vous",
+     "travail": "m3-appel-retard",
+     "nom": "Appel : livraison en retard",
+     "qui": "M. Klein, Hôtel du Parc",
+     "ton": 0.8,
+     "debit": 1.1,
+     "tours": [
+      {
+       "dit": "Klein ! Il est midi, je n’ai rien reçu. Votre camion, il vient à pied ?",
+       "o": [
+        "Vous avez raison, il est en panne. J’ai les informations : vos cartons arrivent demain entre 10 h et midi.",
+        "Je comprends votre énervement, monsieur Klein, mais essayons de parler calmement tous les deux.",
+        "C’est le transporteur, pas nous. Nos cartons sont partis à l’heure lundi, et je peux vous envoyer le document qui le prouve."
+       ],
+       "e": "Il attend une information, pas de l’empathie récitée ni un coupable. Donnez-la dans la première phrase."
+      },
+      {
+       "dit": "Demain matin, je suis à l’extérieur. Personne ne pourra vérifier.",
+       "o": [
+        "Alors je demande jeudi, même créneau. Vous serez là pour ouvrir les cartons ?",
+        "Alors votre réceptionniste peut signer, cela n’a pas d’importance.",
+        "Alors je note demain quand même, car c’est le seul créneau que le transporteur me propose."
+       ],
+       "e": "Jeudi est possible jusqu’à 16 h. Et vous avez une raison d’insister sur sa présence : un carton est abîmé."
+      },
+      {
+       "dit": "Jeudi, je suis là. Pourquoi, il y a un problème avec les cartons ?",
+       "o": [
+        "Oui, un carton sur cinq est écrasé. Je préfère vous le dire maintenant.",
+        "Non, rien de spécial, c’est juste une vérification habituelle.",
+        "On verra jeudi. Avec un peu de chance, tout sera en bon état."
+       ],
+       "e": "Il le verrait jeudi, et comprendrait que vous le saviez. La confiance coûte plus cher qu’un carton."
+      },
+      {
+       "dit": "Et si les boîtes sont abîmées, qui paie ? Moi, je refuse tout.",
+       "o": [
+        "Vous gardez les quatre bons cartons. Les boîtes abîmées, nous les remplaçons ou nous faisons un avoir.",
+        "Vous pouvez tout refuser, puis nous étudierons votre dossier avec attention.",
+        "Vous signez normalement, comme si tout allait bien, et nous verrons ensuite directement avec l’assurance du transporteur."
+       ],
+       "e": "Tout refuser le laisserait sans tisane. Signer sans remarque ferait perdre la preuve."
+      },
+      {
+       "dit": "D’accord. Je fais quoi, exactement, jeudi ?",
+       "o": [
+        "Vous notez l’état du carton sur le bon avant de signer, vous prenez une photo, et vous m’appelez.",
+        "Vous écrivez « sous réserve de déballage » sur le bon, vous signez, puis vous ouvrez les cartons quand vous avez le temps.",
+        "Vous vérifiez vos cartons tranquillement et vous m’écrivez dans la semaine."
+       ],
+       "e": "Trois gestes, dans l’ordre. La formule « sous réserve de déballage » est trop vague pour servir de preuve."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Nouveau jour de livraison",
+       "r": [
+        "jeudi",
+        "11",
+        "jeudi 11"
+       ],
+       "e": "Jeudi 11 février, puisqu’il est absent mercredi."
+      },
+      {
+       "l": "Prévenir le transporteur avant…",
+       "r": [
+        "16",
+        "16h",
+        "16 h",
+        "seize"
+       ],
+       "e": "Après 16 h, la livraison de mercredi serait maintenue."
+      },
+      {
+       "l": "Nombre de cartons abîmés",
+       "r": [
+        "1",
+        "un"
+       ],
+       "e": "Un sur cinq."
+      },
+      {
+       "l": "Que doit écrire M. Klein, et où ?",
+       "o": [
+        "L’état du carton, sur le bon de livraison",
+        "« Sous réserve de déballage », sur le bon",
+        "Une lettre de refus complète, envoyée à Brumelle"
+       ],
+       "e": "Une remarque précise, avant la signature."
+      }
+     ]
+    },
+    {
+     "id": "m3s7e",
+     "phase": "mission",
+     "type": "tri",
+     "titre": "Une réserve qui prouve quelque chose",
+     "consigne": "Des clients ont écrit ces remarques avant de signer. Lesquelles pourrez-vous utiliser contre le transporteur ?",
+     "cats": [
+      "Précise, utilisable",
+      "Trop vague"
+     ],
+     "items": [
+      {
+       "t": "« 1 carton sur 5 écrasé côté droit, 3 boîtes ouvertes »",
+       "c": 0,
+       "e": "Nombre, dommage, contenu : tout y est."
+      },
+      {
+       "t": "« Sous réserve de déballage »",
+       "c": 1,
+       "e": "Elle ne décrit aucun dommage. Elle dit seulement que le client n’a pas encore regardé."
+      },
+      {
+       "t": "« 4 cartons reçus sur 5 annoncés »",
+       "c": 0,
+       "e": "Un manque chiffré, constaté devant le chauffeur."
+      },
+      {
+       "t": "« Colis en mauvais état »",
+       "c": 1,
+       "e": "Quel colis ? Quel état ? On ne peut pas chiffrer le dommage."
+      },
+      {
+       "t": "« Carton n° 2 mouillé, boîtes tachées, photo prise »",
+       "c": 0,
+       "e": "On sait quel carton, quel dommage, et une photo confirme."
+      },
+      {
+       "t": "« Client pas content »",
+       "c": 1,
+       "e": "C’est une opinion. Une réserve décrit un fait."
+      }
+     ]
+    },
+    {
+     "id": "m3s7f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Transmettre à Inès avant 16 h",
+     "travail": "m3-note-transport",
+     "nom": "Note : incident de transport",
+     "consigne": "Il est 12 h 15 et vous partez en réunion jusqu’à 17 h. Inès doit appeler le transporteur à votre place. Elle n’a rien suivi. De 45 à 90 mots.",
+     "amorces": [
+      "Peux-tu appeler… avant 16 h ?",
+      "Expédition n° …",
+      "Attention : un carton…"
+     ],
+     "min": 45,
+     "max": 90,
+     "verifs": [
+      "L’action et l’heure limite dès la première phrase",
+      "Le numéro d’expédition et le téléphone",
+      "Le nouveau jour demandé, et pourquoi",
+      "Le carton abîmé"
+     ],
+     "depart": "Bonjour Inès,\n\n",
+     "modele": "Bonjour Inès,\n\nPeux-tu appeler l’agence de transport avant 16 h, au 03 53 01 68 14 ? Il faut demander une livraison jeudi 11, entre 10 h et midi, au lieu de demain : M. Klein sera absent mercredi.\n\nExpédition 742019, 5 cartons de verveine-menthe pour l’Hôtel du Parc. Un carton est écrasé. M. Klein notera les dommages sur le bon et m’enverra une photo.\n\nVu la rupture, dis-moi aussi à partir de quand on pourrait remplacer jusqu’à 10 boîtes. Merci !"
+    },
+    {
+     "id": "m3s7g",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Inès a-t-elle tout pour appeler ?",
+     "travail": "m3-note-transport",
+     "sujet": "message interne pour déléguer un appel urgent. Données exactes : appeler l’agence de transport avant 16 h au 03 53 01 68 14, expédition 742019, 5 cartons pour l’Hôtel du Parc, livraison à déplacer de mercredi à jeudi 11 février entre 10 h et midi car M. Klein est absent mercredi, un carton écrasé",
+     "criteres": {
+      "action": "Action et limite visibles",
+      "exactitude": "Données exactes",
+      "concision": "Rien d’inutile",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m3s7h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Prévenir le client, même sans réponse complète, avec l’heure du prochain message.",
+      "Une réserve utile décrit : combien, quel dommage.",
+      "Un colis abîmé se signale le jour même : le recours contre le transporteur a un délai très court."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s8",
+   "jour": "Mercredi",
+   "titre": "« Remboursez-moi tout ! »",
+   "couleur": "orange",
+   "gommette": "bulle",
+   "resume": "Séparer ce que Brumelle doit de ce qu’elle peut offrir, et répondre à une réclamation écrite.",
+   "etapes": [
+    {
+     "id": "m3s8r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s8m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "m3s8a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Réparer, puis peut-être offrir",
+     "texte": [
+      "Au module 1, vous avez appris à calmer un client. Reste la question la plus difficile : ==que lui donner ?== Trop peu, et il part. Trop, et les autres demanderont la même chose.",
+      "## Deux gestes différents",
+      "- **Réparer** : le client a payé un produit qu’il n’a pas reçu en bon état. On remplace, ou on fait un avoir. C’est dû.\n- **Geste commercial** : on ajoute quelque chose pour le dérangement. C’est un choix, et Claire le valide.",
+      "Si vous mélangez les deux, le client croit que vous lui « offrez » ce que vous lui devez.",
+      "## La réponse en cinq phrases",
+      "- **Le fait**, sans discuter : « Deux cartons sont arrivés déchirés et 12 boîtes sont inutilisables. »\n- **Notre part** : « Ce n’est pas la qualité que nous vous devons. »\n- **La réparation**, avec un choix : un remplacement ou un avoir.\n- **La limite**, si la demande est trop large : « Les 88 autres boîtes étant intactes, elles restent facturées. »\n- **La suite** : une date, et ce que nous attendons de lui.",
+      "> À éviter : « Nous sommes sincèrement désolés pour ce désagrément et mettons tout en œuvre… »\n> Mieux : « Vos 12 boîtes de remplacement partent demain. Vous n’avez rien à renvoyer. »",
+      "## Le dossier avant la réponse",
+      "Commande, bon de livraison, photo, facture. ==Dix minutes de vérification évitent de promettre deux fois.== Et si le client a tort ? On le dit avec la preuve : « Le bon de livraison signé indique… »"
+     ]
+    },
+    {
+     "id": "m3s8b",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Dû, offert ou refusé ?",
+     "consigne": "Le dossier est vérifié : les faits sont exacts. Que fait Brumelle ?",
+     "cats": [
+      "Nous le devons",
+      "Geste possible, avec l’accord de Claire",
+      "Nous refusons, en expliquant"
+     ],
+     "items": [
+      {
+       "t": "Trois boîtes sont arrivées ouvertes. Le client a noté des réserves et veut trois nouvelles boîtes.",
+       "c": 0,
+       "e": "Il a payé trois boîtes utilisables. On remplace, puis on se tourne vers le transporteur."
+      },
+      {
+       "t": "La livraison a deux jours de retard. La cliente demande « un petit quelque chose ».",
+       "c": 1,
+       "e": "Le produit est bon, mais elle a été gênée. Une boîte offerte peut suffire : c’est un choix."
+      },
+      {
+       "t": "Un client a trop commandé en décembre. Il veut rendre 30 boîtes en février.",
+       "c": 2,
+       "e": "Il n’y a pas d’erreur de notre part. On peut proposer une idée pour les vendre, pas un avoir."
+      },
+      {
+       "t": "On a livré de la Nuit calme au lieu de la verveine-menthe commandée.",
+       "c": 0,
+       "e": "C’est notre erreur : échange complet, transport compris."
+      },
+      {
+       "t": "Une cliente fidèle depuis six ans a vécu deux incidents ce mois-ci. Les boîtes ont déjà été remplacées.",
+       "c": 1,
+       "e": "La réparation est faite. Un geste reconnaît la répétition."
+      },
+      {
+       "t": "Le client a signé sans remarque et annonce, cinq semaines plus tard, qu’il manquait un carton.",
+       "c": 2,
+       "e": "Trop tard et sans preuve. On explique avec le bon signé, sans l’accuser de mentir."
+      }
+     ]
+    },
+    {
+     "id": "m3s8c",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "Obtenir une décision de Claire",
+     "intro": "Mme Lutz a reçu CMD-1201 (40 tisane des Vosges, 20 Nuit calme, 299,62 € TTC). Un carton était mouillé : **8 boîtes de tisane des Vosges** sont perdues. Elle l’a noté sur le bon et envoyé une photo. Elle réclame le remboursement de toute la commande.",
+     "qui": "Claire Muller",
+     "tours": [
+      {
+       "dit": "J’ai vu passer un mail furieux de Mme Lutz. J’ai trois minutes. C’est grave ?",
+       "o": [
+        "Un carton mouillé : 8 boîtes perdues sur 60, noté sur le bon. Elle demande le total, 299,62 €.",
+        "Elle est très en colère : elle dit que c’est inadmissible, qu’en décembre c’était pareil et qu’elle ne commandera plus.",
+        "Je ne sais pas encore, je cherche le dossier. Je te transfère son mail pour que tu lises ?"
+       ],
+       "e": "Un fait, une proportion, une preuve, sa demande. Claire a trois minutes : vous lui donnez ce qu’il faut pour décider."
+      },
+      {
+       "dit": "OK. Tu proposes quoi ?",
+       "o": [
+        "Au choix : 8 boîtes remplacées, ou un avoir de 37,98 € TTC. Pas plus : 52 boîtes sont intactes.",
+        "Je te laisse décider, c’est toi qui la connais le mieux. Je ferai ce que tu voudras.",
+        "On rembourse tout : 299 €, ce n’est pas énorme, on garde une bonne cliente et on évite des discussions sans fin."
+       ],
+       "e": "Vous apportez une solution chiffrée. 8 × 4,50 = 36 € HT, soit 37,98 € TTC. Tout rembourser coûterait huit fois plus cher que le dommage."
+      },
+      {
+       "dit": "Bien. Et un geste ? C’est sa deuxième galère depuis décembre",
+       "o": [
+        "Deux boîtes de Nuit calme avec le remplacement : 10,40 € HT au tarif. Tu valides ?",
+        "10 % de remise sur toutes ses commandes de l’année. Tu valides ?",
+        "Un beau message d’excuse suffira, elle est plutôt compréhensive d’habitude et elle oubliera vite."
+       ],
+       "e": "Un geste ponctuel, visible et peu coûteux. Une remise annuelle se paie douze mois pour un seul carton."
+      },
+      {
+       "dit": "Validé pour les deux boîtes. Tu lui dis quoi sur le remboursement total ?",
+       "o": [
+        "Non, clairement, avec la raison : 52 boîtes sont intactes et restent facturées.",
+        "Rien : si je n’en parle pas, elle va sans doute oublier sa demande.",
+        "Que je n’ai pas le droit, que c’est toi qui refuses."
+       ],
+       "e": "Ne pas répondre à sa demande, c’est recevoir un deuxième mail. Et la décision se présente au nom de Brumelle, pas contre Claire."
+      }
+     ]
+    },
+    {
+     "id": "m3s8d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Répondre à Mme Lutz",
+     "travail": "m3-reponse-reclamation",
+     "nom": "Réponse à une réclamation",
+     "consigne": "Répondez à sa réclamation. Elle demande plus que ce que vous pouvez donner : dites non sur ce point sans perdre la cliente. De 90 à 150 mots.",
+     "document": {
+      "de": "Mme Lutz, Épicerie Lutz",
+      "objet": "INADMISSIBLE",
+      "texte": "Bonjour,\n\nUn carton trempé ! Huit boîtes de tisane des Vosges à jeter, et j’avais promis un panier cadeau à une cliente pour samedi. En décembre, déjà, vous étiez en retard.\n\nJe veux le remboursement complet de la commande CMD-1201, sinon je change de fournisseur.\n\nN. Lutz"
+     },
+     "aide": "Au choix de la cliente : 8 boîtes livrées vendredi, ou avoir de 37,98 € TTC. Claire a validé 2 boîtes de Nuit calme offertes. Rien à renvoyer.",
+     "amorces": [
+      "Vous avez raison : …",
+      "Je vous propose, au choix : …",
+      "En revanche, les 52 autres boîtes…",
+      "Pour que votre panier soit prêt samedi, …"
+     ],
+     "min": 90,
+     "max": 150,
+     "verifs": [
+      "Le fait reconnu dès le début",
+      "Un choix entre deux réparations",
+      "Un non clair au remboursement total, avec la raison",
+      "Le geste présenté à part",
+      "Son panier de samedi n’est pas oublié"
+     ],
+     "depart": "Objet : \n\nBonjour Madame Lutz,\n\n",
+     "modele": "Objet : CMD-1201 : vos 8 boîtes remplacées avant samedi\n\nBonjour Madame Lutz,\n\nVous avez raison : un carton est arrivé trempé et 8 boîtes sont inutilisables. Votre photo et votre remarque sur le bon le montrent clairement. Vous n’avez rien à renvoyer.\n\nJe vous propose, au choix :\n\n- 8 boîtes neuves, livrées vendredi, pour que votre panier soit prêt samedi ;\n- ou un avoir de 37,98 € TTC.\n\nEn revanche, je ne peux pas vous rembourser la commande entière, car les 52 autres boîtes sont intactes.\n\nC’est votre deuxième incident depuis décembre, et j’en ai parlé à Mme Muller. Nous ajoutons deux boîtes de Nuit calme, offertes, pour vous ou pour votre panier.\n\nPouvez-vous me donner votre choix avant 15 h ? Le colis partira ce soir.\n\nCordialement,"
+    },
+    {
+     "id": "m3s8e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Mme Lutz reste-t-elle cliente ?",
+     "travail": "m3-reponse-reclamation",
+     "sujet": "réponse écrite à une réclamation. Données exactes : CMD-1201, 8 boîtes de tisane des Vosges abîmées sur 60, au choix remplacement livré vendredi ou avoir de 37,98 € TTC, remboursement total refusé car 52 boîtes sont intactes, geste validé de 2 boîtes de Nuit calme, rien à renvoyer, la cliente a besoin des boîtes pour samedi",
+     "criteres": {
+      "reparation": "Réparation claire",
+      "refus": "Refus net et expliqué",
+      "ton": "Ton qui garde la cliente",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m3s8f",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Le même refus, au téléphone",
+     "consigne": "Mme Lutz rappelle : « Donc vous ne me remboursez pas ? » Répondez en 20 secondes. Commencez par la réponse, puis la raison, puis ce que vous faites pour elle.",
+     "modele": "Pas la commande entière, madame Lutz, car cinquante-deux boîtes sont en bon état. En revanche, les huit boîtes abîmées, je m’en occupe tout de suite : soit je vous les remplace vendredi, soit je vous fais un avoir. Pour votre panier de samedi, je vous conseille le remplacement. Qu’est-ce que vous préférez ?",
+     "grille": [
+      "J’ai répondu à sa question dès la première phrase",
+      "J’ai donné la raison en une seule phrase",
+      "J’ai fini par une question qui l’aide à choisir",
+      "Ma voix ne monte pas quand je refuse"
+     ]
+    },
+    {
+     "id": "m3s8g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Réparer est dû ; un geste commercial est un choix, validé par Claire.",
+      "À une responsable : le fait, la preuve, la demande, ma proposition chiffrée.",
+      "On répond à la demande du client, même quand la réponse est non."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s9",
+   "jour": "Jeudi",
+   "titre": "La facture que personne ne paie",
+   "couleur": "vert",
+   "gommette": "enveloppe",
+   "resume": "Lire un compte client, choisir qui relancer et obtenir une date de paiement.",
+   "etapes": [
+    {
+     "id": "m3s9r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s9a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Quelle est la différence entre réparer et faire un geste commercial ? Donnez un exemple de chaque chez Brumelle.",
+     "reponse": "Réparer, c’est rendre ce qui est dû : remplacer 8 boîtes mouillées ou faire un avoir. Un geste commercial est un plus que l’on choisit d’offrir, avec l’accord de Claire : par exemple, deux boîtes de Nuit calme."
+    },
+    {
+     "id": "m3s9b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Relancer sans casser la relation",
+     "texte": [
+      "Une vente n’est réelle que lorsqu’elle est payée. Mais ==la plupart des retards ont une cause banale== : facture perdue, référence manquante, comptable en congé. Votre premier objectif est de trouver cette cause.",
+      "## Avant de relancer",
+      "- La facture a-t-elle été **reçue**, à la bonne adresse ?\n- Y a-t-il un **litige** en cours ? Si le client conteste, on règle d’abord le litige.\n- A-t-il déjà payé une partie ? Regardez le **solde**, pas le montant d’origine.",
+      "## L’escalier de la relance",
+      "- **Quelques jours après l’échéance** : un message simple, avec la facture jointe. On suppose un oubli.\n- **Une à deux semaines** : un appel. On veut une date et un moyen de paiement.\n- **Ensuite** : un e-mail ferme, qui rappelle l’accord et fixe un délai.\n- **Enfin** : la [[mise en demeure|lettre formelle qui exige le paiement avant une date]], décidée par Paul et Claire.",
+      "Les délais exacts dépendent de l’entreprise. Ce qui compte : ==chaque marche est plus ferme, et chaque échange est daté.==",
+      "> « Je vous appelle au sujet de la facture 298, arrivée à échéance le 5 janvier. Savez-vous si le paiement est prévu ? »",
+      "## Et les pénalités ?",
+      "Entre professionnels, les pénalités de retard et l’indemnité de 40 € sont dues dès le premier jour de retard, sans rappel. En pratique, beaucoup d’entreprises ne les réclament pas tout de suite. N’en menacez jamais un client sans l’accord de Paul."
+     ]
+    },
+    {
+     "id": "m3s9c",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Le compte client, au 11 février",
+     "consigne": "Paul Weiss, comptable : « Voici les factures ouvertes. Dites-moi ce qui est vraiment en retard. Et ne relancez pas n’importe qui. » Nous sommes le **jeudi 11 février 2027**. Le montant de Té y Más est sans TVA : vous verrez pourquoi la semaine prochaine.",
+     "fichier": "factures-ouvertes.csv",
+     "colonnes": [
+      "Facture",
+      "Client",
+      "Échéance",
+      "Montant (€)",
+      "Déjà réglé (€)",
+      "Note"
+     ],
+     "lignes": [
+      [
+       "FA-2026-298",
+       "Hôtel du Parc",
+       "05/01/2027",
+       "274,30",
+       "0",
+       ""
+      ],
+      [
+       "FA-2026-311",
+       "Épicerie Lutz",
+       "20/01/2027",
+       "147,70",
+       "100,00",
+       "Paiement partiel le 21/01"
+      ],
+      [
+       "FA-2027-012",
+       "Hôtel Les Tilleuls",
+       "02/02/2027",
+       "379,80",
+       "0",
+       "Conteste 10 boîtes manquantes"
+      ],
+      [
+       "FA-2027-024",
+       "Té y Más",
+       "08/02/2027",
+       "416,00",
+       "0",
+       ""
+      ],
+      [
+       "FA-2027-019",
+       "Hôtel du Parc",
+       "20/02/2027",
+       "94,95",
+       "0",
+       ""
+      ],
+      [
+       "FA-2027-031",
+       "Bio Neudorf",
+       "28/02/2027",
+       "189,90",
+       "0",
+       ""
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Combien reste-t-il à payer sur la facture 311 ?",
+       "r": 47.7,
+       "tol": 0.01,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 147.7,
+         "m": "C’est le montant d’origine. L’épicerie a déjà réglé 100 €."
+        }
+       ],
+       "e": "147,70 − 100,00 = 47,70 €. Réclamer 147,70 € à une cliente qui a payé serait gênant."
+      },
+      {
+       "l": "Total en retard au 11 février",
+       "r": 1117.8,
+       "tol": 0.01,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 1402.65,
+         "m": "Vous avez compté des factures dont l’échéance n’est pas encore passée."
+        },
+        {
+         "v": 1217.8,
+         "m": "Déduisez les 100 € déjà réglés par l’Épicerie Lutz."
+        },
+        {
+         "v": 738,
+         "m": "Vous avez retiré la facture contestée. Elle est bien en retard, même si on ne la relance pas."
+        }
+       ],
+       "e": "274,30 + 47,70 + 379,80 + 416,00 = 1 117,80 €. Les factures 019 et 031 ne sont pas échues."
+      },
+      {
+       "l": "Montant que l’on peut relancer aujourd’hui, sans la facture contestée",
+       "r": 738,
+       "tol": 0.01,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 1117.8,
+         "m": "Les Tilleuls contestent : on règle d’abord la question des 10 boîtes."
+        },
+        {
+         "v": 838,
+         "m": "Pensez au paiement partiel de l’Épicerie Lutz."
+        }
+       ],
+       "e": "1 117,80 − 379,80 = 738,00 €."
+      },
+      {
+       "l": "Nombre de jours de retard de la facture 298",
+       "r": 37,
+       "tol": 0,
+       "u": "jours",
+       "pieges": [
+        {
+         "v": 36,
+         "m": "Il manque un jour : de l’échéance du 5 au 31 janvier, il y a 26 jours, puis 11 en février."
+        },
+        {
+         "v": 38,
+         "m": "Un jour de trop : le jour de l’échéance n’est pas un jour de retard."
+        }
+       ],
+       "e": "26 jours en janvier, plus 11 en février : 37 jours."
+      },
+      {
+       "l": "Quelle facture relancez-vous en premier ?",
+       "r": 298,
+       "tol": 0,
+       "prefixe": "FA-2026-",
+       "pieges": [
+        {
+         "v": 311,
+         "m": "22 jours de retard, mais il ne reste que 47,70 € et la cliente a déjà payé une grande partie."
+        },
+        {
+         "v": 24,
+         "m": "Le montant est plus élevé, mais trois jours de retard : un simple message suffit pour l’instant."
+        }
+       ],
+       "e": "C’est la plus ancienne, sans aucun paiement ni explication. Plus une facture vieillit, plus elle est difficile à récupérer."
+      }
+     ]
+    },
+    {
+     "id": "m3s9d",
+     "phase": "mission",
+     "type": "appel",
+     "sortant": true,
+     "titre": "Appeler la comptable de l’hôtel",
+     "travail": "m3-appel-impaye",
+     "nom": "Appel : relance de facture",
+     "intro": "Vous appelez pour FA-2026-298 : 274,30 €, échéance le 5 janvier. Un premier e-mail est resté sans réponse.",
+     "qui": "Mme Roussel, comptabilité de l’Hôtel du Parc",
+     "ton": 1.05,
+     "debit": 0.98,
+     "tours": [
+      {
+       "dit": "",
+       "o": [
+        "Bonjour madame Roussel, Brumelle à l’appareil. Je vous appelle au sujet de la facture 298, échue le 5 janvier.",
+        "Bonjour madame Roussel, Brumelle à l’appareil. Vous nous devez de l’argent depuis plus d’un mois.",
+        "Bonjour madame Roussel, Brumelle à l’appareil. J’appelle juste comme ça, pour faire un petit point sur vos factures, rien d’important."
+       ],
+       "e": "Un fait et une référence. « Vous nous devez de l’argent » accuse ; « juste comme ça » enlève toute importance à l’appel."
+      },
+      {
+       "dit": "La 298… Je ne la trouve pas. Vous êtes sûre de nous l’avoir envoyée ?",
+       "o": [
+        "Elle est partie le 6 décembre. Je vous la renvoie tout de suite : à quelle adresse e-mail ?",
+        "Oui, certaine. Elle s’est sans doute perdue dans votre service, cela arrive souvent.",
+        "Peut-être pas, c’est possible. Dans ce cas, le délai recommence aujourd’hui."
+       ],
+       "e": "Inutile de chercher qui l’a perdue. Vous enlevez l’obstacle pendant l’appel, et vous obtenez une adresse directe."
+      },
+      {
+       "dit": "compta@hotel-parc.exemple. Ah, je l’ai. Mais il n’y a pas notre numéro de commande, je ne peux pas la valider.",
+       "o": [
+        "C’est noté. Donnez-moi ce numéro, et je vous renvoie la facture avec la référence avant midi.",
+        "Ce n’est pas obligatoire. La facture est tout à fait valable sans ce numéro, vous pouvez donc la payer comme ça.",
+        "C’est à M. Klein de vous le donner. Voyez cela ensemble et rappelez-moi."
+       ],
+       "e": "Voilà la vraie cause du retard. Vous avez peut-être raison sur le fond, mais sa procédure bloque le paiement."
+      },
+      {
+       "dit": "C’est le HP 88. Avec ça, je peux la passer au prochain virement.",
+       "o": [
+        "Parfait. Et le prochain virement, il est prévu quel jour ?",
+        "Parfait. Alors, je peux considérer que la facture est réglée ?",
+        "Parfait. J’attends votre paiement dès que possible, alors."
+       ],
+       "e": "« Le prochain virement » n’est pas une date. Sans date, vous rappellerez dans deux semaines pour la même chose."
+      },
+      {
+       "dit": "Mardi. Mardi 16 février.",
+       "o": [
+        "274,30 € par virement, mardi 16 février. Je vous envoie un e-mail de confirmation.",
+        "Mardi 16, très bien. J’espère que cette fois sera vraiment la bonne.",
+        "Mardi 16. Et pouvez-vous y ajouter la facture 019, pour tout régler en une seule fois ?"
+       ],
+       "e": "Montant, moyen, date, trace écrite. La facture 019 n’est pas échue : la réclamer affaiblirait votre demande."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Pourquoi la facture n’était-elle pas payée ?",
+       "o": [
+        "Il manquait leur numéro de commande",
+        "L’hôtel n’avait pas assez d’argent pour la payer",
+        "M. Klein contestait le montant"
+       ],
+       "e": "Une cause banale, et facile à corriger."
+      },
+      {
+       "l": "Numéro de commande du client",
+       "r": [
+        "hp 88",
+        "hp88",
+        "88"
+       ],
+       "e": "HP 88, à ajouter sur le document renvoyé."
+      },
+      {
+       "l": "Date de paiement promise",
+       "r": [
+        "16",
+        "16 fevrier",
+        "16/02",
+        "mardi 16"
+       ],
+       "e": "Mardi 16 février."
+      },
+      {
+       "l": "Moyen de paiement",
+       "r": [
+        "virement"
+       ],
+       "e": "Un virement bancaire."
+      }
+     ]
+    },
+    {
+     "id": "m3s9e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "La trace écrite",
+     "travail": "m3-relance-facture",
+     "nom": "Relance de facture après un appel",
+     "consigne": "Envoyez à Mme Roussel l’e-mail promis. Ton aimable, mais il doit pouvoir servir de preuve si le virement n’arrive pas. De 50 à 95 mots.",
+     "amorces": [
+      "Suite à notre échange de ce matin, …",
+      "Vous trouverez ci-joint…",
+      "Vous m’avez indiqué…"
+     ],
+     "min": 50,
+     "max": 95,
+     "verifs": [
+      "Numéro, montant et échéance de la facture",
+      "La référence HP 88",
+      "La date de paiement qu’elle a donnée",
+      "La pièce jointe annoncée"
+     ],
+     "depart": "Objet : \n\nBonjour Madame Roussel,\n\n",
+     "modele": "Objet : Facture FA-2026-298 : virement prévu le 16 février\n\nBonjour Madame Roussel,\n\nSuite à notre échange de ce matin, vous trouverez ci-joint la facture FA-2026-298, d’un montant de 274,30 € TTC, échue le 5 janvier. Votre référence de commande est la HP 88.\n\nVous m’avez indiqué que le virement serait fait le mardi 16 février. Notre RIB figure en bas de la facture.\n\nS’il vous manque un document d’ici là, écrivez-moi directement. Merci pour votre aide.\n\nCordialement,"
+    },
+    {
+     "id": "m3s9f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Aimable, mais solide ?",
+     "travail": "m3-relance-facture",
+     "sujet": "e-mail de relance après un appel, qui garde une trace d’un engagement de paiement. Données exactes : facture FA-2026-298, 274,30 € TTC, échue le 5 janvier, référence client HP 88, virement promis le mardi 16 février, facture en pièce jointe",
+     "criteres": {
+      "exactitude": "Données exactes",
+      "engagement": "Engagement rappelé",
+      "ton": "Aimable et ferme",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m3s9g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Avant de relancer : facture reçue ? litige ? paiement partiel ?",
+      "Un appel de relance réussi se termine par une date, un montant et un moyen de paiement.",
+      "Pénalités et mise en demeure : jamais sans l’accord de Paul."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s10",
+   "jour": "Vendredi",
+   "titre": "« Parlez-moi d’un client difficile »",
+   "couleur": "bleu",
+   "gommette": "oiseau",
+   "resume": "Mélanger les incidents de la semaine et transformer votre entraînement en réponses d’entretien.",
+   "etapes": [
+    {
+     "id": "m3s10r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s10a",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Les incidents, mélangés",
+     "q": [
+      {
+       "q": "Un client a commandé 120 boîtes et en a reçu 85. Quel est le reliquat ?",
+       "r": [
+        "35",
+        "35 boîtes",
+        "trente-cinq"
+       ],
+       "e": "120 − 85 = 35 boîtes à livrer."
+      },
+      {
+       "q": "Un client conteste une facture et ne la paie pas. Votre première action :",
+       "o": [
+        "traiter la contestation avec le dossier",
+        "envoyer une relance plus ferme avec une date limite",
+        "demander l’indemnité de 40 €"
+       ],
+       "e": "Relancer un client qui attend une réponse de notre part aggrave le conflit. Le litige d’abord."
+      },
+      {
+       "q": "Une cliente a reçu deux boîtes cassées et vous dit : « Offrez-moi au moins le remplacement ! » Que répondez-vous ?",
+       "o": [
+        "« Le remplacement vous est dû. Il part demain. »",
+        "« Je vois si ma responsable accepte ce geste. »",
+        "« D’accord, je vous l’offre exceptionnellement. »"
+       ],
+       "e": "Présenter une réparation comme un cadeau agace le client, et brouille ce qui est dû et ce qui est offert."
+      },
+      {
+       "q": "Le client reçoit un carton déchiré. Que faut-il écrire sur le bon de livraison ?",
+       "o": [
+        "Le nombre de cartons abîmés et le dommage",
+        "La formule « sous réserve de déballage »",
+        "Le nom du chauffeur et l’heure du passage"
+       ],
+       "e": "Une réserve décrit un fait vérifiable."
+      },
+      {
+       "q": "« Je règle ça au plus vite. » Quelle question posez-vous au comptable du client ?",
+       "o": [
+        "« Pour quel jour le virement est-il prévu ? »",
+        "« Pourquoi cette facture n’a-t-elle pas encore été payée ? »",
+        "« Êtes-vous certain de pouvoir payer ? »"
+       ],
+       "e": "On cherche une date, pas une justification."
+      },
+      {
+       "q": "Vous n’avez pas encore l’information promise pour 15 h. À 15 h, vous :",
+       "o": [
+        "appelez quand même pour le dire",
+        "attendez d’avoir la réponse complète",
+        "envoyez l’information le lendemain matin"
+       ],
+       "e": "Tenir l’heure compte autant que la réponse. Donnez un nouveau moment."
+      }
+     ]
+    },
+    {
+     "id": "m3s10b",
+     "phase": "rappel",
+     "type": "appel",
+     "titre": "16 h 40, le dernier appel de la semaine",
+     "qui": "M. Keller, Le Comptoir d’Obernai",
+     "ton": 0.88,
+     "debit": 1.05,
+     "intro": "Le Comptoir d’Obernai attend **25 boîtes de verveine-menthe** promises pour aujourd’hui, vendredi 12. Vous découvrez dans l’ERP que personne ne l’a prévenu de la rupture. Prochaine livraison possible : **vendredi 19**.",
+     "tours": [
+      {
+       "dit": "Bonsoir. J’attends mes vingt-cinq boîtes depuis ce matin. Le livreur passe à quelle heure ?",
+       "o": [
+        "Il ne passera pas aujourd’hui, monsieur Keller. Et nous aurions dû vous prévenir lundi.",
+        "Je n’ai pas l’heure exacte, mais il est peut-être encore sur la route à cette heure-ci.",
+        "Vous n’avez pas reçu notre message ? Il y a une rupture depuis lundi, pourtant."
+       ],
+       "e": "Vous savez que le camion ne viendra pas. Le dire tout de suite, avec notre erreur, est la seule réponse tenable."
+      },
+      {
+       "dit": "Pardon ? Et je l’apprends comme ça, un vendredi soir ?",
+       "o": [
+        "Oui, et c’est notre erreur. De combien de boîtes avez-vous besoin pour ce week-end ?",
+        "Je comprends, mais je ne suis pas responsable : je viens moi-même de l’apprendre en ouvrant votre dossier.",
+        "Mme Muller devait vous appeler, je vais voir avec elle ce qui s’est passé."
+       ],
+       "e": "Une phrase d’excuse, puis la question qui permet d’agir. Le reste concerne l’organisation interne."
+      },
+      {
+       "dit": "Une dizaine, pour tenir jusqu’à mercredi. Après, je suis à sec.",
+       "o": [
+        "Je n’ai plus de verveine-menthe avant le 19. En Nuit calme, je peux livrer lundi, au même prix si ma responsable l’accepte.",
+        "Je vous envoie dix boîtes de Nuit calme lundi, au prix de la verveine-menthe, transport offert. C’est réglé, vous n’avez plus à vous en occuper.",
+        "Je n’ai plus rien avant le 19. Je vous conseille de chercher chez un concurrent pour ce week-end."
+       ],
+       "e": "Vous dites ce que vous savez, vous proposez un remplacement et vous n’accordez pas seule l’écart de prix (5,20 € contre 4,00 €)."
+      },
+      {
+       "dit": "Pourquoi pas, mes clients aiment bien le soir. Et le reste ?",
+       "o": [
+        "Les 25 boîtes de verveine-menthe le vendredi 19, ou seulement 15 si la Nuit calme suffit ?",
+        "Le reste sera normalement livré le 19, si notre fournisseur tient sa parole cette fois-ci et si la route est bonne.",
+        "Le reste, vous pourrez le commander à nouveau quand nous aurons du stock."
+       ],
+       "e": "Avec un remplacement de 10 boîtes, veut-il toujours 25 boîtes, ou 15 ? Sans cette question, vous risquez de livrer trop."
+      },
+      {
+       "dit": "Quinze, ça suffira.",
+       "o": [
+        "Donc 10 Nuit calme lundi 15, 15 verveine-menthe vendredi 19. Je vous confirme le prix avant 17 h 30.",
+        "C’est noté. Je m’en occupe lundi matin dès mon arrivée, et bon week-end !",
+        "Donc 15 Nuit calme lundi 15, 10 verveine-menthe vendredi 19. Je vous confirme tout cela par écrit avant 17 h 30."
+       ],
+       "e": "Produits, quantités, dates, et la seule question ouverte avec une heure. Attention à ne pas inverser 10 et 15 : relisez toujours votre récapitulatif."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Boîtes de Nuit calme à livrer lundi",
+       "r": [
+        "10",
+        "dix"
+       ],
+       "e": "Le remplacement, pour tenir jusqu’au 19."
+      },
+      {
+       "l": "Boîtes de verveine-menthe à livrer le 19",
+       "r": [
+        "15",
+        "quinze"
+       ],
+       "e": "25 − 10 = 15."
+      },
+      {
+       "l": "À faire valider par Claire",
+       "o": [
+        "Le prix du remplacement",
+        "La date du 19 février",
+        "Le motif de la rupture"
+       ],
+       "e": "10 boîtes à 4,00 € au lieu de 5,20 € : 12 € d’écart, donc une remise."
+      },
+      {
+       "l": "Rappeler avant…",
+       "r": [
+        "17 h 30",
+        "17h30",
+        "17:30",
+        "17 30"
+       ],
+       "e": "Une heure promise un vendredi soir se tient."
+      }
+     ]
+    },
+    {
+     "id": "m3s10c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "La question du client difficile",
+     "texte": [
+      "Pour un poste commercial ou ADV, vous l’aurez presque à coup sûr : ==« Racontez-moi une situation avec un client difficile. »== Le recruteur vérifie trois choses : votre calme, votre méthode, votre honnêteté.",
+      "## Si vous l’avez vécu",
+      "Un abonné agressif en commentaire, un client dans un petit travail, un membre d’une association : c’est un client difficile. Utilisez STAR. Gardez une seule phrase sur sa colère et trois sur ce que vous avez fait.",
+      "## Si vous ne l’avez pas vécu",
+      "Dites-le, puis montrez votre méthode. ==C’est une bonne réponse, pas un aveu.==",
+      "> « Je n’ai pas encore géré un client difficile en entreprise. Je m’y prépare avec des simulations. Dernièrement, un client réclamait 300 € pour un carton abîmé. J’ai vérifié le bon de livraison, chiffré le dommage à 38 €, puis proposé un remplacement ou un avoir. J’ai appris à répondre à la demande, même pour dire non. »",
+      "## Trois pièges",
+      "- **Critiquer le client** : « Il était fou. » Le recruteur imagine ce que vous direz de lui.\n- **Rester générale** : « Je reste toujours calme. » Une qualité sans scène ne prouve rien.\n- **Transformer la simulation en expérience** : « Chez Brumelle, je gérais… » Dites toujours « dans une simulation ». L’honnêteté se vérifie, et elle plaît."
+     ]
+    },
+    {
+     "id": "m3s10d",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Que retient le recruteur ?",
+     "q": [
+      {
+       "q": "« Avez-vous déjà utilisé un ERP ? » Vous n’en avez vu que dans cette formation.",
+       "o": [
+        "« Pas en entreprise. En simulation, j’ai saisi des devis et des avoirs. »",
+        "« Oui, j’ai utilisé celui de Brumelle pendant plusieurs semaines. »",
+        "« Non, mais j’apprends très vite tous les logiciels, je suis de la génération numérique. »"
+       ],
+       "e": "Vrai, précis, et vous montrez que vous comprenez à quoi sert l’outil. Présenter Brumelle comme un vrai employeur ne résisterait pas à la question suivante."
+      },
+      {
+       "q": "« Comment réagissez-vous sous pression ? »",
+       "o": [
+        "« Je trie : qui est bloqué, et avant quelle heure ? Un exemple… »",
+        "« Je suis très résistante au stress, cela ne me touche absolument pas. »",
+        "« Je préfère les environnements calmes, mais je m’adapte. »"
+       ],
+       "e": "Une méthode suivie d’un exemple. « Rien ne me touche » n’est jamais crédible."
+      },
+      {
+       "q": "« Un client vous insulte au téléphone. Que faites-vous ? »",
+       "o": [
+        "« Je lui demande de rester poli, puis j’en parle à mon responsable. »",
+        "« J’écoute jusqu’au bout sans rien dire, car le client a toujours raison. »",
+        "« Je raccroche, parce que personne n’a à accepter cela. »"
+       ],
+       "e": "Vous posez une limite et vous prévenez. Raccrocher sans avertir ou tout accepter inquiète un employeur."
+      },
+      {
+       "q": "Vous n’avez pas compris la question du recruteur. Vous dites :",
+       "o": [
+        "« Si je comprends bien, vous me demandez… ? »",
+        "« Oui, tout à fait, je suis d’accord avec vous. »",
+        "« Désolée, mon français n’est pas très bon. »"
+       ],
+       "e": "Vous reformulez, comme avec un client. C’est la compétence du poste, montrée en direct."
+      }
+     ]
+    },
+    {
+     "id": "m3s10e",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Votre réponse, sans texte",
+     "consigne": "« Racontez-moi une situation avec un client difficile. » Choisissez : une scène vraie, ou « je ne l’ai pas encore vécu » suivi d’une simulation annoncée comme telle. Une minute maximum, deux prises.",
+     "modele": "Je n’ai pas encore géré un client difficile en entreprise, mais je m’entraîne avec des simulations. La semaine dernière, une cliente demandait le remboursement complet de sa commande, parce que huit boîtes étaient abîmées. J’ai vérifié le bon de livraison et la photo. J’ai chiffré le dommage, puis j’ai proposé un remplacement ou un avoir. J’ai refusé le remboursement total, avec la raison. J’ai appris qu’un non bien expliqué rassure plus qu’une promesse vague.",
+     "grille": [
+      "J’ai dit clairement si c’était vécu ou simulé",
+      "Une seule phrase sur la colère du client",
+      "Mes actions sont précises",
+      "J’ai fini par ce que j’ai appris"
+     ]
+    },
+    {
+     "id": "m3s10f",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Quatre questions de comportement",
+     "situation": "Tu es recruteuse dans une PME française qui cherche une assistante ADV bilingue espagnol. Pose-moi quatre questions, une à la fois : un client difficile, une erreur que j’ai faite, une situation avec plusieurs urgences, un moment où j’ai dû dire non. Après chaque réponse, pose une question de suivi précise pour vérifier que l’exemple est vrai. Si je parle d’une simulation, accepte-la, mais demande ce que je ferais différemment en entreprise."
+    },
+    {
+     "id": "m3s10g",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Relire deux offres avec un œil d’ADV",
+     "consigne": "Reprenez deux offres. Soulignez les mots que vous comprenez maintenant (litiges, relance, reliquat, encours, avoir…). Choisissez celle qui vous correspond le mieux, envoyez ou relancez, puis mettez son statut à jour."
+    },
+    {
+     "id": "m3s10h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan de la semaine",
+     "points": [
+      "Rupture, transport, réclamation, impayé : le fait, la preuve, la solution, la date.",
+      "Je dis « dans une simulation » quand c’en est une.",
+      "Une question de comportement attend une scène, pas une qualité."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s11",
+   "jour": "Lundi",
+   "titre": "Bien parler espagnol ne suffit pas",
+   "couleur": "rose",
+   "gommette": "soleil",
+   "resume": "Passer d’un espagnol de conversation à un espagnol commercial, adapté à un client en Espagne.",
+   "etapes": [
+    {
+     "id": "m3s11r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s11m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "m3s11a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Votre langue, leur marché",
+     "texte": [
+      "L’espagnol est votre avantage. Mais après des semaines en français, deux risques apparaissent : ==traduire du français== et écrire comme à un ami. Un client de Valence remarque les deux.",
+      "## La forme, en Espagne",
+      "- **Asunto** : précis, avec la référence.\n- **Salutation** : « Hola, Andrés: » ou « Buenos días, Carmen: », suivie de ==deux points==, jamais d’une virgule.\n- **Fin** : « Un saludo, » ou « Un cordial saludo, ». « Cordialmente » existe, mais se voit moins en Espagne.\n- **Tú ou usted ?** Dans le petit commerce, le tutoiement arrive vite. Reprenez le registre du client. S’il vous écrit de « usted », restez-y.",
+      "## « Vosotros » ou « ustedes » ?",
+      "En Espagne, « vosotros » est normal avec un client qu’on tutoie, et « ustedes » est formel. En Amérique latine, « ustedes » sert dans tous les cas. Si « vosotros » ne vous est pas naturel, écrivez « ustedes » : c’est correct partout. ==Mais ne mélangez pas les deux dans le même message.==",
+      "## Les mots de l’ADV à ne pas calquer",
+      "- commande : **pedido** (« comanda », en Espagne, se dit au restaurant)\n- devis : **presupuesto**\n- acompte : **anticipo** ou **pago a cuenta**\n- éditer une facture : **emitir** una factura\n- règlement, au sens de paiement : **pago** (« reglamento » est un ensemble de règles)\n- échéance : **vencimiento**",
+      "> Calqué : « Le ruego de encontrar en pieza adjunta el devis. »\n> Naturel : « Le adjunto el presupuesto. »"
+     ]
+    },
+    {
+     "id": "m3s11b",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Valence ou Buenos Aires ?",
+     "consigne": "Ces phrases sont toutes correctes. Où les attend-on surtout ? Un client espagnol comprendra presque toujours, mais l’usage local rassure.",
+     "cats": [
+      "Surtout en Espagne",
+      "Surtout en Amérique latine",
+      "Partout"
+     ],
+     "items": [
+      {
+       "t": "« Le envío el albarán firmado. »",
+       "c": 0,
+       "e": "Albarán : le bon de livraison en Espagne. Ailleurs, le nom change selon le pays : remito, remisión, guía de despacho, nota de entrega."
+      },
+      {
+       "t": "« Le mando el remito con la mercadería. »",
+       "c": 1,
+       "e": "Remito est l’usage d’Argentine et d’Uruguay. En Espagne, on dit albarán et mercancía."
+      },
+      {
+       "t": "« Le adjunto la factura. »",
+       "c": 2,
+       "e": "Simple et naturel partout."
+      },
+      {
+       "t": "« ¿Me puede enviar una cotización? »",
+       "c": 1,
+       "e": "Très courant au Mexique, en Colombie ou au Chili. En Espagne, demandez un presupuesto ou una oferta."
+      },
+      {
+       "t": "« Os confirmo la fecha mañana. »",
+       "c": 0,
+       "e": "« Os » va avec « vosotros ». En Amérique latine : « Les confirmo la fecha mañana »."
+      },
+      {
+       "t": "« Emitimos una nota de crédito. »",
+       "c": 1,
+       "e": "En Espagne, le terme officiel est « factura rectificativa » ; à l’oral, on entend « un abono »."
+      },
+      {
+       "t": "« El plazo de entrega es de cinco días. »",
+       "c": 2,
+       "e": "Neutre : c’est la meilleure solution quand vous hésitez."
+      },
+      {
+       "t": "« Quedo atenta a sus comentarios. »",
+       "c": 1,
+       "e": "Fréquent en Colombie ou au Chili, par exemple. En Espagne : « Quedo a su disposición »."
+      }
+     ]
+    },
+    {
+     "id": "m3s11c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Du français du bureau à l’espagnol du client",
+     "intro": "Répondez en espagnol quand la question le demande. Les accents ne sont pas pénalisés ici, mais ils comptent dans vos e-mails.",
+     "q": [
+      {
+       "q": "En Espagne, comment appelle-t-on un devis ?",
+       "r": [
+        "presupuesto",
+        "un presupuesto",
+        "el presupuesto"
+       ],
+       "e": "« El presupuesto » désigne le devis, et aussi le budget. Le contexte fait la différence."
+      },
+      {
+       "q": "« L’échéance de la facture est le 3 avril. » En espagnol :",
+       "o": [
+        "« El vencimiento de la factura es el 3 de abril. »",
+        "« El plazo de la factura es para el 3 de abril. »",
+        "« La expiración de la factura es el 3 de abril. »"
+       ],
+       "e": "Une facture « vence » : la date est « el vencimiento ». « Plazo » désigne une durée : « un plazo de 30 días »."
+      },
+      {
+       "q": "En Espagne, « un abono » dans un dossier client est souvent :",
+       "o": [
+        "un avoir",
+        "un abonnement au magasin",
+        "un bon d’achat gratuit"
+       ],
+       "e": "« Abono » veut dire aussi « abonnement » ou « paiement ». À l’écrit, « factura rectificativa » évite le doute."
+      },
+      {
+       "q": "« Nous sommes en rupture de stock. » Quelle phrase est la plus claire pour tout hispanophone ?",
+       "o": [
+        "« Este producto está agotado. »",
+        "« Estamos en ruptura del producto. »",
+        "« Hemos roto el stock del producto. »"
+       ],
+       "e": "« Rotura de stock » s’emploie en logistique en Espagne. « Agotado » se comprend partout."
+      },
+      {
+       "q": "Un acheteur mexicain écrit « $1,250.50 ». Le montant est :",
+       "o": [
+        "mille deux cent cinquante, et cinquante centimes",
+        "un, et vingt-cinq centièmes environ",
+        "cent vingt-cinq mille, et cinquante centimes"
+       ],
+       "e": "Au Mexique, le point sépare les décimales. En Espagne, comme en France, on utilise la virgule ; dans les factures espagnoles, on voit souvent 1.250,50 €."
+      }
+     ]
+    },
+    {
+     "id": "m3s11d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Répondre à Andrés, en espagnol",
+     "travail": "m3-dossier-respuesta",
+     "nom": "Dossier Té y Más, 1 : première réponse",
+     "consigne": "Première pièce de votre **dossier client**. Andrés demande un prix, mais il manque des informations pour le calculer. Accusez réception, demandez ce qui manque, et répondez sur la remise sans rien promettre. **En espagnol**, de 80 à 150 mots. Chez Brumelle, un carton contient 10 boîtes.",
+     "document": {
+      "de": "Andrés, Té y Más",
+      "objet": "Promoción de primavera",
+      "texte": "Hola, buenos días:\n\nSoy Andrés, de Té y Más (Valencia). Se nos está acabando la Nuit calme y vamos a lanzar una promoción de primavera en nuestras dos tiendas.\n\nNecesitaríamos 20 cajas de Nuit calme y 10 de Verveine-menthe, a ser posible antes del 12 de marzo, porque la promoción empieza el 15. ¿Nos podéis enviar un presupuesto? Con este volumen esperamos un descuento en torno al 10 %.\n\nLa entrega sería en el almacén, no en la tienda. Ya os pasaré los datos.\n\nUn saludo,\nAndrés"
+     },
+     "aide": "Trois inconnues : « 20 cajas », ce sont des boîtes ou des cartons ? Quelle est l’adresse de l’entrepôt ? Quel est leur numéro de TVA (NIF-IVA) pour la facture ? Pour distinguer : « un estuche » est la petite boîte vendue au client, « una caja » le carton de transport.",
+     "amorces": [
+      "Gracias por tu mensaje.",
+      "Para prepararte el presupuesto, necesito…",
+      "¿Te refieres a… o a… ?",
+      "En cuanto al descuento, …"
+     ],
+     "min": 80,
+     "max": 150,
+     "verifs": [
+      "L’ambiguïté sur « cajas » est levée avec un exemple chiffré",
+      "L’adresse et les horaires de l’entrepôt sont demandés",
+      "Le NIF-IVA est demandé",
+      "La remise n’est ni promise ni refusée",
+      "Un seul registre du début à la fin"
+     ],
+     "depart": "Asunto: \n\nHola, Andrés:\n\n",
+     "modele": "Asunto: Presupuesto para vuestra promoción: tres datos por confirmar\n\nHola, Andrés:\n\nGracias por tu mensaje. Con mucho gusto os preparamos el presupuesto para la promoción del 15 de marzo.\n\nPara no equivocarnos, necesito confirmar tres datos:\n\n- Cantidad: cuando hablas de «20 cajas», ¿te refieres a cajas de transporte, con 10 estuches cada una (200 estuches en total), o a 20 estuches sueltos? Lo mismo para la Verveine-menthe.\n- Dirección del almacén y horario de recepción.\n- Vuestro NIF-IVA, para la factura.\n\nEn cuanto al descuento, lo consulto hoy con mi responsable y mañana te envío una respuesta concreta.\n\nUn saludo,"
+    },
+    {
+     "id": "m3s11e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Un Espagnol écrirait-il cela ?",
+     "travail": "m3-dossier-respuesta",
+     "sujet": "e-mail professionnel ÉCRIT EN ESPAGNOL à un client de Valence qui tutoie. Corrige l’espagnol (extraits et corrections en espagnol, règles expliquées en français). Repère surtout les calques du français, le mélange entre vosotros et ustedes, la ponctuation de la salutation (deux points) et les mots qui ne s’emploient pas en Espagne. À vérifier : la question sur « cajas » (carton de 10 boîtes, soit 200, ou 20 boîtes), l’adresse de l’entrepôt, le NIF-IVA, aucune remise promise",
+     "criteres": {
+      "complet": "Informations demandées",
+      "registre": "Registre cohérent",
+      "naturel": "Espagnol naturel, sans calque",
+      "prudence": "Rien de promis trop vite"
+     }
+    },
+    {
+     "id": "m3s11f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Salutation avec deux points, registre du client, un seul « vous » du début à la fin.",
+      "Presupuesto, pedido, albarán, factura, vencimiento, factura rectificativa.",
+      "Un mot ambigu comme « cajas » se vérifie avec un nombre."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s12",
+   "jour": "Mardi",
+   "titre": "Negociar sin prometer",
+   "couleur": "bleu",
+   "gommette": "theiere",
+   "resume": "Négocier en espagnol, chiffrer l’offre et l’envoyer à Andrés.",
+   "etapes": [
+    {
+     "id": "m3s12r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s12a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Traduisez pour un client en Espagne : le devis, la commande, le bon de livraison, l’échéance, l’avoir.",
+     "reponse": "El presupuesto, el pedido, el albarán, el vencimiento, la factura rectificativa (ou « el abono » à l’oral)."
+    },
+    {
+     "id": "m3s12b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Dire non à un prix, oui à une vente",
+     "texte": [
+      "Andrés demande 10 %. Claire accepte 8 %. Si vous annoncez seulement « 8 % », vous comparez deux nombres, et vous perdez. ==Parlez de ce que le client paie vraiment== : le prix livré dans son entrepôt.",
+      "## Trois mouvements",
+      "- **Reconnaître** : « Entiendo que compares ofertas. »\n- **Fixer** : « El 8 % es nuestro máximo para este volumen. »\n- **Élargir** : « Pero incluye el transporte hasta Valencia. »",
+      "Ensuite, taisez-vous et laissez-le répondre. Celui qui remplit le silence accorde souvent deux points de plus.",
+      "## Une remise a une contrepartie",
+      "On n’offre pas 8 % « parce que vous insistez ». On les lie à une condition : « un 8 % **a partir de** 300 estuches ». S’il réduit la quantité, la remise se rediscute.",
+      "## Au téléphone, d’un pays à l’autre",
+      "- **Espagne** : « ¿Dígame? » en décrochant, « Vale » pour dire d’accord, « Te lo mando ahora mismo ».\n- **Mexique** : « ¿Bueno? » en décrochant. « Ahorita » peut vouloir dire plus tard.\n- « **Coger** el teléfono » est banal en Espagne, mais vulgaire en Argentine ou au Mexique. « Contestar » ou « atender » passent partout.",
+      "> « Lo consulto con mi responsable y te digo algo hoy, antes de las cinco. » Cette phrase vaut mieux qu’un « Creo que no habrá problema » : la seconde s’entend comme un oui."
+     ]
+    },
+    {
+     "id": "m3s12c",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "Andrés négocie",
+     "travail": "m3-dossier-negociacion",
+     "nom": "Dossier Té y Más, 2 : négociation",
+     "intro": "Message de Claire : « OK pour **8 %** à partir de 300 boîtes, pas plus. Transport offert. Paiement à 30 jours. » Andrés vous écrit en espagnol, sur la messagerie professionnelle.",
+     "qui": "Andrés, Té y Más",
+     "tours": [
+      {
+       "dit": "Hola. Son cajas de transporte, sí: 200 estuches de Nuit calme y 100 de Verveine-menthe. ¿Qué descuento nos hacéis?",
+       "o": [
+        "Perfecto, 300 estuches. Con este volumen os podemos ofrecer un 8 %, transporte incluido.",
+        "Perfecto, 300 estuches. Creo que con el 10 % no habrá ningún problema.",
+        "Perfecto, 300 estuches. Del descuento es mejor que hables directamente con mi responsable, yo no llevo precios."
+       ],
+       "e": "Vous confirmez la quantité, vous donnez la remise validée et vous la liez au volume. « Creo que no habrá problema » sera lu comme un oui."
+      },
+      {
+       "dit": "¿Un 8 %? Otro proveedor me ofrece el 10 %.",
+       "o": [
+        "Entiendo que compares. ¿Su precio incluye el transporte hasta tu almacén? El nuestro sí.",
+        "Entonces te igualo el 10 %, pero tiene que quedar entre nosotros, por favor.",
+        "Pues seguro que su producto es peor que el nuestro. Con esa calidad, no me extraña que lo vendan más barato."
+       ],
+       "e": "Vous ne critiquez pas le concurrent et vous ne cédez pas : vous comparez le prix livré. C’est la bonne question."
+      },
+      {
+       "dit": "Mmm, no, el transporte va aparte. Vale, el 8 %. ¿Y el plazo? En Fallas cerramos el almacén.",
+       "o": [
+        "¿Qué días cerráis exactamente? Así reservo la entrega antes con logística.",
+        "Tranquilo, el plazo habitual es de unos diez días, así que hay tiempo de sobra.",
+        "Las Fallas son a mediados de marzo, ¿no? Entonces no debería haber ningún problema."
+       ],
+       "e": "Les Fallas, à Valence, ont lieu à la mi-mars : la ville tourne au ralenti. Vous demandez les dates exactes au lieu de les supposer."
+      },
+      {
+       "dit": "Del sábado 13 al domingo 21. Lo ideal sería recibirlo el miércoles 10.",
+       "o": [
+        "Lo compruebo con logística y te confirmo la fecha hoy mismo, en el presupuesto.",
+        "El miércoles 10, apuntado. Cuenta con ello sin falta, que yo me encargo personalmente.",
+        "El 10 lo veo difícil. ¿Y si lo entregamos el lunes 15, con más calma?"
+       ],
+       "e": "Une date se confirme avec Inès avant d’être promise. Et le lundi 15, l’entrepôt est fermé : il vient de vous le dire."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Nombre total de boîtes (estuches)",
+       "r": [
+        "300",
+        "trescientos",
+        "trois cents"
+       ],
+       "e": "200 de Nuit calme et 100 de verveine-menthe."
+      },
+      {
+       "l": "Remise acceptée, en %",
+       "n": 8,
+       "u": "%",
+       "e": "Le maximum fixé par Claire, à partir de 300 boîtes."
+      },
+      {
+       "l": "Date de livraison souhaitée",
+       "r": [
+        "10",
+        "10 mars",
+        "10 de marzo",
+        "miercoles 10"
+       ],
+       "e": "Mercredi 10 mars, à vérifier avec Inès."
+      },
+      {
+       "l": "L’entrepôt ferme à partir du…",
+       "r": [
+        "13",
+        "13 mars",
+        "13 de marzo",
+        "sabado 13"
+       ],
+       "e": "Du 13 au 21 mars, pour les Fallas."
+      }
+     ]
+    },
+    {
+     "id": "m3s12d",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Chiffrer DEV-310",
+     "consigne": "Préparez l’offre d’Andrés. Attention aux unités, et à l’ordre des calculs. La TVA sera étudiée demain : aujourd’hui, on s’arrête au total HT.",
+     "documents": [
+      {
+       "de": "Andrés, Té y Más",
+       "objet": "Datos para el presupuesto",
+       "texte": "Almacén: Té y Más, calle de los Naranjos 27, 46980 Paterna (Valencia). Recepción de 9 a 13 h.\n\nNIF-IVA: ESB00005678\n\n20 cajas de Nuit calme y 10 cajas de Verveine-menthe (10 estuches por caja)."
+      },
+      {
+       "de": "Inès Roth",
+       "objet": "Départ pour Valence",
+       "texte": "Stock OK pour les deux. Départ d’Alsace jeudi 4 mars, livraison à Paterna mercredi 10 mars, le matin.\n\nJe réserve seulement quand le devis est signé."
+      },
+      {
+       "de": "Tarif Brumelle",
+       "objet": "Prix HT par boîte",
+       "texte": "Nuit calme : 5,20 €\nVerveine-menthe : 4,00 €"
+      }
+     ],
+     "ecran": "ERP Brumelle · Nouveau devis · DEV-310",
+     "bouton": "Enregistrer le devis",
+     "champs": [
+      {
+       "l": "Montant brut, Nuit calme",
+       "n": 1040,
+       "u": "€",
+       "e": "200 × 5,20 = 1 040 €. Avec 20 au lieu de 200, le devis serait dix fois trop bas."
+      },
+      {
+       "l": "Montant brut, verveine-menthe",
+       "n": 400,
+       "u": "€",
+       "e": "100 × 4,00 = 400 €."
+      },
+      {
+       "l": "Montant de la remise (8 %)",
+       "n": 115.2,
+       "u": "€",
+       "e": "1 440 € × 8 % = 115,20 €."
+      },
+      {
+       "l": "Total HT, transport compris",
+       "n": 1324.8,
+       "u": "€",
+       "e": "1 440 − 115,20 = 1 324,80 €. Le transport est offert."
+      },
+      {
+       "l": "Lieu de livraison",
+       "r": [
+        "paterna"
+       ],
+       "e": "L’entrepôt est à Paterna, près de Valence, pas à l’adresse des boutiques."
+      },
+      {
+       "l": "Quand le stock sera-t-il réservé ?",
+       "o": [
+        "À la signature du devis",
+        "À l’envoi du devis",
+        "À la réception du paiement"
+       ],
+       "e": "Inès l’a écrit. Andrés doit donc signer assez tôt : c’est un argument à lui donner."
+      }
+     ]
+    },
+    {
+     "id": "m3s12e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Enviar el presupuesto",
+     "travail": "m3-dossier-oferta",
+     "nom": "Dossier Té y Más, 3 : offre en espagnol",
+     "consigne": "Envoyez l’offre à Andrés, **en espagnol**. Il doit pouvoir décider sans ouvrir la pièce jointe. L’offre est valable jusqu’au 28 février. De 90 à 160 mots.",
+     "aide": "DEV-310. 200 estuches de Nuit calme : 1 040 €. 100 de Verveine-menthe : 400 €. Remise 8 % : − 115,20 €. Total sans TVA : 1 324,80 €, transport compris. Livraison à Paterna le mercredi 10 mars au matin. Paiement à 30 jours, date de facture. Stock réservé à la signature.",
+     "amorces": [
+      "Tal como hablamos, te adjunto…",
+      "El total asciende a…",
+      "La oferta es válida hasta…",
+      "Si te parece bien, …"
+     ],
+     "min": 90,
+     "max": 160,
+     "verifs": [
+      "Quantités en estuches et en cajas",
+      "Remise, total sans TVA et transport inclus",
+      "La date, reliée à la fermeture des Fallas",
+      "Validité et conditions de paiement",
+      "Ce qu’il doit faire pour accepter"
+     ],
+     "depart": "Asunto: \n\nHola, Andrés:\n\n",
+     "modele": "Asunto: Presupuesto DEV-310: 300 estuches, entrega el 10 de marzo\n\nHola, Andrés:\n\nTal como hablamos, te adjunto el presupuesto DEV-310:\n\n- 200 estuches de Nuit calme (20 cajas): 1040,00 €\n- 100 estuches de Verveine-menthe (10 cajas): 400,00 €\n- Descuento del 8 %: −115,20 €\n- Total sin IVA: 1324,80 €, transporte incluido\n\nLa entrega en vuestro almacén de Paterna está prevista para el miércoles 10 de marzo por la mañana, antes del cierre por Fallas. El pago es a 30 días desde la fecha de la factura y la oferta es válida hasta el 28 de febrero.\n\nSi te parece bien, devuélveme el presupuesto firmado esta semana: el stock se reserva con la firma.\n\nQuedo a tu disposición para cualquier duda.\n\nUn saludo,"
+    },
+    {
+     "id": "m3s12f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Andrés peut-il dire oui tout de suite ?",
+     "travail": "m3-dossier-oferta",
+     "sujet": "offre commerciale ÉCRITE EN ESPAGNOL à un client de Valence qui tutoie. Corrige l’espagnol (extraits et corrections en espagnol, règles en français), en signalant les calques du français et les usages d’Amérique latine peu courants en Espagne, sans les traiter comme des fautes. Données exactes : DEV-310, 200 estuches de Nuit calme (1040 €), 100 de Verveine-menthe (400 €), remise 8 % soit 115,20 €, total 1324,80 € sans TVA, transport inclus, livraison à Paterna le mercredi 10 mars au matin, valable jusqu’au 28 février, paiement à 30 jours, stock réservé à la signature",
+     "criteres": {
+      "exactitude": "Chiffres et dates exacts",
+      "decision": "Il sait quoi faire",
+      "naturel": "Espagnol naturel, sans calque",
+      "registre": "Registre cohérent"
+     }
+    },
+    {
+     "id": "m3s12g", "langue": "es",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Dejar un mensaje a Andrés",
+     "consigne": "Andrés ne décroche pas. Laissez un message **en espagnol**, 25 secondes : qui vous êtes, le devis envoyé, le total, ce que vous attendez. Articulez les chiffres.",
+     "modele": "Hola, Andrés, buenos días. Te llamo de Brumelle, de atención al cliente. Acabo de enviarte el presupuesto para la promoción de primavera: trescientos estuches, con un ocho por ciento de descuento. El total es de mil trescientos veinticuatro euros con ochenta, sin IVA y con el transporte incluido. Si te parece bien, mándame el presupuesto firmado esta semana y reservamos el stock. Cualquier duda, me llamas. ¡Un saludo!",
+     "grille": [
+      "J’ai dit mon entreprise et la raison de l’appel",
+      "J’ai dit le total lentement",
+      "J’ai terminé par une demande précise",
+      "Aucun mot français ne s’est glissé dans mes phrases"
+     ]
+    },
+    {
+     "id": "m3s12h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Comparer un prix livré, pas un pourcentage.",
+      "Une remise se lie à une condition ; une date se vérifie avant d’être promise.",
+      "« Te digo algo hoy, antes de las cinco » engage ; « creo que no habrá problema » piège."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s13",
+   "jour": "Mercredi",
+   "titre": "Vendre sans TVA, mais pas sans preuve",
+   "couleur": "jaune",
+   "gommette": "maison",
+   "resume": "Vérifier si une vente vers l’Espagne peut être facturée sans TVA, et savoir qui paie quoi pendant le transport.",
+   "etapes": [
+    {
+     "id": "m3s13r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s13m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "m3s13a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "La TVA quand la marchandise part en Espagne",
+     "texte": [
+      "Vous facturez une boutique française avec 5,5 % de TVA. Pour une boutique espagnole, vous pouvez souvent facturer ==sans TVA française==. C’est une « livraison intracommunautaire » : le client déclare lui-même la TVA dans son pays.",
+      "## Quatre conditions à réunir",
+      "- Le client est un **professionnel**, avec un numéro de TVA d’un autre pays de l’Union.\n- Ce numéro est **valide** le jour de la vente. On le vérifie sur [[VIES|service gratuit de la Commission européenne qui dit si un numéro de TVA est valide]].\n- La marchandise **quitte vraiment la France**, et on peut le prouver : document de transport, bon de livraison signé.\n- Paul **déclare** la vente dans l’état récapitulatif TVA.",
+      "==S’il manque une condition, Brumelle peut devoir payer elle-même la TVA qu’elle n’a pas facturée.== Vous n’êtes pas fiscaliste, mais vous êtes la première à voir le numéro.",
+      "## Sur la facture",
+      "Les deux numéros de TVA, aucune TVA, et une mention : « Exonération de TVA, article 262 ter, I du Code général des impôts ».",
+      "## Le piège espagnol",
+      "Une entreprise espagnole a un NIF, par exemple B00005678. Pour acheter sans TVA dans l’Union, elle doit être inscrite au « Registro de Operadores Intracomunitarios » (ROI). Son **NIF-IVA** commence alors par ES : ESB00005678. ==Ajouter « ES » soi-même ne suffit pas : seul VIES le confirme.==",
+      "> « ¿Me puede facilitar su NIF-IVA? Es el número con ES delante, el que figura en el VIES. »",
+      "Et pour un particulier espagnol ? Ces règles ne s’appliquent pas : demandez à Paul."
+     ]
+    },
+    {
+     "id": "m3s13b",
+     "phase": "lecon",
+     "type": "fiche",
+     "titre": "Deux clientes, deux factures",
+     "consigne": "Paul veut deux réponses avant de facturer. Vérifiez chaque dossier. Une seule des deux ventes est prête.",
+     "documents": [
+      {
+       "de": "Té y Más, Paterna",
+       "objet": "DEV-310, accord oral, commande attendue",
+       "texte": "Total : 1 324,80 € HT\nNIF-IVA : ESB00005678\n\nVérification VIES du 17/02/2027 : numéro valide, nom et adresse conformes\n\nTransport organisé par Brumelle, livraison le 10 mars"
+      },
+      {
+       "de": "Herboristería Sol, Séville",
+       "objet": "CMD-1212",
+       "texte": "60 boîtes de verveine-menthe à 4,00 € HT, livraison offerte\nNIF communiqué : B00009012\n\nVérification VIES du 17/02/2027, avec le préfixe ES : numéro non valide\n\nTransport organisé par Brumelle, livraison le 25 février"
+      }
+     ],
+     "ecran": "ERP Brumelle · Contrôle avant facturation · Union européenne",
+     "bouton": "Transmettre à Paul",
+     "champs": [
+      {
+       "l": "Té y Más : TVA française à facturer",
+       "n": 0,
+       "u": "€",
+       "e": "Professionnel, numéro valide, marchandise livrée en Espagne : les conditions sont réunies."
+      },
+      {
+       "l": "Té y Más : preuve à garder après la livraison",
+       "o": [
+        "Le document de transport et le bon signé",
+        "La copie du devis signé par Andrés",
+        "Une photo des cartons avant le départ d’Alsace"
+       ],
+       "e": "Il faut prouver que la marchandise a quitté la France. Un devis signé prouve seulement l’accord sur le prix."
+      },
+      {
+       "l": "Herboristería Sol : total HT",
+       "n": 240,
+       "u": "€",
+       "e": "60 × 4,00 = 240 €."
+      },
+      {
+       "l": "Herboristería Sol : total à payer si le numéro reste invalide",
+       "n": 253.2,
+       "u": "€",
+       "e": "240 € + 5,5 % de TVA française (13,20 €) = 253,20 €."
+      },
+      {
+       "l": "Que faites-vous d’abord pour Séville ?",
+       "o": [
+        "Je demande à Carmen de vérifier son numéro",
+        "Je facture sans TVA, le numéro arrivera après",
+        "J’annule la commande, le client n’est pas en règle"
+       ],
+       "e": "Le numéro doit être valide au moment de la vente. Et une boutique qui n’a pas fait l’inscription n’a rien fait d’illégal : elle peut encore la demander."
+      }
+     ]
+    },
+    {
+     "id": "m3s13c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Incoterms : où s’arrête notre responsabilité ?",
+     "texte": [
+      "Trois lettres et un lieu, écrits sur le devis, répondent à deux questions : ==qui paie le transport, et qui supporte la perte si le camion a un accident ?== Ces règles internationales sont publiées par la Chambre de commerce internationale. La version en vigueur est celle de 2020.",
+      "- **EXW** (à l’usine) : le client vient chercher les cartons en Alsace. Tout est pour lui, dès le quai.\n- **FCA** (franco transporteur) : nous remettons les cartons au transporteur choisi par le client. À partir de là, c’est pour lui.\n- **DAP** (rendu au lieu de destination) : nous payons et nous supportons les risques jusqu’à l’adresse convenue.\n- **DDP** (rendu droits acquittés) : comme DAP, et nous payons aussi les droits et taxes d’importation. Utile hors de l’Union, à manier avec prudence.",
+      "> Pour Andrés : « DAP Paterna, calle de los Naranjos 27, Incoterms 2020 ». Si un carton est écrasé avant l’arrivée, c’est à Brumelle de s’en occuper.",
+      "==Toujours un lieu précis après les trois lettres.== « DAP Espagne » ne veut rien dire. Et l’incoterm ne fixe ni la date de paiement, ni le moment où le client devient propriétaire."
+     ]
+    },
+    {
+     "id": "m3s13d",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Qui paie, qui prouve ?",
+     "q": [
+      {
+       "q": "Karim a vendu « EXW Strasbourg » à une boutique de Bilbao. Qui organise et paie le camion ?",
+       "o": [
+        "La boutique",
+        "Brumelle",
+        "Les deux, à parts égales"
+       ],
+       "e": "En EXW, le vendeur met la marchandise à disposition chez lui. Le reste est pour l’acheteur."
+      },
+      {
+       "q": "Vente DAP Barcelone. Les cartons tombent du camion près de Lyon. Qui supporte la perte vis-à-vis de l’autre ?",
+       "o": [
+        "Brumelle, le vendeur",
+        "La cliente de Barcelone",
+        "Personne avant la facture"
+       ],
+       "e": "En DAP, le risque passe à l’acheteur seulement à l’arrivée. Brumelle se retourne ensuite contre le transporteur."
+      },
+      {
+       "q": "Un client espagnol dit : « Mon numéro est en cours, facturez sans TVA et je vous l’envoie plus tard. » Vous répondez :",
+       "o": [
+        "que la facture sans TVA attend un numéro valide",
+        "que c’est d’accord s’il l’envoie dans le mois",
+        "que les ventes en Espagne sont toujours sans TVA"
+       ],
+       "e": "Le numéro doit être valide à la date de l’opération. Une promesse ne remplace pas la vérification."
+      },
+      {
+       "q": "Quel service gratuit permet de vérifier un numéro de TVA européen ?",
+       "r": [
+        "vies",
+        "le vies",
+        "le site vies"
+       ],
+       "e": "VIES, de la Commission européenne. Gardez une trace datée de la vérification."
+      },
+      {
+       "q": "Un collègue écrit « DAP Espagne » sur un devis. Que manque-t-il ?",
+       "o": [
+        "Une adresse ou un lieu précis",
+        "Le nom du transporteur et sa ville de départ",
+        "Le taux de TVA espagnol"
+       ],
+       "e": "Le lieu fixe jusqu’où nous payons et où le risque change de main. « Espagne » laisse mille kilomètres de doute."
+      }
+     ]
+    },
+    {
+     "id": "m3s13e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Écrire à Carmen, de « usted »",
+     "travail": "m3-mail-nif",
+     "nom": "Demande de NIF-IVA, en espagnol formel",
+     "consigne": "Demandez à Carmen de vérifier son numéro. Elle risque de se sentir accusée, ou de croire que sa commande est annulée. **En espagnol**, avec « usted », de 80 à 140 mots.",
+     "document": {
+      "de": "Carmen, Herboristería Sol",
+      "objet": "Pedido CMD-1212",
+      "texte": "Buenos días:\n\nLe confirmo el pedido de 60 estuches de Verveine-menthe. Nuestro NIF es B00009012. Le agradecería que me enviara la factura sin IVA, como hacen otros proveedores europeos.\n\n¿Me puede confirmar que la entrega se mantiene para el 25 de febrero?\n\nAtentamente,\nCarmen"
+     },
+     "aide": "Le numéro n’apparaît pas comme valide dans VIES. Demander une vérification avec sa « gestoría » (en Espagne, le cabinet qui s’occupe des démarches ; ailleurs, on dira plutôt « su contador »). Sans numéro valide : TVA française de 5,5 %, soit 253,20 € au lieu de 240 €. Réponse souhaitée avant lundi 22 février. Le stock reste réservé.",
+     "amorces": [
+      "Gracias por su pedido.",
+      "Al consultar su número en el VIES, …",
+      "¿Podría comprobar con su gestoría si…?",
+      "Mientras tanto, …"
+     ],
+     "min": 80,
+     "max": 140,
+     "verifs": [
+      "« Usted » du début à la fin",
+      "Le problème est décrit sans accuser",
+      "Ce qui se passe sans numéro valide, avec les montants",
+      "Une date de réponse",
+      "Sa question sur la livraison a une réponse"
+     ],
+     "depart": "Asunto: \n\nBuenos días, Carmen:\n\n",
+     "modele": "Asunto: Pedido CMD-1212: comprobación de su NIF-IVA\n\nBuenos días, Carmen:\n\nGracias por su pedido. La entrega se mantiene para el 25 de febrero y sus 60 estuches ya están reservados.\n\nAl preparar la factura, hemos consultado su número en el VIES y, por ahora, no figura como válido para compras intracomunitarias. ¿Podría comprobar con su gestoría si la empresa está inscrita en el Registro de Operadores Intracomunitarios?\n\nCon un NIF-IVA válido, la factura será de 240 €, sin IVA. En caso contrario, tendremos que aplicar el IVA francés del 5,5 %, es decir, un total de 253,20 €.\n\nLe agradecería que me respondiera antes del lunes 22 de febrero. Quedo a su disposición para cualquier duda.\n\nUn cordial saludo,"
+    },
+    {
+     "id": "m3s13f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Carmen se sent-elle accusée ?",
+     "travail": "m3-mail-nif",
+     "sujet": "e-mail formel ÉCRIT EN ESPAGNOL, avec usted, à une cliente de Séville. Corrige l’espagnol (extraits et corrections en espagnol, règles en français) et signale les calques du français. Données exactes : CMD-1212, 60 estuches de Verveine-menthe, NIF B00009012 non valide dans VIES, 240 € sans TVA avec un numéro valide, sinon 253,20 € avec la TVA française de 5,5 %, réponse avant le lundi 22 février, livraison maintenue le 25 février, stock réservé",
+     "criteres": {
+      "exactitude": "Données exactes",
+      "tact": "Problème dit sans accuser",
+      "registre": "Usted constant",
+      "naturel": "Espagnol naturel, sans calque"
+     }
+    },
+    {
+     "id": "m3s13g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Sans TVA : client professionnel, numéro valide dans VIES, marchandise sortie de France, vente déclarée.",
+      "EXW : tout est pour le client. DAP : nous allons jusqu’à l’adresse convenue.",
+      "En cas de doute sur la TVA, la réponse est : « Je vérifie avec notre comptable. »"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s14",
+   "jour": "Jeudi",
+   "titre": "Le dossier Té y Más",
+   "couleur": "vert",
+   "gommette": "cible",
+   "resume": "Trouver ce qui ne correspond pas dans une vraie pile de documents, puis confirmer en espagnol.",
+   "etapes": [
+    {
+     "id": "m3s14r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s14a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Un bon de commande arrive d’Espagne. Sans regarder, listez tout ce que vous contrôlez avant de confirmer. Visez six points.",
+     "reponse": "Le prix et la remise ; les produits ; les quantités et l’unité (boîtes ou cartons) ; l’adresse de livraison ; l’adresse de facturation ; la date possible (stock, transport, fermetures) ; le numéro de TVA dans VIES ; l’incoterm et son lieu."
+    },
+    {
+     "id": "m3s14b",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "La commande dit presque la même chose",
+     "consigne": "Andrés n’a pas renvoyé le devis signé : il a envoyé son propre bon de commande. Comparez-le avec DEV-310, ligne par ligne. **Deux** points ne correspondent pas.",
+     "documents": [
+      {
+       "de": "DEV-310, Brumelle",
+       "objet": "Té y Más, valable jusqu’au 28/02/2027",
+       "texte": "200 boîtes de Nuit calme à 5,20 € : 1 040,00 €\n100 boîtes de verveine-menthe à 4,00 € : 400,00 €\nRemise 8 % : − 115,20 €\nTotal : 1 324,80 € HT, transport compris\n\nDAP Paterna, calle de los Naranjos 27\nLivraison : mercredi 10 mars\nPaiement : 30 jours, date de facture"
+      },
+      {
+       "de": "Té y Más",
+       "objet": "Pedido n.º 2027-064",
+       "texte": "20 cajas de Nuit calme (200 estuches): 1.040,00 €\n10 cajas de Verveine-menthe (100 estuches): 400,00 €\nDescuento 10 %: −144,00 €\nTotal sin IVA: 1.296,00 €, transporte incluido\n\nEntrega: calle de los Naranjos 27, Paterna, miércoles 10 de marzo\nPago: 60 días desde la fecha de la factura\n\nNIF-IVA: ESB00005678"
+      }
+     ],
+     "ecran": "ERP Brumelle · Commande client · CMD-1215 · En attente",
+     "bouton": "Enregistrer l’analyse",
+     "champs": [
+      {
+       "l": "Premier écart",
+       "o": [
+        "La remise",
+        "Les quantités",
+        "Le lieu de livraison"
+       ],
+       "e": "10 % au lieu de 8 %. Les quantités sont exprimées autrement (cajas, estuches), mais elles sont identiques."
+      },
+      {
+       "l": "Différence sur le total HT",
+       "n": 28.8,
+       "u": "€",
+       "e": "1 324,80 − 1 296,00 = 28,80 €."
+      },
+      {
+       "l": "Second écart",
+       "o": [
+        "Le délai de paiement",
+        "La date de livraison",
+        "Le numéro de TVA"
+       ],
+       "e": "60 jours au lieu de 30. C’est légalement possible entre professionnels si les deux parties l’acceptent, mais ce n’est pas ce que nous avons proposé."
+      },
+      {
+       "l": "Que faites-vous de la commande ?",
+       "o": [
+        "Je la laisse en attente et j’écris à Andrés",
+        "Je la valide aux conditions de notre devis",
+        "Je la valide à ses conditions, l’écart est petit"
+       ],
+       "e": "Dans les deux autres cas, l’un des deux découvre l’écart sur la facture. Un accord se lit de la même façon des deux côtés."
+      },
+      {
+       "l": "Date limite pour qu’il accepte notre offre",
+       "r": [
+        "28/02",
+        "28 fevrier",
+        "28/02/2027",
+        "28 de febrero",
+        "28"
+       ],
+       "e": "Le 28 février. Après, le prix et la remise peuvent changer."
+      }
+     ]
+    },
+    {
+     "id": "m3s14c",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Aclarar antes de confirmar",
+     "travail": "m3-dossier-confirmacion",
+     "nom": "Dossier Té y Más, 4 : clarification en espagnol",
+     "consigne": "Écrivez à Andrés, **en espagnol**. Vous voulez la commande, mais aux conditions du devis. Peut-être une erreur, peut-être un essai : ne tranchez pas. De 85 à 150 mots.",
+     "amorces": [
+      "Muchas gracias por el pedido.",
+      "He visto dos diferencias con nuestro presupuesto: …",
+      "¿Me confirmas que… ?",
+      "En cuanto tenga tu respuesta, …"
+     ],
+     "min": 85,
+     "max": 150,
+     "verifs": [
+      "Un merci, puis le sujet",
+      "Les deux écarts, avec les bons chiffres",
+      "Aucune accusation",
+      "Ce qu’il doit renvoyer, et avant quand",
+      "Pourquoi c’est pressé : la livraison du 10 mars"
+     ],
+     "depart": "Asunto: \n\nHola, Andrés:\n\n",
+     "modele": "Asunto: Vuestro pedido 2027-064: dos puntos por aclarar\n\nHola, Andrés:\n\nMuchas gracias por el pedido. Las cantidades, la dirección y la fecha coinciden con nuestro presupuesto DEV-310.\n\nEn cambio, he visto dos diferencias:\n\n- Descuento: indicáis un 10 %, pero acordamos un 8 %. El total es, por tanto, de 1324,80 € y no de 1296,00 €.\n- Pago: indicáis 60 días, y nuestra oferta es a 30 días desde la fecha de la factura.\n\n¿Me confirmas que mantenemos las condiciones del presupuesto? Basta con que me respondas a este correo o me envíes el pedido corregido antes del viernes 26 de febrero.\n\nEn cuanto tenga tu respuesta, reservo el stock para asegurar la entrega del 10 de marzo, antes de Fallas.\n\nUn saludo,"
+    },
+    {
+     "id": "m3s14d",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Ferme, sans accuser",
+     "travail": "m3-dossier-confirmacion",
+     "sujet": "e-mail ÉCRIT EN ESPAGNOL à un client de Valence qui tutoie, pour clarifier deux écarts entre sa commande et notre devis. Corrige l’espagnol (extraits et corrections en espagnol, règles en français). Données exactes : commande 2027-064, devis DEV-310, remise 8 % et non 10 %, total 1324,80 € et non 1296,00 €, paiement à 30 jours et non 60, livraison le 10 mars à Paterna avant les Fallas, offre valable jusqu’au 28 février",
+     "criteres": {
+      "exactitude": "Écarts exacts",
+      "tact": "Ferme et aimable",
+      "action": "Demande claire",
+      "naturel": "Espagnol naturel, sans calque"
+     }
+    },
+    {
+     "id": "m3s14e",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "Le 4 mars : la facture de départ",
+     "consigne": "Andrés a répondu : « Perfecto, 8 % y 30 días, fue un error de plantilla. » Deux semaines ont passé, les cartons partent. Le logiciel a repris un ancien modèle français : contrôlez la facture avant l’envoi.",
+     "documents": [
+      {
+       "de": "Dossier CMD-1215",
+       "objet": "Té y Más",
+       "texte": "Devis DEV-310 confirmé : 1 324,80 € HT, transport compris, DAP Paterna\nCommande client n° 2027-064\nNIF-IVA ESB00005678, valide dans VIES le 17/02 et le 04/03/2027\n\nPaiement à 30 jours, date de facture"
+      }
+     ],
+     "texte": "BRUMELLE, facture n° FA-2027-058 du 04/03/2027\n\nN° de TVA du vendeur : FR00000000000 (numéro fictif)\n\nClient : Té y Más. N° de TVA : {{ESB00006578|ESB00005678|Deux chiffres inversés. Avec un numéro faux, l’exonération ne tient plus.}}\n\nVotre commande : 2027-064\n\n200 boîtes de Nuit calme à 5,20 € et 100 boîtes de verveine-menthe à 4,00 €, remise {{10 %|8 %|Le logiciel a repris la commande d’origine. Le total HT, lui, est calculé avec 8 %.}}\n\nTotal HT : 1 324,80 €\n\n{{TVA 5,5 % : 72,86 €|TVA : 0,00 €|Client professionnel, numéro valide, livraison en Espagne : pas de TVA française.}}\n\n{{TVA acquittée sur les débits|Exonération de TVA, article 262 ter, I du CGI|Il faut écrire pourquoi il n’y a pas de TVA. Cette mention-là répond à un autre cas.}}\n\nTotal à payer : {{1 397,66 €|1 324,80 €|Sans TVA, le total à payer est égal au total HT.}}\n\nLivraison : {{EXW|DAP|EXW voudrait dire qu’Andrés vient chercher les cartons en Alsace. Brumelle livre jusqu’à Paterna.}} Paterna, Incoterms 2020\n\nÀ payer avant le 03/04/2027. Escompte pour paiement anticipé : néant. En cas de retard : pénalités au taux prévu par nos conditions de vente et indemnité forfaitaire de 40 €."
+    },
+    {
+     "id": "m3s14f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une commande « presque identique » reste en attente jusqu’à l’accord écrit.",
+      "« He visto dos diferencias… » : on décrit, on n’accuse pas.",
+      "Facture UE : deux numéros de TVA, zéro TVA, la mention d’exonération."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3s15",
+   "jour": "Vendredi",
+   "titre": "Fermer le dossier, ouvrir l’entretien",
+   "couleur": "orange",
+   "gommette": "etoile",
+   "resume": "Traiter le dernier incident, écrire la synthèse du dossier et vous présenter comme future assistante ADV.",
+   "etapes": [
+    {
+     "id": "m3s15r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3s15a",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Trois semaines, tout mélangé",
+     "q": [
+      {
+       "q": "Remise de 5 % sur 200 €, plus 12 € de port. Total HT ?",
+       "r": [
+        "202",
+        "202 €",
+        "202,00"
+       ],
+       "e": "200 − 10 = 190 €, puis + 12 € de port = 202 €. La remise ne touche pas le port."
+      },
+      {
+       "q": "Un devis au prix de 2027 est signé, mais son délai de validité est passé depuis un mois. Vous :",
+       "o": [
+        "vérifiez le prix et la date avant de confirmer",
+        "confirmez, puisque la signature du client suffit toujours",
+        "refusez la commande sans l’expliquer"
+       ],
+       "e": "L’offre n’engage plus Brumelle au même prix. On peut l’accepter, mais c’est une décision, pas un automatisme."
+      },
+      {
+       "q": "Au téléphone, un client dit : « Votre livreur m’a laissé trois cartons au lieu de quatre. » Première vérification :",
+       "o": [
+        "le bon de livraison et ses réserves",
+        "la facture, sa date d’échéance et son montant",
+        "le devis et sa durée de validité"
+       ],
+       "e": "C’est le document qui dit ce qui a été reçu."
+      },
+      {
+       "q": "En Espagne, comment s’appelle le document qui accompagne la marchandise ?",
+       "r": [
+        "albaran",
+        "el albaran",
+        "un albaran"
+       ],
+       "e": "El albarán. En Argentine : el remito."
+      },
+      {
+       "q": "Votre client paie toujours, mais avec dix jours de retard. Le meilleur moment pour agir ?",
+       "o": [
+        "Un court rappel quelques jours avant l’échéance",
+        "Une mise en demeure le jour de l’échéance",
+        "Une remise de 5 % pour qu’il paie enfin à l’heure"
+       ],
+       "e": "Prévenir suffit souvent. Une remise récompenserait le retard et demanderait l’accord de Claire."
+      },
+      {
+       "q": "« DAP Séville, avenida de la Palmera 10 ». Jusqu’où Brumelle paie-t-elle le transport ?",
+       "o": [
+        "Jusqu’à cette adresse",
+        "Jusqu’à la frontière espagnole",
+        "Jusqu’au départ du camion"
+       ],
+       "e": "DAP : rendu au lieu convenu."
+      }
+     ]
+    },
+    {
+     "id": "m3s15b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un accent, oui. Un doute, non.",
+     "texte": [
+      "En ADV, le recruteur se demande : ==« Est-ce que mes clients la comprendront au téléphone ? »== Votre accent n’est pas la réponse. Votre clarté, si.",
+      "## Quatre réglages qui changent tout",
+      "- **Les pauses** : une idée, une respiration. Les hispanophones enchaînent souvent trop vite.\n- **Les fins de mots** : « je commande » et « j’ai commandé » ne racontent pas la même chose.\n- **Le son « u »** : « rue » et « roue », « vous avez vu » et « vous avez voulu ».\n- **Les chiffres** : plus lentement que le reste, toujours répétés.",
+      "## Votre présentation, version ADV",
+      "Au module 1 : hier, aujourd’hui, demain. Gardez la structure et ajoutez ==une preuve du métier== : ce que vous savez faire, avec un exemple et son cadre réel.",
+      "> « Je me forme à l’administration des ventes. En simulation, j’ai suivi une commande de 300 boîtes vers l’Espagne, du devis à la facture, en deux langues. J’ai trouvé deux écarts entre le devis et la commande avant de la confirmer. »",
+      "## Si l’on ne vous comprend pas",
+      "Ne répétez pas plus fort : ==changez de mots==. « Un avoir, c’est-à-dire un document qui corrige la facture. » C’est aussi ce que vous ferez avec un client."
+     ]
+    },
+    {
+     "id": "m3s15c",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "10 mars, dernière pièce : un avoir sans TVA",
+     "consigne": "La livraison d’Andrés est arrivée. Lisez son message et créez l’avoir. Pensez à ce qu’il a vraiment payé pour chaque boîte.",
+     "documents": [
+      {
+       "de": "Andrés, Té y Más",
+       "objet": "Entrega recibida",
+       "texte": "Hola:\n\nTodo ha llegado esta mañana, ¡gracias! Solo un detalle: una caja venía golpeada por una esquina y hay 4 estuches de Nuit calme que no se pueden vender. Lo he anotado en el albarán y te adjunto una foto.\n\nNo hace falta que me los reenviéis, con un abono me vale. Los demás ya están en las tiendas.\n\nUn saludo,\nAndrés"
+      },
+      {
+       "de": "FA-2027-058",
+       "objet": "Té y Más, facture du 04/03/2027",
+       "texte": "200 boîtes de Nuit calme à 5,20 €\n100 boîtes de verveine-menthe à 4,00 €\nRemise 8 % sur l’ensemble\n\nTotal à payer : 1 324,80 €\nExonération de TVA, article 262 ter, I du CGI"
+      }
+     ],
+     "ecran": "ERP Brumelle · Avoir client · AV-2027-011",
+     "bouton": "Émettre l’avoir",
+     "champs": [
+      {
+       "l": "Que demande Andrés ?",
+       "o": [
+        "Un avoir",
+        "Un remplacement",
+        "Un abonnement"
+       ],
+       "e": "« Con un abono me vale » : un avoir lui suffit."
+      },
+      {
+       "l": "Boîtes concernées",
+       "n": 4,
+       "e": "4 estuches de Nuit calme, pas un carton de 10."
+      },
+      {
+       "l": "Montant de l’avoir, remise déduite",
+       "n": 19.14,
+       "tol": 0.01,
+       "u": "€",
+       "e": "4 × 5,20 = 20,80 €, moins 8 % = 19,136, arrondi à 19,14 €. On rend ce qu’il a payé, pas le prix catalogue."
+      },
+      {
+       "l": "TVA française sur l’avoir",
+       "n": 0,
+       "u": "€",
+       "e": "La facture d’origine n’en avait pas : l’avoir non plus."
+      },
+      {
+       "l": "Nouveau montant à payer",
+       "n": 1305.66,
+       "u": "€",
+       "e": "1 324,80 − 19,14 = 1 305,66 €."
+      },
+      {
+       "l": "À qui transmettez-vous la photo aujourd’hui ?",
+       "o": [
+        "À Inès, pour le transporteur",
+        "À Paul, pour la TVA",
+        "À Karim, pour sa prochaine visite"
+       ],
+       "e": "En DAP, le risque du transport est pour nous, et le délai de protestation est de trois jours."
+      }
+     ]
+    },
+    {
+     "id": "m3s15d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "La synthèse du dossier, pour Claire",
+     "travail": "m3-dossier-synthese",
+     "nom": "Dossier Té y Más, 5 : synthèse en français",
+     "consigne": "Dernière pièce : Claire voit Andrés la semaine prochaine et n’a lu aucun échange en espagnol. Donnez-lui la vente, les incidents réglés, ce qui reste ouvert et **une recommandation**. **En français**, de 110 à 180 mots.",
+     "aide": "CMD-1215 : 300 boîtes, 1 324,80 € HT, remise 8 %. Il demandait 10 % ; sa commande indiquait 10 % et 60 jours, corrigés par écrit. Livré le 10 mars, avant les Fallas. 4 boîtes abîmées : avoir de 19,14 €. Reste à payer : 1 305,66 €, échéance le 3 avril. Dossier transporteur transmis à Inès.",
+     "amorces": [
+      "En résumé, …",
+      "Deux points ont demandé une clarification : …",
+      "Il reste…",
+      "Pour ton rendez-vous, je te conseille de…"
+     ],
+     "min": 110,
+     "max": 180,
+     "verifs": [
+      "Le résultat dans les deux premières phrases",
+      "Les incidents, courts, avec leur solution",
+      "Ce qui reste à faire, par qui et pour quand",
+      "Une recommandation utile au rendez-vous",
+      "Aucun mot espagnol non expliqué"
+     ],
+     "depart": "Objet : \n\nBonjour Claire,\n\n",
+     "modele": "Objet : Té y Más : dossier CMD-1215 avant ton rendez-vous\n\nBonjour Claire,\n\nLa commande d’Andrés est livrée : 300 boîtes, pour 1 324,80 € HT avec 8 % de remise. Tout est arrivé à Valence le 10 mars, avant la fermeture de l’entrepôt.\n\nDeux points ont demandé une clarification :\n\n- sa commande indiquait 10 % de remise et un paiement à 60 jours. Il a confirmé par écrit nos conditions : 8 % et 30 jours ;\n- quatre boîtes de Nuit calme sont arrivées abîmées. Il a reçu un avoir de 19,14 €.\n\nIl reste 1 305,66 € à payer avant le 3 avril. Inès s’occupe du transporteur ; elle a la photo et les réserves.\n\nPour ton rendez-vous, je te conseille de demander les premiers résultats de sa promotion. S’il veut de nouveau 10 %, propose un volume plus élevé plutôt qu’une remise simple : le prix est vraiment important pour lui.\n\nBonne journée,"
+    },
+    {
+     "id": "m3s15e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Claire est-elle prête pour son rendez-vous ?",
+     "travail": "m3-dossier-synthese",
+     "sujet": "synthèse d’un dossier client pour une responsable. Données exactes : CMD-1215, Té y Más, 300 boîtes, 1 324,80 € HT, remise 8 % (il avait écrit 10 % et 60 jours, corrigés en 8 % et 30 jours), livraison le 10 mars à Valence, 4 boîtes de Nuit calme abîmées, avoir de 19,14 €, reste 1 305,66 € à payer avant le 3 avril, dossier transporteur chez Inès",
+     "criteres": {
+      "exactitude": "Chiffres exacts",
+      "synthese": "L’essentiel, sans tout raconter",
+      "conseil": "Recommandation utile",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m3s15f",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Deux minutes pour convaincre, en vrai",
+     "consigne": "« Présentez-vous. » Reprenez votre présentation du module 1 et ajoutez une preuve d’ADV, annoncée comme une simulation. Entre 60 et 90 secondes. Première prise pour le contenu, seconde pour les pauses et les chiffres.",
+     "modele": "Bonjour, et merci de me recevoir. J’ai étudié le marketing, puis j’ai créé des contenus pendant six mois. J’ai appris à tenir un calendrier et à regarder mes résultats. Aujourd’hui, je me forme à l’administration des ventes. En simulation, j’ai suivi une commande de trois cents boîtes vers l’Espagne, du devis à la facture. J’ai trouvé deux écarts avant de confirmer, et j’ai tout négocié en espagnol, ma langue maternelle. Ce qui me plaît, c’est de promettre une date au client, et de la tenir. J’aimerais faire ce travail avec vos clients espagnols.",
+     "grille": [
+      "J’ai parlé entre 60 et 90 secondes",
+      "La simulation est annoncée comme telle",
+      "J’ai fait une pause entre les parties",
+      "J’ai articulé les chiffres",
+      "Ma dernière phrase parle de leur entreprise"
+     ]
+    },
+    {
+     "id": "m3s15g",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Entretien ADV, en deux langues",
+     "situation": "Tu es responsable ADV dans une PME française qui exporte en Espagne. Tu me fais passer un entretien : six questions, une à la fois. Commence par « Présentez-vous ». Pose ensuite une question sur le cycle d’une commande, une sur un client mécontent, une sur une facture impayée. Puis, exceptionnellement, joue deux répliques en espagnol d’Espagne, dans le rôle d’un client de Madrid qui réclame un albarán, et attends mes réponses en espagnol. Reviens au français pour la dernière question. Dans le bilan, en français, juge aussi ma clarté et, si le dialogue était à l’oral, dis honnêtement ce que tu ne peux pas évaluer sur ma prononciation."
+    },
+    {
+     "id": "m3s15h",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Une candidature qui parle de commandes",
+     "consigne": "Choisissez une offre d’ADV ou d’assistante commerciale bilingue. Dans « Ce que j’ai déjà », notez deux preuves tirées de ce module, avec le mot « simulation » quand c’en est une. Envoyez la candidature, ou relancez celle qui attend depuis dix jours."
+    },
+    {
+     "id": "m3s15i",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan du module",
+     "points": [
+      "J’ai un dossier client complet : négociation, offre, clarification et synthèse, en deux langues.",
+      "Du devis à l’avoir, je sais quel document prouve quoi.",
+      "Dans 30 jours, un examen de mémoire confirmera ce module."
+     ]
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "id": "m3c01",
+   "s": "m3s1",
+   "t": "la confirmation de commande",
+   "def": "Le document où le vendeur s’engage sur les produits, le prix et la date de livraison. On dit aussi ARC.",
+   "ex": "La date promise est sur la confirmation de commande."
+  },
+  {
+   "id": "m3c02",
+   "s": "m3s1",
+   "t": "un avoir",
+   "def": "Un document qui annule tout ou partie d’une facture déjà envoyée.",
+   "ex": "Je vous envoie un avoir pour les deux boîtes manquantes."
+  },
+  {
+   "id": "m3c03",
+   "s": "m3s1",
+   "q": "Un client conteste la quantité reçue. Quel document ouvrez-vous ?",
+   "a": "Le bon de livraison signé"
+  },
+  {
+   "id": "m3c04",
+   "s": "m3s1",
+   "q": "Quelle mention un client écrit-il sur un devis pour l’accepter ?",
+   "a": "« Bon pour accord », avec la date et sa signature"
+  },
+  {
+   "id": "m3c05",
+   "s": "m3s2",
+   "q": "Dans quel ordre calcule-t-on un total ? Citez les cinq lignes.",
+   "a": "Montant brut, remise, port, TVA, total TTC"
+  },
+  {
+   "id": "m3c06",
+   "s": "m3s2",
+   "t": "franco de port",
+   "def": "Se dit d’une commande livrée sans frais de transport pour le client.",
+   "ex": "Nous sommes franco de port dès 50 boîtes."
+  },
+  {
+   "id": "m3c07",
+   "s": "m3s2",
+   "t": "un escompte",
+   "def": "Une réduction accordée au client qui paie en avance.",
+   "ex": "Un escompte de 1 % pour un paiement sous huit jours."
+  },
+  {
+   "id": "m3c08",
+   "s": "m3s2",
+   "q": "Une facture d’infusions fait 105,50 € TTC. Comment retrouver le HT ?",
+   "a": "On divise par 1,055 : 100 € HT"
+  },
+  {
+   "id": "m3c09",
+   "s": "m3s3",
+   "q": "Comment calcule-t-on le stock disponible ?",
+   "a": "Stock physique − stock réservé"
+  },
+  {
+   "id": "m3c10",
+   "s": "m3s3",
+   "q": "Que comparez-vous avant de confirmer une commande ? Quatre points.",
+   "a": "Prix et remise, produit et quantité, adresses, date"
+  },
+  {
+   "id": "m3c11",
+   "s": "m3s3",
+   "t": "le prix net",
+   "def": "Le prix d’un produit une fois la remise déduite.",
+   "ex": "4,50 € moins 10 % : un prix net de 4,05 €."
+  },
+  {
+   "id": "m3c12",
+   "s": "m3s3",
+   "q": "Le départ est mardi, le transport dure 48 h. Quelle date annoncez-vous au client ?",
+   "a": "La date de livraison : jeudi"
+  },
+  {
+   "id": "m3c13",
+   "s": "m3s4",
+   "t": "une facture émise",
+   "def": "Une facture numérotée et envoyée, qu’on ne peut plus modifier.",
+   "ex": "Une facture émise se corrige avec un avoir."
+  },
+  {
+   "id": "m3c14",
+   "s": "m3s4",
+   "q": "Que doit rappeler un avoir pour être utilisable ?",
+   "a": "Le numéro et la date de la facture d’origine"
+  },
+  {
+   "id": "m3c15",
+   "s": "m3s4",
+   "q": "Quel est le taux de TVA des infusions vendues en boîte en France ?",
+   "a": "5,5 %"
+  },
+  {
+   "id": "m3c16",
+   "s": "m3s5",
+   "q": "Que veulent dire les quatre lettres de STAR ?",
+   "a": "Situation, tâche, action, résultat"
+  },
+  {
+   "id": "m3c17",
+   "s": "m3s5",
+   "q": "Dans une réponse STAR, quelle partie doit être la plus longue ?",
+   "a": "L’action, à la première personne : « j’ai… »"
+  },
+  {
+   "id": "m3c18",
+   "s": "m3s6",
+   "t": "le reliquat",
+   "def": "La partie d’une commande qui reste à livrer.",
+   "ex": "Le reliquat de 40 boîtes arrivera le 19."
+  },
+  {
+   "id": "m3c19",
+   "s": "m3s6",
+   "q": "Rupture de stock : quelle question posez-vous au client avant de proposer une solution ?",
+   "a": "« De quelle quantité avez-vous besoin, et pour quel jour ? »"
+  },
+  {
+   "id": "m3c20",
+   "s": "m3s6",
+   "q": "Citez quatre solutions en cas de rupture.",
+   "a": "Livraison partielle, produit de remplacement, report, annulation"
+  },
+  {
+   "id": "m3c21",
+   "s": "m3s6",
+   "t": "à notre charge",
+   "def": "Se dit d’un coût que notre entreprise paie, et non le client.",
+   "ex": "Le second transport est à notre charge."
+  },
+  {
+   "id": "m3c22",
+   "s": "m3s7",
+   "t": "des réserves",
+   "def": "Des remarques précises, écrites sur le bon de livraison avant de le signer.",
+   "ex": "Il a noté ses réserves : un carton sur cinq écrasé."
+  },
+  {
+   "id": "m3c23",
+   "s": "m3s7",
+   "q": "Pourquoi « sous réserve de déballage » ne suffit-il pas ?",
+   "a": "La formule ne décrit aucun dommage précis"
+  },
+  {
+   "id": "m3c24",
+   "s": "m3s7",
+   "t": "un créneau",
+   "def": "Une période réservée pour un rendez-vous ou une livraison.",
+   "ex": "Le créneau proposé est de 10 h à midi."
+  },
+  {
+   "id": "m3c25",
+   "s": "m3s7",
+   "q": "Colis abîmé : dans quel délai protester par lettre recommandée auprès du transporteur ?",
+   "a": "Trois jours après la réception, hors jours fériés"
+  },
+  {
+   "id": "m3c26",
+   "s": "m3s8",
+   "q": "Quelle différence entre réparer et faire un geste commercial ?",
+   "a": "Réparer est dû. Le geste est un choix de l’entreprise."
+  },
+  {
+   "id": "m3c27",
+   "s": "m3s8",
+   "t": "un litige",
+   "def": "Un désaccord entre deux parties, par exemple sur une livraison ou une facture.",
+   "ex": "On règle le litige avant de relancer."
+  },
+  {
+   "id": "m3c28",
+   "s": "m3s8",
+   "q": "Votre responsable a trois minutes. Que lui dites-vous sur une réclamation ?",
+   "a": "Le fait, la preuve, la demande du client, votre proposition chiffrée"
+  },
+  {
+   "id": "m3c29",
+   "s": "m3s9",
+   "t": "le solde",
+   "def": "Ce qui reste à payer une fois les règlements déduits.",
+   "ex": "Le solde de la facture est de 47,70 €."
+  },
+  {
+   "id": "m3c30",
+   "s": "m3s9",
+   "t": "échu, échue",
+   "def": "Se dit d’une facture dont la date de paiement est passée.",
+   "ex": "La facture 298 est échue depuis le 5 janvier."
+  },
+  {
+   "id": "m3c31",
+   "s": "m3s9",
+   "q": "Que vérifiez-vous avant de relancer une facture ? Trois points.",
+   "a": "Facture bien reçue, pas de litige, pas de paiement partiel oublié"
+  },
+  {
+   "id": "m3c32",
+   "s": "m3s9",
+   "t": "une mise en demeure",
+   "def": "Une lettre formelle qui exige le paiement avant une date précise.",
+   "ex": "La mise en demeure est décidée par Paul et Claire."
+  },
+  {
+   "id": "m3c33",
+   "s": "m3s9",
+   "q": "Le comptable dit : « Ce sera au prochain virement. » Que demandez-vous ?",
+   "a": "La date exacte du virement"
+  },
+  {
+   "id": "m3c34",
+   "s": "m3s10",
+   "q": "En entretien, on vous demande un cas que vous n’avez jamais vécu. Que faites-vous ?",
+   "a": "Je le dis, puis je décris ma méthode avec une simulation annoncée comme telle"
+  },
+  {
+   "id": "m3c35",
+   "s": "m3s10",
+   "t": "au plus tôt",
+   "def": "Pas avant une certaine date ; la première date possible.",
+   "ex": "Je peux livrer vendredi 19 au plus tôt."
+  },
+  {
+   "id": "m3c36",
+   "s": "m3s11",
+   "q": "Quel signe suit la salutation dans un e-mail en espagnol ?",
+   "a": "Deux points : « Hola, Andrés: »"
+  },
+  {
+   "id": "m3c37",
+   "s": "m3s11",
+   "q": "En Espagne, comment dit-on « devis », « commande », « bon de livraison » ?",
+   "a": "Presupuesto, pedido, albarán"
+  },
+  {
+   "id": "m3c38",
+   "s": "m3s11",
+   "q": "« Échéance » et « avoir » : quels mots dans une facture espagnole ?",
+   "a": "Vencimiento et factura rectificativa (à l’oral : abono)"
+  },
+  {
+   "id": "m3c39",
+   "s": "m3s11",
+   "q": "Le client écrit « 20 cajas ». Que vérifiez-vous ?",
+   "a": "L’unité : 20 boîtes, ou 20 cartons de 10 (200 boîtes)"
+  },
+  {
+   "id": "m3c40",
+   "s": "m3s12",
+   "q": "Reconnaître, fixer, élargir : écrivez en espagnol la phrase qui fixe la limite de la remise.",
+   "a": "« El 8 % es nuestro máximo para este volumen. »"
+  },
+  {
+   "id": "m3c41",
+   "s": "m3s12",
+   "q": "Un client compare votre remise avec un concurrent. Sur quoi ramenez-vous la discussion ?",
+   "a": "Sur le prix total livré, transport compris"
+  },
+  {
+   "id": "m3c42",
+   "s": "m3s12",
+   "t": "une contrepartie",
+   "def": "Ce que l’on demande en échange d’un avantage accordé.",
+   "ex": "8 % de remise, avec 300 boîtes en contrepartie."
+  },
+  {
+   "id": "m3c43",
+   "s": "m3s13",
+   "q": "Citez les quatre conditions pour vendre sans TVA française à une entreprise espagnole.",
+   "a": "Client professionnel, numéro de TVA valide, marchandise sortie de France (avec preuve), vente déclarée"
+  },
+  {
+   "id": "m3c44",
+   "s": "m3s13",
+   "t": "VIES",
+   "def": "Le service européen qui permet de vérifier un numéro de TVA.",
+   "ex": "Son numéro est valide dans VIES : je garde la preuve datée."
+  },
+  {
+   "id": "m3c45",
+   "s": "m3s13",
+   "q": "EXW et DAP : qui organise et paie le transport ?",
+   "a": "EXW : l’acheteur. DAP : le vendeur, jusqu’au lieu convenu."
+  },
+  {
+   "id": "m3c46",
+   "s": "m3s13",
+   "t": "une exonération",
+   "def": "Le fait de ne pas devoir payer une taxe, prévu par un texte.",
+   "ex": "Exonération de TVA, article 262 ter, I du CGI."
+  },
+  {
+   "id": "m3c47",
+   "s": "m3s14",
+   "t": "un écart",
+   "def": "Une différence entre deux chiffres ou deux documents qui devraient être identiques.",
+   "ex": "Il y a un écart de 28,80 € entre le devis et la commande."
+  },
+  {
+   "id": "m3c48",
+   "s": "m3s14",
+   "q": "Un bon de commande ne reprend pas les conditions du devis. Que faites-vous ?",
+   "a": "Je mets la commande en attente et j’obtiens un accord écrit"
+  },
+  {
+   "id": "m3c49",
+   "s": "m3s14",
+   "q": "Écrivez en espagnol, sans accuser : « J’ai vu deux différences avec notre devis. »",
+   "a": "« He visto dos diferencias con nuestro presupuesto. »"
+  },
+  {
+   "id": "m3c50",
+   "s": "m3s15",
+   "q": "Un produit vendu avec 8 % de remise est abîmé. Quel montant va sur l’avoir ?",
+   "a": "Le prix réellement payé, remise déduite"
+  },
+  {
+   "id": "m3c51",
+   "s": "m3s15",
+   "q": "Au téléphone, on ne vous comprend pas. Que faites-vous au lieu de répéter plus fort ?",
+   "a": "Je change de mots, plus lentement"
+  }
+ ],
+ "examen": [
+  {
+   "c": "m3c02",
+   "q": "La facture est partie hier avec une boîte en trop. Quel document envoyez-vous ?",
+   "r": [
+    "avoir",
+    "un avoir",
+    "l’avoir"
+   ],
+   "e": "Une facture émise ne se modifie pas : on fait un avoir pour la boîte en trop."
+  },
+  {
+   "c": "m3c01",
+   "q": "Où est écrite la date sur laquelle Brumelle s’est engagée ?",
+   "o": [
+    "Sur la confirmation de commande",
+    "Sur le bon de commande du client",
+    "Sur le devis envoyé au client"
+   ],
+   "e": "Le bon de commande contient seulement la date souhaitée par le client."
+  },
+  {
+   "c": "m3c05",
+   "q": "40 boîtes à 5,00 €, remise de 10 %, port de 12 €. Quel est le total HT ?",
+   "r": [
+    "192",
+    "192 €",
+    "192,00"
+   ],
+   "e": "200 − 20 = 180 €, puis + 12 € = 192 €. La remise ne s’applique pas au port."
+  },
+  {
+   "c": "m3c08",
+   "q": "Une facture d’infusions affiche 316,50 € TTC. Quel est le montant HT ?",
+   "r": [
+    "300",
+    "300 €",
+    "300,00"
+   ],
+   "e": "316,50 ÷ 1,055 = 300 €."
+  },
+  {
+   "c": "m3c09",
+   "q": "L’étagère contient 180 boîtes, 125 sont promises à d’autres. Combien pouvez-vous en vendre ?",
+   "r": [
+    "55",
+    "55 boîtes",
+    "cinquante-cinq"
+   ],
+   "e": "180 − 125 = 55 boîtes disponibles."
+  },
+  {
+   "c": "m3c12",
+   "q": "Les cartons partent lundi et arrivent mercredi. Que dites-vous au client ?",
+   "o": [
+    "« Vous serez livré mercredi. »",
+    "« Votre commande part lundi. »",
+    "« Comptez environ deux jours. »"
+   ],
+   "e": "Il a besoin du jour d’arrivée pour s’organiser."
+  },
+  {
+   "c": "m3c18",
+   "q": "Vous livrez 70 boîtes sur 110 cette semaine. Comment s’appellent les 40 qui restent à livrer ?",
+   "r": [
+    "reliquat",
+    "le reliquat",
+    "un reliquat"
+   ],
+   "e": "Le reliquat. Si la rupture vient de nous, son transport est à notre charge."
+  },
+  {
+   "c": "m3c22",
+   "q": "Quelle remarque aidera à obtenir réparation du transporteur ?",
+   "o": [
+    "« 2 cartons sur 6 mouillés, photo prise »",
+    "« Colis abîmés, client absent, très mécontent »",
+    "« Signé sous réserve de déballage »"
+   ],
+   "e": "Une réserve utile décrit un dommage précis et vérifiable."
+  },
+  {
+   "c": "m3c26",
+   "q": "Vous remplacez trois boîtes cassées pendant le transport. C’est :",
+   "o": [
+    "une réparation due au client",
+    "un geste commercial de Brumelle",
+    "une remise à valider"
+   ],
+   "e": "Il a payé des boîtes en bon état. Le geste commercial viendrait en plus."
+  },
+  {
+   "c": "m3c31",
+   "q": "Avant d’appeler pour une facture en retard, que cherchez-vous dans le dossier ?",
+   "o": [
+    "Un litige en cours ou un paiement partiel",
+    "Une ancienne remise, ou un devis expiré en décembre",
+    "Le nom du commercial et son secteur"
+   ],
+   "e": "Relancer un client qui conteste, ou réclamer un montant déjà payé en partie, abîme la relation."
+  },
+  {
+   "c": "m3c33",
+   "q": "« On vous paie bientôt. » Quelle est votre meilleure question ?",
+   "o": [
+    "« Quel jour partira le virement ? »",
+    "« Avez-vous un problème d’argent ? »",
+    "« Pouvez-vous payer plus vite ? »"
+   ],
+   "e": "Une date précise, que vous rappelez ensuite par écrit."
+  },
+  {
+   "c": "m3c37",
+   "q": "Pour un client de Madrid, traduisez « le bon de livraison ».",
+   "r": [
+    "albaran",
+    "el albaran",
+    "un albaran"
+   ],
+   "e": "El albarán. « Remito » s’emploie en Argentine et en Uruguay."
+  },
+  {
+   "c": "m3c43",
+   "q": "Une boutique de Séville vous donne un numéro que VIES déclare non valide. Comment facturez-vous ?",
+   "o": [
+    "Avec la TVA française, sauf numéro valide avant la vente",
+    "Sans TVA, puisque la boutique est en Espagne",
+    "Avec la TVA espagnole, puisque la marchandise y est livrée"
+   ],
+   "e": "Sans numéro valide, une condition de l’exonération manque."
+  },
+  {
+   "c": "m3c45",
+   "q": "Andrés veut recevoir ses cartons à son entrepôt, transport et risques à notre charge. Quel incoterm écrivez-vous ?",
+   "o": [
+    "DAP, avec l’adresse de l’entrepôt",
+    "EXW, avec l’adresse de Brumelle en Alsace",
+    "FCA, avec le nom du transporteur"
+   ],
+   "e": "DAP : rendu au lieu convenu. Le lieu précis fait partie de la règle."
+  },
+  {
+   "c": "m3c48",
+   "q": "Le devis prévoit 5 % de remise, la commande du client en indique 7 %. Vous :",
+   "o": [
+    "suspendez la commande et demandez un accord écrit",
+    "validez à 5 %, le client le verra bien sur la facture",
+    "validez à 7 %, pour ne pas le contrarier"
+   ],
+   "e": "Tout écart se règle avant la confirmation, jamais sur la facture."
+  }
+ ]
+}

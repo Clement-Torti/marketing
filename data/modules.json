@@ -1,12 +1,12 @@
 [
-  {"id":"m0","titre":"Prise en main et diagnostic","sem":[1,1],"but":"Savoir d’où vous partez, et apprendre à travailler avec votre tutrice.","livrable":"Plan personnel et première version du CV","pret":true},
-  {"id":"m1","titre":"Français professionnel et téléphone","sem":[2,4],"but":"Vous faire comprendre et comprendre les autres, à l’écrit comme au téléphone.","livrable":"Cinq appels simulés et cinq e-mails types"},
-  {"id":"m2","titre":"Travailler dans une équipe française","sem":[5,6],"but":"Comprendre ce qu’on attend de vous, même quand personne ne le dit.","livrable":"Un compte rendu et un planning de la semaine"},
-  {"id":"m3","titre":"Relation client et administration des ventes","sem":[7,9],"but":"Suivre une commande du devis à la facture, en français et en espagnol.","livrable":"Un dossier client complet"},
-  {"id":"m4","titre":"Excel et chiffres","sem":[10,11],"but":"Nettoyer, calculer et commenter un tableau.","livrable":"Suivi des commandes et synthèse d’une page"},
-  {"id":"m5","titre":"Simulation : premier mois d’assistante","sem":[12,12],"but":"Tout mettre en pratique avant de commencer pour de vrai.","livrable":"Entretien blanc et dossier de candidature"},
-  {"id":"m6","titre":"Les bases du marketing, en français","sem":[13,14],"but":"Réactiver vos études avec le vocabulaire utilisé en France.","livrable":"Fiche de positionnement et deux personas"},
-  {"id":"m7","titre":"CRM et campagnes e-mail","sem":[15,18],"but":"Passer du suivi client au marketing client.","livrable":"Campagne complète en deux langues"},
-  {"id":"m8","titre":"Contenu, IA et automatisation","sem":[19,22],"but":"Relier vos contenus à un objectif et vérifier le travail de l’IA.","livrable":"Mini-plan de contenu et deux scénarios"},
-  {"id":"m9","titre":"Projet final marketing","sem":[23,24],"but":"Lancer un produit pour le marché hispanophone.","livrable":"Portfolio final et plan sur 18 mois"}
+  {"id": "m0", "titre": "Prise en main et diagnostic", "sem": [1, 1], "but": "Savoir d’où vous partez, et apprendre à travailler avec votre tutrice.", "livrable": "Plan personnel et première version du CV", "pret": true},
+  {"id": "m1", "titre": "Français professionnel et téléphone", "sem": [2, 4], "but": "Vous faire comprendre et comprendre les autres, à l’écrit comme au téléphone.", "livrable": "Cinq appels simulés et cinq e-mails types", "pret": true},
+  {"id": "m2", "titre": "Travailler dans une équipe française", "sem": [5, 6], "but": "Comprendre ce qu’on attend de vous, même quand personne ne le dit.", "livrable": "Un compte rendu et un planning de la semaine", "pret": true},
+  {"id": "m3", "titre": "Relation client et administration des ventes", "sem": [7, 9], "but": "Suivre une commande du devis à la facture, en français et en espagnol.", "livrable": "Un dossier client complet", "pret": true},
+  {"id": "m4", "titre": "Excel et chiffres", "sem": [10, 11], "but": "Nettoyer, calculer et commenter un tableau.", "livrable": "Suivi des commandes et synthèse d’une page", "pret": true},
+  {"id": "m5", "titre": "Simulation : premier mois d’assistante", "sem": [12, 12], "but": "Tout mettre en pratique avant de commencer pour de vrai.", "livrable": "Entretien blanc et dossier de candidature", "pret": true},
+  {"id": "m6", "titre": "Les bases du marketing, en français", "sem": [13, 14], "but": "Réactiver vos études avec le vocabulaire utilisé en France.", "livrable": "Fiche de positionnement et deux personas", "pret": true},
+  {"id": "m7", "titre": "CRM et campagnes e-mail", "sem": [15, 18], "but": "Passer du suivi client au marketing client.", "livrable": "Campagne complète en deux langues", "pret": true},
+  {"id": "m8", "titre": "Contenu, IA et automatisation", "sem": [19, 22], "but": "Relier vos contenus à un objectif et vérifier le travail de l’IA.", "livrable": "Mini-plan de contenu et deux scénarios", "pret": true},
+  {"id": "m9", "titre": "Projet final marketing", "sem": [23, 24], "but": "Lancer un produit pour le marché hispanophone.", "livrable": "Portfolio final et plan sur 18 mois", "pret": true}
 ]

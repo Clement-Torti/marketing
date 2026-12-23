@@ -1,0 +1,2386 @@
+{
+ "id": "m5",
+ "seances": [
+  {
+   "id": "m5s1",
+   "jour": "Lundi",
+   "titre": "Lundi 5 avril : votre bureau vous attend",
+   "couleur": "bleu",
+   "gommette": "maison",
+   "resume": "Premier jour : une note de passation floue, une commande douteuse et une réunion d’équipe.",
+   "etapes": [
+    {
+     "id": "m5s1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m5s1b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Les règles de la simulation",
+     "texte": [
+      "Cette semaine, vous rejouez votre premier mois chez Brumelle en cinq jours : 5, 13, 21, 29 et 30 avril. Vous êtes nouvelle, l’équipe est occupée, et les messages arrivent quand ils veulent.",
+      "==Presque plus de leçons : à vous de décider avec ce que vous savez.== Les documents se contredisent parfois. C’est voulu.",
+      "## Vos trois repères",
+      "- **Avant de promettre**, je vérifie le stock, le prix, la date.\n- **Quand je ne sais pas**, je le dis, et je donne l’heure de ma réponse.\n- **Avant de demander**, je cherche. Puis je pose une question précise, avec ce que j’ai déjà trouvé.",
+      "Travaillez en conditions réelles : téléphone coupé, bloc-notes ouvert, 40 minutes. Si vous vous trompez, notez pourquoi : c’est la matière de votre bilan de jeudi.",
+      "> Rappels de la maison : livraison offerte dès 50 boîtes ; aucune remise sans l’accord de Claire ; les camions pour l’Espagne partent le jeudi et livrent le mardi suivant."
+     ]
+    },
+    {
+     "id": "m5s1c",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "8 h 45 : la note de Julie",
+     "document": {
+      "de": "Julie, intérimaire jusqu’à vendredi dernier",
+      "objet": "Passation",
+      "texte": "Bienvenue ! Je te laisse l’essentiel, j’ai fait vite, désolée.\n\nBio Neudorf : Mme Adam envoie toujours un e-mail ET un bon de commande. Regarde bien les deux.\n\nM. Klein appelle tôt et parle vite. Si tu ne réponds pas avant 9 h, il appelle Claire, et ça, elle n’aime pas trop.\n\nKarim te demandera sûrement « juste une petite remise ». Voilà.\n\nDes modèles de devis portent encore les prix de l’an dernier. Je n’ai pas eu le temps de tous les mettre à jour.\n\nCe serait bien que quelqu’un range le dossier « Litiges » un jour."
+     },
+     "q": [
+      {
+       "q": "« Elle n’aime pas trop » : que comprenez-vous ?",
+       "o": [
+        "C’est à éviter : je décroche avant 9 h",
+        "C’est un détail, Claire reste assez souple",
+        "Claire et M. Klein ne s’entendent pas bien"
+       ],
+       "e": "« Pas trop » adoucit une vraie critique. En français de bureau, l’atténuation cache souvent une consigne."
+      },
+      {
+       "q": "« Voilà. » après la phrase sur Karim. Que veut dire Julie ?",
+       "o": [
+        "Tu vois le problème, sois prudente",
+        "Tu peux accorder une petite remise",
+        "J’ai terminé ma note, bon courage"
+       ],
+       "e": "Elle ne veut pas critiquer un collègue par écrit. Vous complétez : pas de remise sans Claire."
+      },
+      {
+       "q": "Quelle information présente un risque dès aujourd’hui ?",
+       "o": [
+        "Des modèles de devis aux anciens prix",
+        "Le dossier « Litiges » mal rangé",
+        "L’heure à laquelle M. Klein appelle"
+       ],
+       "e": "Un devis au mauvais prix engage Brumelle. Avant d’utiliser un modèle, vous comparez avec le tarif."
+      },
+      {
+       "q": "« Ce serait bien que quelqu’un range le dossier un jour. » Vous :",
+       "o": [
+        "le notez pour une période calme",
+        "le faites ce matin, pour bien commencer",
+        "l’ignorez, car personne n’est désigné"
+       ],
+       "e": "« Quelqu’un », c’est probablement vous. « Un jour », ce n’est pas ce matin."
+      }
+     ]
+    },
+    {
+     "id": "m5s1d",
+     "phase": "mission",
+     "type": "ecoute",
+     "titre": "9 h 10 : Claire laisse un message vocal",
+     "consigne": "Claire est déjà en rendez-vous. Écoutez une fois en entier, puis une deuxième fois en notant heures, noms et tâches.",
+     "de": "Claire Muller",
+     "texte": "Bonjour, c’est Claire, et bienvenue ! Je suis désolée, je ne serai pas là pour t’accueillir. Alors, trois choses. La réunion d’équipe, elle n’est plus à onze heures mais à quatorze heures. Tu te présenteras en deux mots, rien de formel. Ensuite, il y a une commande de Bio Neudorf qui est arrivée ce matin. Tu peux la saisir, mais ne la valide pas tant que tout n’est pas clair. Et puis Paul passera te voir pour ton dossier. Enfin, non, c’est toi qui dois passer le voir, avant midi. S’il y a quoi que ce soit, tu m’écris, je regarde mes messages vers midi et demi. Bon courage !",
+     "q": [
+      {
+       "q": "La réunion d’équipe est à :",
+       "o": [
+        "14 h",
+        "11 h",
+        "12 h 30"
+       ],
+       "e": "« Elle n’est plus à onze heures mais à quatorze heures. » À 12 h 30, Claire lit ses messages."
+      },
+      {
+       "q": "Que fait-on avec la commande de Bio Neudorf ?",
+       "o": [
+        "On la saisit sans la valider",
+        "On la valide avant midi",
+        "On attend le retour de Claire"
+       ],
+       "e": "« Tu peux la saisir, mais ne la valide pas tant que tout n’est pas clair. »"
+      },
+      {
+       "q": "Pour le dossier administratif :",
+       "o": [
+        "je vais voir Paul avant midi",
+        "Paul vient me voir avant midi",
+        "j’envoie mes papiers à Claire"
+       ],
+       "e": "Claire se corrige en parlant : « Enfin, non… » À l’oral, la deuxième version est la bonne."
+      }
+     ]
+    },
+    {
+     "id": "m5s1e",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "9 h 40 : la commande de Bio Neudorf",
+     "consigne": "Saisissez la commande dans l’ERP. Deux documents, une vérité à trouver. La hausse étudiée le mois dernier n’a pas été retenue, donc le tarif reste : Tisane des Vosges 4,50 €, Verveine-menthe 4,00 €, Nuit calme 5,20 € HT.",
+     "documents": [
+      {
+       "de": "Sophie Adam, Bio Neudorf",
+       "objet": "Commande",
+       "texte": "Bonjour,\n\nComme d’habitude, il me faudrait 36 tisanes des Vosges pour jeudi. Bon de commande joint.\n\nMerci et belle journée,\nSophie Adam"
+      },
+      {
+       "de": "Bon de commande BN-0417 (pièce jointe)",
+       "objet": "Bio Neudorf, lundi 5 avril",
+       "texte": "Article : Tisane des Vosges, boîte de 20\n\nQuantité : 63\n\nPrix unitaire HT : 4,30 €\n\nLivraison souhaitée : jeudi 8 avril\n\nLivrer à : 12, rue des Tilleuls, Strasbourg"
+      }
+     ],
+     "ecran": "ERP, nouvelle commande CMD-1405",
+     "bouton": "Enregistrer en brouillon",
+     "champs": [
+      {
+       "l": "Client",
+       "r": [
+        "bio neudorf"
+       ],
+       "e": "La société, pas la personne."
+      },
+      {
+       "l": "Date de livraison souhaitée",
+       "r": [
+        "8 avril",
+        "jeudi 8",
+        "08/04",
+        "8/04",
+        "08 04 2027",
+        "jeudi 8 avril"
+       ],
+       "e": "L’e-mail et le bon de commande sont d’accord."
+      },
+      {
+       "l": "Quantité",
+       "o": [
+        "À confirmer : 36 ou 63 ?",
+        "36, comme dans l’e-mail",
+        "63, comme dans le bon"
+       ],
+       "e": "Deux chiffres inversés. Aucun des deux documents n’est sûr : un appel de trente secondes évite un retour."
+      },
+      {
+       "l": "Prix unitaire HT au tarif actuel",
+       "n": 4.5,
+       "tol": 0.001,
+       "u": "€",
+       "e": "Le bon indique 4,30 €, sans doute un prix de l’an dernier. On ne facture pas un écart sans prévenir la cliente."
+      },
+      {
+       "l": "Port pour 36 boîtes",
+       "o": [
+        "12 €, à la charge du client",
+        "Offert",
+        "Offert si livraison à Strasbourg"
+       ],
+       "e": "La livraison est offerte dès 50 boîtes. À 63, elle le serait : la réponse de Mme Adam change aussi cette ligne."
+      },
+      {
+       "l": "Statut de la commande",
+       "o": [
+        "Brouillon, en attente du client",
+        "Validée, à préparer",
+        "Annulée, à ressaisir"
+       ],
+       "e": "C’est la consigne de Claire : saisir sans valider."
+      }
+     ]
+    },
+    {
+     "id": "m5s1f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "12 h 25 : écrire à Claire avant qu’elle lise",
+     "travail": "m5-questions",
+     "nom": "Point du premier jour",
+     "consigne": "Mme Adam n’a pas encore répondu. Claire lira ses messages dans cinq minutes, entre deux rendez-vous. Dites-lui où vous en êtes et posez vos deux questions. Elle doit pouvoir répondre par « oui » ou « non ». De 60 à 105 mots.",
+     "aide": "Fait : passage chez Paul, commande CMD-1405 saisie en brouillon, message laissé à Mme Adam pour la quantité (36 ou 63). Problèmes : son bon indique 4,30 € au lieu de 4,50 € ; plusieurs modèles de devis affichent encore les prix de l’an dernier.",
+     "amorces": [
+      "Ce qui est fait :…",
+      "CMD-1405 reste en brouillon, car…",
+      "Deux questions :…"
+     ],
+     "min": 60,
+     "max": 105,
+     "verifs": [
+      "On comprend la situation dès la première phrase",
+      "Chaque question se répond par oui ou non",
+      "Je propose une solution, je ne transmets pas seulement un problème",
+      "Je n’ai pas mis Julie en cause"
+     ],
+     "depart": "Bonjour Claire,\n\n",
+     "modele": "Bonjour Claire,\n\nTout se passe bien. Je suis passée voir Paul, et la commande de Bio Neudorf (CMD-1405) est saisie en brouillon.\n\nJe ne l’ai pas validée : l’e-mail demande 36 boîtes, le bon de commande 63. J’ai laissé un message à Mme Adam.\n\nDeux questions :\n1. Son bon indique 4,30 € au lieu de 4,50 €. J’applique le tarif actuel et je la préviens, d’accord ?\n2. Des modèles de devis portent encore les prix de l’an dernier. Je les corrige cet après-midi ?\n\nÀ 14 h pour la réunion,"
+    },
+    {
+     "id": "m5s1g",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Claire peut-elle répondre en dix secondes ?",
+     "travail": "m5-questions",
+     "sujet": "message court à Claire, le premier jour, à 12 h 25. Données exactes : CMD-1405, Bio Neudorf, Mme Adam ; 36 boîtes dans l’e-mail, 63 dans le bon de commande ; 4,30 € sur le bon, 4,50 € au tarif ; commande en brouillon ; modèles de devis avec les prix de l’an dernier. Les questions doivent permettre une réponse par oui ou non",
+     "criteres": {
+      "situation": "Situation claire dès le début",
+      "questions": "Questions précises avec une proposition",
+      "exactitude": "Références et chiffres exacts",
+      "francais": "Français naturel entre collègues"
+     }
+    },
+    {
+     "id": "m5s1h",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "14 h : « Tu te présentes en deux mots »",
+     "consigne": "« En deux mots » veut dire : 30 à 40 secondes, simple et souriant. Dites qui vous êtes, d’où vous venez professionnellement, ce que vous allez faire ici, et une phrase qui donne envie de vous parler. Enregistrez deux prises.",
+     "modele": "Bonjour à tous ! Alors, je suis la nouvelle assistante commerciale. J’ai étudié le marketing, puis j’ai créé des contenus pendant six mois. Ici, je vais suivre les commandes, en France et en Espagne : l’espagnol est ma langue maternelle, donc n’hésitez pas à m’envoyer les messages un peu compliqués. Les premiers jours, je vais sûrement poser beaucoup de questions. Et si je vous fais répéter, c’est pour ne pas me tromper de carton ! Merci pour votre accueil.",
+     "grille": [
+      "J’ai tenu entre 30 et 40 secondes",
+      "J’ai dit en quoi je peux être utile à l’équipe",
+      "Je ne me suis pas excusée pour mon français",
+      "Ma voix sourit"
+     ]
+    },
+    {
+     "id": "m5s1i",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan du premier jour",
+     "points": [
+      "« Elle n’aime pas trop » est une consigne, pas un détail.",
+      "Deux documents se contredisent : je saisis en brouillon et j’appelle.",
+      "Une bonne question contient déjà ma proposition."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m5s2",
+   "jour": "Mardi",
+   "titre": "Mardi 13 avril : une journée normale",
+   "couleur": "jaune",
+   "gommette": "telephone",
+   "resume": "Un planning, un stock juste, trois interruptions : la vraie vie d’un poste ADV.",
+   "etapes": [
+    {
+     "id": "m5s2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m5s2b",
+     "phase": "mission",
+     "type": "planning",
+     "titre": "8 h 35 : organiser la journée",
+     "consigne": "Vous travaillez de 8 h 30 à 12 h 30, puis de 13 h 30 à 17 h 30. Gardez une marge : les capacités ci-dessous sont déjà réduites pour les imprévus. Le chargement des commandes françaises de demain se prépare aujourd’hui à 14 h ; la liste doit être prête avant.",
+     "cases": [
+      {
+       "n": "8 h 30 à 10 h 30",
+       "cap": 1.5
+      },
+      {
+       "n": "10 h 30 à 12 h 30",
+       "cap": 1.5
+      },
+      {
+       "n": "13 h 30 à 17 h 30",
+       "cap": 2.5
+      }
+     ],
+     "taches": [
+      {
+       "t": "Contrôler le stock pour les départs de la semaine : Inès l’attend à 10 h 30",
+       "d": 1,
+       "ok": [
+        0
+       ],
+       "e": "Inès ne peut rien lancer sans cette liste. La tâche qui bloque quelqu’un passe d’abord."
+      },
+      {
+       "t": "Répondre à Carmen, qui a écrit cette nuit : réponse promise avant midi",
+       "d": 0.5,
+       "ok": [
+        0,
+        1
+       ],
+       "e": "Avant midi. Mais après le contrôle du stock, c’est encore mieux : vous saurez quoi lui promettre."
+      },
+      {
+       "t": "Appeler les trois clients dont l’échéance de paiement était hier",
+       "d": 0.75,
+       "ok": [
+        1,
+        2
+       ],
+       "e": "Important, mais personne n’est bloqué ce matin. Pas avant 10 h chez les commerçants : ils ouvrent."
+      },
+      {
+       "t": "Envoyer la liste des départs de demain (chargement à 14 h)",
+       "d": 0.5,
+       "ok": [
+        0,
+        1
+       ],
+       "e": "Avant la pause : à 14 h, il sera trop tard."
+      },
+      {
+       "t": "Mettre à jour les adresses de 60 fiches clients",
+       "d": 1.5,
+       "ok": [
+        2
+       ],
+       "e": "Utile et long, sans urgence. L’après-midi, et on peut s’arrêter si le téléphone sonne."
+      },
+      {
+       "t": "Écrire à Claire le point de fin de journée",
+       "d": 0.25,
+       "ok": [
+        2
+       ],
+       "e": "En fin de journée, quand les informations sont stables."
+      }
+     ]
+    },
+    {
+     "id": "m5s2c",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "9 h : a-t-on assez de stock ?",
+     "consigne": "Inès : « Stock ce matin : Tisane des Vosges 290, Verveine-menthe 260, Nuit calme 230. Dis-moi ce qui manque avant 10 h 30. » Seules les commandes « À préparer » prennent encore du stock.",
+     "fichier": "departs-semaine.csv",
+     "colonnes": [
+      "Commande",
+      "Client",
+      "Pays",
+      "Produit",
+      "Statut",
+      "Quantité",
+      "Départ"
+     ],
+     "lignes": [
+      [
+       "CMD-1411",
+       "Épicerie Lutz",
+       "France",
+       "Tisane des Vosges",
+       "Expédiée",
+       "40",
+       "12/04/2027"
+      ],
+      [
+       "CMD-1412",
+       "Casa Verde",
+       "Espagne",
+       "Verveine-menthe",
+       "À préparer",
+       "75",
+       "15/04/2027"
+      ],
+      [
+       "CMD-1413",
+       "Hôtel du Parc",
+       "France",
+       "Nuit calme",
+       "À préparer",
+       "24",
+       "14/04/2027"
+      ],
+      [
+       "CMD-1414",
+       "Té y Más",
+       "Espagne",
+       "Nuit calme",
+       "À préparer",
+       "60",
+       "15/04/2027"
+      ],
+      [
+       "CMD-1415",
+       "Bio Neudorf",
+       "France",
+       "Verveine-menthe",
+       "Expédiée",
+       "30",
+       "12/04/2027"
+      ],
+      [
+       "CMD-1416",
+       "Herboristería Sol",
+       "Espagne",
+       "Tisane des Vosges",
+       "À préparer",
+       "90",
+       "15/04/2027"
+      ],
+      [
+       "CMD-1416",
+       "Herboristería Sol",
+       "Espagne",
+       "Nuit calme",
+       "À préparer",
+       "36",
+       "15/04/2027"
+      ],
+      [
+       "CMD-1417",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Tisane des Vosges",
+       "À préparer",
+       "48",
+       "16/04/2027"
+      ],
+      [
+       "CMD-1418",
+       "Bio Neudorf",
+       "France",
+       "Nuit calme",
+       "À préparer",
+       "40",
+       "16/04/2027"
+      ],
+      [
+       "CMD-1419",
+       "Casa Verde",
+       "Espagne",
+       "Tisane des Vosges",
+       "À préparer",
+       "64",
+       "15/04/2027"
+      ],
+      [
+       "CMD-1420",
+       "Épicerie Lutz",
+       "France",
+       "Verveine-menthe",
+       "Annulée",
+       "24",
+       "14/04/2027"
+      ],
+      [
+       "CMD-1421",
+       "Té y Más",
+       "Espagne",
+       "Verveine-menthe",
+       "À préparer",
+       "90",
+       "15/04/2027"
+      ],
+      [
+       "CMD-1422",
+       "Hôtel du Parc",
+       "France",
+       "Tisane des Vosges",
+       "À préparer",
+       "24",
+       "14/04/2027"
+      ],
+      [
+       "CMD-1423",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Nuit calme",
+       "À préparer",
+       "50",
+       "16/04/2027"
+      ],
+      [
+       "CMD-1424",
+       "La Hoja",
+       "Espagne",
+       "Verveine-menthe",
+       "À préparer",
+       "48",
+       "15/04/2027"
+      ],
+      [
+       "CMD-1424",
+       "La Hoja",
+       "Espagne",
+       "Tisane des Vosges",
+       "À préparer",
+       "30",
+       "15/04/2027"
+      ],
+      [
+       "CMD-1425",
+       "Épicerie Lutz",
+       "France",
+       "Nuit calme",
+       "À préparer",
+       "30",
+       "16/04/2027"
+      ],
+      [
+       "CMD-1426",
+       "Maison Garance",
+       "France",
+       "Tisane des Vosges",
+       "Expédiée",
+       "55",
+       "12/04/2027"
+      ],
+      [
+       "CMD-1427",
+       "Hotel Mirador",
+       "Espagne",
+       "Nuit calme",
+       "À préparer",
+       "12",
+       "15/04/2027"
+      ],
+      [
+       "CMD-1428",
+       "Au Fil du Thé",
+       "France",
+       "Verveine-menthe",
+       "À préparer",
+       "36",
+       "16/04/2027"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Combien de boîtes de Nuit calme manque-t-il ?",
+       "r": 22,
+       "tol": 0,
+       "u": "boîtes",
+       "pieges": [
+        {
+         "v": 252,
+         "m": "C’est la quantité demandée. Comparez-la au stock de 230."
+        }
+       ],
+       "e": "252 demandées − 230 en stock = 22."
+      },
+      {
+       "l": "Combien de boîtes de Verveine-menthe resteront libres après ces départs ?",
+       "r": 11,
+       "tol": 0,
+       "u": "boîtes",
+       "pieges": [
+        {
+         "v": -19,
+         "m": "Vous comptez les commandes déjà expédiées. Leur stock est déjà sorti."
+        },
+        {
+         "v": -13,
+         "m": "Vous avez compté CMD-1420, qui est annulée."
+        },
+        {
+         "v": 19,
+         "m": "Vous comptez les commandes déjà expédiées : elles sont déjà sorties du stock."
+        },
+        {
+         "v": 13,
+         "m": "Vous avez compté CMD-1420, qui est annulée."
+        }
+       ],
+       "e": "260 − 249 = 11 boîtes. Retenez ce chiffre pour la suite."
+      },
+      {
+       "l": "Combien de commandes partent jeudi 15 pour l’Espagne ?",
+       "r": 7,
+       "tol": 0,
+       "pieges": [
+        {
+         "v": 9,
+         "m": "Ce sont les lignes. CMD-1416 et CMD-1424 en ont deux chacune."
+        }
+       ],
+       "e": "Sept commandes sur neuf lignes."
+      }
+     ]
+    },
+    {
+     "id": "m5s2d",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "9 h 50 : M. Klein, déjà sur la route",
+     "intro": "CMD-1413 et CMD-1422 partent demain pour l’Hôtel du Parc : 24 boîtes de Nuit calme et 24 de Tisane des Vosges. Vous savez depuis dix minutes que Nuit calme manque.",
+     "qui": "M. Klein, Hôtel du Parc",
+     "ton": 0.8,
+     "debit": 1.1,
+     "tours": [
+      {
+       "dit": "Klein à l’appareil. Dites, pour demain, je voudrais passer la Nuit calme de vingt-quatre à quarante. On a un groupe. C’est possible ou pas ?",
+       "o": [
+        "Quarante au lieu de vingt-quatre, c’est noté. Je vérifie le stock avant de vous le garantir.",
+        "Quarante, bien sûr monsieur Klein, c’est comme si c’était fait, vous pouvez compter sur nous.",
+        "Non, nous n’avons déjà pas assez de stock pour les commandes de cette semaine."
+       ],
+       "e": "Vous répétez le chiffre sans promettre. Le « non » sec révèle un problème interne sans proposer de solution."
+      },
+      {
+       "dit": "Vérifier, vérifier… J’ai besoin d’une réponse maintenant, moi. Je suis en voiture.",
+       "o": [
+        "Je vous confirme vos vingt-quatre boîtes pour demain. Pour les seize autres, réponse à 11 h.",
+        "Je comprends, monsieur Klein, mais je suis nouvelle et je ne peux vraiment rien décider.",
+        "D’accord, je note quarante pour demain et je vous rappelle s’il y a un souci."
+       ],
+       "e": "Ce qui est sûr, tout de suite ; ce qui ne l’est pas, avec une heure. « Rappeler s’il y a un souci » équivaut à une promesse."
+      },
+      {
+       "dit": "Bon. Onze heures. Mais pas sur ce numéro, je serai en réunion. Envoyez-moi un texto au zéro six, trente-neuf, quatre-vingt-dix-huit, soixante et onze, quatre-vingt-douze.",
+       "o": [
+        "06 39 98 71 92, c’est bien ça ? Un SMS à 11 h.",
+        "06 39 98 61 92, c’est bien ça ? Un SMS à 11 h.",
+        "06 39 98 71 82, c’est bien ça ? Un SMS à 11 h."
+       ],
+       "e": "Soixante et onze : 71. Quatre-vingt-douze : 92. « Texto » et « SMS » désignent la même chose."
+      },
+      {
+       "dit": "Voilà. Et la facture de mars, je ne l’ai toujours pas, au fait.",
+       "o": [
+        "Je regarde et je vous la renvoie ce matin. À quelle adresse e-mail ?",
+        "Elle est sûrement dans vos indésirables, regardez de votre côté.",
+        "La facturation, c’est Paul. Je peux vous donner son numéro."
+       ],
+       "e": "« Au fait » annonce souvent une demande importante. Vous prenez le problème en charge, même si Paul fait la facture."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Quantité souhaitée de Nuit calme",
+       "r": [
+        "40",
+        "quarante"
+       ],
+       "e": "40 au lieu de 24."
+      },
+      {
+       "l": "Quantité déjà garantie pour demain",
+       "r": [
+        "24",
+        "vingt quatre"
+       ],
+       "e": "Vous n’avez promis que ce qui était sûr."
+      },
+      {
+       "l": "Numéro pour le SMS",
+       "r": [
+        "06 39 98 71 92"
+       ],
+       "e": "71, puis 92."
+      },
+      {
+       "l": "Heure de votre réponse",
+       "r": [
+        "11 h",
+        "11h",
+        "11",
+        "onze heures"
+       ],
+       "e": "11 h, pas « dans la matinée »."
+      },
+      {
+       "l": "Deuxième demande de M. Klein",
+       "r": [
+        "facture",
+        "facture de mars"
+       ],
+       "e": "Dite en dernier, facile à oublier."
+      }
+     ]
+    },
+    {
+     "id": "m5s2e",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "11 h 15 : la commande de Carmen",
+     "consigne": "Carmen écrit en espagnol, vous saisissez en français. Croisez son message avec celui d’Inès avant d’enregistrer.",
+     "documents": [
+      {
+       "de": "Carmen, Herboristería Sol",
+       "objet": "Pedido para abril",
+       "texte": "Hola, ¿qué tal? Además de lo que sale este jueves, necesito 40 cajas de verbena-menta y 20 de Tisana de los Vosgos, de las de siempre, de 20 bolsitas.\n\nTienen que estar en la tienda antes del 28, porque ese día empezamos una promoción.\n\nComo es el segundo pedido del mes, ¿me podéis hacer un 5 %? Ya me lo comentó Karim.\n\nUn saludo,\nCarmen"
+      },
+      {
+       "de": "Inès Roth, logistique",
+       "objet": "Re : stock",
+       "texte": "Verveine-menthe : 11 libres après jeudi. Production de 300 lundi 19.\n\nTisane : 34 libres.\n\nEspagne : départ jeudi, livraison le mardi suivant. Toujours."
+      }
+     ],
+     "ecran": "ERP, nouvelle commande CMD-1429",
+     "bouton": "Enregistrer",
+     "champs": [
+      {
+       "l": "Quantité de Verveine-menthe",
+       "n": 40,
+       "tol": 0,
+       "u": "boîtes",
+       "e": "« Cajas de 20 bolsitas » : des boîtes de 20 sachets, pas des cartons."
+      },
+      {
+       "l": "Date de départ",
+       "r": [
+        "22 avril",
+        "jeudi 22",
+        "22/04",
+        "22"
+       ],
+       "e": "Jeudi 15, il manque 29 boîtes. Le jeudi suivant, la production du 19 sera prête."
+      },
+      {
+       "l": "Date de livraison à annoncer",
+       "r": [
+        "27 avril",
+        "mardi 27",
+        "27/04",
+        "27"
+       ],
+       "e": "Départ jeudi 22, livraison mardi 27 : la veille de sa promotion. C’est juste, donc dites-le-lui."
+      },
+      {
+       "l": "Remise à saisir",
+       "o": [
+        "0 %, demande transmise à Claire",
+        "5 %, car Karim en a parlé",
+        "5 %, dès le deuxième achat"
+       ],
+       "e": "« Ya me lo comentó Karim » n’est pas un accord de Claire. Vous transmettez la demande."
+      },
+      {
+       "l": "Montant total HT, sans remise",
+       "n": 250,
+       "tol": 0.01,
+       "u": "€",
+       "e": "40 × 4,00 + 20 × 4,50 = 250 €."
+      },
+      {
+       "l": "Livraison",
+       "o": [
+        "Offerte",
+        "12 € de port",
+        "À la charge de la cliente"
+       ],
+       "e": "60 boîtes : offerte dès 50."
+      }
+     ]
+    },
+    {
+     "id": "m5s2f",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "11 h 40 : Karim, entre deux rendez-vous",
+     "qui": "Karim",
+     "tours": [
+      {
+       "dit": "Coucou ! J’ai dit à Carmen que c’était ok pour 5 %. Tu peux le mettre stp ?",
+       "o": [
+        "J’ai saisi la commande à 0 %. Je demande l’accord de Claire maintenant, avec le montant : 12,50 €.",
+        "C’est fait, 5 % sur CMD-1429. La prochaine fois, préviens-moi avant de promettre.",
+        "Non, tu sais très bien que c’est interdit. Il faut arrêter de promettre des remises."
+       ],
+       "e": "Vous ne bloquez pas, vous ne cédez pas, vous ne faites pas la morale. Et vous donnez à Claire de quoi décider : 5 % de 250 € = 12,50 €."
+      },
+      {
+       "dit": "12 € franchement… on va pas embêter Claire pour ça ??",
+       "o": [
+        "C’est surtout que toutes les autres clientes demanderont la même chose. Elle répond vite, tu verras.",
+        "Tu as raison, pour 12 €, ça ne vaut pas la peine. Je mets les 5 % et on n’en parle plus.",
+        "La règle, c’est la règle. Si tu n’es pas content, vois avec Claire directement."
+       ],
+       "e": "Le problème n’est pas le montant, c’est le précédent. Vous expliquez la raison de la règle, sans vous cacher derrière elle."
+      },
+      {
+       "dit": "Ok ok. Mais je passe pour quoi, moi, si elle dit non",
+       "o": [
+        "Si c’est non, je propose à Carmen un départ garanti le 22 pour sa promo. Tu gardes la face.",
+        "Ça, c’est ton problème : il fallait demander avant de promettre.",
+        "Si c’est non, on lui dira que l’ERP a refusé la remise."
+       ],
+       "e": "« Garder la face » : ne pas être humilié. Vous donnez à Karim une sortie honnête. Accuser le logiciel serait un mensonge."
+      },
+      {
+       "dit": "T’es la meilleure 🙌 je te laisse, client",
+       "o": [
+        "Bon rendez-vous. Réponse de Claire dans ton chat avant 14 h.",
+        "Merci, mais je fais juste mon travail, tu sais.",
+        "Ok. N’oublie pas de lire tes messages cette fois."
+       ],
+       "e": "Vous fermez la boucle : qui, quoi, quand."
+      }
+     ]
+    },
+    {
+     "id": "m5s2g",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "17 h 10 : le point de fin de journée",
+     "travail": "m5-point-soir",
+     "nom": "Point de fin de journée",
+     "consigne": "Claire lira votre message dans le train. Distinguez ce qui est réglé, ce qui attend une décision et ce qui se passe demain. De 80 à 130 mots.",
+     "aide": "Nuit calme : il manquait 22 boîtes ; Inès livre 18 boîtes de moins à Bio Neudorf (CMD-1418) et 4 de moins à Épicerie Lutz (CMD-1425), avec l’accord des deux clients ; le reste part lundi 19. M. Klein : 24 boîtes garanties demain ; les 16 autres suivent lundi, SMS envoyé à 11 h, facture de mars renvoyée. Carmen : CMD-1429, 250 € HT, départ le 22, livraison le 27. Décision attendue : remise de 5 %, soit 12,50 €. Pas fait : les fiches clients (20 mises à jour sur 60).",
+     "amorces": [
+      "Réglé aujourd’hui :…",
+      "J’attends ta décision sur…",
+      "Demain matin,…"
+     ],
+     "min": 80,
+     "max": 130,
+     "verifs": [
+      "La décision attendue est visible en trois secondes",
+      "Ce qui n’est pas fait est dit simplement",
+      "Les noms, quantités et dates sont exacts",
+      "Je n’ai pas raconté ma journée heure par heure"
+     ],
+     "depart": "Objet : \n\nBonsoir Claire,\n\n",
+     "modele": "Objet : Point du 13 avril, une décision pour toi\n\nBonsoir Claire,\n\nÀ décider : Carmen demande 5 % de remise sur CMD-1429 (250 € HT, soit 12,50 €). Karim lui en a parlé, je n’ai rien accordé. Ton avis ?\n\nRéglé : il manquait 22 boîtes de Nuit calme. Bio Neudorf et Épicerie Lutz acceptent de recevoir une partie lundi 19. M. Klein a ses 24 boîtes demain et 16 de plus lundi. Sa facture de mars est renvoyée.\n\nÀ suivre : la commande de Carmen part le 22 et arrive le 27, la veille de sa promotion. Je vérifie le départ avec Inès.\n\nPas terminé : 20 fiches clients mises à jour sur 60. Je continue demain matin.\n\nBonne soirée,"
+    },
+    {
+     "id": "m5s2h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Je promets ce qui est sûr et je donne une heure pour le reste.",
+      "Une remise demandée par un collègue reste une demande.",
+      "Mon point du soir commence par la décision que j’attends."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m5s3",
+   "jour": "Mercredi",
+   "titre": "Mercredi 21 avril : tout tombe en même temps",
+   "couleur": "rouge",
+   "gommette": "etoile",
+   "resume": "Un accident au dépôt, un hôtel furieux, trois promesses et trop peu de boîtes.",
+   "etapes": [
+    {
+     "id": "m5s3a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m5s3b",
+     "phase": "mission",
+     "type": "ecoute",
+     "titre": "8 h 40 : Inès au téléphone",
+     "consigne": "Claire est à un salon professionnel jusqu’à 11 h 30, son téléphone est coupé. Inès a laissé un message. Notez les chiffres.",
+     "de": "Inès Roth",
+     "texte": "C’est Inès. Problème. Une palette est tombée au chargement ce matin. Que de la Nuit calme. Personne n’est blessé. On avait deux cent dix boîtes en stock. J’en ai quatre-vingt-seize de foutues, pardon, d’inutilisables. La prochaine production, c’est mercredi prochain, le vingt-huit : deux cent quarante boîtes. Le camion express pour l’Espagne part aujourd’hui à seize heures. Il me faut ta liste avant quatorze heures : qui on sert, qui on décale. Voilà. Rappelle-moi si tu ne comprends pas un chiffre.",
+     "q": [
+      {
+       "q": "Combien de boîtes de Nuit calme peut-on encore vendre aujourd’hui ?",
+       "r": [
+        "114"
+       ],
+       "e": "210 − 96 = 114."
+      },
+      {
+       "q": "Quelle est votre vraie heure limite ?",
+       "o": [
+        "14 h, pour la liste d’Inès",
+        "16 h, au départ du camion",
+        "11 h 30, au retour de Claire"
+       ],
+       "e": "Le camion part à 16 h, mais Inès a besoin de la liste à 14 h pour préparer."
+      },
+      {
+       "q": "« Foutues, pardon, inutilisables » : que se passe-t-il ?",
+       "o": [
+        "Elle remplace un mot familier par un mot neutre",
+        "Elle se trompe de chiffre et le corrige",
+        "Elle vous accuse d’avoir abîmé les boîtes"
+       ],
+       "e": "« Foutu » est familier. À l’écrit et avec un client, dites « endommagées » ou « inutilisables »."
+      }
+     ]
+    },
+    {
+     "id": "m5s3c",
+     "phase": "mission",
+     "type": "tri",
+     "titre": "9 h 05 : huit messages",
+     "consigne": "Décidez en trois minutes. Une seule question : que se passe-t-il si j’attends ?",
+     "cats": [
+      "Maintenant",
+      "Avant 14 h",
+      "Demain ou plus tard"
+     ],
+     "items": [
+      {
+       "t": "M. Vidal, Hôtel Les Tilleuls, au téléphone : « J’ai la moitié de ma livraison écrasée ! »",
+       "c": 0,
+       "e": "Il attend en ligne, et sa livraison d’hier peut réduire encore votre stock."
+      },
+      {
+       "t": "Inès : votre liste des clients servis et décalés",
+       "c": 1,
+       "e": "Échéance claire : 14 h. Il vous faut d’abord les faits de M. Vidal."
+      },
+      {
+       "t": "Karim : « J’ai promis 40 NC à Maison Garance pour vendredi, c’est bon hein ? »",
+       "c": 1,
+       "e": "Sa promesse entre dans votre calcul de stock. Vous lui répondrez avec la liste."
+      },
+      {
+       "t": "Paul : il manque une pièce à votre note de frais du 7 avril",
+       "c": 2,
+       "e": "Personne n’est bloqué. Répondez demain, mais notez-le."
+      },
+      {
+       "t": "Andrés, Té y Más : « ¿Sale hoy mi pedido? La feria empieza el sábado. »",
+       "c": 1,
+       "e": "Le camion part à 16 h : la réponse dépend de votre liste."
+      },
+      {
+       "t": "Une étudiante demande un entretien sur votre métier",
+       "c": 2,
+       "e": "Un mot aimable demain suffit."
+      },
+      {
+       "t": "Au Fil du Thé demande le nouveau catalogue",
+       "c": 2,
+       "e": "Facile, donc tentant. Commencer par le facile un jour de crise est un piège."
+      },
+      {
+       "t": "Un message à Claire, qui rallume son téléphone à 11 h 30",
+       "c": 1,
+       "e": "Elle doit apprendre la situation par vous, pas par un client."
+      }
+     ]
+    },
+    {
+     "id": "m5s3d",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "9 h 10 : M. Vidal est furieux",
+     "intro": "CMD-1423, 50 boîtes de Nuit calme, livrée hier à Colmar par Rapidis. Vous cherchez les faits, vous n’accusez personne.",
+     "qui": "M. Vidal, Hôtel Les Tilleuls",
+     "ton": 0.9,
+     "debit": 1.08,
+     "tours": [
+      {
+       "dit": "Écoutez, c’est inadmissible ! Deux cartons sur quatre complètement écrasés ! J’ai un séminaire vendredi, moi, je fais comment ?",
+       "o": [
+        "Je suis désolée, monsieur Vidal. Combien de boîtes sont inutilisables, exactement ?",
+        "Je suis désolée, monsieur Vidal, mais c’est le transporteur qui est responsable.",
+        "Calmez-vous, monsieur Vidal, je vais chercher une solution avec mes collègues."
+       ],
+       "e": "Une excuse courte, puis le chiffre dont tout dépend. Accuser le transporteur ne l’aide pas pour vendredi."
+      },
+      {
+       "dit": "Vingt-quatre. J’ai compté. Et votre chauffeur n’a même pas attendu !",
+       "o": [
+        "Vingt-quatre, c’est noté. Avez-vous écrit une remarque sur le bon de livraison ?",
+        "Vingt-quatre, d’accord. Le chauffeur aurait dû attendre, c’est vraiment incroyable.",
+        "Vingt-quatre ? Vous êtes sûr ? C’est rare qu’un carton entier soit abîmé."
+       ],
+       "e": "Les réserves écrites au moment de la livraison sont la première preuve face au transporteur."
+      },
+      {
+       "dit": "Oui, j’ai écrit « deux cartons écrasés » et j’ai signé. J’ai aussi des photos.",
+       "o": [
+        "Parfait. Pouvez-vous me les envoyer ce matin, avec le bon signé ?",
+        "Parfait, alors vous pouvez jeter les boîtes, nous avons ce qu’il faut.",
+        "Très bien. Gardez tout ça, au cas où quelqu’un vous le demande."
+       ],
+       "e": "Il faut aussi confirmer vite : en transport intérieur, la loi prévoit une protestation motivée au transporteur dans les trois jours, hors jours fériés, par lettre recommandée. Vous prévenez Inès aujourd’hui. Et on garde les cartons."
+      },
+      {
+       "dit": "D’accord, mais ça ne me donne pas mes tisanes. Vous me les remplacez pour vendredi, oui ou non ?",
+       "o": [
+        "Les 24 boîtes sont ma priorité. Je vous confirme la livraison avant 14 h.",
+        "Oui, c’est sûr, vous les aurez vendredi matin, je vous le garantis.",
+        "Je ne peux pas vous répondre, nous n’avons presque plus de stock."
+       ],
+       "e": "Vous ne savez pas encore si vous avez les boîtes. Vous engagez votre action et une heure, pas un résultat."
+      },
+      {
+       "dit": "Avant quatorze heures. Je note. J’espère que ce n’est pas encore une réponse pour gagner du temps.",
+       "o": [
+        "Je comprends que vous en doutiez. Vous aurez mon appel avant 14 h, même si ce n’est pas réglé.",
+        "Pas du tout, monsieur Vidal, chez Brumelle nous tenons toujours nos promesses.",
+        "Si vous préférez, je peux vous passer ma responsable cet après-midi."
+       ],
+       "e": "Vous reconnaissez son doute et vous promettez une chose que vous contrôlez : l’appel."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Numéro de commande",
+       "r": [
+        "1423",
+        "cmd 1423"
+       ],
+       "e": "Elle était dans votre dossier, avant l’appel."
+      },
+      {
+       "l": "Boîtes inutilisables",
+       "n": 24,
+       "tol": 0,
+       "e": "24 sur 50."
+      },
+      {
+       "l": "Preuves à recevoir",
+       "r": [
+        "photos",
+        "photo",
+        "bon",
+        "bon de livraison",
+        "bon signé"
+       ],
+       "e": "Les photos et le bon de livraison avec ses réserves."
+      },
+      {
+       "l": "Pour quand lui faut-il les boîtes ?",
+       "r": [
+        "vendredi",
+        "23 avril",
+        "vendredi 23"
+       ],
+       "e": "Vendredi 23, jour du séminaire."
+      },
+      {
+       "l": "Heure limite de votre rappel",
+       "r": [
+        "14 h",
+        "14h",
+        "14",
+        "quatorze heures"
+       ],
+       "e": "Avant 14 h."
+      }
+     ]
+    },
+    {
+     "id": "m5s3e",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "10 h : qui servir avec 114 boîtes ?",
+     "consigne": "Voici les commandes ouvertes ; le remplacement de M. Vidal est déjà ajouté (CMD-1438). Ne regardez que Nuit calme. Il reste 114 boîtes aujourd’hui, et 240 arrivent le mercredi 28 avril.",
+     "fichier": "commandes-ouvertes.csv",
+     "colonnes": [
+      "Commande",
+      "Client",
+      "Pays",
+      "Produit",
+      "Quantité",
+      "Date limite"
+     ],
+     "lignes": [
+      [
+       "CMD-1431",
+       "Té y Más",
+       "Espagne",
+       "Nuit calme",
+       "60",
+       "24/04/2027"
+      ],
+      [
+       "CMD-1432",
+       "Casa Verde",
+       "Espagne",
+       "Verveine-menthe",
+       "72",
+       "27/04/2027"
+      ],
+      [
+       "CMD-1433",
+       "Maison Garance",
+       "France",
+       "Nuit calme",
+       "40",
+       "23/04/2027"
+      ],
+      [
+       "CMD-1434",
+       "Épicerie Lutz",
+       "France",
+       "Tisane des Vosges",
+       "40",
+       "28/04/2027"
+      ],
+      [
+       "CMD-1435",
+       "Hôtel du Parc",
+       "France",
+       "Nuit calme",
+       "24",
+       "30/04/2027"
+      ],
+      [
+       "CMD-1436",
+       "Bio Neudorf",
+       "France",
+       "Nuit calme",
+       "36",
+       "30/04/2027"
+      ],
+      [
+       "CMD-1437",
+       "Herboristería Sol",
+       "Espagne",
+       "Tisane des Vosges",
+       "84",
+       "29/04/2027"
+      ],
+      [
+       "CMD-1437",
+       "Herboristería Sol",
+       "Espagne",
+       "Nuit calme",
+       "30",
+       "05/05/2027"
+      ],
+      [
+       "CMD-1438",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Nuit calme",
+       "24",
+       "23/04/2027"
+      ],
+      [
+       "CMD-1439",
+       "La Hoja",
+       "Espagne",
+       "Verveine-menthe",
+       "48",
+       "28/04/2027"
+      ],
+      [
+       "CMD-1440",
+       "Casa Verde",
+       "Espagne",
+       "Nuit calme",
+       "45",
+       "04/05/2027"
+      ],
+      [
+       "CMD-1441",
+       "Au Fil du Thé",
+       "France",
+       "Tisane des Vosges",
+       "30",
+       "27/04/2027"
+      ],
+      [
+       "CMD-1442",
+       "Hôtel du Parc",
+       "France",
+       "Verveine-menthe",
+       "18",
+       "23/04/2027"
+      ],
+      [
+       "CMD-1443",
+       "Té y Más",
+       "Espagne",
+       "Tisane des Vosges",
+       "55",
+       "24/04/2027"
+      ],
+      [
+       "CMD-1444",
+       "Hotel Mirador",
+       "Espagne",
+       "Nuit calme",
+       "12",
+       "30/04/2027"
+      ],
+      [
+       "CMD-1445",
+       "Bio Neudorf",
+       "France",
+       "Tisane des Vosges",
+       "45",
+       "28/04/2027"
+      ],
+      [
+       "CMD-1446",
+       "Épicerie Lutz",
+       "France",
+       "Nuit calme",
+       "30",
+       "29/04/2027"
+      ],
+      [
+       "CMD-1447",
+       "Gîtes du Hohneck",
+       "France",
+       "Nuit calme",
+       "20",
+       "03/05/2027"
+      ],
+      [
+       "CMD-1448",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Tisane des Vosges",
+       "30",
+       "30/04/2027"
+      ],
+      [
+       "CMD-1449",
+       "Herboristería Sol",
+       "Espagne",
+       "Verveine-menthe",
+       "90",
+       "30/04/2027"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Combien de boîtes de Nuit calme sont commandées en tout ?",
+       "r": 321,
+       "tol": 0,
+       "u": "boîtes",
+       "pieges": [
+        {
+         "v": 833,
+         "m": "Vous avez additionné tous les produits. Filtrez sur Nuit calme."
+        }
+       ],
+       "e": "321 boîtes sur dix commandes : impossible de servir tout le monde aujourd’hui."
+      },
+      {
+       "l": "Combien sont à livrer avant le 28 avril ?",
+       "r": 124,
+       "tol": 0,
+       "u": "boîtes",
+       "pieges": [
+        {
+         "v": 100,
+         "m": "Vous avez oublié une commande : Té y Más 60, Maison Garance 40, Hôtel Les Tilleuls 24."
+        }
+       ],
+       "e": "60 + 40 + 24 = 124. Trois clients seulement ne peuvent pas attendre."
+      },
+      {
+       "l": "Combien de boîtes manque-t-il pour ces trois clients ?",
+       "r": 10,
+       "tol": 0,
+       "u": "boîtes",
+       "pieges": [
+        {
+         "v": 207,
+         "m": "Vous comparez le stock à toutes les commandes. Sept d’entre elles peuvent attendre le 28."
+        }
+       ],
+       "e": "124 − 114 = 10. La crise paraissait énorme ; elle se résume à dix boîtes à négocier."
+      },
+      {
+       "l": "Une fois tout le monde servi après le 28, combien de boîtes restera-t-il ?",
+       "r": 33,
+       "tol": 0,
+       "u": "boîtes",
+       "pieges": [
+        {
+         "v": 43,
+         "m": "N’oubliez pas les dix boîtes que vous devrez encore à l’un des trois clients."
+        }
+       ],
+       "e": "114 + 240 − 321 = 33. La production du 28 couvre tout, avec peu de marge."
+      }
+     ]
+    },
+    {
+     "id": "m5s3f",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "10 h 40 : négocier dix boîtes",
+     "qui": "Karim",
+     "tours": [
+      {
+       "dit": "",
+       "o": [
+        "Karim, il manque 10 Nuit calme pour vendredi. Garance peut en prendre 30 et recevoir 10 le 29 ?",
+        "Karim, gros problème de stock ce matin, une palette est tombée. Appelle-moi dès que tu peux !",
+        "Karim, tu as encore promis des boîtes sans vérifier. Maintenant, il en manque 10."
+       ],
+       "e": "Un nombre, une solution, une question fermée. Il peut répondre depuis un parking."
+      },
+      {
+       "dit": "Aïe. Pourquoi elle et pas l’hôtel ?? C’est une grosse cliente",
+       "o": [
+        "Vidal a reçu 24 boîtes écrasées, et Té y Más ouvre sa foire samedi. Garance, c’est pour son rayon.",
+        "Parce que Vidal crie plus fort, et que je lui ai déjà donné ma parole ce matin.",
+        "C’est la décision d’Inès, moi je ne fais que transmettre les informations."
+       ],
+       "e": "Vous donnez le critère : le dommage causé à chaque client si on le décale. Les trente boîtes suffisent à un rayon, pas à un séminaire."
+      },
+      {
+       "dit": "Vu comme ça… Je l’appelle. Je lui propose un geste ?",
+       "o": [
+        "Propose la livraison des 10 boîtes à nos frais. Pour une remise, il faut l’accord de Claire à 11 h 30.",
+        "Oui, 10 % de remise sur toute la commande, ça la calmera et on gagne du temps.",
+        "Non, rien du tout : si on commence à faire des gestes, tout le monde en voudra."
+       ],
+       "e": "Livrer la suite à vos frais est normal quand le retard vient de vous. La remise, elle, reste à Claire."
+      },
+      {
+       "dit": "Ça marche. Réponse dans 20 min",
+       "o": [
+        "Merci. À 11 h, je finalise la liste pour Inès, avec ou sans sa réponse.",
+        "Super, merci beaucoup ! Prends ton temps, il est encore tôt.",
+        "Ok. Et la prochaine fois, regarde le stock avant de promettre."
+       ],
+       "e": "Vous fixez votre propre limite. Le jour de la crise n’est pas celui des reproches : on en parlera jeudi prochain."
+      }
+     ]
+    },
+    {
+     "id": "m5s3g",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "11 h 20 : alerter Claire",
+     "travail": "m5-alerte",
+     "nom": "Alerte : stock de Nuit calme",
+     "consigne": "Dans dix minutes, Claire rallume son téléphone entre deux rendez-vous. Elle doit comprendre la situation, voir que vous la maîtrisez et prendre une seule décision. De 75 à 125 mots.",
+     "aide": "Palette tombée ce matin, sans blessé : 96 boîtes de Nuit calme perdues (499,20 € HT au tarif), il en reste 114. Trois livraisons ne peuvent pas attendre : Té y Más 60, Hôtel Les Tilleuls 24 (remplacement de boîtes écrasées), Maison Garance 40. Maison Garance accepte 30 boîtes vendredi et 10 le 29. Les autres commandes attendent la production du 28. Votre proposition : 5 % de remise à Maison Garance sur 208 €, soit 10,40 €. Décision nécessaire avant 14 h.",
+     "amorces": [
+      "Une palette de Nuit calme est tombée ce matin :…",
+      "Les trois livraisons urgentes sont…",
+      "J’ai besoin de ton accord avant 14 h pour…"
+     ],
+     "min": 75,
+     "max": 125,
+     "verifs": [
+      "La première phrase dit le problème et sa taille",
+      "Le plan est clair : qui reçoit combien, et quand",
+      "Une seule décision demandée, avec le montant et l’heure",
+      "Aucun mot dramatique, aucun coupable"
+     ],
+     "depart": "Objet : \n\nClaire,\n\n",
+     "modele": "Objet : Nuit calme : stock réduit, plan prêt, ton accord avant 14 h\n\nClaire,\n\nUne palette de Nuit calme est tombée ce matin, sans blessé. Nous avons perdu 96 boîtes, il en reste 114.\n\nLes trois livraisons urgentes sont couvertes :\n- Té y Más : 60 boîtes, départ à 16 h.\n- Hôtel Les Tilleuls : 24 boîtes pour vendredi, en remplacement de boîtes écrasées.\n- Maison Garance : 30 boîtes vendredi, 10 le 29. La cliente est d’accord.\n\nLes autres commandes attendent la production du 28, sans retard prévu.\n\nJ’ai besoin de ton accord avant 14 h : 5 % de remise à Maison Garance, soit 10,40 €. Sans réponse, la livraison part au prix normal et on en reparle demain."
+    },
+    {
+     "id": "m5s3h",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "L’alerte est-elle calme et complète ?",
+     "travail": "m5-alerte",
+     "sujet": "message d’alerte à Claire, lu sur téléphone. Données exactes : 96 boîtes de Nuit calme perdues, 114 restantes ; Té y Más 60 (départ 16 h), Hôtel Les Tilleuls 24 pour vendredi, Maison Garance 30 vendredi et 10 le 29 ; production le 28 ; remise de 5 % proposée à Maison Garance sur 208 €, soit 10,40 € ; réponse nécessaire avant 14 h",
+     "criteres": {
+      "essentiel": "Problème et taille dès la première phrase",
+      "plan": "Plan exact et complet",
+      "decision": "Une décision claire, un montant, une heure",
+      "ton": "Ton calme et factuel, bon français"
+     }
+    },
+    {
+     "id": "m5s3i",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan de crise",
+     "points": [
+      "D’abord les faits et les chiffres : la crise se résumait à dix boîtes.",
+      "Je décale le client pour qui l’attente coûte le moins.",
+      "Une alerte : le problème, le plan, une décision, une heure."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m5s4",
+   "jour": "Jeudi",
+   "titre": "Jeudi 29 avril : le point avec Claire",
+   "couleur": "rose",
+   "gommette": "theiere",
+   "resume": "Un mois en chiffres, un bilan écrit, et une critique à recevoir sans se défendre.",
+   "etapes": [
+    {
+     "id": "m5s4a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m5s4b",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 6
+    },
+    {
+     "id": "m5s4c",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Votre mois en chiffres",
+     "consigne": "Préparez les chiffres de votre bilan : les commandes livrées du 1er au 23 avril. Un avoir réduit le montant réellement gagné. Pour comparer : 5 900 € HT du 1er au 23 mars, et 26,9 % des commandes de mars livrées en retard.",
+     "fichier": "commandes-avril.csv",
+     "colonnes": [
+      "Commande",
+      "Client",
+      "Pays",
+      "Promise",
+      "Livrée",
+      "Montant HT (€)",
+      "Avoir HT (€)"
+     ],
+     "lignes": [
+      [
+       "CMD-1401",
+       "Épicerie Lutz",
+       "France",
+       "06/04/2027",
+       "06/04/2027",
+       "200,00",
+       ""
+      ],
+      [
+       "CMD-1402",
+       "Casa Verde",
+       "Espagne",
+       "09/04/2027",
+       "09/04/2027",
+       "312,00",
+       ""
+      ],
+      [
+       "CMD-1403",
+       "Té y Más",
+       "Espagne",
+       "09/04/2027",
+       "12/04/2027",
+       "360,00",
+       "18,00"
+      ],
+      [
+       "CMD-1404",
+       "Hôtel du Parc",
+       "France",
+       "08/04/2027",
+       "08/04/2027",
+       "156,00",
+       ""
+      ],
+      [
+       "CMD-1405",
+       "Bio Neudorf",
+       "France",
+       "08/04/2027",
+       "08/04/2027",
+       "162,00",
+       ""
+      ],
+      [
+       "CMD-1406",
+       "Herboristería Sol",
+       "Espagne",
+       "13/04/2027",
+       "13/04/2027",
+       "440,00",
+       ""
+      ],
+      [
+       "CMD-1407",
+       "Hôtel Les Tilleuls",
+       "France",
+       "12/04/2027",
+       "12/04/2027",
+       "160,00",
+       ""
+      ],
+      [
+       "CMD-1408",
+       "La Hoja",
+       "Espagne",
+       "14/04/2027",
+       "14/04/2027",
+       "182,00",
+       ""
+      ],
+      [
+       "CMD-1409",
+       "Casa Verde",
+       "Espagne",
+       "15/04/2027",
+       "15/04/2027",
+       "264,00",
+       ""
+      ],
+      [
+       "CMD-1410",
+       "Au Fil du Thé",
+       "France",
+       "13/04/2027",
+       "13/04/2027",
+       "225,00",
+       ""
+      ],
+      [
+       "CMD-1411",
+       "Épicerie Lutz",
+       "France",
+       "13/04/2027",
+       "13/04/2027",
+       "180,00",
+       ""
+      ],
+      [
+       "CMD-1412",
+       "Casa Verde",
+       "Espagne",
+       "20/04/2027",
+       "20/04/2027",
+       "300,00",
+       ""
+      ],
+      [
+       "CMD-1413",
+       "Hôtel du Parc",
+       "France",
+       "15/04/2027",
+       "15/04/2027",
+       "124,80",
+       ""
+      ],
+      [
+       "CMD-1414",
+       "Té y Más",
+       "Espagne",
+       "20/04/2027",
+       "20/04/2027",
+       "312,00",
+       ""
+      ],
+      [
+       "CMD-1415",
+       "Bio Neudorf",
+       "France",
+       "13/04/2027",
+       "13/04/2027",
+       "120,00",
+       ""
+      ],
+      [
+       "CMD-1416",
+       "Herboristería Sol",
+       "Espagne",
+       "20/04/2027",
+       "22/04/2027",
+       "592,20",
+       ""
+      ],
+      [
+       "CMD-1417",
+       "Hôtel Les Tilleuls",
+       "France",
+       "19/04/2027",
+       "19/04/2027",
+       "216,00",
+       ""
+      ],
+      [
+       "CMD-1418",
+       "Bio Neudorf",
+       "France",
+       "19/04/2027",
+       "19/04/2027",
+       "208,00",
+       ""
+      ],
+      [
+       "CMD-1419",
+       "Casa Verde",
+       "Espagne",
+       "20/04/2027",
+       "20/04/2027",
+       "288,00",
+       ""
+      ],
+      [
+       "CMD-1421",
+       "Té y Más",
+       "Espagne",
+       "20/04/2027",
+       "20/04/2027",
+       "360,00",
+       ""
+      ],
+      [
+       "CMD-1422",
+       "Hôtel du Parc",
+       "France",
+       "15/04/2027",
+       "15/04/2027",
+       "108,00",
+       ""
+      ],
+      [
+       "CMD-1423",
+       "Hôtel Les Tilleuls",
+       "France",
+       "19/04/2027",
+       "20/04/2027",
+       "260,00",
+       ""
+      ],
+      [
+       "CMD-1424",
+       "La Hoja",
+       "Espagne",
+       "20/04/2027",
+       "20/04/2027",
+       "327,00",
+       ""
+      ],
+      [
+       "CMD-1425",
+       "Épicerie Lutz",
+       "France",
+       "19/04/2027",
+       "21/04/2027",
+       "156,00",
+       "7,80"
+      ],
+      [
+       "CMD-1426",
+       "Maison Garance",
+       "France",
+       "13/04/2027",
+       "13/04/2027",
+       "247,50",
+       ""
+      ],
+      [
+       "CMD-1427",
+       "Hotel Mirador",
+       "Espagne",
+       "20/04/2027",
+       "20/04/2027",
+       "62,40",
+       ""
+      ],
+      [
+       "CMD-1428",
+       "Au Fil du Thé",
+       "France",
+       "19/04/2027",
+       "19/04/2027",
+       "144,00",
+       ""
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Total HT, avant avoirs",
+       "r": 6466.9,
+       "tol": 0.05,
+       "u": "€",
+       "e": "6 466,90 € pour 27 commandes."
+      },
+      {
+       "l": "Total HT, après avoirs",
+       "r": 6441.1,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 6492.7,
+         "m": "Vous avez ajouté les avoirs. Un avoir se retire."
+        }
+       ],
+       "e": "6 466,90 − 25,80 = 6 441,10 €."
+      },
+      {
+       "l": "Évolution par rapport à mars, avant avoirs",
+       "r": 9.61,
+       "tol": 0.12,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 8.77,
+         "m": "Vous avez divisé par avril. On part de mars."
+        },
+        {
+         "v": 9.17,
+         "m": "C’est le résultat après avoirs. Pour mars, vous n’avez pas les avoirs : comparez avant avoirs des deux côtés."
+        }
+       ],
+       "e": "(6 466,90 − 5 900) ÷ 5 900 = + 9,6 %."
+      },
+      {
+       "l": "Taux de commandes livrées en retard",
+       "r": 14.81,
+       "tol": 0.15,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 17.39,
+         "m": "Vous avez divisé par les commandes à l’heure. On divise par toutes les commandes livrées."
+        }
+       ],
+       "e": "4 sur 27 = 14,8 %, contre 26,9 % en mars."
+      },
+      {
+       "l": "Baisse du taux de retard depuis mars, en points",
+       "r": 12.1,
+       "tol": 0.15,
+       "u": "points",
+       "pieges": [
+        {
+         "v": 44.9,
+         "m": "C’est la baisse en pourcentage. On demande la différence entre les deux taux."
+        }
+       ],
+       "e": "26,9 − 14,8 = 12,1 points. Bonne nouvelle, mais sur 27 commandes : trois retards de plus et le taux remontait à près de 26 %."
+      }
+     ]
+    },
+    {
+     "id": "m5s4d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Votre bilan du premier mois",
+     "travail": "m5-bilan",
+     "nom": "Bilan du premier mois",
+     "consigne": "Claire vous demande une page avant le rendez-vous de 14 h : résultats, une réussite, une difficulté, ce que vous proposez, ce dont vous avez besoin. Servez-vous de la simulation, et soyez honnête. De 170 à 250 mots.",
+     "aide": "Chiffres : 27 commandes, 6 466,90 € HT (+ 9,6 % par rapport à la même période de mars), 14,8 % de retards contre 26,9 % en mars. Réussite : la crise du 21 avril. Difficultés possibles : les appels rapides, les 40 fiches clients non faites, une réponse à M. Vidal donnée à 14 h 20 au lieu de 14 h. Attention : la baisse des retards n’est pas seulement votre mérite.",
+     "amorces": [
+      "Ce mois-ci, j’ai suivi…",
+      "Ce qui a bien fonctionné :…",
+      "J’ai eu plus de mal avec…",
+      "Pour le mois prochain, je propose…",
+      "J’aurais besoin de…"
+     ],
+     "min": 170,
+     "max": 250,
+     "verifs": [
+      "Mes chiffres sont exacts et comparés",
+      "Ma réussite raconte une action précise",
+      "Ma difficulté est réelle, avec ce que je fais pour progresser",
+      "Ma proposition a une date",
+      "Je demande une seule chose à Claire"
+     ],
+     "depart": "Objet : \n\nBonjour Claire,\n\n",
+     "modele": "Objet : Bilan de mon premier mois\n\nBonjour Claire,\n\nVoici mon bilan avant notre rendez-vous de 14 h.\n\nEn chiffres. J’ai suivi 27 commandes, pour 6 466,90 € HT, soit 9,6 % de plus que sur la même période de mars. Le taux de retard est de 14,8 %, contre 26,9 % en mars. C’est encourageant, mais le nombre de commandes est faible, et ce résultat est d’abord celui d’Inès et des transporteurs.\n\nCe qui a bien fonctionné. Le 21 avril, il manquait dix boîtes de Nuit calme pour nos trois clients urgents. J’ai chiffré le besoin, proposé un plan et trouvé un accord avec Maison Garance, avec l’aide de Karim. Les trois clients ont été servis.\n\nCe qui a été plus difficile. J’avais promis à M. Vidal un appel avant 14 h, je l’ai appelé à 14 h 20. Depuis, je mets une alarme quinze minutes avant chaque promesse. Il me reste aussi 40 fiches clients à mettre à jour.\n\nCe que je propose. Un tableau partagé des stocks et des départs, relu chaque lundi avec Inès. Je peux préparer une première version pour le 10 mai.\n\nCe dont j’ai besoin. Assister à un ou deux de tes appels de négociation, pour apprendre comment tu refuses une remise sans perdre le client.\n\nÀ tout à l’heure,"
+    },
+    {
+     "id": "m5s4e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Un bilan honnête et solide",
+     "travail": "m5-bilan",
+     "sujet": "bilan écrit d’un premier mois comme assistante commerciale, dans une simulation. Données exactes : 27 commandes livrées du 1er au 23 avril, 6 466,90 € HT, + 9,6 % par rapport à la même période de mars, 14,8 % de retards contre 26,9 % en mars ; le 21 avril, 96 boîtes perdues et dix boîtes manquantes pour trois clients urgents ; appel à M. Vidal promis avant 14 h, passé à 14 h 20 ; 40 fiches clients à finir. Signale tout mérite exagéré et toute excuse inutile",
+     "criteres": {
+      "resultats": "Chiffres exacts et comparés",
+      "recul": "Réussite et difficulté concrètes, sans exagérer",
+      "suite": "Proposition datée et besoin clair",
+      "francais": "Français professionnel, bien structuré"
+     }
+    },
+    {
+     "id": "m5s4f",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "14 h : le rendez-vous",
+     "intro": "Claire est en visioconférence. Elle a lu votre bilan.",
+     "qui": "Claire Muller, en visio",
+     "ton": 1.05,
+     "debit": 1,
+     "tours": [
+      {
+       "dit": "Alors, ce premier mois ! J’ai lu ta page, c’est clair. Toi, tu te sens comment ?",
+       "o": [
+        "Plutôt bien. Les commandes, je suis à l’aise ; le téléphone me demande encore un effort.",
+        "Très bien, merci, tout se passe parfaitement et l’équipe est vraiment très gentille.",
+        "Un peu inquiète. J’ai peur de ne pas avoir le niveau et de faire perdre du temps à tout le monde."
+       ],
+       "e": "Une question ouverte appelle une réponse nuancée. « Parfaitement » ferme la discussion ; l’inquiétude générale ne lui donne rien pour vous aider."
+      },
+      {
+       "dit": "Je te le dis franchement : monsieur Vidal m’a écrit. Tu lui avais promis un appel avant quatorze heures, il l’a eu à quatorze heures vingt.",
+       "o": [
+        "C’est vrai. J’aurais dû l’appeler à 14 h, même sans réponse. Depuis, je mets une alarme.",
+        "Oui, mais Inès ne m’avait pas encore confirmé le départ, je ne pouvais rien lui dire.",
+        "Je suis vraiment, vraiment désolée. C’est entièrement ma faute, je ne sais pas quoi dire."
+       ],
+       "e": "Reconnaître, dire ce qu’il fallait faire, dire ce qui a changé. Même vraie, l’explication d’Inès sonnerait comme une excuse."
+      },
+      {
+       "dit": "Très bien. Autre chose : dans tes messages, tu t’excuses beaucoup. Ce n’est pas nécessaire, tu sais.",
+       "o": [
+        "D’accord. Tu as un exemple récent ? Je veux voir quelle phrase changer.",
+        "Ah bon ? Excuse-moi, je ne m’en rendais pas compte, je suis désolée.",
+        "C’est une question de politesse. Dans ma culture, on écrit comme ça."
+       ],
+       "e": "Demander un exemple transforme une remarque vague en correction utile. Et s’excuser de trop s’excuser prouve qu’elle a raison !"
+      },
+      {
+       "dit": "« Désolée de vous déranger », à une cliente qui attendait ton appel ! Bon. Et le tableau partagé, c’est une bonne idée. Tu pourrais l’avoir pour la semaine prochaine ?",
+       "o": [
+        "La semaine prochaine, il y a le pont de l’Ascension. Une première version lundi 10, ça irait ?",
+        "Oui, pas de problème, je me débrouillerai pour le finir d’ici la semaine prochaine.",
+        "Non, la semaine prochaine, ce n’est pas possible, j’ai déjà trop de travail."
+       ],
+       "e": "Jeudi 6 mai est férié et beaucoup de gens « font le pont » le vendredi. Vous négociez la date avec une raison et une contre-proposition."
+      },
+      {
+       "dit": "Lundi dix, parfait. Tu as une question pour moi ?",
+       "o": [
+        "Oui : sur quoi veux-tu me voir progresser en priorité le mois prochain ?",
+        "Non, tout est clair, merci pour ta confiance et pour ce rendez-vous.",
+        "Oui : est-ce que tu es contente de moi, finalement ?"
+       ],
+       "e": "Une question tournée vers l’avenir : la réponse vous donnera votre objectif, et une base pour le prochain bilan."
+      }
+     ]
+    },
+    {
+     "id": "m5s4g",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Et si on vous demandait la même chose en entretien ?",
+     "consigne": "« Parlez-moi d’une erreur que vous avez faite. » Répondez en 45 à 60 secondes avec l’appel à M. Vidal. Dites que c’était une mise en situation. Situation, erreur, réaction, changement.",
+     "modele": "Dans une simulation, pendant ma formation, je gérais une journée de crise dans une petite entreprise. Un client avait reçu des produits abîmés. Je lui avais promis un appel avant quatorze heures. J’attendais une confirmation, et je l’ai appelé à quatorze heures vingt. Ce n’est pas grand-chose, vingt minutes, mais pour lui, c’était une deuxième promesse non tenue. J’ai compris une chose : quand je promets un appel, je dois appeler à l’heure, même si je n’ai pas encore la réponse. Depuis, je mets une alarme quinze minutes avant.",
+     "grille": [
+      "J’ai nommé clairement mon erreur",
+      "Je n’ai accusé personne",
+      "J’ai dit que c’était une mise en situation",
+      "J’ai terminé par ce que je fais autrement"
+     ]
+    },
+    {
+     "id": "m5s4h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Face à une critique : je reconnais, je dis ce qu’il fallait faire, je dis ce qui a changé.",
+      "Je partage le mérite et je ne cache pas les limites de mes chiffres.",
+      "Un appel promis se passe à l’heure, même sans réponse."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m5s5",
+   "jour": "Vendredi",
+   "titre": "Vendredi 30 avril : à vous de jouer",
+   "couleur": "bleu",
+   "gommette": "soleil",
+   "resume": "Fin de la simulation : entretien blanc complet et dossier prêt à envoyer.",
+   "etapes": [
+    {
+     "id": "m5s5a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m5s5b",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Douze semaines dans le désordre",
+     "n": 8
+    },
+    {
+     "id": "m5s5c",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Un numéro que vous ne connaissez pas",
+     "intro": "Vous êtes chez vous, sur le point de sortir. Vous avez postulé lundi à une offre d’assistante ADV bilingue. Le téléphone sonne.",
+     "qui": "Madame Lambert, recrutement",
+     "ton": 1.1,
+     "debit": 1.02,
+     "tours": [
+      {
+       "dit": "Bonjour, Anne Lambert, je vous appelle au sujet de votre candidature d’assistante A D V. Je ne vous dérange pas ?",
+       "o": [
+        "Bonjour madame. Non, pas du tout. Je prends juste de quoi noter, une seconde.",
+        "Bonjour ! Euh, c’est pour quelle offre ? J’en ai envoyé beaucoup ces derniers temps.",
+        "Bonjour. Si, un peu, je sortais. Vous pouvez rappeler un autre jour ?"
+       ],
+       "e": "Si vous ne pouvez vraiment pas parler, proposez vous-même une heure précise. Et gardez vos offres sous la main : c’est à cela que sert votre suivi."
+      },
+      {
+       "dit": "Parfait. J’ai deux ou trois questions rapides. Vous parlez espagnol au quotidien ?",
+       "o": [
+        "C’est ma langue maternelle. Je traite aussi des commandes en espagnol, sur des cas pratiques.",
+        "Oui, bien sûr, je suis bilingue, comme je l’ai écrit dans mon CV et dans ma lettre.",
+        "Oui, mais mon français est moins bon, je préfère vous le dire tout de suite."
+       ],
+       "e": "La réponse, puis une preuve honnête. Votre français, elle est déjà en train de l’entendre."
+      },
+      {
+       "dit": "Très bien. Et côté prétentions salariales ?",
+       "o": [
+        "Je suis ouverte. Pourriez-vous m’indiquer la fourchette prévue pour ce poste ?",
+        "Je prendrai ce que vous proposez, l’important pour moi, c’est de commencer.",
+        "Je préfère ne pas parler d’argent au téléphone, on verra à l’entretien."
+       ],
+       "e": "« Prétentions salariales » : le salaire que vous demandez. Question normale au premier appel. Renseignez-vous avant sur les offres comparables, pour pouvoir donner une fourchette si elle insiste."
+      },
+      {
+       "dit": "C’est entre deux mille et deux mille deux cents bruts par mois. On pourrait se voir jeudi treize, à neuf heures quarante-cinq ?",
+       "o": [
+        "Jeudi 13 mai, 9 h 45, c’est noté. À quelle adresse, et avec qui sera l’entretien ?",
+        "Jeudi 3 mai à 9 h 45, c’est parfait pour moi. À jeudi, madame Lambert !",
+        "Jeudi 13, à 10 h 45, entendu. Je dois apporter quelque chose de particulier ?"
+       ],
+       "e": "Vous répétez la date et l’heure, puis vous demandez le lieu et l’interlocuteur. « Brut » : avant les cotisations salariales et l’impôt."
+      },
+      {
+       "dit": "Au quatorze, rue de la Gare, à Sélestat. Vous serez reçue par monsieur Weber, le responsable des ventes, et il y aura un petit test sur Excel. Je vous envoie tout par e-mail.",
+       "o": [
+        "Merci. Je récapitule : jeudi 13 mai à 9 h 45, 14 rue de la Gare, avec monsieur Weber.",
+        "Un test Excel ? Ah, je ne savais pas. C’est difficile, en général ?",
+        "Merci beaucoup, madame, c’est une très bonne nouvelle. Bonne journée !"
+       ],
+       "e": "Récapituler prouve, en direct, que vous savez tenir un téléphone professionnel."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Date de l’entretien",
+       "r": [
+        "13 mai",
+        "jeudi 13",
+        "13/05",
+        "13"
+       ],
+       "e": "Jeudi 13 mai."
+      },
+      {
+       "l": "Heure",
+       "r": [
+        "9 h 45",
+        "9h45",
+        "9 45",
+        "9:45"
+       ],
+       "e": "Neuf heures quarante-cinq. Prévoyez d’arriver dix minutes avant."
+      },
+      {
+       "l": "Adresse",
+       "r": [
+        "14 rue de la gare",
+        "14, rue de la gare",
+        "rue de la gare"
+       ],
+       "e": "14, rue de la Gare, à Sélestat."
+      },
+      {
+       "l": "Personne qui vous reçoit",
+       "r": [
+        "weber"
+       ],
+       "e": "M. Weber, responsable des ventes."
+      },
+      {
+       "l": "Épreuve prévue",
+       "r": [
+        "excel",
+        "test"
+       ],
+       "e": "Un test Excel : vous en avez déjà fait un."
+      }
+     ]
+    },
+    {
+     "id": "m5s5d",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Les questions qui font hésiter",
+     "intro": "Écoutez chaque question du recruteur et répondez à voix haute avant de choisir.",
+     "q": [
+      {
+       "q": "Première question : quelle réponse choisissez-vous ?",
+       "dit": "Vous n’avez jamais occupé ce poste. Pourquoi est-ce que je vous choisirais ?",
+       "o": [
+        "« J’en connais déjà les gestes : devis, commande, réclamation. Je me suis exercée douze semaines. »",
+        "« J’ai déjà un mois d’expérience en ADV, dans une entreprise d’infusions qui vend en Espagne. »",
+        "« Parce que je suis très motivée, dynamique, et que j’apprends plus vite que les autres. »"
+       ],
+       "e": "Vous répondez avec un travail réel et vérifiable. Présenter la simulation comme un emploi serait un mensonge, facile à découvrir."
+      },
+      {
+       "q": "Deuxième question : quelle réponse choisissez-vous ?",
+       "dit": "Un client espagnol exige une remise que vous ne pouvez pas accorder. Vous faites quoi ?",
+       "o": [
+        "« Je note le montant, je préviens ma responsable et je lui donne une heure de réponse. »",
+        "« Je refuse poliment, parce qu’une assistante ne négocie jamais avec les clients. »",
+        "« J’accorde une petite remise pour ne pas le perdre, puis j’en informe ma responsable. »"
+       ],
+       "e": "La méthode, dans l’ordre. Vous pouvez ajouter ce que vous proposez à la place : une date garantie, une livraison offerte."
+      },
+      {
+       "q": "Troisième question : quelle réponse choisissez-vous ?",
+       "dit": "Et vous avez des enfants, ou c’est prévu ?",
+       "o": [
+        "« Je suis disponible aux horaires du poste. Y a-t-il des contraintes particulières ? »",
+        "« Vous n’avez pas le droit de me poser cette question, c’est de la discrimination. »",
+        "« Non, et je n’en veux pas avant plusieurs années, vous pouvez être tranquille. »"
+       ],
+       "e": "Les questions doivent avoir un lien direct avec le poste. Vous pouvez refuser de répondre ; répondre à l’inquiétude réelle, la disponibilité, est souvent le plus efficace."
+      },
+      {
+       "q": "Quatrième question : quelle réponse choisissez-vous ?",
+       "dit": "Où vous voyez-vous dans trois ans ?",
+       "o": [
+        "« Solide sur le suivi client, et associée à des actions de fidélisation. »",
+        "« À votre place, si tout se passe bien dans l’entreprise ! »",
+        "« Dans le marketing. Ce poste me permettra d’attendre une ouverture. »"
+       ],
+       "e": "Vrai et compatible avec le poste. Annoncer que l’ADV est une salle d’attente ferme la porte."
+      },
+      {
+       "q": "Cinquième question : quelle réponse choisissez-vous ?",
+       "dit": "Si je vous donne un fichier de deux mille lignes, par quoi vous commencez ?",
+       "o": [
+        "« Je garde l’original, je cherche les doublons et je contrôle les totaux. »",
+        "« Je fais tout de suite un tableau croisé pour voir les résultats. »",
+        "« Je demande à la personne qui l’a créé de me l’expliquer. »"
+       ],
+       "e": "Nettoyer d’abord. Demander une explication est utile aussi, mais comme deuxième geste."
+      }
+     ]
+    },
+    {
+     "id": "m5s5e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Votre dossier de candidature",
+     "travail": "m5-dossier",
+     "nom": "Dossier de candidature",
+     "document": {
+      "de": "Offre fictive, à remplacer par une vraie",
+      "objet": "Assistant(e) ADV bilingue espagnol, H/F",
+      "texte": "PME de 40 personnes, mobilier de jardin, à Sélestat. Vous saisissez et suivez les commandes France et Espagne, répondez aux clients par téléphone et par e-mail, traitez les réclamations et tenez les tableaux de suivi.\n\nEspagnol courant indispensable. Bonne maîtrise d’Excel. Rigueur et aisance téléphonique. Débutant(e) accepté(e)."
+     },
+     "consigne": "Préparez votre dossier pour une offre réelle de votre liste, ou pour l’offre fictive. Quatre parties : **1.** le message d’envoi ; **2.** trois exigences et trois preuves vraies ; **3.** votre réponse sur votre point faible ; **4.** deux questions à poser. De 200 à 300 mots. Vos cas pratiques comptent, si vous dites que ce sont des cas pratiques.",
+     "amorces": [
+      "Votre offre m’intéresse, car…",
+      "Exigence : … Preuve : …",
+      "Mon point faible : … Ma réponse : …",
+      "Comment se répartit le travail entre… ?"
+     ],
+     "min": 200,
+     "max": 300,
+     "verifs": [
+      "Chaque preuve est vraie et je peux en parler deux minutes",
+      "Les cas pratiques sont présentés comme des cas pratiques",
+      "Mon message contient une raison précise de choisir cette entreprise",
+      "Mes questions portent sur le travail",
+      "Je l’ai relu à voix haute"
+     ],
+     "depart": "1. Message d’envoi\n\nObjet : \n\n",
+     "modele": "1. Message d’envoi\n\nObjet : Candidature : assistante ADV bilingue espagnol\n\nBonjour,\n\nVous vendez en France et en Espagne, et c’est précisément entre ces deux pays que je souhaite travailler. L’espagnol est ma langue maternelle ; je travaille en français chaque jour.\n\nDiplômée en marketing, j’ai créé des contenus pendant six mois. Depuis douze semaines, je me prépare au métier d’assistante ADV sur des cas pratiques : commandes, réclamations, relances et tableaux de suivi.\n\nJe suis disponible immédiatement et serais heureuse de vous rencontrer. Vous trouverez mon CV en pièce jointe.\n\nCordialement,\n\n2. Trois exigences, trois preuves\n\nEspagnol courant : langue maternelle. En exercice, je lis une commande en espagnol et je la saisis en français.\n\nExcel : j’ai nettoyé un export de 33 lignes, trouvé deux doublons et un prix faux, puis rédigé la synthèse. Je peux refaire l’exercice devant vous.\n\nRigueur : pendant six mois, j’ai tenu un calendrier de publication chaque semaine.\n\n3. Mon point faible\n\nAu téléphone, je peux perdre un détail quand mon interlocuteur parle vite. Ma méthode : je note, je reformule chaque chiffre et je confirme par écrit. Je m’entraîne chaque semaine avec des appels simulés.\n\n4. Mes deux questions\n\nComment se répartit le travail entre les commerciaux et l’assistante, pour l’Espagne ?\n\nÀ quoi verriez-vous, après trois mois, que la personne recrutée a réussi ?"
+    },
+    {
+     "id": "m5s5f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "La recruteuse lit votre dossier",
+     "travail": "m5-dossier",
+     "sujet": "dossier de candidature pour un premier poste d’assistante commerciale ou ADV bilingue espagnol, en quatre parties : message, trois exigences avec preuves, point faible, deux questions. Expérience réelle : études de marketing et six mois de création de contenu ; le reste vient de cas pratiques sur une entreprise fictive. Ne jamais proposer d’inventer une expérience, et signaler toute formule qui ferait passer un cas pratique pour un emploi",
+     "criteres": {
+      "accroche": "Message précis et personnalisé",
+      "preuves": "Preuves vraies, concrètes, liées à l’offre",
+      "honnetete": "Cas pratiques présentés comme tels",
+      "francais": "Français soigné"
+     }
+    },
+    {
+     "id": "m5s5g",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "L’entretien blanc, en conditions réelles",
+     "situation": "Tu es M. Weber, responsable des ventes d’une PME française de mobilier de jardin qui vend en France et en Espagne. Tu me vouvoies. Tu me fais passer un entretien d’environ 20 minutes pour un poste d’assistante ADV bilingue. Tu es courtois, direct, un peu pressé, et tu parles un français normal, sans simplifier. Pose dix questions, une à la fois, et relance quand ma réponse est vague. Dans l’ordre : ma présentation, mon expérience courte, une situation avec un client mécontent, une commande avec deux quantités contradictoires, une remise promise par un collègue, Excel, un moment en espagnol (deux répliques, puis retour au français), une erreur que j’ai faite, mes projets, mes questions. Mon expérience réelle : études de marketing et six mois de création de contenu ; le reste vient de cas pratiques. Si je présente un exercice comme un emploi, demande-moi des précisions. À la fin, donne-moi : ta décision (rappel ou non) et pourquoi, mes deux meilleures réponses, les deux réponses à refaire avec une version améliorée qui reste vraie, et trois erreurs de français"
+    },
+    {
+     "id": "m5s5h",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Envoyer, pour de vrai",
+     "consigne": "Choisissez l’offre la plus proche de votre dossier et envoyez votre candidature aujourd’hui. Mettez le statut à jour, puis écrivez dans **Ce qui me manque** la réponse que vous donnerez en entretien. Relancez aussi toute candidature envoyée depuis plus de dix jours."
+    },
+    {
+     "id": "m5s5i",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan des douze semaines",
+     "points": [
+      "Je peux décrire une journée d’ADV, parce que je l’ai déjà travaillée cas par cas.",
+      "Un cas pratique est une preuve, si je le présente comme un cas pratique.",
+      "Au téléphone avec un recruteur : je note, je répète, je récapitule."
+     ]
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "id": "m5c01",
+   "s": "m5s1",
+   "t": "une passation",
+   "def": "Le moment où une personne transmet ses dossiers à celle qui la remplace.",
+   "ex": "Julie a laissé une note de deux pages."
+  },
+  {
+   "id": "m5c02",
+   "s": "m5s1",
+   "q": "Un collègue écrit : « Claire n’aime pas trop ça. » Que comprenez-vous ?",
+   "a": "C’est à éviter. L’atténuation cache une vraie critique."
+  },
+  {
+   "id": "m5c03",
+   "s": "m5s1",
+   "q": "L’e-mail dit 36, le bon de commande dit 63. Que faites-vous ?",
+   "a": "Je saisis en brouillon et j’appelle le client pour confirmer."
+  },
+  {
+   "id": "m5c04",
+   "s": "m5s1",
+   "t": "un brouillon",
+   "def": "Une version enregistrée mais pas encore validée.",
+   "ex": "Je n’ai pas encore validé la commande."
+  },
+  {
+   "id": "m5c05",
+   "s": "m5s2",
+   "q": "Un client exige une réponse immédiate et vous ne savez pas tout. Quelle structure ?",
+   "a": "Ce qui est sûr tout de suite, puis une heure pour le reste."
+  },
+  {
+   "id": "m5c06",
+   "s": "m5s2",
+   "t": "garder la face",
+   "def": "Ne pas perdre sa crédibilité devant les autres.",
+   "ex": "Cette solution permet à Karim de rester crédible."
+  },
+  {
+   "id": "m5c07",
+   "s": "m5s2",
+   "t": "un précédent",
+   "def": "Une décision qui servira de modèle, même si on ne le veut pas.",
+   "ex": "Une remise de 12 € peut suffire à en créer un."
+  },
+  {
+   "id": "m5c08",
+   "s": "m5s2",
+   "q": "Par quoi commence un point de fin de journée ?",
+   "a": "Par la décision que l’on attend du lecteur."
+  },
+  {
+   "id": "m5c09",
+   "s": "m5s3",
+   "t": "émettre des réserves",
+   "def": "Écrire sur le bon de livraison que la marchandise est abîmée ou incomplète.",
+   "ex": "M. Vidal l’a fait avant de signer."
+  },
+  {
+   "id": "m5c10",
+   "s": "m5s3",
+   "t": "endommagé",
+   "def": "Abîmé, en langage professionnel.",
+   "ex": "Deux cartons sont arrivés dans cet état."
+  },
+  {
+   "id": "m5c11",
+   "s": "m5s3",
+   "q": "Stock insuffisant : quel critère pour choisir le client que l’on décale ?",
+   "a": "Celui pour qui l’attente cause le moins de dommage."
+  },
+  {
+   "id": "m5c12",
+   "s": "m5s3",
+   "q": "Citez les quatre éléments d’une bonne alerte.",
+   "a": "Le problème et sa taille, le plan, la décision attendue, l’heure limite."
+  },
+  {
+   "id": "m5c13",
+   "s": "m5s4",
+   "t": "un avoir",
+   "def": "Un document qui réduit ou annule une facture.",
+   "ex": "Nous avons émis un document de 18 € pour Té y Más."
+  },
+  {
+   "id": "m5c14",
+   "s": "m5s4",
+   "q": "On vous critique avec raison. Quelles sont les trois étapes de votre réponse ?",
+   "a": "Je reconnais, je dis ce qu’il fallait faire, je dis ce qui a changé."
+  },
+  {
+   "id": "m5c15",
+   "s": "m5s4",
+   "t": "faire le pont",
+   "def": "Prendre congé le jour entre un jour férié et le week-end.",
+   "ex": "Beaucoup de bureaux ferment le vendredi de l’Ascension."
+  },
+  {
+   "id": "m5c16",
+   "s": "m5s4",
+   "q": "La remarque de votre responsable est vague. Que demandez-vous ?",
+   "a": "Un exemple récent et précis."
+  },
+  {
+   "id": "m5c17",
+   "s": "m5s5",
+   "t": "les prétentions salariales",
+   "def": "Le salaire que l’on demande pour un poste.",
+   "ex": "Le recruteur vous pose la question au téléphone."
+  },
+  {
+   "id": "m5c18",
+   "s": "m5s5",
+   "q": "En entretien, comment parler d’un exercice de formation ?",
+   "a": "Comme d’un cas pratique, avec des actions précises. Jamais comme d’un emploi."
+  },
+  {
+   "id": "m5c19",
+   "s": "m5s5",
+   "t": "une fourchette",
+   "def": "Un minimum et un maximum, pour un prix ou un salaire.",
+   "ex": "Entre 2 000 et 2 200 € bruts par mois."
+  }
+ ],
+ "examen": [
+  {
+   "c": "m5c01",
+   "q": "Quel mot désigne la transmission des dossiers à la personne qui vous remplace ?",
+   "r": [
+    "passation",
+    "la passation",
+    "une passation"
+   ],
+   "e": "On parle aussi de note de passation."
+  },
+  {
+   "c": "m5c02",
+   "q": "« Ce n’est pas l’idéal », dit votre responsable devant votre tableau. Cela veut dire :",
+   "o": [
+    "c’est à refaire autrement",
+    "c’est presque parfait",
+    "elle hésite entre deux versions"
+   ],
+   "e": "Une critique adoucie reste une critique."
+  },
+  {
+   "c": "m5c03",
+   "q": "Le client écrit « 48 boîtes » dans son e-mail et « 84 » sur le bon. Que faites-vous ?",
+   "o": [
+    "Je l’appelle avant de valider",
+    "Je saisis le chiffre du bon signé",
+    "Je saisis la plus petite quantité"
+   ],
+   "e": "Aucun document n’est sûr tant que le client n’a pas confirmé."
+  },
+  {
+   "c": "m5c05",
+   "q": "« C’est possible, oui ou non ? » Vous n’avez pas vérifié. Vous répondez :",
+   "o": [
+    "« Vingt boîtes, oui. Pour les dix autres, je vous réponds à 11 h. »",
+    "« Oui, sans problème, je vous rappelle seulement s’il y a un souci. »",
+    "« Je ne sais pas encore, je vous tiens au courant dès que possible. »"
+   ],
+   "e": "Le sûr tout de suite, une heure pour le reste."
+  },
+  {
+   "c": "m5c07",
+   "q": "Pourquoi refuser une petite remise de 10 € non autorisée ?",
+   "o": [
+    "Elle crée un précédent",
+    "Elle coûte trop cher",
+    "Elle est interdite par la loi"
+   ],
+   "e": "Les autres clients, et ce client la prochaine fois, demanderont la même chose."
+  },
+  {
+   "c": "m5c08",
+   "q": "Votre responsable lit votre point du soir dans le train. Que met-on en premier ?",
+   "o": [
+    "La décision qu’elle doit prendre",
+    "Le récit de la matinée",
+    "La liste des tâches finies"
+   ],
+   "e": "Ce qui dépend d’elle d’abord."
+  },
+  {
+   "c": "m5c09",
+   "q": "Un client reçoit deux cartons écrasés. Que doit-il écrire sur le bon de livraison ?",
+   "o": [
+    "Des réserves précises : « deux cartons écrasés »",
+    "Rien, il suffit d’envoyer un e-mail demain",
+    "« Sous réserve de déballage », puis signer"
+   ],
+   "e": "Une réserve doit décrire le dommage. Une formule générale protège mal."
+  },
+  {
+   "c": "m5c11",
+   "q": "Il manque dix boîtes. Qui décalez-vous ?",
+   "o": [
+    "Le client qui peut attendre sans dommage",
+    "Le client qui se plaint le moins fort",
+    "Le client le plus récent dans le fichier"
+   ],
+   "e": "Le critère est le dommage, pas le bruit."
+  },
+  {
+   "c": "m5c12",
+   "q": "« Gros souci avec le stock, rappelle-moi vite ! » Que manque-t-il à cette alerte ?",
+   "o": [
+    "La taille du problème, le plan et l’heure",
+    "La formule de politesse et la signature",
+    "Le nom de la personne responsable"
+   ],
+   "e": "La lectrice ne peut ni évaluer, ni décider."
+  },
+  {
+   "c": "m5c13",
+   "q": "Un client rend 10 boîtes déjà facturées. Quel document lui envoyez-vous ?",
+   "r": [
+    "un avoir",
+    "avoir",
+    "l’avoir",
+    "une facture d’avoir",
+    "facture d’avoir"
+   ],
+   "e": "L’avoir corrige la facture sans la supprimer."
+  },
+  {
+   "c": "m5c14",
+   "q": "« Tu as répondu trop tard à ce client. » La meilleure réponse :",
+   "o": [
+    "« C’est vrai. J’aurais dû l’appeler. Maintenant, je mets une alarme. »",
+    "« Oui, mais j’attendais la réponse d’Inès depuis le matin même. »",
+    "« Je suis vraiment désolée, je ne sais pas comment me faire pardonner. »"
+   ],
+   "e": "Reconnaître, dire ce qu’il fallait faire, dire ce qui a changé."
+  },
+  {
+   "c": "m5c15",
+   "q": "Jeudi est férié et l’entreprise ferme aussi vendredi. Quelle expression emploie-t-on ? « On fait… »",
+   "r": [
+    "le pont",
+    "faire le pont"
+   ],
+   "e": "Pensez-y avant de promettre une date en mai."
+  },
+  {
+   "c": "m5c17",
+   "q": "« Quelles sont vos prétentions ? » demande une recruteuse. Elle parle :",
+   "o": [
+    "du salaire que vous souhaitez",
+    "de vos défauts en équipe",
+    "de vos projets à long terme"
+   ],
+   "e": "Prétentions salariales. Préparez une fourchette."
+  },
+  {
+   "c": "m5c18",
+   "q": "Quelle phrase est à la fois honnête et convaincante ?",
+   "o": [
+    "« Sur un cas pratique, j’ai réparti un stock insuffisant entre trois clients. »",
+    "« Dans mon dernier poste, j’ai géré une crise de stock pour trois clients. »",
+    "« Je n’ai pas d’expérience, mais je suis sûre que je saurais gérer une crise. »"
+   ],
+   "e": "Une action précise, et sa vraie nature."
+  }
+ ]
+}

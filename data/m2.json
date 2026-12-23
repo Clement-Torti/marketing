@@ -1,0 +1,3007 @@
+{
+ "id": "m2",
+ "seances": [
+  {
+   "id": "m2s1",
+   "jour": "Lundi",
+   "titre": "Ce que Claire veut vraiment dire",
+   "couleur": "orange",
+   "gommette": "oiseau",
+   "resume": "Reconnaître une demande cachée, un vrai « si tu veux » et un non poli.",
+   "etapes": [
+    {
+     "id": "m2s1r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2s1m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 6
+    },
+    {
+     "id": "m2s1a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Les demandes qui ne ressemblent pas à des ordres",
+     "texte": [
+      "Au bureau, un responsable français dit rarement « fais ceci ». Il suggère. Si vous prenez la phrase au pied de la lettre, vous risquez de ne rien faire, et lui de penser que vous n’avez pas écouté.",
+      "## Trois familles à distinguer",
+      "- **La demande adoucie** : « Ce serait bien que… », « Il faudrait que… », « Je te laisse regarder ». Dite par votre responsable, c’est à faire.\n- **Le vrai facultatif** : « À l’occasion », « si tu as un moment », surtout avec « rien ne presse ».\n- **Le non poli** : « C’est intéressant, on en reparle », « Pourquoi pas, à terme ». Sans date ni responsable, le projet s’arrête là.",
+      "## Trois indices",
+      "**Qui** parle, votre responsable ou un collègue ? Y a-t-il une **date** ou un événement proche ? Quelqu’un sera-t-il **bloqué** si vous ne faites rien ? ==Un seul oui suffit pour poser la question.==",
+      "La bonne question ne demande pas « c’est obligatoire ? ». Elle demande la date.",
+      "> À éviter : « Tu veux vraiment que je le fasse ? »\n> Mieux : « Je m’en occupe. Tu en as besoin pour quand ? »"
+     ]
+    },
+    {
+     "id": "m2s1b",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Demande, option ou refus ?",
+     "consigne": "Regardez qui parle, et si une date ou une conséquence apparaît.",
+     "cats": [
+      "À faire",
+      "Facultatif",
+      "Un non poli"
+     ],
+     "items": [
+      {
+       "t": "**Claire** : « Ce serait bien que les clients espagnols aient l’invitation dans leur langue. »",
+       "c": 0,
+       "e": "« Ce serait bien que » dit par votre responsable : c’est une demande. Il manque seulement la date."
+      },
+      {
+       "t": "**Claire** : « Je te laisse regarder le dossier Casa Verde avant leur appel de 15 h. »",
+       "c": 0,
+       "e": "« Je te laisse + verbe » signifie que la tâche est à vous. L’appel donne l’heure limite."
+      },
+      {
+       "t": "**Inès** : « À l’occasion, jette un œil au site de ce concurrent. Rien ne presse. »",
+       "c": 1,
+       "e": "« À l’occasion » et « rien ne presse » : deux indices, aucune date, personne n’est bloqué."
+      },
+      {
+       "t": "**Claire** : « Un stand à Madrid ? Pourquoi pas, à terme. »",
+       "c": 2,
+       "e": "« À terme » repousse à un futur sans date. Ne commencez rien, mais gardez l’idée pour un autre moment."
+      },
+      {
+       "t": "**Paul** : « Vous pourriez peut-être vérifier les adresses avant de m’envoyer le fichier. »",
+       "c": 0,
+       "e": "Le « peut-être » est de la politesse. En réalité, Paul signale une erreur et demande qu’elle ne revienne pas."
+      },
+      {
+       "t": "**Claire** : « Changer le logo ? C’est intéressant. On en reparlera. »",
+       "c": 2,
+       "e": "Pas de date, pas de responsable, pas de question : la conversation est terminée."
+      },
+      {
+       "t": "**Karim** : « Si tu as deux minutes, il me faut le tarif de Nuit calme, je suis chez le client. »",
+       "c": 0,
+       "e": "« Si tu as deux minutes » semble facultatif, mais Karim est devant le client : il est bloqué."
+      }
+     ]
+    },
+    {
+     "id": "m2s1c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Tu, vous et la hiérarchie",
+     "q": [
+      {
+       "q": "Claire vous tutoie. Paul Weiss, le comptable, vous vouvoie. Comment commencer un message à Paul ?",
+       "o": [
+        "« Bonjour Paul, pourriez-vous… »",
+        "« Salut Paul, est-ce que tu peux… »",
+        "« Cher Monsieur Weiss, je vous prie de… »"
+       ],
+       "e": "On suit la personne, pas la moyenne de l’équipe. Prénom et « vous » vont très bien ensemble au bureau."
+      },
+      {
+       "q": "Un client que vous connaissez bien propose : « On peut se tutoyer, non ? » Que faites-vous ?",
+       "o": [
+        "Vous acceptez, avec lui seulement",
+        "Vous refusez, un client se vouvoie toujours",
+        "Vous tutoyez désormais tous vos clients"
+       ],
+       "e": "« Vous » reste la règle avec un client, sauf s’il propose lui-même le « tu ». Cela ne vaut que pour lui."
+      },
+      {
+       "q": "Une erreur d’Inès retarde votre dossier. À qui en parlez-vous d’abord ?",
+       "o": [
+        "À Inès, directement",
+        "À Claire, sa responsable",
+        "À l’équipe, dans le chat"
+       ],
+       "e": "On règle d’abord avec la personne. On va voir la responsable si rien ne change ou si un client est touché."
+      },
+      {
+       "q": "Vous écrivez à une collègue et vous mettez votre responsable en copie, sans le lui dire. Quel est le risque ?",
+       "o": [
+        "Elle peut y voir une pression",
+        "Elle ne recevra pas le message",
+        "Elle pensera que c’est facultatif"
+       ],
+       "e": "La copie à la hiérarchie dit souvent « je veux un témoin ». Si elle est utile, expliquez-la : « Je mets Claire en copie pour le budget. »"
+      },
+      {
+       "q": "Claire regarde votre tableau et dit : « C’est pas mal du tout. » Que comprenez-vous ?",
+       "o": [
+        "Elle est contente du travail",
+        "Il faut presque tout refaire",
+        "Elle trouve le résultat moyen"
+       ],
+       "e": "Le français atténue aussi les compliments. « Pas mal du tout » est nettement positif."
+      },
+      {
+       "q": "Complétez avec le verbe « être » : « Ce serait bien que tu ___ là à 9 h. »",
+       "r": [
+        "sois"
+       ],
+       "e": "« Ce serait bien que » et « il faudrait que » sont suivis du subjonctif : que tu sois, que tu fasses, que tu aies."
+      }
+     ]
+    },
+    {
+     "id": "m2s1d",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Trois messages, une liste de tâches",
+     "consigne": "Lundi 1er février, 9 h. Personne ne vous donne d’ordre. Trouvez ce que vous devez faire, et pour quand.",
+     "documents": [
+      {
+       "de": "Claire Muller",
+       "objet": "En vrac",
+       "texte": "Bonjour !\n\nCe serait bien que M. Vidal ait son prix avant sa réunion de mercredi matin. Il attend toujours pour 60 boîtes de Nuit calme.\n\nÀ l’occasion, regarde aussi le dossier des photos : c’est un peu le bazar. Rien ne presse."
+      },
+      {
+       "de": "Paul Weiss",
+       "objet": "Té y Más",
+       "texte": "Bonjour,\n\nIl me semble que l’adresse de facturation de Té y Más est incomplète. Je [[clôture|termine les comptes de la période]] janvier jeudi soir.\n\nJe vous laisse voir.\n\nPaul Weiss"
+      },
+      {
+       "de": "Karim Haddad",
+       "objet": "Madrid",
+       "texte": "Un distributeur à Madrid, gros potentiel, faut foncer. J’en ai parlé à Claire. Elle a dit : « Pourquoi pas, on verra au printemps. »"
+      }
+     ],
+     "ecran": "Mes tâches de la semaine",
+     "champs": [
+      {
+       "l": "M. Vidal attend…",
+       "o": [
+        "un prix pour 60 boîtes",
+        "un rendez-vous mercredi",
+        "une livraison mercredi"
+       ],
+       "e": "Claire parle de « son prix » : la demande est dans la phrase « Ce serait bien que… »."
+      },
+      {
+       "l": "Montant à lui annoncer, hors taxes",
+       "n": 312,
+       "tol": 0.01,
+       "u": "€",
+       "e": "60 × 5,20 € = 312 €. Dès 50 boîtes, la livraison est offerte : pensez à le lui dire."
+      },
+      {
+       "l": "Dernier moment raisonnable pour lui répondre",
+       "o": [
+        "Mardi en journée",
+        "Mercredi à midi",
+        "Vendredi soir"
+       ],
+       "e": "Sa réunion est mercredi matin. Il doit pouvoir lire votre prix avant."
+      },
+      {
+       "l": "Le dossier des photos",
+       "o": [
+        "Quand j’aurai un moment",
+        "Avant mercredi matin",
+        "Aujourd’hui en priorité"
+       ],
+       "e": "« À l’occasion » et « rien ne presse » : ici, c’est vraiment facultatif cette semaine."
+      },
+      {
+       "l": "La demande cachée de Paul",
+       "o": [
+        "Compléter l’adresse",
+        "Clôturer le mois de janvier",
+        "Rappeler Paul jeudi soir"
+       ],
+       "e": "« Il me semble que… » et « Je vous laisse voir » : Paul a trouvé l’erreur, la correction est pour vous."
+      },
+      {
+       "l": "Échéance pour Paul",
+       "o": [
+        "Jeudi après-midi",
+        "Vendredi à 9 heures",
+        "Aucune échéance"
+       ],
+       "e": "Il ne donne pas d’ordre, mais il donne sa date : il clôture jeudi soir."
+      },
+      {
+       "l": "Le projet Madrid",
+       "o": [
+        "En attente",
+        "À lancer dès aujourd’hui",
+        "À préparer pour mercredi"
+       ],
+       "e": "Karim est enthousiaste, mais la décision appartient à Claire, et elle a repoussé."
+      }
+     ]
+    },
+    {
+     "id": "m2s1e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Vérifier sans déranger",
+     "travail": "m2-verifier",
+     "nom": "Répondre à une demande floue",
+     "document": {
+      "de": "Claire Muller",
+      "objet": "Salon de Colmar",
+      "texte": "Il faudrait qu’on pense aux invitations pour le salon. Ce serait bien d’avoir quelque chose de sympa, surtout pour nos clients fidèles. Je te laisse regarder ?"
+     },
+     "consigne": "La demande est réelle, mais floue. Répondez à Claire : dites que vous vous en occupez, faites **une proposition concrète**, puis posez **deux questions**, pas plus. De 40 à 80 mots.",
+     "aide": "Le salon a lieu les 11 et 12 mars. Vous pouvez choisir : e-mail ou courrier, liste des clients, français et espagnol…",
+     "amorces": [
+      "Je m’occupe de…",
+      "Je te propose de…",
+      "Par « clients fidèles », tu penses à…",
+      "Tu en as besoin pour quand ?"
+     ],
+     "min": 40,
+     "max": 80,
+     "verifs": [
+      "Je confirme que c’est moi qui m’en occupe",
+      "Une proposition précise, pas « quelque chose de sympa »",
+      "Une question sur la date",
+      "Deux questions au maximum"
+     ],
+     "depart": "Bonjour Claire,\n\n",
+     "modele": "Bonjour Claire,\n\nJe m’occupe des invitations. Je te propose un e-mail court, avec une version en espagnol, et un échantillon offert à ceux qui passent sur le stand.\n\nJ’ai deux questions. Par « clients fidèles », tu penses à ceux qui ont commandé au moins deux fois cette année ? Et tu voudrais relire mon texte pour quand ?\n\nMerci !"
+    },
+    {
+     "id": "m2s1f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Claire peut-elle répondre en une ligne ?",
+     "travail": "m2-verifier",
+     "sujet": "réponse à une responsable qui a fait une demande floue : invitations pour un salon les 11 et 12 mars, « quelque chose de sympa » pour les clients fidèles. Il faut prendre la tâche en charge, faire une proposition concrète et poser deux questions au maximum, dont une sur l’échéance",
+     "criteres": {
+      "initiative": "Proposition concrète",
+      "questions": "Questions utiles",
+      "ton": "Ton avec une responsable",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m2s1g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "« Ce serait bien que… », dit par la responsable, est une demande.",
+      "« On en reparle », sans date, est souvent un non.",
+      "La question qui clarifie tout : « Tu en as besoin pour quand ? »"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2s2",
+   "jour": "Mardi",
+   "titre": "Prévenir avant qu’il soit trop tard",
+   "couleur": "jaune",
+   "gommette": "bulle",
+   "resume": "Annoncer un retard, dire non à un collègue et choisir le bon canal.",
+   "etapes": [
+    {
+     "id": "m2s2r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2s2a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Votre responsable dit : « Ce serait bien que ce soit fait. » Puis : « À l’occasion. » Puis : « Pourquoi pas, on en reparle. » Que comprenez-vous à chaque fois ?",
+     "reponse": "« Ce serait bien que » : c’est à faire, demandez la date. « À l’occasion » : facultatif, surtout si rien ne presse. « Pourquoi pas, on en reparle » : probablement non, on ne commence pas."
+    },
+    {
+     "id": "m2s2b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le retard se pardonne, la surprise non",
+     "texte": [
+      "Quand on débute, on attend d’être sûre d’être en retard avant de le dire. C’est trop tard : l’autre ne peut plus s’organiser. ==Alertez dès que vous doutez, pas quand vous êtes certaine.==",
+      "## Une alerte en quatre morceaux",
+      "- **Le fait** : « Le tableau ne sera pas complet à 17 h. »\n- **La raison, en quelques mots** : « Il me manque les ventes d’Espagne. »\n- **La proposition** : « Je peux t’envoyer la France ce soir. »\n- **La question** : « Est-ce que ça te suffit pour demain ? »",
+      "## Dire non à un collègue",
+      "Entre collègues, « je vais essayer » est compris comme un oui. Donnez plutôt une limite et un choix : « Deux devis avant midi, oui. Six, non. Lesquels en premier ? » Vous ne refusez pas la personne, vous montrez votre temps réel.",
+      "Si la règle ne dépend pas de vous, dites-le simplement : « Ça, c’est Claire qui décide. »",
+      "> Trop vague : « Petit souci avec le tableau, je te tiens au courant. »\n> Utile : « Tableau complet demain à 8 h 30, pas ce soir. La partie France te suffit pour préparer ? »"
+     ]
+    },
+    {
+     "id": "m2s2c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Chat, e-mail ou de vive voix ?",
+     "consigne": "Demandez-vous : est-ce urgent ? Faut-il garder une trace ? Le sujet est-il sensible ?",
+     "cats": [
+      "Chat",
+      "E-mail",
+      "De vive voix"
+     ],
+     "items": [
+      {
+       "t": "Le camion part dans vingt minutes et une étiquette est fausse.",
+       "c": 2,
+       "e": "Un message peut rester sans lecture pendant une heure. On appelle, ou on descend à l’entrepôt."
+      },
+      {
+       "t": "Vous voulez savoir si le colis de Bio Neudorf est parti.",
+       "c": 0,
+       "e": "Une question courte, une réponse en un mot : le chat est fait pour cela."
+      },
+      {
+       "t": "Vous confirmez à Claire le prix du stand accepté ce matin.",
+       "c": 1,
+       "e": "Un accord sur de l’argent doit pouvoir se retrouver dans trois mois."
+      },
+      {
+       "t": "Karim et vous n’êtes pas d’accord, et le ton monte depuis trois messages.",
+       "c": 2,
+       "e": "L’écrit durcit les conflits. « Je t’appelle, ce sera plus simple » suffit souvent à les régler."
+      },
+      {
+       "t": "Vous envoyez à Paul trois factures à contrôler avant vendredi.",
+       "c": 1,
+       "e": "Des pièces jointes, une échéance et une trace utile : l’e-mail."
+      },
+      {
+       "t": "L’imprimante du premier étage remarche.",
+       "c": 0,
+       "e": "Information brève pour tous, sans réponse attendue. Un e-mail encombrerait les boîtes."
+      }
+     ]
+    },
+    {
+     "id": "m2s2d",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "Karim a promis un peu vite",
+     "intro": "Mardi, 10 h 20. Rappel des règles : livraison offerte dès **50 boîtes**, et seule Claire peut faire une exception.",
+     "qui": "Karim Haddad, commercial",
+     "tours": [
+      {
+       "dit": "Salut ! J’ai dit à Bio Neudorf : 40 boîtes de verveine-menthe, demain matin, livraison offerte. Tu gères ?",
+       "o": [
+        "Je vois la date avec Inès et je te réponds à 11 h. Mais offerte, à 40 boîtes, ça coince.",
+        "C’est noté, je m’en occupe et je confirme tout de suite au client.",
+        "Encore une promesse impossible ! Tu aurais pu me demander avant d’en parler au client."
+       ],
+       "e": "Vous prenez la demande au sérieux, vous donnez une heure et vous signalez le problème sans reproche."
+      },
+      {
+       "dit": "Ça coince ? Il me faut un oui, je suis devant lui.",
+       "o": [
+        "La règle, c’est 50. S’il en prend 10 de plus, c’est oui.",
+        "Dis-lui oui tout de suite, on s’arrangera avec Claire après.",
+        "C’est non. Relis les règles de la maison."
+       ],
+       "e": "Un non accompagné d’une solution que Karim peut vendre immédiatement."
+      },
+      {
+       "dit": "Il hésite. Fais une petite exception, personne ne verra.",
+       "o": [
+        "Ça, c’est Claire qui décide. Je l’appelle maintenant.",
+        "D’accord, mais c’est la dernière fois que j’accepte.",
+        "Demande à Inès, c’est elle qui prépare les colis."
+       ],
+       "e": "Vous ne décidez pas à la place de Claire, et vous agissez vite pour ne pas bloquer Karim."
+      },
+      {
+       "dit": "Attends, laisse Claire tranquille. Il est OK pour 50 ! Et demain matin, c’est jouable ?",
+       "o": [
+        "Non, jeudi matin. C’est la réponse d’Inès, à l’instant.",
+        "Normalement oui, je croise les doigts.",
+        "Je vais essayer de voir avec Inès si on peut peut-être le faire."
+       ],
+       "e": "Une réponse nette et vérifiée vaut mieux qu’un « normalement oui » qui deviendra un retard."
+      },
+      {
+       "dit": "Jeudi, ça lui va.",
+       "o": [
+        "Je récapitule : 50 boîtes, jeudi matin, livraison offerte. Je lui écris.",
+        "Super ! Bravo à toi, belle négociation. À plus tard !",
+        "Tu lui confirmes par e-mail ? Moi, j’ai déjà beaucoup de travail."
+       ],
+       "e": "La récapitulation évite qu’un détail se perde entre le client, Karim et vous."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Quantité finale",
+       "n": 50,
+       "tol": 0,
+       "u": "boîtes",
+       "e": "Le client est passé de 40 à 50 : c’est ce qui rend la livraison gratuite."
+      },
+      {
+       "l": "Jour de livraison",
+       "r": [
+        "jeudi"
+       ],
+       "e": "Karim avait promis demain, donc mercredi. Inès a confirmé jeudi."
+      },
+      {
+       "l": "Montant hors taxes",
+       "n": 200,
+       "tol": 0.01,
+       "u": "€",
+       "e": "50 × 4,00 € = 200 €. À 40 boîtes, la commande était de 160 €."
+      },
+      {
+       "l": "Livraison",
+       "o": [
+        "Offerte, selon la règle",
+        "Offerte, par exception",
+        "Payante, moins de 50 boîtes"
+       ],
+       "e": "Aucune exception n’a été nécessaire : le seuil de 50 est atteint."
+      }
+     ]
+    },
+    {
+     "id": "m2s2e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Alerter Claire",
+     "travail": "m2-alerte",
+     "nom": "Alerte sur un retard",
+     "consigne": "Il est 14 h. Vous avez promis à Claire le tableau des ventes de janvier pour 17 h. Vous comprenez que ce ne sera pas possible. Écrivez-lui dans le chat, de 35 à 70 mots.",
+     "aide": "Ventes en France : prêtes. Ventes en Espagne : Karim vous les envoie à 18 h. Vous pouvez finir demain à 8 h 30. Claire présente ces chiffres demain à 9 h 30.",
+     "amorces": [
+      "Je préfère te prévenir dès maintenant :",
+      "Il me manque…",
+      "Je te propose…",
+      "Est-ce que ça te convient ?"
+     ],
+     "min": 35,
+     "max": 70,
+     "verifs": [
+      "Le retard est dit dans la première phrase",
+      "Une raison courte, sans accuser Karim",
+      "Ce que Claire peut avoir, et à quelle heure",
+      "Une question à la fin"
+     ],
+     "depart": "Claire,\n\n",
+     "modele": "Claire,\n\nJe préfère te prévenir dès maintenant : le tableau des ventes ne sera pas complet à 17 h. Il me manque les chiffres d’Espagne, que je reçois à 18 h.\n\nJe te propose de t’envoyer la partie France ce soir et le tableau complet demain à 8 h 30, une heure avant ta présentation. Est-ce que ça te convient ?"
+    },
+    {
+     "id": "m2s2f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Claire peut-elle s’organiser ?",
+     "travail": "m2-alerte",
+     "sujet": "alerte de retard à une responsable, dans le chat, à 14 h. Données exactes : tableau des ventes de janvier promis à 17 h, partie France prête, chiffres d’Espagne envoyés par Karim à 18 h, tableau complet possible demain à 8 h 30, présentation de Claire demain à 9 h 30. Ne pas accuser Karim",
+     "criteres": {
+      "alerte": "Retard annoncé d’emblée",
+      "solution": "Solution et heure",
+      "ton": "Ton sans excuses excessives",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m2s2g",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Dire non à Inès, en face",
+     "consigne": "Inès passe la tête par la porte : « Tu peux venir étiqueter avec nous cet après-midi ? » Vous avez un devis à finir pour 16 h. Répondez en 20 secondes : une limite claire, une raison, une autre possibilité.",
+     "modele": "Là, je ne peux pas avant seize heures : j’ai un devis à envoyer à un client. En revanche, je peux descendre une heure après, de seize heures à dix-sept heures. Est-ce que ça t’aide, ou c’est trop tard ?",
+     "grille": [
+      "Mon non s’entend dès la première phrase",
+      "J’ai donné une seule raison",
+      "J’ai proposé autre chose, avec une heure",
+      "Je ne me suis pas excusée plus d’une fois"
+     ]
+    },
+    {
+     "id": "m2s2h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "On alerte dès le premier doute sérieux : fait, raison, proposition, question.",
+      "« Je vais essayer » est compris comme un oui.",
+      "Une trace : e-mail. Une urgence ou une tension : de vive voix."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2s3",
+   "jour": "Mercredi",
+   "titre": "Prendre la parole en réunion",
+   "couleur": "vert",
+   "gommette": "tasse",
+   "resume": "Entrer dans la discussion, défendre une idée et noter ce qui est vraiment décidé.",
+   "etapes": [
+    {
+     "id": "m2s3r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2s3m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "m2s3a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une réunion française, mode d’emploi",
+     "texte": [
+      "On se coupe un peu la parole, on contredit une idée, puis on prend un café ensemble. ==En France, critiquer une idée n’est pas critiquer la personne.== À l’inverse, celle qui ne dit rien peut sembler peu intéressée.",
+      "## Avant",
+      "Lisez l’[[ordre du jour|la liste des sujets de la réunion]] et préparez **une seule** intervention : un chiffre, une question ou un exemple de client. Écrivez la première phrase.",
+      "## Entrer dans la discussion",
+      "- « J’aimerais ajouter un point. »\n- « Juste une question sur le budget. »\n- « Je vois les choses un peu autrement : … »\n- On vous coupe : « Je termine juste mon idée. »",
+      "## Noter",
+      "N’écrivez pas tout. Faites trois colonnes : **décidé**, **à faire**, **à revoir**. Une idée lancée avec enthousiasme n’est pas une décision. En cas de doute, demandez-le à voix haute.",
+      "> « Pardon, je vérifie pour mes notes : c’est décidé, ou on y réfléchit encore ? » Souvent, les autres se posaient la même question."
+     ]
+    },
+    {
+     "id": "m2s3b",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Le vocabulaire des réunions",
+     "q": [
+      {
+       "q": "« On fait un tour de table ? » veut dire :",
+       "o": [
+        "chacun parle à son tour",
+        "on change de salle",
+        "on vote à main levée"
+       ],
+       "e": "Souvent au début, pour que chacun se présente, ou à la fin, pour recueillir les avis."
+      },
+      {
+       "q": "En réunion, une collègue dit : « Je me fais l’avocat du diable. » Elle va :",
+       "o": [
+        "tester l’idée avec des objections",
+        "défendre le client contre l’équipe",
+        "refuser le projet définitivement"
+       ],
+       "e": "Elle joue un rôle : trouver les faiblesses avant de décider. Répondez avec des faits."
+      },
+      {
+       "q": "« On acte ? » signifie :",
+       "o": [
+        "la décision est prise ?",
+        "on commence tout de suite ?",
+        "on reporte le sujet ?"
+       ],
+       "e": "Acter = considérer comme décidé. C’est le bon moment pour noter, ou pour dire que vous avez un doute."
+      },
+      {
+       "q": "On vous coupe la parole en réunion. Quelle réaction fonctionne le mieux ?",
+       "o": [
+        "« Je termine juste mon idée. »",
+        "« Tu me coupes toujours la parole. »",
+        "Se taire et en parler après"
+       ],
+       "e": "Court, calme, sans reproche. « Toujours » transforme un détail en conflit."
+      },
+      {
+       "q": "Complétez : « Ce sujet n’est pas à l’ordre du ___, on en parlera la prochaine fois. »",
+       "r": [
+        "jour"
+       ],
+       "e": "L’ordre du jour : la liste des sujets prévus."
+      },
+      {
+       "q": "Vous n’êtes pas d’accord avec votre responsable, en réunion. Vous dites :",
+       "o": [
+        "« J’ai une réserve sur le délai : dix jours, c’est court. »",
+        "« Non, ça ne marchera jamais, à mon avis, avec si peu de temps. »",
+        "« Comme vous voulez, c’est vous la responsable. »"
+       ],
+       "e": "« J’ai une réserve sur » vise un point précis et donne un fait. On peut discuter le délai sans attaquer le projet."
+      }
+     ]
+    },
+    {
+     "id": "m2s3c",
+     "phase": "mission",
+     "reunion": true, "type": "appel",
+     "titre": "Réunion : le salon de Colmar",
+     "intro": "Mercredi 3 février, 14 h, réunion en ligne. Vous avez préparé un chiffre : le stand de 12 m² coûte **1 440 €**, celui de 9 m² coûte **1 080 €**. Prenez des notes, vous en aurez besoin demain.",
+     "qui": "Réunion, avec Claire, Karim et Inès",
+     "ton": 1.05,
+     "tours": [
+      {
+       "dit": "C’est Claire. Bonjour à tous. Premier point : le salon de Colmar, les onze et douze mars. Karim propose un stand de douze mètres carrés. Des réactions ?",
+       "o": [
+        "J’aimerais ajouter un chiffre : avec neuf mètres carrés, on économise 360 euros.",
+        "Moi, je trouve ça un peu cher, mais bon, je ne connais pas bien le sujet.",
+        "Rien pour moi. Je suis nouvelle ici, je préfère écouter les autres pour l’instant."
+       ],
+       "e": "1 440 − 1 080 = 360. Un fait précis vous donne une place dans la discussion, même au bout d’un mois."
+      },
+      {
+       "dit": "C’est Karim. Attends, attends. Un petit stand, ça fait pauvre. Les gens ne vont même pas nous…",
+       "o": [
+        "Je termine juste : 360 euros, cela peut payer des échantillons.",
+        "Karim, tu ne m’as pas laissée parler, et ce n’est pas la première fois.",
+        "Oui, tu as sans doute raison. Oubliez ce que j’ai dit."
+       ],
+       "e": "Vous reprenez la parole calmement et vous reliez votre chiffre à une solution."
+      },
+      {
+       "dit": "C’est Claire. Neuf mètres carrés, c’est décidé. Inès, les échantillons de Nuit calme ? C’est Inès. J’avais dit quatre cents. Avec le stock, ce sera trois cents.",
+       "o": [
+        "Pardon, je note : trois cents, c’est bien ça ?",
+        "Quatre cents échantillons, c’est noté.",
+        "Trois cents, ce n’est pas beaucoup pour deux jours."
+       ],
+       "e": "Deux chiffres ont été prononcés. On vérifie celui qui reste."
+      },
+      {
+       "dit": "C’est Karim. Et on offre dix pour cent à tous ceux qui commandent sur le stand. On fait comme ça, hein ?",
+       "o": [
+        "Claire, c’est une décision ou une idée à étudier ?",
+        "D’accord, je note : dix pour cent sur le stand.",
+        "Impossible, la règle l’interdit."
+       ],
+       "e": "Karim parle comme si c’était décidé. Vous posez la question à la personne qui décide."
+      },
+      {
+       "dit": "C’est Claire. Une idée, et je dis non. Pas de remise. Par contre, livraison offerte dès trente boîtes, uniquement pour les commandes prises au salon. Autre chose ?",
+       "o": [
+        "Oui : qui envoie les invitations, et à quelle date ?",
+        "Non, tout est clair. Merci à tous et bonne journée !",
+        "Donc la livraison est offerte dès trente boîtes, partout."
+       ],
+       "e": "Une réunion sans nom ni date produit peu d’actions. Votre question évite cela."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Surface du stand",
+       "n": 9,
+       "tol": 0,
+       "u": "m²",
+       "e": "Douze était la proposition de Karim. Neuf est la décision de Claire."
+      },
+      {
+       "l": "Nombre d’échantillons",
+       "n": 300,
+       "tol": 0,
+       "e": "Quatre cents était une première estimation, corrigée par Inès."
+      },
+      {
+       "l": "Remise de 10 % sur le stand",
+       "o": [
+        "Refusée",
+        "Acceptée",
+        "À étudier"
+       ],
+       "e": "« Une idée, et je dis non. »"
+      },
+      {
+       "l": "Au salon, livraison offerte à partir de",
+       "n": 30,
+       "tol": 0,
+       "u": "boîtes",
+       "e": "Exception limitée aux commandes prises au salon. Ailleurs, le seuil reste à 50."
+      }
+     ]
+    },
+    {
+     "id": "m2s3d",
+     "phase": "mission",
+     "type": "ecoute",
+     "titre": "Claire récapitule",
+     "consigne": "Fin de la réunion. Claire parle vite et se corrige. Notez pour chaque action : qui, quoi, quand.",
+     "texte": "Bon, je récapitule. Karim, tu réserves le stand avant vendredi. Inès, tes échantillons doivent être prêts le jeudi quatre mars. Pour les invitations, c’est notre assistante qui s’en charge : elle m’envoie le texte lundi, je le valide mardi. Non, pardon, mardi je suis à Metz : mercredi. Et elles partent le dix-sept. Inviter Lucia, de Casa Verde ? J’aime bien l’idée, mais laissez-moi y réfléchir. On se revoit le mercredi vingt-quatre, à quatorze heures.",
+     "q": [
+      {
+       "q": "Quel jour Claire valide-t-elle le texte de l’invitation ?",
+       "o": [
+        "Mercredi 10",
+        "Mardi 9",
+        "Vendredi 12"
+       ],
+       "e": "Elle dit mardi, puis se corrige. « Non, pardon » annule ce qui précède : il faut barrer dans ses notes."
+      },
+      {
+       "q": "Quel jour du mois les invitations partent-elles ? Écrivez le nombre.",
+       "r": [
+        "17",
+        "le 17",
+        "dix-sept",
+        "le dix-sept",
+        "17 février",
+        "le 17 février"
+       ],
+       "e": "« Elles partent le dix-sept. »"
+      },
+      {
+       "q": "Que notez-vous pour Lucia ?",
+       "o": [
+        "À revoir : Claire réfléchit",
+        "Décidé : on invite Lucia",
+        "Refusé : on n’invite pas Lucia"
+       ],
+       "e": "« J’aime bien l’idée, mais… » : la phrase importante vient après le « mais »."
+      },
+      {
+       "q": "Qui réserve le stand, et pour quand ?",
+       "o": [
+        "Karim, avant vendredi",
+        "Karim, avant mercredi",
+        "Inès, avant vendredi"
+       ],
+       "e": "Une action complète : un nom, un verbe, une date."
+      }
+     ]
+    },
+    {
+     "id": "m2s3e",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Votre avis en trente secondes",
+     "consigne": "Claire vous demande : « Et toi, tu inviterais Lucia au salon ? » Donnez une position, une raison, une limite, puis une proposition. Notez quatre mots, pas des phrases.",
+     "modele": "Oui, plutôt. Lucia commande régulièrement, et au salon, elle pourrait goûter les nouveautés avec nous. J’ai juste une réserve : le voyage depuis Barcelone est long pour deux jours. Je propose de lui poser la question par téléphone avant de lui envoyer une invitation officielle.",
+     "grille": [
+      "Ma position est claire dès les premiers mots",
+      "J’ai donné une raison liée au client",
+      "J’ai dit une limite sans annuler mon idée",
+      "J’ai fini par une proposition"
+     ]
+    },
+    {
+     "id": "m2s3f",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Tenir sa place dans la discussion",
+     "situation": "Tu joues deux personnes en réunion : Karim, commercial enthousiaste qui coupe la parole, et Claire, responsable qui veut des faits. Sujet : quel cadeau donner aux visiteurs du stand Brumelle, un salon d’infusions, avec 200 euros au total ? Je suis l’assistante commerciale. Indique toujours qui parle. Karim me coupe deux fois. Claire me demande mon avis, puis un chiffre. Terminez par une décision que je dois reformuler avec un responsable et une date."
+    },
+    {
+     "id": "m2s3g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Préparer une seule intervention, avec un fait.",
+      "« C’est décidé, ou on y réfléchit encore ? »",
+      "Trois colonnes : décidé, à faire, à revoir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2s4",
+   "jour": "Jeudi",
+   "titre": "Qui fait quoi, pour quand",
+   "couleur": "rose",
+   "gommette": "crayon",
+   "resume": "Transformer des notes en désordre en un compte rendu que l’équipe utilise.",
+   "etapes": [
+    {
+     "id": "m2s4r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2s4a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "La réunion d’hier, de mémoire",
+     "consigne": "Sans revenir en arrière : que savez-vous encore de la réunion sur le salon de Colmar ? Le stand, les échantillons, la livraison, les invitations.",
+     "reponse": "Stand de 9 m², réservé par Karim avant vendredi. 300 échantillons de Nuit calme, prêts le 4 mars. Pas de remise ; livraison offerte dès 30 boîtes pour les commandes prises au salon. Invitations : texte lundi 8, validation mercredi 10, envoi le 17."
+    },
+    {
+     "id": "m2s4b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un compte rendu n’est pas un récit",
+     "texte": [
+      "Personne ne relit le film de la réunion. On ouvre un compte rendu pour savoir ==ce qui est décidé et ce qu’on doit faire==. Il part le jour même ou le lendemain, sur une page.",
+      "## Quatre parties",
+      "- **Le cadre** : sujet, date, présents, excusés.\n- **Les décisions** : seulement ce qui est tranché.\n- **Les actions** : un nom, un verbe, une date. « Karim réserve le stand avant le 5 février. »\n- **À revoir** : les questions ouvertes, et la date de la prochaine réunion.",
+      "## Le ton",
+      "Restez neutre. On écrit la décision, pas la dispute : « La remise n’est pas retenue » et non « Claire a refusé l’idée de Karim ». Employez le présent, des phrases courtes, et des dates complètes. « Mercredi » ne veut plus rien dire dans dix jours.",
+      "Si vous doutez d’un chiffre, vérifiez avant l’envoi. Puis terminez par une porte ouverte : « Merci de me signaler toute erreur avant demain midi. »",
+      "> Flou : « Il faudra s’occuper des échantillons. »\n> Utile : « Inès prépare 300 échantillons pour le jeudi 4 mars. »"
+     ]
+    },
+    {
+     "id": "m2s4c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Dans quelle partie ?",
+     "consigne": "Voici des notes prises dans plusieurs réunions. Classez-les.",
+     "cats": [
+      "Décision",
+      "Action",
+      "À revoir",
+      "À ne pas écrire"
+     ],
+     "items": [
+      {
+       "t": "Nouveau catalogue : 24 pages, validé par Claire.",
+       "c": 0,
+       "e": "C’est tranché, par la personne qui en a le pouvoir."
+      },
+      {
+       "t": "Inès appelle le transporteur avant le 12.",
+       "c": 1,
+       "e": "Un nom, un verbe, une date : rien ne manque."
+      },
+      {
+       "t": "Karim aimerait une vidéo. Claire : « On verra selon le budget. »",
+       "c": 2,
+       "e": "Aucune décision. La note utile : « Vidéo : à revoir quand le budget sera connu. »"
+      },
+      {
+       "t": "Paul trouve que la réunion est trop longue.",
+       "c": 3,
+       "e": "Une humeur, pas une information de travail."
+      },
+      {
+       "t": "La réunion d’équipe passe du lundi au mardi.",
+       "c": 0,
+       "e": "Une nouvelle règle pour tous. Personne en particulier n’a de tâche."
+      },
+      {
+       "t": "Prix de l’emballage : deux chiffres différents, à vérifier.",
+       "c": 2,
+       "e": "On ne choisit pas un chiffre au hasard : on écrit que la question est ouverte."
+      },
+      {
+       "t": "J’envoie le fichier clients à Paul vendredi 5.",
+       "c": 1,
+       "e": "Vos propres actions apparaissent aussi dans le compte rendu."
+      }
+     ]
+    },
+    {
+     "id": "m2s4d",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "Le compte rendu du stagiaire",
+     "consigne": "Comparez avec les notes d’Inès et touchez les six problèmes : faits, précision ou ton.",
+     "document": {
+      "de": "Inès Roth",
+      "objet": "Mes notes, réunion du 27 janvier",
+      "texte": "Présents : Claire, Karim et moi. Paul excusé.\n\nCMD-1104, Casa Verde : départ mardi 9 février.\n\nÉtiquettes en espagnol : Karim demande le texte à Lucia avant le 2 février.\n\nNouvelle étiqueteuse : trop chère pour l’instant, on en reparle en septembre."
+     },
+     "texte": "Réunion logistique du 27 janvier. Présents : Claire, Inès, {{Paul|Karim|Paul était excusé. Une fausse présence peut poser problème : il croirait avoir été informé.}}.\n\nDécision : la commande {{CMD-1140|CMD-1104|Deux chiffres inversés. On copie une référence, on ne la retape pas.}} pour Casa Verde part le mardi 9 février.\n\nActions : {{quelqu’un|Karim|Une action sans nom n’est faite par personne.}} demande à Lucia le texte des étiquettes {{rapidement|avant le 2 février|« Rapidement » n’est pas une date. Chacun l’imagine à sa façon.}}.\n\nL’achat d’une nouvelle étiqueteuse est {{validé|reporté à septembre|Rien n’est validé : le sujet va dans « À revoir ».}}. {{Karim était encore de mauvaise humeur.|(à supprimer)|Un compte rendu circule, parfois jusqu’à la direction. On n’y juge personne.}}"
+    },
+    {
+     "id": "m2s4e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Votre compte rendu",
+     "travail": "m2-compte-rendu",
+     "nom": "Compte rendu : réunion salon de Colmar",
+     "document": {
+      "de": "Vos notes",
+      "objet": "Réunion du mercredi 3 février, 14 h",
+      "texte": "Là : Claire, Karim, Inès, moi. Paul excusé.\n\nStand : Karim veut 12 m². Claire : 9 m², 1 080 €. Karim réserve avant ven. 5.\n\nÉchantillons Nuit calme : 400 ? non, 300. Inès, prêts jeudi 4 mars.\n\nKarim : 10 % sur le stand ! Claire : non. Livraison offerte dès 30 boîtes, seulement commandes prises au salon.\n\nInvitations, moi : texte à Claire lundi 8, elle valide mercredi 10, envoi mercredi 17.\n\nLucia au salon ? Claire réfléchit.\n\nKarim raconte son week-end au ski.\n\nProchaine réunion : mercredi 24 février, 14 h."
+     },
+     "consigne": "Rédigez le compte rendu que vous enverrez à l’équipe, Paul compris. **Triez** : tout ne mérite pas d’y être. De 90 à 170 mots. C’est une pièce de votre portfolio.",
+     "amorces": [
+      "Présents : …",
+      "Décisions",
+      "Actions",
+      "À revoir"
+     ],
+     "min": 90,
+     "max": 170,
+     "verifs": [
+      "Paul, absent, peut tout comprendre",
+      "Chaque action a un nom et une date complète",
+      "Lucia est dans « À revoir », pas dans les décisions",
+      "Aucune dispute, aucune anecdote",
+      "J’ai comparé chaque chiffre avec mes notes"
+     ],
+     "depart": "Objet : Compte rendu, réunion du 3 février\n\nBonjour à tous,\n\n",
+     "modele": "Objet : Compte rendu, réunion du 3 février\n\nBonjour à tous,\n\nVoici le compte rendu de la réunion sur le salon de Colmar (11 et 12 mars).\n\nPrésents : Claire, Karim, Inès et moi. Excusé : Paul.\n\nDÉCISIONS\n\nNous prenons un stand de 9 m², pour 1 080 €.\n\nLa livraison est offerte dès 30 boîtes, uniquement pour les commandes prises au salon. Il n’y a pas de remise.\n\nACTIONS\n\nKarim réserve le stand avant le vendredi 5 février.\n\nInès prépare 300 échantillons de Nuit calme pour le jeudi 4 mars.\n\nJ’envoie le texte de l’invitation à Claire le lundi 8 février. Claire le valide le mercredi 10. J’envoie les invitations le mercredi 17.\n\nÀ REVOIR\n\nInvitation de Lucia (Casa Verde) : Claire donnera sa réponse.\n\nProchaine réunion : mercredi 24 février à 14 h.\n\nMerci de me signaler toute erreur avant demain midi.\n\nBonne journée,"
+    },
+    {
+     "id": "m2s4f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Paul peut-il s’en servir ?",
+     "travail": "m2-compte-rendu",
+     "sujet": "compte rendu de réunion pour l’équipe et pour un absent, Paul. Données exactes : réunion du mercredi 3 février ; présents Claire, Karim, Inès et l’assistante ; salon de Colmar les 11 et 12 mars ; décisions : stand 9 m² à 1 080 €, pas de remise, livraison offerte dès 30 boîtes seulement pour les commandes prises au salon ; actions : Karim réserve le stand avant le vendredi 5 février, Inès prépare 300 échantillons de Nuit calme pour le jeudi 4 mars, l’assistante envoie le texte de l’invitation à Claire le lundi 8, Claire valide le mercredi 10, envoi le mercredi 17 ; à revoir : invitation de Lucia ; prochaine réunion le mercredi 24 février à 14 h. L’anecdote du ski ne doit pas apparaître",
+     "criteres": {
+      "tri": "Décisions et actions séparées",
+      "exactitude": "Faits exacts",
+      "actions": "Un nom, un verbe, une date",
+      "francais": "Français et ton neutre"
+     }
+    },
+    {
+     "id": "m2s4g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Cadre, décisions, actions, à revoir.",
+      "Une action : un nom, un verbe, une date complète.",
+      "On écrit la décision, jamais la dispute."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2s5",
+   "jour": "Vendredi",
+   "titre": "Choisir ses entreprises",
+   "couleur": "bleu",
+   "gommette": "cible",
+   "resume": "Mélanger la semaine, puis cibler les entreprises qui ont besoin de votre profil.",
+   "etapes": [
+    {
+     "id": "m2s5r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2s5a",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Tout mélanger",
+     "intro": "Implicites, alertes, réunions, et quelques anciennes connaissances.",
+     "q": [
+      {
+       "q": "Il est 10 h. Vous doutez de finir un dossier attendu à 17 h. Que faites-vous ?",
+       "o": [
+        "J’alerte maintenant, avec une solution",
+        "J’attends 16 h pour en être certaine",
+        "J’accélère sans inquiéter personne"
+       ],
+       "e": "À 10 h, votre responsable peut encore s’organiser. À 16 h, elle subit."
+      },
+      {
+       "q": "Dans un compte rendu, quelle action est complète ?",
+       "o": [
+        "« Inès commande les cartons avant le 12 mars. »",
+        "« Il faudra commander des cartons rapidement. »",
+        "« Les cartons seront commandés par l’équipe. »"
+       ],
+       "e": "Un nom, un verbe, une date. « L’équipe » veut souvent dire personne."
+      },
+      {
+       "q": "Un collègue demande : « Tu peux appeler mes six clients avant midi ? » Vous avez le temps pour deux. Vous répondez :",
+       "o": [
+        "« Deux, oui. Lesquels en premier ? »",
+        "« Je vais essayer. »",
+        "« Ce n’est pas à moi de le faire. »"
+       ],
+       "e": "Une limite et un choix. « Je vais essayer » sera compris comme six appels."
+      },
+      {
+       "q": "Complétez avec « faire » : « Il faudrait que tu ___ ce devis ce matin. »",
+       "r": [
+        "fasses"
+       ],
+       "e": "« Il faudrait que » + subjonctif : que tu fasses."
+      },
+      {
+       "q": "En réunion, votre responsable dit : « J’aime bien l’idée, mais laissez-moi y réfléchir. » Vous notez :",
+       "o": [
+        "À revoir",
+        "Décision",
+        "Refus"
+       ],
+       "e": "Rien n’est tranché. On note la question ouverte, et si possible la date de la réponse."
+      },
+      {
+       "q": "Un désaccord s’aggrave dans le chat. Le meilleur réflexe ?",
+       "o": [
+        "Proposer un appel",
+        "Écrire un message plus long",
+        "Ajouter la responsable au chat"
+       ],
+       "e": "La voix rend les nuances que l’écrit supprime."
+      },
+      {
+       "q": "Quel nombre entendez-vous ?",
+       "dit": "mille quatre-vingts",
+       "r": [
+        "1080",
+        "1 080"
+       ],
+       "e": "1 000 + 80 = 1 080. C’est le prix du stand de Colmar."
+      },
+      {
+       "q": "Un client commande 45 boîtes à 4,00 € et ajoute 5 boîtes. Quel est le nouveau montant hors taxes, en euros ?",
+       "r": [
+        "200",
+        "200 €",
+        "200,00",
+        "200 euros"
+       ],
+       "e": "50 × 4,00 € = 200 €. Et à 50 boîtes, Brumelle offre la livraison."
+      }
+     ]
+    },
+    {
+     "id": "m2s5b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Dix entreprises plutôt que cent offres",
+     "texte": [
+      "Tous les postes ne sont pas publiés. Certaines entreprises ont un besoin, mais pas encore d’annonce. Votre espagnol devient un argument fort ==là où il y a déjà des clients ou des fournisseurs hispanophones==.",
+      "## Trois critères, dans cet ordre",
+      "- **Le besoin** : elle vend, achète ou livre en Espagne ou en Amérique latine. Cherchez un site en espagnol, un distributeur, une page « export ».\n- **L’accès** : un trajet que vous accepterez aussi en janvier, à 7 h 30.\n- **La taille** : assez grande pour avoir une équipe commerciale, assez petite pour que votre message soit lu.",
+      "## Où chercher",
+      "- Le service « La Bonne Boîte » de France Travail aide à repérer des entreprises susceptibles de recruter près de chez vous.\n- Les listes d’exposants des salons professionnels indiquent souvent le métier et les marchés.\n- Les chambres de commerce informent sur les entreprises de leur région.",
+      "## Une fiche par entreprise",
+      "Trois lignes suffisent : ce qu’elle fait, l’indice hispanophone, le nom ou la fonction de la personne à contacter.",
+      "> Faible : « Votre entreprise est dynamique. »\n> Fort : « Votre site annonce trois distributeurs en Espagne. »"
+     ]
+    },
+    {
+     "id": "m2s5c",
+     "phase": "mission",
+     "type": "segment",
+     "titre": "Dix-huit entreprises, combien pour vous ?",
+     "consigne": "Une conseillère emploi vous envoie ce fichier (entreprises fictives). Combinez les filtres pour ne garder que vos vraies cibles.",
+     "objectif": "Les entreprises qui vendent **déjà en Espagne**, à **45 minutes ou moins** de chez vous, avec **au moins 20 salariés**.",
+     "colonnes": [
+      {
+       "n": "Entreprise"
+      },
+      {
+       "n": "Activité"
+      },
+      {
+       "n": "Espagne"
+      },
+      {
+       "n": "Trajet (min)",
+       "num": true
+      },
+      {
+       "n": "Salariés",
+       "num": true
+      }
+     ],
+     "lignes": [
+      [
+       "Alvane",
+       "Matériel de cuisine",
+       "Oui",
+       "25",
+       "60"
+      ],
+      [
+       "Bois Rémy",
+       "Meubles",
+       "Non",
+       "20",
+       "45"
+      ],
+      [
+       "Carmélia",
+       "Cosmétiques",
+       "Oui",
+       "40",
+       "35"
+      ],
+      [
+       "Dorlis",
+       "Biscuits",
+       "Oui",
+       "70",
+       "120"
+      ],
+      [
+       "Elvéa",
+       "Textile",
+       "En projet",
+       "30",
+       "50"
+      ],
+      [
+       "Fermalu",
+       "Portails",
+       "Non",
+       "15",
+       "80"
+      ],
+      [
+       "Gravéo",
+       "Étiquettes",
+       "Oui",
+       "35",
+       "8"
+      ],
+      [
+       "Helmia",
+       "Jouets en bois",
+       "Oui",
+       "45",
+       "22"
+      ],
+      [
+       "Isolys",
+       "Isolation",
+       "Non",
+       "50",
+       "200"
+      ],
+      [
+       "Jardélia",
+       "Outils de jardin",
+       "Oui",
+       "55",
+       "40"
+      ],
+      [
+       "Kirénis",
+       "Épicerie fine",
+       "Oui",
+       "10",
+       "4"
+      ],
+      [
+       "Lumiris",
+       "Luminaires",
+       "Oui",
+       "30",
+       "90"
+      ],
+      [
+       "Mécavor",
+       "Pièces mécaniques",
+       "Oui",
+       "20",
+       "150"
+      ],
+      [
+       "Novéris",
+       "Emballages",
+       "En projet",
+       "45",
+       "65"
+      ],
+      [
+       "Orvane",
+       "Vins",
+       "Oui",
+       "60",
+       "18"
+      ],
+      [
+       "Papélia",
+       "Papeterie",
+       "Non",
+       "35",
+       "30"
+      ],
+      [
+       "Quintal Frais",
+       "Fruits et légumes",
+       "Oui",
+       "40",
+       "19"
+      ],
+      [
+       "Rivéo",
+       "Vélos",
+       "Oui",
+       "90",
+       "75"
+      ]
+     ],
+     "solution": [
+      {
+       "c": 2,
+       "op": "=",
+       "v": "Oui"
+      },
+      {
+       "c": 3,
+       "op": "<=",
+       "v": 45
+      },
+      {
+       "c": 4,
+       "op": ">=",
+       "v": 20
+      }
+     ],
+     "e": "Cinq cibles : Alvane, Carmélia, Helmia, Lumiris et Mécavor. Gardez Elvéa et Novéris dans une deuxième liste : un projet en Espagne peut créer un besoin dans six mois."
+    },
+    {
+     "id": "m2s5d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Une vraie fiche de ciblage",
+     "travail": "m2-ciblage",
+     "nom": "Fiche de ciblage",
+     "consigne": "Choisissez une **vraie** entreprise près de chez vous. Regardez son site pendant dix minutes, puis écrivez sa fiche. Elle servira vendredi prochain pour une candidature spontanée. De 50 à 100 mots. Notez seulement ce que vous avez vu ; écrivez « à vérifier » pour le reste.",
+     "amorces": [
+      "Elle fabrique…",
+      "Indice hispanophone : …",
+      "Je pourrais aider à…",
+      "À vérifier : …"
+     ],
+     "min": 50,
+     "max": 100,
+     "verifs": [
+      "Ce qu’elle fait, en une phrase",
+      "Un indice hispanophone vu sur son site",
+      "Une tâche où je serais utile",
+      "La personne ou la fonction à contacter",
+      "Ce qui reste à vérifier"
+     ],
+     "depart": "Entreprise : \n\n",
+     "modele": "Entreprise : Alvane (fictive)\n\nElle fabrique du matériel de cuisine pour les restaurants. Environ 60 salariés, à 25 minutes en train.\n\nIndice hispanophone : son site existe en espagnol, et elle annonce deux distributeurs, à Madrid et à Valence.\n\nJe pourrais aider à suivre les commandes de ces distributeurs et à répondre à leurs questions sans traduction.\n\nPersonne à contacter : la responsable commerciale, citée dans la page « Équipe ».\n\nÀ vérifier : est-ce que quelqu’un parle déjà espagnol dans le service ?"
+    },
+    {
+     "id": "m2s5e",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Votre liste de cibles",
+     "consigne": "Ajoutez cette entreprise à votre suivi, même sans annonce. Dans « Poste », écrivez « Candidature spontanée » et laissez le statut « À préparer ». Si vous avez vingt minutes de plus, ajoutez-en une deuxième."
+    },
+    {
+     "id": "m2s5f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan de la semaine",
+     "points": [
+      "Cibler : un besoin en espagnol, un trajet réaliste, une taille adaptée.",
+      "Un indice précis vaut mieux qu’un compliment.",
+      "Alerter tôt, vérifier ce qui est décidé, donner un nom et une date."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2s6",
+   "jour": "Lundi",
+   "titre": "La semaine qui déborde",
+   "couleur": "rouge",
+   "gommette": "citron",
+   "resume": "Estimer son temps, construire un planning réaliste et demander un arbitrage.",
+   "etapes": [
+    {
+     "id": "m2s6r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2s6m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 6
+    },
+    {
+     "id": "m2s6a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Combien de temps, vraiment ?",
+     "texte": [
+      "Une journée de sept heures ne contient pas sept heures de dossier. Le téléphone, les e-mails et les questions des collègues en prennent une bonne partie. Si vous planifiez sept heures, vous serez en retard dès lundi soir.",
+      "## Trois règles",
+      "- **Comparer** : notez pendant une semaine le temps prévu et le temps réel. Vos estimations deviendront justes.\n- **Prévoir une [[marge|du temps gardé pour l’imprévu]]** : surtout pour ce que vous faites pour la première fois.\n- **Placer d’abord ce qui a une heure fixe**, puis ce qui débloque quelqu’un, puis le reste.",
+      "## Quand tout ne rentre pas",
+      "Travailler plus vite n’est pas un plan. Demandez un [[arbitrage|un choix fait par le responsable entre deux priorités]]. ==Montrez le calcul, proposez une solution, laissez décider.==",
+      "Ce n’est pas un aveu de faiblesse : votre responsable ne voit pas tout ce que les autres vous ont déjà demandé.",
+      "> À éviter : « Je n’y arriverai jamais, j’ai trop de travail. »\n> Mieux : « Il me reste trois heures avant vendredi et la demande en prend cinq. Je te propose de commencer par les clients français. Ça te va ? »"
+     ]
+    },
+    {
+     "id": "m2s6b",
+     "phase": "lecon",
+     "type": "tableur",
+     "titre": "Où sont passées vos heures ?",
+     "consigne": "Vous avez noté votre temps la semaine dernière. Avant de planifier la suivante, cherchez ce que ces chiffres disent de vos estimations.",
+     "fichier": "mon-temps.csv",
+     "colonnes": [
+      "Jour",
+      "Tâche",
+      "Première fois ?",
+      "Client",
+      "Prévu (h)",
+      "Réel (h)"
+     ],
+     "lignes": [
+      [
+       "Lundi",
+       "Saisir les commandes",
+       "Non",
+       "Plusieurs",
+       "2",
+       "2"
+      ],
+      [
+       "Lundi",
+       "Devis de verveine",
+       "Non",
+       "Épicerie Lutz",
+       "1",
+       "1"
+      ],
+      [
+       "Mardi",
+       "Tableau des ventes",
+       "Oui",
+       "Interne",
+       "3",
+       "4,5"
+      ],
+      [
+       "Mercredi",
+       "Préparer la réunion",
+       "Oui",
+       "Interne",
+       "1",
+       "1,5"
+      ],
+      [
+       "Jeudi",
+       "Compte rendu",
+       "Oui",
+       "Interne",
+       "2",
+       "3"
+      ],
+      [
+       "Jeudi",
+       "Saisir les commandes",
+       "Non",
+       "Plusieurs",
+       "1,5",
+       "1,5"
+      ],
+      [
+       "Vendredi",
+       "Relancer des devis",
+       "Non",
+       "Plusieurs",
+       "1,5",
+       "1,5"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Total prévu, en heures",
+       "r": 12,
+       "tol": 0.01,
+       "u": "h",
+       "pieges": [
+        {
+         "v": 15,
+         "m": "C’est le total réel. Regardez l’avant-dernière colonne."
+        }
+       ],
+       "e": "2 + 1 + 3 + 1 + 2 + 1,5 + 1,5 = 12 heures."
+      },
+      {
+       "l": "Dépassement sur toute la semaine, en pourcentage du temps prévu",
+       "r": 25,
+       "tol": 0.5,
+       "u": "%",
+       "prefixe": "+",
+       "pieges": [
+        {
+         "v": 20,
+         "m": "Vous avez divisé par le temps réel. On divise par la valeur de départ : le temps prévu."
+        },
+        {
+         "v": 3,
+         "m": "3 heures, c’est l’écart. Divisez-le par le temps prévu, puis multipliez par 100."
+        }
+       ],
+       "e": "15 h réelles − 12 h prévues = 3 h. Puis 3 ÷ 12 = 0,25, soit + 25 %."
+      },
+      {
+       "l": "Dépassement pour les tâches faites la première fois seulement",
+       "r": 50,
+       "tol": 0.5,
+       "u": "%",
+       "prefixe": "+",
+       "pieges": [
+        {
+         "v": 33.3,
+         "m": "Vous avez divisé par 9 h, le temps réel. Le point de départ est 6 h."
+        },
+        {
+         "v": 25,
+         "m": "C’est le résultat pour toutes les tâches. Gardez les lignes « Oui »."
+        }
+       ],
+       "e": "Prévu 6 h, réel 9 h : + 50 %. Les tâches habituelles, elles, ont pris exactement le temps prévu."
+      },
+      {
+       "l": "Une tâche nouvelle vous semble prendre 4 h. Combien réserver, si la tendance continue ?",
+       "r": 6,
+       "tol": 0.05,
+       "u": "h",
+       "pieges": [
+        {
+         "v": 5,
+         "m": "Vous avez ajouté 25 %, la moyenne générale. La tâche est nouvelle : utilisez le bon taux."
+        },
+        {
+         "v": 4.5,
+         "m": "50 % de 4 h, ce n’est pas une demi-heure."
+        }
+       ],
+       "e": "4 h + 50 % = 6 h. La marge se met sur ce qui est nouveau, pas partout : sinon, le planning est vide."
+      }
+     ]
+    },
+    {
+     "id": "m2s6c",
+     "phase": "mission",
+     "type": "planning",
+     "titre": "Construire la semaine du 8 février",
+     "consigne": "Les heures indiquées sont vos heures utiles, sans le téléphone ni les réunions. Lisez **toutes** les contraintes avant de placer la première tâche.",
+     "cases": [
+      {
+       "n": "Lundi 8",
+       "cap": 4
+      },
+      {
+       "n": "Mardi 9",
+       "cap": 5
+      },
+      {
+       "n": "Mercredi 10",
+       "cap": 3
+      },
+      {
+       "n": "Jeudi 11",
+       "cap": 4
+      },
+      {
+       "n": "Vendredi 12",
+       "cap": 3
+      }
+     ],
+     "taches": [
+      {
+       "t": "**Invitation au salon** : envoyer le texte à Claire, promis pour lundi",
+       "d": 2,
+       "ok": [
+        0
+       ],
+       "e": "C’est écrit dans votre propre compte rendu : lundi 8."
+      },
+      {
+       "t": "**CMD-1104, Casa Verde** : contrôler les papiers. Inès charge le camion mardi à 8 h",
+       "d": 1.5,
+       "ok": [
+        0
+       ],
+       "e": "Mardi à 8 h, c’est trop tard pour corriger. La vraie échéance est lundi soir."
+      },
+      {
+       "t": "**Point mensuel** : préparer votre entretien avec Claire, mercredi à 9 h",
+       "d": 1,
+       "ok": [
+        0,
+        1
+       ],
+       "e": "À préparer au plus tard la veille. Lundi est déjà presque plein."
+      },
+      {
+       "t": "**Fichier des adresses** pour les invitations. Inès envoie sa liste mardi matin ; Paul contrôle le fichier jeudi à la première heure",
+       "d": 3,
+       "ok": [
+        1,
+        2
+       ],
+       "e": "Impossible avant mardi : il vous manque la liste d’Inès."
+      },
+      {
+       "t": "**Relancer trois devis** : ils expirent mercredi soir",
+       "d": 1,
+       "ok": [
+        0,
+        1,
+        2
+       ],
+       "e": "Après mercredi, il faudrait refaire les devis. Une heure bien placée en économise trois."
+      },
+      {
+       "t": "**Tableau des ventes pour Paul**, attendu vendredi à 9 h. Les chiffres sont complets mercredi matin",
+       "d": 3,
+       "ok": [
+        2,
+        3
+       ],
+       "e": "Vendredi à 9 h : il doit être fini jeudi soir au plus tard."
+      },
+      {
+       "t": "**Mise en page de l’invitation**, après l’accord de Claire, mercredi en fin de journée",
+       "d": 2,
+       "ok": [
+        3,
+        4
+       ],
+       "e": "Avant son accord, vous risquez de tout refaire."
+      },
+      {
+       "t": "**Classer les bons de livraison** de janvier. Personne ne les attend",
+       "d": 2,
+       "ok": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "e": "Aucune échéance : elle passe après tout le reste, et c’est la première à déplacer."
+      }
+     ]
+    },
+    {
+     "id": "m2s6d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Une demande de plus",
+     "travail": "m2-planning",
+     "nom": "Planning de la semaine et arbitrage",
+     "document": {
+      "de": "Claire Muller",
+      "objet": "Trois fiches en espagnol",
+      "texte": "Karim voit un client à Barcelone vendredi matin. Il lui faudrait nos trois fiches produits en espagnol, au plus tard jeudi soir. Tu peux t’en charger ?"
+     },
+     "consigne": "Lundi, 11 h. Une fiche vous prend **2 heures**. Refaites votre semaine, puis répondez à Claire : le calcul, votre proposition, votre planning jour par jour, et la décision que vous attendez. De 90 à 160 mots.",
+     "aide": "Heures utiles : lundi 4, mardi 5, mercredi 3, jeudi 4, vendredi 3. Déjà prévu et obligatoire : lundi, texte de l’invitation (2 h) et contrôle CMD-1104 (1 h 30) ; mardi, fichier des adresses (3 h), point mensuel (1 h) et relance des devis (1 h) ; tableau de Paul (3 h, mercredi ou jeudi) ; mise en page (2 h, jeudi ou vendredi). Sans échéance : classement (2 h).",
+     "amorces": [
+      "Avant jeudi soir, il me reste…",
+      "Je te propose de…",
+      "Le classement peut attendre…",
+      "Est-ce que tu valides ?"
+     ],
+     "min": 90,
+     "max": 160,
+     "verifs": [
+      "Mon calcul tient en une phrase",
+      "Je dis ce que je peux livrer jeudi soir, et ce que je repousse",
+      "Chaque jour respecte mes heures utiles",
+      "Claire peut répondre par oui ou par non"
+     ],
+     "depart": "Bonjour Claire,\n\n",
+     "modele": "Bonjour Claire,\n\nTrois fiches représentent 6 heures. Avant jeudi soir, il me reste 4 h 30, et pas d’un seul bloc. Je te propose de livrer deux fiches jeudi soir et la troisième lundi 15.\n\nVoici ma semaine :\n\nLundi 8 : texte de l’invitation, contrôle de CMD-1104.\n\nMardi 9 : fichier des adresses, relance des devis, préparation de notre point.\n\nMercredi 10 : tableau des ventes pour Paul.\n\nJeudi 11 : fiches Tisane des Vosges et Verveine-menthe en espagnol.\n\nVendredi 12 : mise en page de l’invitation.\n\nLe classement des bons de livraison passe à la semaine prochaine.\n\nEst-ce que tu valides ce plan ? Si Karim préfère d’autres produits, dis-le-moi avant mercredi soir.\n\nMerci !"
+    },
+    {
+     "id": "m2s6e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Claire peut-elle trancher ?",
+     "travail": "m2-planning",
+     "sujet": "réponse à une responsable qui ajoute une demande dans une semaine déjà pleine. Demande : 3 fiches en espagnol, 2 h chacune (6 h), pour jeudi soir. Heures utiles : lundi 4, mardi 5, mercredi 3, jeudi 4, vendredi 3. Obligatoire avant jeudi soir : 11 h 30 sur 16 h, il reste donc 4 h 30. La mise en page de l’invitation (2 h) peut se faire vendredi et le classement (2 h) n’a pas d’échéance. On attend un calcul juste, une proposition réaliste (par exemple deux fiches jeudi, la troisième lundi 15), un planning par jour qui ne dépasse pas les heures utiles, et une question fermée",
+     "criteres": {
+      "calcul": "Calcul et planning justes",
+      "proposition": "Proposition réaliste",
+      "ton": "Ton calme et professionnel",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m2s6f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Prévu et réel : comparer pour mieux estimer.",
+      "La marge se met d’abord sur les tâches nouvelles.",
+      "Un arbitrage : le calcul, une proposition, une question."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2s7",
+   "jour": "Mardi",
+   "titre": "Demander de l’aide sans déranger",
+   "couleur": "vert",
+   "gommette": "telephone",
+   "resume": "Poser une question précise, comprendre la réponse et ne pas la poser deux fois.",
+   "etapes": [
+    {
+     "id": "m2s7r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2s7a",
+     "phase": "rappel",
+     "type": "ecoute",
+     "titre": "Paul a laissé un message",
+     "consigne": "Paul parle comme un comptable : poli, précis, sans explication. Notez ce qui manque, à qui, et pour quand.",
+     "texte": "Bonjour, Paul Weiss à l’appareil. Je reprends le dossier d’Herboristería Sol. Sauf erreur de ma part, il me manque le bon de commande signé. Sans cette pièce, je ne peux pas solder le dossier. Merci de me la faire parvenir au plus tard jeudi midi. Elle est peut-être restée chez Karim. Bonne journée.",
+     "q": [
+      {
+       "q": "Quel document manque à Paul ?",
+       "o": [
+        "Le bon de commande signé",
+        "Le bon de livraison signé",
+        "La facture d’Herboristería Sol"
+       ],
+       "e": "« Il me manque le bon de commande signé. » Dans un dossier, une « pièce » est un document."
+      },
+      {
+       "q": "« Solder le dossier » veut dire ici :",
+       "o": [
+        "le terminer et le fermer",
+        "faire une réduction au client",
+        "le transmettre à Karim"
+       ],
+       "e": "En comptabilité, solder un compte, c’est le ramener à zéro. Rien à voir avec les soldes d’un magasin."
+      },
+      {
+       "q": "Jusqu’à quand pouvez-vous l’envoyer ?",
+       "o": [
+        "Jeudi à midi",
+        "Jeudi soir",
+        "Mercredi à midi"
+       ],
+       "e": "« Au plus tard jeudi midi » : jeudi à midi est la dernière limite."
+      },
+      {
+       "q": "Que faites-vous en premier ?",
+       "o": [
+        "Je cherche la pièce, puis j’interroge Karim",
+        "Je demande à Paul ce que « solder » veut dire",
+        "J’écris à la cliente pour en avoir une autre"
+       ],
+       "e": "Paul vous a donné une piste. Vérifiez d’abord vos dossiers et Karim avant de déranger la cliente."
+      }
+     ]
+    },
+    {
+     "id": "m2s7b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "La question qui obtient une réponse",
+     "texte": [
+      "Une débutante qui ne demande rien inquiète plus qu’une débutante qui demande. Mais une question floue coûte dix minutes à deux personnes. ==Cherchez un quart d’heure, puis demandez.==",
+      "## Quatre morceaux",
+      "- **Mon but** : « Je veux changer la date de la commande CMD-1115. »\n- **Mon essai** : « J’ai ouvert la fiche et cliqué sur la date. »\n- **Le blocage** : « La case reste grise. »\n- **Ma question** : « Est-ce que je dois changer autre chose avant ? »",
+      "## Le bon moment, la bonne personne",
+      "Regroupez vos questions, sauf si un client attend. Annoncez la durée : « Tu as deux minutes ? J’ai une question sur une date. » Et si la réponse est trop rapide, reformulez, comme au téléphone.",
+      "## Une seule fois",
+      "Écrivez la procédure tout de suite, avec vos mots. La deuxième fois, on vérifie sa note avant de redemander.",
+      "> Flou : « Le logiciel ne marche pas, tu peux venir ? »\n> Précis : « Je veux changer une date, mais la case est grise. J’ai oublié une étape ? »"
+     ]
+    },
+    {
+     "id": "m2s7c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Prête à être posée ?",
+     "consigne": "Vous allez envoyer ces messages. Lesquels peuvent partir ?",
+     "cats": [
+      "Elle peut partir",
+      "À préciser",
+      "Je cherche d’abord"
+     ],
+     "items": [
+      {
+       "t": "« Inès, sur CMD-1112, le poids est vide et je ne peux pas valider. Tu l’as noté quelque part ? »",
+       "c": 0,
+       "e": "La commande, le blocage et la question : Inès peut répondre en une ligne."
+      },
+      {
+       "t": "« Paul, j’ai un problème avec une facture. Vous pouvez m’aider ? »",
+       "c": 1,
+       "e": "Quelle facture ? Quel problème ? Paul devra écrire deux messages avant de vous aider."
+      },
+      {
+       "t": "« Claire, quelle est l’adresse e-mail de l’Hôtel du Parc ? »",
+       "c": 2,
+       "e": "Elle se trouve dans la fiche du client. Ce type de question répétée finit par agacer."
+      },
+      {
+       "t": "« Karim, tu as promis une date à Mme Lutz ? Elle appelle à 14 h et je ne trouve rien dans la fiche. »",
+       "c": 0,
+       "e": "Vous montrez que vous avez cherché, et pourquoi c’est urgent."
+      },
+      {
+       "t": "« Inès, comment on fait déjà pour changer la date ? Tu me l’as expliqué hier. »",
+       "c": 2,
+       "e": "Reprenez vos notes. Si l’étape 2 n’est pas claire, posez une question sur l’étape 2."
+      },
+      {
+       "t": "« Claire, tu peux regarder mon tableau ? »",
+       "c": 1,
+       "e": "Regarder quoi ? Dites plutôt : « Peux-tu vérifier le total de la colonne Espagne ? »"
+      }
+     ]
+    },
+    {
+     "id": "m2s7d",
+     "phase": "mission",
+     "type": "appel",
+     "sortant": true,
+     "titre": "Deux minutes avec Inès",
+     "intro": "Mme Lutz veut recevoir sa commande CMD-1115 le **mardi 16** au lieu du **jeudi 11**. Dans le logiciel, la case « Date » reste grise. Vous avez cherché, sans résultat.",
+     "qui": "Inès Roth, logistique",
+     "debit": 1.05,
+     "tours": [
+      {
+       "dit": "Inès, j’écoute. Fais vite, j’ai un camion à quai.",
+       "o": [
+        "Deux minutes : je n’arrive pas à changer une date de livraison.",
+        "Bonjour Inès ! Tu vas bien ? Dis, j’aurais un petit service à te demander.",
+        "Ton logiciel ne marche pas, je ne peux rien faire."
+       ],
+       "e": "Inès est pressée : la durée et le sujet, tout de suite. Les politesses attendront l’après-midi."
+      },
+      {
+       "dit": "Quelle commande ?",
+       "o": [
+        "CMD-1115, Épicerie Lutz. Du 11 au 16. Mais la case reste grise.",
+        "Celle de l’épicerie, tu sais bien, la dame qui est très gentille.",
+        "Attends, je cherche le numéro, je l’avais noté quelque part…"
+       ],
+       "e": "Référence, ancienne date, nouvelle date, blocage : tout était prêt avant l’appel."
+      },
+      {
+       "dit": "Normal, le colis est déjà préparé. Remets d’abord le statut sur « À préparer ». Après, la date se débloque.",
+       "o": [
+        "Je remets « À préparer », puis je change la date. Il y a autre chose à faire ?",
+        "Et tu ne pourrais pas le faire, toi, puisque tu connais bien le logiciel ? Ce serait plus rapide.",
+        "Ah oui, bien sûr, je le savais. Merci !"
+       ],
+       "e": "Vous reformulez les deux étapes dans l’ordre et vous vérifiez qu’il n’en manque pas."
+      },
+      {
+       "dit": "Oui. Écris la raison dans le commentaire, sinon mon équipe ne comprend rien. Et préviens-moi avant quinze heures, sinon le colis part quand même.",
+       "o": [
+        "Donc : statut, date, commentaire, et je t’écris avant 15 h.",
+        "D’accord, d’accord, c’est compris. Merci beaucoup, bonne journée !",
+        "Pourquoi avant 15 h ? Il est compliqué, votre système."
+       ],
+       "e": "Quatre éléments en une phrase. Si vous en oubliez un, Inès le corrige maintenant, pas demain."
+      },
+      {
+       "dit": "Voilà. Et si tu vois « Expédiée », tu ne touches à rien : tu m’appelles.",
+       "o": [
+        "Compris. J’écris la procédure pour la prochaine fois. Merci !",
+        "Compris. De toute façon, je te rappellerai à chaque fois.",
+        "Ça veut dire quoi, « Expédiée » ?"
+       ],
+       "e": "Expédiée = déjà partie. Inès sait que ses deux minutes serviront longtemps."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Numéro de la commande",
+       "r": [
+        "1115",
+        "cmd 1115"
+       ],
+       "e": "Sans référence, personne ne peut vous aider."
+      },
+      {
+       "l": "Statut à remettre avant de changer la date",
+       "r": [
+        "à préparer",
+        "a preparer"
+       ],
+       "e": "Tant que le colis est « préparé », la date est bloquée."
+      },
+      {
+       "l": "Inès doit être prévenue avant…",
+       "r": [
+        "15 h",
+        "15",
+        "15h",
+        "quinze heures"
+       ],
+       "e": "Après 15 h, le colis part à l’ancienne date."
+      },
+      {
+       "l": "Si la commande est « Expédiée »",
+       "o": [
+        "Ne rien modifier, appeler Inès",
+        "Remettre le statut « À préparer »",
+        "Écrire à la cliente"
+       ],
+       "e": "Le colis est sur la route : changer la fiche ne le ferait pas revenir."
+      }
+     ]
+    },
+    {
+     "id": "m2s7e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Écrire la procédure une bonne fois",
+     "travail": "m2-procedure",
+     "nom": "Procédure : changer une date de livraison",
+     "consigne": "Écrivez une fiche que vous comprendrez encore dans deux mois, et que votre remplaçante pourra suivre seule. Commencez chaque étape par un verbe. De 50 à 100 mots.",
+     "aide": "Pensez au cas particulier : commande déjà expédiée. Et au client : qui le prévient ?",
+     "amorces": [
+      "Vérifier…",
+      "Remettre le statut sur…",
+      "Si la commande est déjà…",
+      "Prévenir…"
+     ],
+     "min": 50,
+     "max": 100,
+     "verifs": [
+      "Une action par étape, dans l’ordre",
+      "Tous les verbes ont la même forme",
+      "Le cas « Expédiée » est traité",
+      "L’heure limite est visible"
+     ],
+     "depart": "Changer une date de livraison\n\n",
+     "modele": "Changer une date de livraison\n\nÀ faire avant 15 h : après, le colis part à la date prévue.\n\n1. Ouvrir la fiche de la commande et vérifier son statut.\n\n2. Si le statut est « Expédiée », ne rien modifier et appeler Inès.\n\n3. Sinon, remettre le statut sur « À préparer ». La date se débloque.\n\n4. Changer la date.\n\n5. Écrire la raison dans le commentaire.\n\n6. Prévenir Inès dans le chat, avec le numéro de commande.\n\n7. Confirmer la nouvelle date au client par e-mail."
+    },
+    {
+     "id": "m2s7f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Une remplaçante peut-elle la suivre ?",
+     "travail": "m2-procedure",
+     "sujet": "procédure interne pour changer une date de livraison dans un logiciel. Étapes exactes : vérifier le statut ; si « Expédiée », ne rien modifier et appeler Inès ; sinon remettre le statut sur « À préparer », changer la date, écrire la raison dans le commentaire, prévenir Inès avant 15 h, confirmer au client. Lis-la comme une personne qui ne connaît pas le logiciel et dis à quelle étape elle serait bloquée",
+     "criteres": {
+      "ordre": "Étapes dans l’ordre",
+      "complet": "Rien d’important ne manque",
+      "clarte": "Facile à suivre",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m2s7g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "But, essai, blocage, question.",
+      "Chercher un quart d’heure, puis demander.",
+      "Une réponse notée est une question qu’on ne repose pas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2s8",
+   "jour": "Mercredi",
+   "titre": "Entendre une critique",
+   "couleur": "rose",
+   "gommette": "feuille",
+   "resume": "Écouter un reproche, garder ce qui est utile et proposer un changement.",
+   "etapes": [
+    {
+     "id": "m2s8r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2s8a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Vous êtes bloquée dans un logiciel. Quels sont les quatre morceaux d’une bonne question ? Donnez un exemple pour chacun.",
+     "reponse": "Mon but : « Je veux changer une date. » Mon essai : « J’ai cliqué sur la case. » Le blocage : « Elle reste grise. » Ma question : « Il y a une étape avant ? »"
+    },
+    {
+     "id": "m2s8b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "« C’est bien, mais… »",
+     "texte": [
+      "Beaucoup de responsables français parlent peu de ce qui va bien et passent vite à ce qui doit changer. Cela peut sembler froid. ==La critique porte sur le travail, pas sur vous.== Et si on prend le temps de vous la faire, c’est qu’on compte sur vous.",
+      "## Répondre en quatre temps",
+      "- **Écouter** jusqu’au bout, sans préparer votre défense.\n- **Demander un exemple** : « Tu penses à quelle situation ? »\n- **Reconnaître ce qui est vrai** : « C’est exact, j’aurais dû te prévenir mardi. »\n- **Proposer un changement visible** : « Dès le premier doute, je t’écris. »",
+      "## Deux pièges",
+      "Se justifier tout de suite, même avec de bonnes raisons, donne l’impression de ne pas écouter. S’effondrer (« Je suis nulle ») oblige l’autre à vous consoler, et le problème reste entier.",
+      "## Et si c’est injuste ?",
+      "Vérifiez les faits, puis dites-les calmement : « Je comprends. De mon côté, j’ai envoyé le devis lundi à 16 h. On regarde ensemble ? »",
+      "> « J’aurais dû » + infinitif : ce qu’il fallait faire et qu’on n’a pas fait. Une seule fois suffit."
+     ]
+    },
+    {
+     "id": "m2s8c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Comprendre et répondre",
+     "q": [
+      {
+       "q": "« J’aurais dû te prévenir » signifie :",
+       "o": [
+        "je ne t’ai pas prévenu, et je le regrette",
+        "je t’ai prévenu, mais trop tard",
+        "je devrai te prévenir la prochaine fois"
+       ],
+       "e": "Conditionnel passé de « devoir » : une obligation qui n’a pas été respectée."
+      },
+      {
+       "q": "Votre responsable dit : « Tes e-mails sont un peu longs. » Quelle est la meilleure première réponse ?",
+       "o": [
+        "« Tu as un exemple récent ? »",
+        "« C’est pour être polie avec les clients. »",
+        "« Pardon, je suis désolée, je vais tous les refaire. »"
+       ],
+       "e": "Un exemple transforme une impression en quelque chose que l’on peut corriger."
+      },
+      {
+       "q": "On vous reproche un retard qui n’est pas le vôtre. Vous dites :",
+       "o": [
+        "« Le devis est parti lundi à 16 h. On vérifie ensemble ? »",
+        "« Ce n’est pas moi, c’est Karim. Il faudrait lui demander. »",
+        "« Oui, pardon, c’est ma faute. »"
+       ],
+       "e": "Un fait daté et une vérification commune. S’accuser à tort ne règle pas le vrai problème."
+      },
+      {
+       "q": "Quel engagement votre responsable pourra-t-elle vérifier ?",
+       "o": [
+        "« Je mets la demande dans la première ligne. »",
+        "« Je ferai vraiment beaucoup plus attention. »",
+        "« J’essaierai de mieux m’organiser cette année. »"
+       ],
+       "e": "Une action que l’on voit. « Faire attention » reste invisible."
+      },
+      {
+       "q": "Complétez : « J’aurais ___ vérifier la date avant l’envoi. »",
+       "r": [
+        "dû",
+        "du"
+       ],
+       "e": "Dû, avec un accent circonflexe, pour le distinguer de « du »."
+      },
+      {
+       "q": "En réunion, une collègue critique votre idée assez sèchement. Le plus probable :",
+       "o": [
+        "elle teste l’idée",
+        "elle ne vous aime pas",
+        "elle veut votre place"
+       ],
+       "e": "Le débat direct est courant. Répondez sur l’idée : « Qu’est-ce qui te gêne le plus ? »"
+      }
+     ]
+    },
+    {
+     "id": "m2s8d",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Le point mensuel avec Claire",
+     "intro": "Mercredi 10 février, 9 h, en visio. La semaine dernière, M. Vidal devait recevoir son prix **mardi**. Il l’a eu mercredi à 8 h 45, juste avant sa réunion, et vous n’aviez pas prévenu Claire.",
+     "qui": "Claire Muller, responsable",
+     "ton": 1.05,
+     "tours": [
+      {
+       "dit": "Alors, un premier mois derrière toi. Comment tu te sens ?",
+       "o": [
+        "Plus à l’aise au téléphone. Je dois encore progresser sur les délais.",
+        "Ça va, ça va, rien de spécial à signaler.",
+        "C’est dur. Certains jours, je me demande si je suis faite pour ce métier."
+       ],
+       "e": "Un progrès et un point à travailler : vous montrez que vous vous évaluez vous-même."
+      },
+      {
+       "dit": "Je te rejoins. Avec les clients, c’est très bien, plusieurs me l’ont dit. En revanche, deux fois, j’ai appris un retard trop tard.",
+       "o": [
+        "Tu penses à quelles situations ?",
+        "Karim ne me répond jamais à temps.",
+        "Je suis vraiment désolée, cela n’arrivera plus jamais, c’est promis."
+       ],
+       "e": "Vous demandez les faits avant de répondre. Et retenez aussi la première phrase : c’est un vrai compliment."
+      },
+      {
+       "dit": "Le prix de monsieur Vidal, par exemple. Il l’attendait mardi. C’est lui qui m’a appelée.",
+       "o": [
+        "C’est vrai. J’ai vu le problème mardi matin, et j’aurais dû te le dire.",
+        "Oui, mais il l’a eu mercredi, avant sa réunion. Finalement, tout va bien.",
+        "Il aurait pu m’appeler, moi. Je lui aurais expliqué la situation."
+       ],
+       "e": "Le client a eu son prix, mais Claire a été surprise. C’est de cela qu’elle parle."
+      },
+      {
+       "dit": "Bon. Comment on évite ça ?",
+       "o": [
+        "Au premier doute sur un délai, je t’écris, avec une solution.",
+        "Je ferai plus attention aux dates, c’est noté.",
+        "Demande-moi chaque soir où j’en suis dans mes dossiers."
+       ],
+       "e": "Un moment précis, une action visible. Et vous ne donnez pas un travail de plus à Claire."
+      },
+      {
+       "dit": "Parfait. Dernier détail : tes e-mails sont un peu longs.",
+       "o": [
+        "D’accord. Je mets la demande en première ligne.",
+        "Chez moi, on écrit comme ça, c’est une question de politesse.",
+        "Ah bon ? Personne d’autre ne me l’a dit."
+       ],
+       "e": "Petit reproche, petite réponse. Un changement concret suffit."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Mon point fort, selon Claire",
+       "o": [
+        "La relation avec les clients",
+        "Le respect des délais",
+        "La longueur de mes e-mails"
+       ],
+       "e": "On retient souvent la critique et on oublie le compliment. Notez les deux."
+      },
+      {
+       "l": "Client cité en exemple",
+       "r": [
+        "vidal",
+        "tilleuls"
+       ],
+       "e": "M. Vidal, hôtel Les Tilleuls, a appelé Claire lui-même."
+      },
+      {
+       "l": "Ce qui a gêné Claire",
+       "o": [
+        "L’avoir appris par le client",
+        "Le prix proposé, trop élevé",
+        "La colère de M. Vidal"
+       ],
+       "e": "Un retard annoncé se gère. Un retard découvert par le client met Claire en difficulté."
+      }
+     ]
+    },
+    {
+     "id": "m2s8e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Le message après l’entretien",
+     "travail": "m2-suite-point",
+     "nom": "Suite au point mensuel",
+     "consigne": "Le même jour, écrivez à Claire un message court qui montre que vous avez entendu. Attention : elle vient de vous dire que vos e-mails sont trop longs. De 45 à 85 mots.",
+     "aide": "Deux sujets : prévenir plus tôt, écrire plus court. Prochaine réunion d’équipe : mercredi 24 février.",
+     "amorces": [
+      "Merci pour notre échange de ce matin.",
+      "Je retiens deux points :",
+      "Dès que…",
+      "Est-ce qu’on peut en reparler…"
+     ],
+     "min": 45,
+     "max": 85,
+     "verifs": [
+      "Deux engagements que Claire peut vérifier",
+      "Aucune justification sur M. Vidal",
+      "Une date pour faire le point",
+      "La phrase la plus longue fait moins de deux lignes"
+     ],
+     "depart": "Bonjour Claire,\n\n",
+     "modele": "Bonjour Claire,\n\nMerci pour notre échange de ce matin. Je retiens deux points.\n\n1. Au premier doute sur un délai, je t’écris dans le chat, avec une solution.\n\n2. Dans mes e-mails, je mets la demande en première ligne et je vise dix lignes au maximum.\n\nEst-ce qu’on peut en reparler cinq minutes après la réunion du 24 février ? Tu me diras si tu vois une différence.\n\nBonne journée,"
+    },
+    {
+     "id": "m2s8f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Le message montre-t-il un changement ?",
+     "travail": "m2-suite-point",
+     "sujet": "message court à une responsable après un entretien mensuel. Deux reproches : retard signalé trop tard (prix de M. Vidal), e-mails trop longs. On attend des engagements vérifiables, sans justification ni excuses répétées, et une date pour en reparler, par exemple après la réunion du 24 février. Le message doit lui-même être court",
+     "criteres": {
+      "engagements": "Engagements vérifiables",
+      "maturite": "Ni défense ni excuses excessives",
+      "brievete": "Brièveté",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m2s8g",
+     "phase": "mission",
+     "type": "jeu",
+     "titre": "Une critique plus dure",
+     "situation": "Tu es Paul Weiss, comptable, rigoureux et sec. Tu me vouvoies. Je suis l’assistante commerciale. Tu m’appelles car mon fichier des adresses clients contenait deux erreurs : une ligne en double et une adresse incomplète. Tu ajoutes un reproche injuste : tu dis que je l’ai envoyé en retard, alors que je l’ai envoyé mardi à 17 h et que l’échéance était mercredi soir. Je dois reconnaître les vraies erreurs, corriger calmement le reproche injuste et proposer un contrôle pour la prochaine fois. Reste sec, mais reconnais les faits si je les donne."
+    },
+    {
+     "id": "m2s8h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Écouter, demander un exemple, reconnaître, proposer.",
+      "« J’aurais dû te prévenir » : une fois, sans s’effondrer.",
+      "Un engagement utile est visible par l’autre."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2s9",
+   "jour": "Jeudi",
+   "titre": "Contrat, congés, fiche de paie",
+   "couleur": "jaune",
+   "gommette": "maison",
+   "resume": "Les règles utiles des premiers mois, et un bulletin de paie à contrôler.",
+   "etapes": [
+    {
+     "id": "m2s9r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2s9m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "m2s9a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Période d’essai et congés",
+     "texte": [
+      "Voici les règles générales. ==Votre contrat et votre convention collective peuvent prévoir autre chose== : lisez-les, puis vérifiez sur service-public.gouv.fr ou code.travail.gouv.fr.",
+      "## La période d’essai",
+      "- Elle sert aux deux : l’employeur évalue vos compétences, vous vérifiez que le poste vous convient.\n- Elle doit être écrite dans le contrat ou la lettre d’engagement.\n- En CDI, pour une employée : deux mois au maximum. Avec un renouvellement, si l’accord de branche et le contrat le prévoient et si vous l’acceptez : quatre mois en tout.\n- Vous ou l’employeur pouvez l’arrêter, en principe sans donner de motif, en respectant un [[délai de prévenance|le temps entre l’annonce et le départ]].",
+      "## Les congés payés",
+      "- On gagne **2,5 jours ouvrables par mois** travaillé, soit 30 par an : cinq semaines.\n- **Ouvrables** : du lundi au samedi, sauf jours fériés. Beaucoup d’entreprises comptent en jours **ouvrés**, les jours réellement travaillés : cinq semaines font alors 25 jours.\n- Vous demandez des dates, l’employeur donne son accord. Attendez-le avant d’acheter un billet.",
+      "> « Je souhaiterais poser une semaine du 12 au 16 avril. Est-ce que cela convient à l’organisation de l’équipe ? »"
+     ]
+    },
+    {
+     "id": "m2s9b",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Vrai cas, bonne question",
+     "q": [
+      {
+       "q": "À l’embauche, on vous dit : « Vous avez deux mois d’essai. » Rien n’est écrit dans le contrat. Que penser ?",
+       "o": [
+        "Un essai non écrit ne s’applique pas",
+        "Un essai annoncé à l’oral suffit",
+        "Un essai est toujours automatique"
+       ],
+       "e": "La période d’essai ne se présume pas : elle doit figurer dans le contrat ou la lettre d’engagement. Demandez une précision avant de signer."
+      },
+      {
+       "q": "Vous avez travaillé trois mois complets. Combien de jours ouvrables de congé avez-vous gagnés, selon la règle générale ?",
+       "r": [
+        "7,5",
+        "7,5 jours",
+        "7 jours et demi",
+        "sept jours et demi"
+       ],
+       "e": "3 × 2,5 = 7,5 jours ouvrables."
+      },
+      {
+       "q": "Une semaine complète de congé, du lundi au dimanche, sans jour férié : combien de jours ouvrables ?",
+       "o": [
+        "6",
+        "5",
+        "7"
+       ],
+       "e": "Du lundi au samedi : 6 jours ouvrables. En jours ouvrés, ce serait 5. Demandez toujours comment votre entreprise compte."
+      },
+      {
+       "q": "Un vol pas cher pour avril ! Vos congés ne sont pas encore validés. Que faites-vous ?",
+       "o": [
+        "J’attends l’accord écrit, puis j’achète",
+        "J’achète, puis je préviens ma responsable",
+        "J’achète, car mes jours sont déjà gagnés"
+       ],
+       "e": "Avoir gagné des jours ne fixe pas la date. C’est l’employeur qui valide."
+      },
+      {
+       "q": "Quelle est la différence entre salaire brut et salaire net ?",
+       "o": [
+        "Le net est le brut moins les cotisations",
+        "Le net est le brut plus les primes de l’année",
+        "Le brut est le net après le retrait de l’impôt"
+       ],
+       "e": "Les cotisations financent notamment la santé et la retraite. Dans une offre, le salaire est presque toujours indiqué en brut."
+      },
+      {
+       "q": "Pendant votre période d’essai, vous décidez de partir. Vous travaillez dans l’entreprise depuis trois semaines. Vous devez :",
+       "o": [
+        "prévenir 48 heures avant",
+        "partir le jour même",
+        "attendre la fin de l’essai"
+       ],
+       "e": "La règle générale pour le salarié : 48 heures, ou 24 heures s’il est présent depuis moins de huit jours. Écrivez-le pour garder une trace."
+      }
+     ]
+    },
+    {
+     "id": "m2s9c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Lire un bulletin de paie en quatre lignes",
+     "texte": [
+      "Un vrai bulletin compte des dizaines de lignes. Pour un premier contrôle, quatre suffisent.",
+      "- **Salaire brut** : doit correspondre au contrat.\n- **Net à payer avant impôt** : le brut, moins vos cotisations, plus certains remboursements.\n- **Prélèvement à la source** : l’impôt, retenu directement par l’employeur. Le taux vient de l’administration fiscale.\n- **Net payé** : la somme qui arrive sur votre compte.",
+      "## Ce qu’on oublie de vérifier",
+      "Le nombre d’heures, les jours de congé, et le transport : si vous avez un abonnement de transports publics pour aller travailler, l’employeur doit en principe en rembourser ==la moitié==. Il faut lui donner un justificatif.",
+      "## Une erreur ?",
+      "C’est fréquent et rarement grave. On écrit au service paie, avec le mois, la ligne et le document. Recevoir son bulletin sans rien dire ne fait pas perdre ses droits, mais plus on signale tôt, plus c’est simple.",
+      "> Conservez vos bulletins sans limite de durée : ils serviront un jour pour votre retraite."
+     ]
+    },
+    {
+     "id": "m2s9d",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Contrôler votre bulletin",
+     "consigne": "Exemple simplifié, avec des montants fictifs. Comparez le bulletin avec votre dossier. **Une ligne manque.**",
+     "documents": [
+      {
+       "de": "Votre dossier",
+       "objet": "Ce que vous savez",
+       "texte": "Contrat : 35 heures par semaine, 2 150 € brut par mois.\n\nAbonnement de train et de tram : 56 € par mois. Justificatif remis à Paul le 11 janvier."
+      },
+      {
+       "de": "Brumelle, service paie",
+       "objet": "Bulletin de janvier",
+       "texte": "Salaire de base, 151,67 heures : 2 150,00 €\n\nCotisations salariales : − 473,00 €\n\n**Net à payer avant impôt : 1 677,00 €**\n\nPrélèvement à la source, 2 % sur 1 740,00 € : − 34,80 €\n\n**Net payé le 29 janvier : 1 642,20 €**\n\nCongés acquis ce mois : 2,5 jours ouvrables"
+      }
+     ],
+     "ecran": "Contrôle du bulletin",
+     "bouton": "Terminer le contrôle",
+     "champs": [
+      {
+       "l": "Salaire brut",
+       "n": 2150,
+       "tol": 0.01,
+       "u": "€",
+       "e": "Il correspond au contrat. 151,67 heures, c’est la moyenne mensuelle pour 35 heures par semaine."
+      },
+      {
+       "l": "Somme reçue sur le compte",
+       "n": 1642.2,
+       "tol": 0.01,
+       "u": "€",
+       "e": "1 677,00 − 34,80 = 1 642,20 €. C’est ce chiffre que vous comparez avec votre banque."
+      },
+      {
+       "l": "Impôt retenu",
+       "n": 34.8,
+       "tol": 0.01,
+       "u": "€",
+       "e": "2 % de 1 740 €. La base de l’impôt n’est pas exactement le net : c’est normal."
+      },
+      {
+       "l": "Ligne manquante",
+       "o": [
+        "Le remboursement du transport",
+        "Les jours de congé acquis",
+        "Les cotisations salariales"
+       ],
+       "e": "Vous avez remis votre justificatif le 11 janvier, mais aucune ligne n’en parle."
+      },
+      {
+       "l": "Montant que vous attendez pour cette ligne",
+       "n": 28,
+       "tol": 0.01,
+       "u": "€",
+       "e": "50 % de 56 € = 28 €."
+      }
+     ]
+    },
+    {
+     "id": "m2s9e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Signaler l’erreur à Paul",
+     "travail": "m2-paie",
+     "nom": "Signaler une erreur de paie",
+     "consigne": "Paul est rigoureux et vous vouvoie. Écrivez-lui pour demander une correction, sans l’accuser et sans vous excuser de demander. De 40 à 80 mots.",
+     "amorces": [
+      "En relisant mon bulletin de…",
+      "Sauf erreur de ma part, …",
+      "Je vous joins de nouveau…",
+      "Pourriez-vous…"
+     ],
+     "min": 40,
+     "max": 80,
+     "verifs": [
+      "Un objet avec le mois",
+      "La ligne et le montant exact",
+      "Le justificatif et sa date",
+      "« Vous » du début à la fin"
+     ],
+     "depart": "Objet : \n\nBonjour Paul,\n\n",
+     "modele": "Objet : Bulletin de janvier, remboursement de transport\n\nBonjour Paul,\n\nEn relisant mon bulletin de janvier, je ne trouve pas le remboursement de mon abonnement de transport. Sauf erreur de ma part, il devrait être de 28 €, soit la moitié de 56 €.\n\nJe vous ai remis le justificatif le 11 janvier et je le joins de nouveau à cet e-mail.\n\nPourriez-vous vérifier et, si besoin, l’ajouter à la paie de février ?\n\nMerci et bonne journée,"
+    },
+    {
+     "id": "m2s9f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Paul peut-il corriger sans vous rappeler ?",
+     "travail": "m2-paie",
+     "sujet": "e-mail à un comptable que l’on vouvoie pour signaler une ligne manquante sur le bulletin de janvier. Données exactes : abonnement de transport de 56 € par mois, remboursement attendu de 50 %, soit 28 €, justificatif remis le 11 janvier et joint de nouveau. Demande : vérifier et ajouter à la paie de février",
+     "criteres": {
+      "exactitude": "Mois, ligne, montant",
+      "ton": "Ni accusation ni excuse",
+      "demande": "Demande claire",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m2s9g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "L’essai doit être écrit, et il sert aux deux.",
+      "2,5 jours ouvrables par mois ; l’accord avant le billet.",
+      "Contrôler : brut, net, impôt, transport."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2s10",
+   "jour": "Vendredi",
+   "titre": "Écrire sans attendre une annonce",
+   "couleur": "bleu",
+   "gommette": "enveloppe",
+   "resume": "Mélanger deux semaines, puis envoyer une candidature spontanée et savoir la relancer.",
+   "etapes": [
+    {
+     "id": "m2s10r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2s10a",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Deux semaines, tout mélangé",
+     "intro": "Prenez le temps de chercher avant de toucher une réponse.",
+     "q": [
+      {
+       "q": "Votre responsable ajoute une tâche de 5 h. Il vous reste 3 h avant l’échéance. Vous dites :",
+       "o": [
+        "« Je peux livrer la première partie jeudi. Ça suffit ? »",
+        "« D’accord, je vais me débrouiller pour tout faire. »",
+        "« Je n’ai pas le temps, voyez avec quelqu’un d’autre. »"
+       ],
+       "e": "Vous montrez la limite, vous proposez, elle décide : c’est un arbitrage."
+      },
+      {
+       "q": "Prévu : 8 h. Réel : 10 h. Quel est le dépassement, en pourcentage du temps prévu ?",
+       "r": [
+        "25",
+        "25 %",
+        "+ 25 %",
+        "25%"
+       ],
+       "e": "2 ÷ 8 = 0,25, soit 25 %. On divise par le temps prévu."
+      },
+      {
+       "q": "Quelle demande d’aide obtient la réponse la plus rapide ?",
+       "o": [
+        "« CMD-1112 : la case Poids est vide. Où le trouver ? »",
+        "« J’ai un souci avec une commande, tu es disponible ? »",
+        "« Tu pourrais me réexpliquer le logiciel depuis le début ? »"
+       ],
+       "e": "Une référence, un blocage, une question."
+      },
+      {
+       "q": "Votre responsable dit : « Un nouveau logo ? Pourquoi pas, à terme. » Vous :",
+       "o": [
+        "ne commencez rien pour l’instant",
+        "contactez une graphiste aujourd’hui",
+        "préparez trois idées pour lundi"
+       ],
+       "e": "« À terme », sans date ni responsable : c’est un non poli, ou au mieux un « plus tard »."
+      },
+      {
+       "q": "On vous dit : « Ce rapport manque de clarté. » Première réponse ?",
+       "o": [
+        "« Quel passage, par exemple ? »",
+        "« J’ai manqué de temps pour le relire. »",
+        "« Je le recommence entièrement. »"
+       ],
+       "e": "Sans exemple, vous risquez de refaire ce qui allait bien."
+      },
+      {
+       "q": "Complétez : « Il faudrait que nous ___ (avoir) une réponse avant midi. »",
+       "r": [
+        "ayons"
+       ],
+       "e": "Subjonctif d’« avoir » : que j’aie, que nous ayons."
+      },
+      {
+       "q": "Dans un compte rendu, où placer « Karim aimerait une vidéo, budget inconnu » ?",
+       "o": [
+        "À revoir",
+        "Décisions",
+        "Actions"
+       ],
+       "e": "Ni tranché, ni confié à quelqu’un."
+      },
+      {
+       "q": "Un salaire de 2 000 € brut est annoncé dans une offre. La somme versée sur le compte sera :",
+       "o": [
+        "plus basse",
+        "identique",
+        "plus élevée"
+       ],
+       "e": "Il faut retirer les cotisations, puis l’impôt s’il y en a."
+      }
+     ]
+    },
+    {
+     "id": "m2s10b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Pas d’annonce : que dire ?",
+     "texte": [
+      "Quand vous répondez à une offre, l’entreprise a déjà défini son besoin. Ici, c’est vous qui le montrez. ==Parlez d’abord d’elle, ensuite de vous.==",
+      "## Quatre phrases qui portent le message",
+      "- **L’indice** : « J’ai vu que vous vendez à Madrid et à Valence. »\n- **L’aide** : « Je peux suivre ces clients en espagnol, du devis à la livraison. »\n- **La preuve** : un fait vrai de votre parcours ou de votre formation.\n- **La petite demande** : « Auriez-vous quinze minutes pour en parler ? » On accepte plus facilement un échange qu’une embauche.",
+      "## À qui ?",
+      "À une personne, si son nom est public : responsable commerciale, dirigeant d’une petite structure. Sinon, à une fonction : « À l’attention du service commercial ».",
+      "## Relancer",
+      "Sans réponse après une dizaine de jours, relancez une fois, en trois lignes ou par téléphone. Une seconde relance est possible plus tard. Ensuite, passez à une autre cible.",
+      "> Objet faible : « Candidature spontanée »\n> Objet fort : « Vos clients en Espagne : une assistante commerciale bilingue »"
+     ]
+    },
+    {
+     "id": "m2s10c",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Votre candidature spontanée",
+     "travail": "m2-spontanee",
+     "nom": "Candidature spontanée",
+     "consigne": "Reprenez votre fiche de ciblage (elle est dans votre portfolio) et écrivez à cette entreprise. **Seulement des faits vrais** : votre parcours, votre formation, vos langues. Brumelle est une entreprise fictive, dites-le si vous en parlez. De 80 à 140 mots.",
+     "amorces": [
+      "En visitant votre site, j’ai vu que…",
+      "Je pourrais vous aider à…",
+      "Je me forme actuellement à…",
+      "Auriez-vous quinze minutes…"
+     ],
+     "min": 80,
+     "max": 140,
+     "verifs": [
+      "L’objet parle de leur besoin, pas de moi",
+      "L’indice vient de mon observation",
+      "Aucune expérience inventée",
+      "Une petite demande à la fin",
+      "Le CV est annoncé, et je n’oublierai pas de le joindre"
+     ],
+     "depart": "Objet : \n\nBonjour,\n\n",
+     "modele": "Objet : Vos clients en Espagne : une assistante commerciale bilingue\n\nBonjour,\n\nEn visitant votre site, j’ai vu que vous travaillez avec deux distributeurs, à Madrid et à Valence. Je pourrais vous aider à suivre leurs commandes et à répondre à leurs questions, directement en espagnol, ma langue maternelle.\n\nDiplômée en marketing, j’ai créé des contenus pendant six mois en tenant un calendrier chaque semaine. Je me forme maintenant à l’administration des ventes avec des cas pratiques : devis, relances, comptes rendus. Je parle français au niveau B1 et je progresse chaque jour.\n\nMême si vous ne recrutez pas en ce moment, auriez-vous quinze minutes pour un échange, par téléphone ou sur place ?\n\nMon CV est en pièce jointe.\n\nCordialement,"
+    },
+    {
+     "id": "m2s10d",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Donne-t-elle envie de répondre ?",
+     "travail": "m2-spontanee",
+     "sujet": "candidature spontanée d’une assistante commerciale débutante, espagnol langue maternelle, à une entreprise qui a des clients ou des fournisseurs hispanophones. Vérifie que le message parle d’abord du besoin de l’entreprise, contient un indice précis et finit par une petite demande. Ne propose jamais d’inventer une expérience ou un chiffre",
+     "criteres": {
+      "besoin": "Besoin de l’entreprise",
+      "preuves": "Preuves vraies",
+      "demande": "Demande facile à accepter",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m2s10e",
+     "phase": "mission",
+     "type": "appel",
+     "sortant": true,
+     "titre": "Relancer par téléphone",
+     "intro": "Autre candidature, onze jours sans réponse. Vous appelez Mécavor, une entreprise fictive de votre liste. Vous avez écrit le **1er février** à Mme Perrin, responsable commerciale.",
+     "qui": "Accueil, entreprise Mécavor",
+     "ton": 1.1,
+     "tours": [
+      {
+       "dit": "Mécavor, bonjour !",
+       "o": [
+        "Bonjour, je souhaiterais parler à Mme Perrin, s’il vous plaît.",
+        "Bonjour, est-ce que vous recrutez en ce moment, par hasard ?",
+        "Bonjour, je vous ai envoyé un e-mail et personne ne m’a répondu."
+       ],
+       "e": "Un nom précis ouvre la porte. « Vous recrutez ? » reçoit presque toujours un non."
+      },
+      {
+       "dit": "C’est à quel sujet ?",
+       "o": [
+        "Je lui ai écrit le 1er février, au sujet de vos clients en Espagne.",
+        "C’est personnel, je préfère lui expliquer directement.",
+        "Je cherche un travail, n’importe lequel, je suis très motivée."
+       ],
+       "e": "Une date et un sujet qui concerne l’entreprise : l’accueil sait quoi transmettre."
+      },
+      {
+       "dit": "Elle est en réunion toute la matinée. Vous voulez laisser un message ?",
+       "o": [
+        "Volontiers. À quel moment puis-je la rappeler ?",
+        "Non, tant pis. Merci quand même, au revoir.",
+        "Oui : dites-lui de me rappeler aujourd’hui."
+       ],
+       "e": "Vous gardez l’initiative : c’est vous qui rappellerez, au bon moment."
+      },
+      {
+       "dit": "Demain, plutôt vers onze heures et demie. Vous êtes madame… ?",
+       "o": [
+        "Je vous épelle mon nom. Et je note : demain, 11 h 30.",
+        "Elle a déjà mon nom dans son e-mail.",
+        "Notez simplement « la candidate espagnole », elle comprendra."
+       ],
+       "e": "Épeler son nom sans qu’on le demande est une vraie politesse, surtout s’il est rare en France."
+      },
+      {
+       "dit": "C’est noté. Je lui transmets.",
+       "o": [
+        "Merci de votre aide. Je renvoie mon CV ce soir, en rappel.",
+        "Merci. Vous savez si elle a aimé mon CV ?",
+        "Merci. Insistez un peu, s’il vous plaît, c’est important pour moi."
+       ],
+       "e": "Votre e-mail sera en haut de sa boîte juste avant votre appel."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Personne à rappeler",
+       "r": [
+        "perrin"
+       ],
+       "e": "Mme Perrin, responsable commerciale."
+      },
+      {
+       "l": "Heure du rappel, demain",
+       "r": [
+        "11 h 30",
+        "11h30",
+        "11 30",
+        "onze heures et demie"
+       ],
+       "e": "Demain à 11 h 30, après ses réunions du matin."
+      },
+      {
+       "l": "À faire ce soir",
+       "o": [
+        "Renvoyer mon CV",
+        "Rappeler l’accueil",
+        "Attendre sa réponse"
+       ],
+       "e": "Vous l’avez annoncé à l’accueil : une petite promesse se tient aussi."
+      }
+     ]
+    },
+    {
+     "id": "m2s10f",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Envoyer, noter, relancer",
+     "consigne": "Envoyez votre candidature spontanée si elle est prête, puis passez son statut à « Envoyée » avec la date du jour. Regardez ensuite les anciennes : celles qui affichent « À relancer » méritent un appel ou trois lignes."
+    },
+    {
+     "id": "m2s10g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan du module",
+     "points": [
+      "Une candidature spontanée part du besoin de l’entreprise.",
+      "Une relance : une date, un sujet, et vous gardez l’initiative.",
+      "Avec l’équipe : alerter tôt, demander précisément, écrire qui fait quoi et quand."
+     ]
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "id": "m2c01",
+   "s": "m2s1",
+   "t": "au pied de la lettre",
+   "def": "Expression : comprendre une phrase mot à mot, sans l’intention.",
+   "ex": "Ne prends pas « si tu as deux minutes » au pied de la lettre."
+  },
+  {
+   "id": "m2c02",
+   "s": "m2s1",
+   "q": "Votre responsable dit : « Ce serait bien que ce soit prêt. » Quelle question posez-vous ?",
+   "a": "« Tu en as besoin pour quand ? »"
+  },
+  {
+   "id": "m2c03",
+   "s": "m2s1",
+   "t": "à l’occasion",
+   "def": "Expression : un jour, quand ce sera possible, sans urgence.",
+   "ex": "À l’occasion, regarde ce site. Rien ne presse."
+  },
+  {
+   "id": "m2c04",
+   "s": "m2s1",
+   "q": "Mettez au bon mode : « Ce serait bien que tu (être) là à 9 h. »",
+   "a": "Ce serait bien que tu sois là à 9 h."
+  },
+  {
+   "id": "m2c05",
+   "s": "m2s2",
+   "q": "Citez les quatre morceaux d’une alerte utile.",
+   "a": "Le fait, la raison, la proposition, la question"
+  },
+  {
+   "id": "m2c06",
+   "s": "m2s2",
+   "q": "À quel moment faut-il signaler un retard possible ?",
+   "a": "Dès le premier doute sérieux, pas quand c’est certain."
+  },
+  {
+   "id": "m2c07",
+   "s": "m2s2",
+   "q": "Un collègue vous en demande trop. Par quoi remplacer « je vais essayer » ?",
+   "a": "Une limite et un choix : « Deux avant midi, oui. Lesquels en premier ? »"
+  },
+  {
+   "id": "m2c08",
+   "s": "m2s2",
+   "q": "Chat, e-mail ou de vive voix : quel canal quand le ton monte ?",
+   "a": "De vive voix"
+  },
+  {
+   "id": "m2c09",
+   "s": "m2s3",
+   "t": "l’ordre du jour",
+   "def": "La liste des sujets prévus pour une réunion.",
+   "ex": "Le budget est à l’ordre du jour."
+  },
+  {
+   "id": "m2c10",
+   "s": "m2s3",
+   "t": "un tour de table",
+   "def": "En réunion : chaque personne parle à son tour.",
+   "ex": "On commence par un tour de table."
+  },
+  {
+   "id": "m2c11",
+   "s": "m2s3",
+   "q": "On vous coupe la parole. Quelle phrase courte vous permet de continuer ?",
+   "a": "« Je termine juste mon idée. »"
+  },
+  {
+   "id": "m2c12",
+   "s": "m2s3",
+   "t": "acter",
+   "def": "Verbe : considérer officiellement qu’une décision est prise.",
+   "ex": "On acte le stand de 9 m² ? Oui, c’est décidé."
+  },
+  {
+   "id": "m2c13",
+   "s": "m2s4",
+   "q": "Dans un compte rendu, une action complète contient trois éléments. Lesquels ?",
+   "a": "Un nom, un verbe, une date"
+  },
+  {
+   "id": "m2c14",
+   "s": "m2s4",
+   "t": "un compte rendu",
+   "def": "Un texte court qui garde les décisions et les actions d’une réunion.",
+   "ex": "Je t’envoie celui d’hier avant midi."
+  },
+  {
+   "id": "m2c15",
+   "s": "m2s4",
+   "q": "Rendez neutre : « Claire a refusé l’idée de Karim. »",
+   "a": "« La proposition n’est pas retenue. »"
+  },
+  {
+   "id": "m2c16",
+   "s": "m2s4",
+   "t": "excusé",
+   "def": "Adjectif : absent à une réunion, mais qui a prévenu.",
+   "ex": "Paul est excusé, il est en rendez-vous."
+  },
+  {
+   "id": "m2c17",
+   "s": "m2s5",
+   "q": "Citez trois critères pour cibler une entreprise.",
+   "a": "Le besoin d’espagnol, le trajet, la taille"
+  },
+  {
+   "id": "m2c18",
+   "s": "m2s5",
+   "t": "un indice",
+   "def": "Un petit fait observé qui permet de deviner un besoin.",
+   "ex": "Un site en espagnol en est un bon."
+  },
+  {
+   "id": "m2c19",
+   "s": "m2s6",
+   "t": "une marge",
+   "def": "Du temps gardé dans un planning pour les imprévus.",
+   "ex": "Je garde une heure vendredi, au cas où."
+  },
+  {
+   "id": "m2c20",
+   "s": "m2s6",
+   "t": "un arbitrage",
+   "def": "Le choix du responsable entre deux priorités.",
+   "ex": "Tout ne rentre pas : j’ai besoin que tu choisisses."
+  },
+  {
+   "id": "m2c21",
+   "s": "m2s6",
+   "q": "Demander un choix à son responsable : quels sont les trois éléments ?",
+   "a": "Le calcul, une proposition, une question"
+  },
+  {
+   "id": "m2c22",
+   "s": "m2s6",
+   "q": "Prévu 6 h, réel 9 h. Quel est le dépassement ?",
+   "a": "+ 50 % (3 ÷ 6)"
+  },
+  {
+   "id": "m2c23",
+   "s": "m2s7",
+   "q": "Citez les quatre morceaux d’une bonne demande d’aide.",
+   "a": "Le but, l’essai, le blocage, la question"
+  },
+  {
+   "id": "m2c24",
+   "s": "m2s7",
+   "t": "une pièce",
+   "def": "Dans un dossier : un document nécessaire.",
+   "ex": "Il manque le bon de commande signé."
+  },
+  {
+   "id": "m2c25",
+   "s": "m2s7",
+   "t": "solder",
+   "def": "Verbe de comptabilité : terminer un compte ou un dossier.",
+   "ex": "Paul attend la dernière facture pour fermer le dossier."
+  },
+  {
+   "id": "m2c26",
+   "s": "m2s7",
+   "t": "faire parvenir",
+   "def": "Expression formelle : envoyer quelque chose à quelqu’un.",
+   "ex": "Merci de me le faire parvenir avant jeudi."
+  },
+  {
+   "id": "m2c27",
+   "s": "m2s8",
+   "q": "On vous fait un reproche général. Que demandez-vous d’abord ?",
+   "a": "Un exemple : « Tu penses à quelle situation ? »"
+  },
+  {
+   "id": "m2c28",
+   "s": "m2s8",
+   "q": "Complétez : « J’___ dû te prévenir mardi. »",
+   "a": "aurais"
+  },
+  {
+   "id": "m2c29",
+   "s": "m2s8",
+   "q": "Remplacez « Je ferai attention » par un engagement que l’on peut vérifier.",
+   "a": "Par exemple : « Au premier doute, je t’écris dans le chat. »"
+  },
+  {
+   "id": "m2c30",
+   "s": "m2s8",
+   "t": "un reproche",
+   "def": "Une remarque négative adressée à quelqu’un sur ce qu’il a fait.",
+   "ex": "Celui de Paul était juste, celui de Karim non."
+  },
+  {
+   "id": "m2c31",
+   "s": "m2s9",
+   "t": "la période d’essai",
+   "def": "Les premières semaines d’un contrat, où chacun peut arrêter plus simplement.",
+   "ex": "Elle doit être écrite dans le contrat."
+  },
+  {
+   "id": "m2c32",
+   "s": "m2s9",
+   "q": "Règle générale : combien de jours ouvrables de congé gagne-t-on par mois ?",
+   "a": "2,5 jours, soit cinq semaines par an"
+  },
+  {
+   "id": "m2c33",
+   "s": "m2s9",
+   "q": "Jours ouvrables ou jours ouvrés : lesquels comptent le samedi ?",
+   "a": "Les jours ouvrables"
+  },
+  {
+   "id": "m2c34",
+   "s": "m2s9",
+   "t": "le salaire brut",
+   "def": "Le salaire avant de retirer les cotisations et l’impôt.",
+   "ex": "Dans une offre, c’est presque toujours lui qui est indiqué."
+  },
+  {
+   "id": "m2c35",
+   "s": "m2s10",
+   "t": "une candidature spontanée",
+   "def": "Un message envoyé à une entreprise qui n’a pas publié d’offre.",
+   "ex": "J’ai écrit à cette entreprise sans attendre une annonce."
+  },
+  {
+   "id": "m2c36",
+   "s": "m2s10",
+   "q": "Sans annonce, de quoi parlez-vous en premier dans votre message ?",
+   "a": "Du besoin de l’entreprise, avec un indice précis"
+  },
+  {
+   "id": "m2c37",
+   "s": "m2s10",
+   "q": "À la fin de ce message, que demander plutôt qu’un emploi ?",
+   "a": "Un court échange, par exemple quinze minutes"
+  }
+ ],
+ "examen": [
+  {
+   "c": "m2c02",
+   "q": "Claire vous écrit : « Il faudrait qu’on ait un tarif en espagnol. » Quelle réponse vous fait gagner du temps ?",
+   "o": [
+    "« Je m’en occupe. Pour quelle date ? »",
+    "« Bonne idée, on devrait y penser. »",
+    "« C’est vraiment nécessaire, à ton avis ? »"
+   ],
+   "e": "La phrase est une demande. Il ne manque que l’échéance."
+  },
+  {
+   "c": "m2c04",
+   "q": "Mettez « faire » au bon mode : « Ce serait bien que vous ___ une copie. »",
+   "r": [
+    "fassiez"
+   ],
+   "e": "« Ce serait bien que » + subjonctif : que vous fassiez."
+  },
+  {
+   "c": "m2c05",
+   "q": "Que manque-t-il dans cette alerte ? « Le devis partira demain, pas ce soir : j’attends un prix d’Inès. Est-ce gênant ? »",
+   "o": [
+    "Une proposition",
+    "Une raison précise",
+    "Le fait principal"
+   ],
+   "e": "Le fait, la raison et la question sont là. Ajoutez par exemple : « Je peux envoyer un prix provisoire ce soir. »"
+  },
+  {
+   "c": "m2c07",
+   "q": "Pourquoi éviter « je vais essayer » avec un collègue pressé ?",
+   "o": [
+    "Il l’entendra comme un oui",
+    "C’est une formule trop familière",
+    "La phrase est incorrecte à l’oral"
+   ],
+   "e": "Il compte sur vous, et la surprise arrive à l’échéance. Donnez une limite nette."
+  },
+  {
+   "c": "m2c12",
+   "q": "Quel verbe signifie « considérer une décision comme prise » ?",
+   "r": [
+    "acter"
+   ],
+   "e": "« On acte ? » : c’est le dernier moment pour exprimer un doute."
+  },
+  {
+   "c": "m2c09",
+   "q": "Comment appelle-t-on la liste des sujets d’une réunion ?",
+   "r": [
+    "l’ordre du jour",
+    "ordre du jour",
+    "un ordre du jour"
+   ],
+   "e": "« Ce point n’est pas à l’ordre du jour. »"
+  },
+  {
+   "c": "m2c13",
+   "q": "Quelle ligne ne peut pas rester telle quelle dans les actions d’un compte rendu ?",
+   "o": [
+    "« Relancer l’imprimeur dès que possible. »",
+    "« Inès pèse les colis le lundi 15. »",
+    "« Karim appelle Té y Más avant le 9. »"
+   ],
+   "e": "Personne n’est nommé et il n’y a pas de date."
+  },
+  {
+   "c": "m2c15",
+   "q": "Quelle phrase convient dans un compte rendu lu par la direction ?",
+   "o": [
+    "« Le budget reste à confirmer. »",
+    "« Paul bloque encore le budget. »",
+    "« Tout le monde trouve Paul trop strict. »"
+   ],
+   "e": "On décrit l’état du sujet, pas le comportement d’une personne."
+  },
+  {
+   "c": "m2c22",
+   "q": "Vous aviez prévu 4 h, il en a fallu 5. Quel est le dépassement, en pourcentage ?",
+   "r": [
+    "25",
+    "25 %",
+    "+ 25 %",
+    "25%"
+   ],
+   "e": "1 ÷ 4 = 0,25, soit 25 % du temps prévu."
+  },
+  {
+   "c": "m2c21",
+   "q": "Deux urgences, une seule matinée. Quel message aide votre responsable à trancher ?",
+   "o": [
+    "« Je finis A ce matin et B à 15 h. D’accord ? »",
+    "« A et B sont urgents, je ne sais pas quoi faire. »",
+    "« Je fais A et B, tant pis pour ma pause. »"
+   ],
+   "e": "Une proposition fermée : elle répond par oui ou par non."
+  },
+  {
+   "c": "m2c23",
+   "q": "« La case est grise. » Dans une demande d’aide, cette phrase correspond :",
+   "o": [
+    "au blocage",
+    "au but",
+    "à l’essai"
+   ],
+   "e": "Le but dit ce que vous voulez, l’essai ce que vous avez tenté, le blocage ce qui vous arrête."
+  },
+  {
+   "c": "m2c27",
+   "q": "Une cliente vous dit que vos réponses « ne sont pas claires ». Que répondez-vous ?",
+   "o": [
+    "« Pouvez-vous me dire quel point vous a gênée ? »",
+    "« Je suis désolée, le français n’est pas ma langue. »",
+    "« Tout était pourtant expliqué dans mon e-mail. »"
+   ],
+   "e": "Ni excuse générale ni défense : un exemple, puis une correction."
+  },
+  {
+   "c": "m2c31",
+   "q": "En CDI, employeur ou salariée : qui peut mettre fin à la période d’essai ?",
+   "o": [
+    "L’un ou l’autre",
+    "L’employeur uniquement",
+    "La salariée uniquement"
+   ],
+   "e": "L’essai sert aux deux. Chacun respecte un délai de prévenance."
+  },
+  {
+   "c": "m2c32",
+   "q": "Vous avez travaillé six mois complets. Combien de jours ouvrables de congé, selon la règle générale ?",
+   "r": [
+    "15",
+    "15 jours",
+    "quinze"
+   ],
+   "e": "6 × 2,5 = 15 jours ouvrables."
+  },
+  {
+   "c": "m2c36",
+   "q": "Quelle première phrase convient à une candidature spontanée ?",
+   "o": [
+    "« Votre site annonce un distributeur à Séville. »",
+    "« Je suis une personne dynamique et motivée. »",
+    "« Je cherche actuellement un emploi stable. »"
+   ],
+   "e": "On commence par ce que l’on a observé chez eux."
+  }
+ ]
+}

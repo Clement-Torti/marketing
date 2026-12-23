@@ -40,8 +40,8 @@ mark{background:var(--surl) 0 0/100% 100% no-repeat;color:inherit;padding:1px 5p
 main{max-width:1160px;margin:0 auto;padding:26px 28px 80px;min-height:80vh}
 
 /* Aplats aux bords irréguliers : la couleur est peinte derrière le contenu */
-.affiche,.postit,.demandes a,.vignette,.trophee,.btn,.fiche,.micro,.pile,.verdict{position:relative;isolation:isolate}
-:is(.affiche,.postit,.demandes a,.vignette,.trophee,.btn,.fiche,.micro,.pile,.verdict)::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c);border-radius:var(--r,14px);filter:url(#main)}
+.combine,.affiche,.postit,.demandes a,.vignette,.trophee,.btn,.fiche,.micro,.pile,.verdict{position:relative;isolation:isolate}
+:is(.combine,.affiche,.postit,.demandes a,.vignette,.trophee,.btn,.fiche,.micro,.pile,.verdict)::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c);border-radius:var(--r,14px);filter:url(#main)}
 
 /* Boutons et champs */
 .btn{--c:var(--rouge);--r:12px;display:inline-block;font:700 16px/1.3 Figtree,sans-serif;background:none;color:#fff;border:0;padding:12px 20px;min-height:46px;cursor:pointer;text-decoration:none}
@@ -51,7 +51,7 @@ main{max-width:1160px;margin:0 auto;padding:26px 28px 80px;min-height:80vh}
 .btn:disabled{--c:#e3d1b8;color:#6a5a56;cursor:default}
 .btn.grand{font-size:19px;padding:15px 28px}
 .btn.actif{--c:var(--bleu)}
-input:not([type=radio],[type=checkbox],[type=file]),textarea{width:100%;font:inherit;color:inherit;background:var(--clair);border:2.500px solid var(--encre);border-radius:14px 10px 15px 9px/10px 15px 9px 14px;padding:10px 14px;min-height:46px}
+input:not([type=radio],[type=checkbox],[type=file],[type=range]),textarea,select{width:100%;font:inherit;color:inherit;background:var(--clair);border:2.500px solid var(--encre);border-radius:14px 10px 15px 9px/10px 15px 9px 14px;padding:10px 14px;min-height:46px}
 textarea{display:block;resize:vertical;margin:4px 0 14px}
 ::placeholder{color:#75666a;opacity:1}
 .ecrire{font-size:18px;line-height:1.7;padding:16px 20px;background:#fffaf1}
@@ -121,7 +121,7 @@ label{display:block;font-weight:650;margin:12px 0 4px}label.petit{font-weight:40
 .dictee{font-size:20px}
 .defile{overflow-x:auto;margin:22px 0;border:2.500px solid var(--encre);border-radius:16px 11px 17px 12px/12px 17px 11px 16px;background:#fffaf1}
 table{border-collapse:collapse;width:100%;font-size:15px;white-space:nowrap}th,td{padding:8px 13px;text-align:left;border-bottom:1px solid var(--trait)}th{background:var(--bleu);color:#fff}tr:last-child td{border:0}
-.n,th:nth-child(n+5){text-align:right;font-variant-numeric:tabular-nums}
+.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .champs form{padding:8px 0}
 .verifs{margin-top:14px}.verifs label{display:flex;gap:11px;font-weight:400;margin:7px 0;align-items:start}.verifs input{width:21px;height:21px;margin:3px 0 0;accent-color:var(--rouge);flex:none}
 .modele{margin-top:20px}
@@ -135,6 +135,23 @@ details{margin-bottom:16px}summary{cursor:pointer;font-weight:650}
 .fin{display:flex;gap:34px;align-items:center;margin-bottom:22px}.fin h3{margin-top:0}
 .trophee{flex:none;--r:50%;width:190px;padding:26px;animation:pose .5s cubic-bezier(.2,1.5,.5,1) both}
 @keyframes pose{from{transform:scale(.5) rotate(-25deg);opacity:0}to{transform:rotate(-4deg)}}
+
+/* Simulateurs */
+.mot{font:inherit;color:inherit;background:none;border:0;border-bottom:2.500px dotted var(--rouge);padding:0;cursor:pointer}.def{color:var(--doux)}
+.amorces{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.amorces button{font:inherit;color:inherit;background:var(--clair);border:2px solid var(--encre);border-radius:14px 10px 15px 9px/10px 15px 9px 14px;padding:8px 14px;min-height:44px;cursor:pointer;text-align:left}.amorces button:hover{background:var(--jaune)}
+.combine{--c:var(--bleu);--r:22px;color:#fff6e8;display:flex;align-items:center;gap:22px;padding:18px 26px;margin-bottom:20px;max-width:680px}.ligne.chat .combine{--c:var(--vert)}
+.combine .dessin{width:92px;flex:none}.combine>div{flex:1}.combine p{margin:0}.combine b{font:400 27px/1.1 "Caveat Brush",cursive}.combine .btn{--c:var(--jaune);color:var(--encre)}
+.sonne .dessin{animation:sonne 1.3s infinite}@keyframes sonne{0%,45%,100%{transform:none}5%,15%,25%,35%{transform:rotate(-7deg)}10%,20%,30%,40%{transform:rotate(7deg)}}
+.fil{list-style:none;padding:0;max-width:680px;display:grid;gap:9px}.fil li{margin:0;background:#fffaf1;border:2px solid var(--encre);border-radius:18px 16px 18px 4px;padding:9px 16px;justify-self:start;max-width:85%}.fil .moi{justify-self:end;background:var(--rose);border-radius:16px 18px 4px 18px}.fil p{margin:0}
+.consigne{font-weight:650}
+.logiciel{border:2.500px solid var(--encre);border-radius:16px 11px 17px 12px/12px 17px 11px 16px;overflow:hidden;background:#fffaf1;max-width:690px;padding:0 22px 20px}.barre{margin:0 -22px 16px;padding:12px 22px;background:var(--vert);color:#fff6e8;font-weight:700;max-width:none}
+.ecran{display:grid;gap:4px}.ecran .btn{justify-self:start;margin-top:14px}.ecran .verdict{margin:12px 0 6px}
+.chasse{background:#fffaf1;border:2.500px solid var(--encre);border-radius:16px 11px 17px 12px/12px 17px 11px 16px;padding:22px 24px 10px;max-width:700px;line-height:1.9}.chasse button{font:inherit;color:inherit;background:none;border:0;padding:1px 0;border-radius:5px;cursor:pointer}.chasse button:hover{background:#f3e3c4}.chasse .ok{background:#c9dcae!important}.chasse .aide{background:var(--jaune)!important}.chasse .non{background:var(--rose)!important}
+.trouvees del{color:#a81f0b}.trouvees ins{background:#c9dcae;text-decoration:none;padding:1px 6px;border-radius:6px}.trouvees small{display:block;font-size:15px}
+.creneaux{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:0 0 26px;position:sticky;top:0;background:var(--fond);padding:12px 0;z-index:2}.creneaux span{display:block;font-size:15px}.creneaux i{display:block;height:11px;background:var(--trait);border-radius:7px;overflow:hidden}.creneaux u{display:block;height:100%;background:var(--vert)}.creneaux .trop u{background:var(--rouge)}.creneaux .trop span{color:#a81f0b;font-weight:700}
+.filtres>div{display:grid;grid-template-columns:1.3fr 1fr 1.2fr auto;gap:10px;margin-bottom:10px}
+.leviers{display:grid;gap:20px;max-width:680px}.leviers label{margin:0}.leviers p{margin:0}.leviers input{width:100%;height:34px;accent-color:var(--rouge)}
+.cands label{font-size:16px}.cands .mail>p{margin-top:16px}.saut-sem{list-style:none;height:8px}
 
 /* Tutrice */
 .aller-retour{max-width:760px;padding-left:28px}.aller-retour>li{margin-bottom:28px}.aller-retour>li::marker{font:400 27px "Caveat Brush",cursive;color:var(--rouge)}.aller-retour h3{margin-top:0}
@@ -186,7 +203,7 @@ main>section{margin-bottom:38px}.connexion{max-width:620px;margin-bottom:22px}
   .semaine{grid-template-columns:minmax(0,1fr);gap:12px}.semaine a,.semaine li>div{display:grid;grid-template-columns:66px minmax(0,1fr);column-gap:16px;align-items:center}.semaine .dessin{grid-row:1/4;margin:0;width:66px}
   .modules>li{grid-template-columns:78px minmax(0,1fr);gap:18px}.vignette{padding:9px;--r:14px}
   .titre .dessin{width:70px}.phases span{display:none}.phases div{font-size:14px;flex:1 1 auto!important}.phases{gap:6px}
-  .lexique>div{grid-template-columns:minmax(0,1fr)}.fin{flex-direction:column;align-items:start}.notes div{gap:8px}.fiche{padding:24px 22px}
+  .lexique>div,.filtres>div{grid-template-columns:minmax(0,1fr)}.combine{flex-wrap:wrap;gap:12px 16px;padding:18px}.combine .dessin{width:60px}.combine .btn{flex:1 0 100%}.fin{flex-direction:column;align-items:start}.notes div{gap:8px}.fiche{padding:24px 22px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{

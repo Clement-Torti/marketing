@@ -13,8 +13,8 @@ Después, abrir http://localhost:8000
 ## Dónde está cada cosa
 
 - `data/modules.json`: los diez módulos. `"pret": true` activa un módulo y carga `data/<id>.json`.
-- `data/m0.json`: sesiones, tarjetas y examen del módulo 0. En las preguntas, la primera opción es la correcta; el sitio las mezcla.
-- `js/activites.js`: tipos de actividad. `js/tutrice.js`: prompts y lectura de respuestas de la IA.
+- `data/m0.json` a `data/m9.json`: sesiones, tarjetas y examen de cada módulo (120 sesiones en total). `docs/` explica el formato y el plan; `node outils/verifier.mjs` comprueba los archivos. En las preguntas, la primera opción es la correcta; el sitio las mezcla.
+- `js/activites.js` y `js/simulateurs.js`: tipos de actividad y simuladores (teléfono, chat, ERP, planning, segmentos, presupuesto). `js/tutrice.js`: prompts y lectura de respuestas de la IA.
 - `js/store.js`: progreso en `localStorage` y repasos espaciados (FSRS-5).
 
 - `js/sync.js` y `apps-script/Code.gs`: guardado en Google Sheets. La URL `/exec` se escribe al abrir el sitio por primera vez; nunca va en el código.

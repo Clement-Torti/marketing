@@ -1,0 +1,5174 @@
+{
+ "id": "m4",
+ "seances": [
+  {
+   "id": "m4s1",
+   "jour": "Lundi",
+   "titre": "Le fichier qui ment",
+   "couleur": "vert",
+   "gommette": "crayon",
+   "resume": "Nettoyer un export avant de calculer quoi que ce soit.",
+   "etapes": [
+    {
+     "id": "m4s1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4s1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "En décembre, le fichier de Claire contenait un piège. Lequel ? Et comment calculez-vous un panier moyen, puis une évolution en pourcentage ?",
+     "reponse": "Le piège : la commande CMD-1048 saisie deux fois. Panier moyen : total des ventes ÷ nombre de commandes. Évolution : (nouveau − ancien) ÷ ancien × 100. On divise toujours par la valeur de départ."
+    },
+    {
+     "id": "m4s1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Avant de calculer, on nettoie",
+     "texte": [
+      "Un export d’ERP ressemble à un tableau propre. Il ne l’est presque jamais : plusieurs personnes ont saisi les données, chacune à sa façon. ==Une formule juste sur des données fausses donne un résultat faux, sans message d’erreur.==",
+      "## Quatre pièges, quatre réflexes",
+      "- **Le nombre qui est du texte.** « 30 boîtes » dans une cellule, et SOMME l’ignore en silence. Une cellule ne contient que le nombre ; l’unité va dans le titre de colonne.\n- **Le même client, trois orthographes.** Pour vous, « Epicerie Lutz » et « Épicerie Lutz » sont une seule cliente. Pour le tableur, ce sont deux.\n- **L’espace invisible** à la fin d’un nom. SUPPRESPACE l’enlève.\n- **Le doublon.** Toute la ligne est répétée. Mais un même numéro avec deux produits différents, c’est ==une commande de deux lignes==, pas un doublon.",
+      "## L’ordre de travail",
+      "Gardez l’original intact et travaillez sur une copie. Corrigez les textes et les nombres, puis cherchez les doublons : deux lignes identiques écrites différemment ne se voient qu’après. Notez chaque correction : quelqu’un vous demandera pourquoi votre total a changé.",
+      "> Dans un tableur, un nombre se place à droite de la cellule et un texte à gauche, si personne n’a modifié l’alignement. Un « nombre » collé à gauche est suspect."
+     ]
+    },
+    {
+     "id": "m4s1d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Que risque votre total ?",
+     "consigne": "Vous allez additionner la colonne Quantité. Pour chaque anomalie, dites ce qui arrive au total.",
+     "cats": [
+      "Total trop bas",
+      "Total trop haut",
+      "Total inchangé"
+     ],
+     "items": [
+      {
+       "t": "Une quantité est écrite « 52 boîtes ».",
+       "c": 0,
+       "e": "C’est du texte : SOMME l’ignore sans prévenir."
+      },
+      {
+       "t": "La ligne CMD-1318 apparaît deux fois, à l’identique.",
+       "c": 1,
+       "e": "La même vente est comptée deux fois."
+      },
+      {
+       "t": "CMD-1307 apparaît deux fois, avec deux produits différents.",
+       "c": 2,
+       "e": "C’est une commande de deux lignes. Les deux quantités sont vraies."
+      },
+      {
+       "t": "« Bio Neudorf » est suivi d’un espace invisible.",
+       "c": 2,
+       "e": "Le total général ne bouge pas. Mais un total par client serait faux."
+      },
+      {
+       "t": "Une quantité de 40 a été saisie 400.",
+       "c": 1,
+       "e": "Aucune formule ne le verra. Seul votre bon sens peut le repérer."
+      }
+     ]
+    },
+    {
+     "id": "m4s1e",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "L’export de mars",
+     "consigne": "Claire : « Voici l’export de mars pour tes sept clients. Trois personnes ont saisi, donc méfie-toi. Il me faut un total fiable. » Téléchargez le fichier : impossible de tout voir à l’œil. Si tout s’affiche dans une seule colonne, utilisez l’outil qui sépare le texte en colonnes, avec le point-virgule.",
+     "fichier": "export-mars.csv",
+     "colonnes": [
+      "Commande",
+      "Client",
+      "Pays",
+      "Produit",
+      "Date",
+      "Quantité",
+      "Prix HT (€)"
+     ],
+     "lignes": [
+      [
+       "CMD-1301",
+       "Épicerie Lutz",
+       "France",
+       "Tisane des Vosges",
+       "01/03/2027",
+       "40",
+       "4,50"
+      ],
+      [
+       "CMD-1302",
+       "Casa Verde",
+       "Espagne",
+       "Verveine-menthe",
+       "01/03/2027",
+       "75",
+       "4,00"
+      ],
+      [
+       "CMD-1303",
+       "Hôtel du Parc",
+       "France",
+       "Nuit calme",
+       "02/03/2027",
+       "24",
+       "5,20"
+      ],
+      [
+       "CMD-1304",
+       "Bio Neudorf",
+       "France",
+       "Verveine-menthe",
+       "02/03/2027",
+       "30 boîtes",
+       "4,00"
+      ],
+      [
+       "CMD-1305",
+       "Té y Más",
+       "ES",
+       "Tisane des Vosges",
+       "03/03/2027",
+       "80",
+       "4,50"
+      ],
+      [
+       "CMD-1306",
+       "Herboristería Sol",
+       "Espagne",
+       "Verveine-menthe",
+       "04/03/2027",
+       "100",
+       "4,00"
+      ],
+      [
+       "CMD-1307",
+       "Casa Verde",
+       "Espagne",
+       "Nuit calme",
+       "04/03/2027",
+       "50",
+       "5,20"
+      ],
+      [
+       "CMD-1307",
+       "Casa Verde",
+       "Espagne",
+       "Tisane des Vosges",
+       "04/03/2027",
+       "36",
+       "4,50"
+      ],
+      [
+       "CMD-1308",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Tisane des Vosges",
+       "05/03/2027",
+       "48",
+       "4,50"
+      ],
+      [
+       "CMD-1309",
+       "EPICERIE LUTZ",
+       "France",
+       "Verveine-menthe",
+       "08/03/2027",
+       "20",
+       "4,00"
+      ],
+      [
+       "CMD-1310",
+       "Hotel du Parc",
+       "France",
+       "Tisane des Vosges",
+       "08/03/2027",
+       "24",
+       "4,50"
+      ],
+      [
+       "CMD-1311",
+       "Té y Más",
+       "Espagne",
+       "Nuit calme",
+       "09/03/2027",
+       "60",
+       "5,20"
+      ],
+      [
+       "CMD-1312",
+       "Bio Neudorf",
+       "France",
+       "Nuit calme",
+       "10/03/2027",
+       "36",
+       "5,20"
+      ],
+      [
+       "CMD-1309",
+       "Épicerie Lutz",
+       "France",
+       "Verveine-menthe",
+       "08/03/2027",
+       "20",
+       "4,00"
+      ],
+      [
+       "CMD-1313",
+       "Casa verde ",
+       "Espagne",
+       "Verveine-menthe",
+       "10/03/2027",
+       "60 boîtes",
+       "4,00"
+      ],
+      [
+       "CMD-1314",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Nuit calme",
+       "11/03/2027",
+       "50",
+       "5,20"
+      ],
+      [
+       "CMD-1315",
+       "Herboristería Sol",
+       "Espagne",
+       "Tisane des Vosges",
+       "11/03/2027",
+       "72",
+       "4,50"
+      ],
+      [
+       "CMD-1315",
+       "Herboristería Sol",
+       "Espagne",
+       "Verveine-menthe",
+       "11/03/2027",
+       "48",
+       "4,00"
+      ],
+      [
+       "CMD-1316",
+       "Épicerie Lutz",
+       "France",
+       "Nuit calme",
+       "12/03/2027",
+       "30",
+       "52,00"
+      ],
+      [
+       "CMD-1317",
+       "Hôtel du Parc",
+       "France",
+       "Verveine-menthe",
+       "15/03/2027",
+       "18",
+       "4,00"
+      ],
+      [
+       "CMD-1318",
+       "Té y Más",
+       "Espagne",
+       "Verveine-menthe",
+       "15/03/2027",
+       "90",
+       "4,00"
+      ],
+      [
+       "CMD-1319",
+       "Bio Neudorf",
+       "France",
+       "Tisane des Vosges",
+       "16.03.2027",
+       "45",
+       "4,50"
+      ],
+      [
+       "CMD-1320",
+       "Casa Verde",
+       "Esp.",
+       "Tisane des Vosges",
+       "17/03/2027",
+       "64",
+       "4,50"
+      ],
+      [
+       "CMD-1321",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Verveine-menthe",
+       "18/03/2027",
+       "36",
+       "4,00"
+      ],
+      [
+       "CMD-1322",
+       "Herboristería Sol",
+       "Espagne",
+       "Nuit calme",
+       "18/03/2027",
+       "40",
+       "5,20"
+      ],
+      [
+       "CMD-1322",
+       "Herboristería Sol",
+       "Espagne",
+       "Tisane des Vosges",
+       "18/03/2027",
+       "30",
+       "4,50"
+      ],
+      [
+       "CMD-1323",
+       "Epicerie Lutz",
+       "France",
+       "Tisane des Vosges",
+       "19/03/2027",
+       "52 boîtes",
+       "4,50"
+      ],
+      [
+       "CMD-1324",
+       "Hôtel du Parc",
+       "France",
+       "Nuit calme",
+       "22/03/2027",
+       "24",
+       "5,20"
+      ],
+      [
+       "CMD-1318",
+       "Té y Más",
+       "Espagne",
+       "Verveine-menthe",
+       "15/03/2027",
+       "90",
+       "4,00"
+      ],
+      [
+       "CMD-1325",
+       "Té y Mas",
+       "Espagne",
+       "Tisane des Vosges",
+       "23/03/2027",
+       "55",
+       "4,50"
+      ],
+      [
+       "CMD-1326",
+       "Bio Neudorf ",
+       "France",
+       "Verveine-menthe",
+       "24/03/2027",
+       "50",
+       "4,00"
+      ],
+      [
+       "CMD-1327",
+       "Casa Verde",
+       "Espagne",
+       "Nuit calme",
+       "25/03/2027",
+       "45",
+       "5,20"
+      ],
+      [
+       "CMD-1328",
+       "Les Tilleuls",
+       "France",
+       "Tisane des Vosges",
+       "25/03/2027",
+       "30",
+       "4,50"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Combien de lignes faut-il supprimer, car ce sont de vrais doublons ?",
+       "r": 2,
+       "tol": 0,
+       "pieges": [
+        {
+         "v": 5,
+         "m": "Vous avez compté tous les numéros répétés. Regardez le produit : CMD-1307, 1315 et 1322 contiennent chacune deux produits."
+        },
+        {
+         "v": 1,
+         "m": "Il en reste un, caché par une différence d’orthographe dans le nom du client."
+        }
+       ],
+       "e": "CMD-1318 est répétée à l’identique. CMD-1309 aussi, mais le client est écrit de deux façons : d’où l’intérêt de corriger les noms avant de chercher les doublons."
+      },
+      {
+       "l": "Combien de commandes différentes en mars ?",
+       "r": 28,
+       "tol": 0,
+       "pieges": [
+        {
+         "v": 31,
+         "m": "31, c’est le nombre de lignes après nettoyage. Trois commandes occupent deux lignes."
+        },
+        {
+         "v": 33,
+         "m": "C’est le nombre de lignes de l’export brut."
+        }
+       ],
+       "e": "De CMD-1301 à CMD-1328 : 28 commandes, sur 31 lignes."
+      },
+      {
+       "l": "Combien de clients différents, une fois les noms corrigés ?",
+       "r": 7,
+       "tol": 0,
+       "pieges": [
+        {
+         "v": 13,
+         "m": "Vous comptez les orthographes, pas les clients. Majuscules, accents et noms incomplets sont à unifier."
+        }
+       ],
+       "e": "Sept clients, mais treize orthographes. Un tableau par client aurait eu treize lignes."
+      },
+      {
+       "l": "Quelle commande a un prix impossible ?",
+       "r": 1316,
+       "tol": 0,
+       "prefixe": "CMD-",
+       "e": "Nuit calme à 52,00 € au lieu de 5,20 € : une virgule mal placée. Trier la colonne Prix le montre en une seconde."
+      },
+      {
+       "l": "Nombre total de boîtes, après nettoyage",
+       "r": 1462,
+       "tol": 0,
+       "u": "boîtes",
+       "pieges": [
+        {
+         "v": 1572,
+         "m": "Les deux doublons sont encore là : 110 boîtes de trop."
+        },
+        {
+         "v": 1320,
+         "m": "Il manque 142 boîtes : trois quantités sont écrites avec le mot « boîtes » et SOMME les ignore."
+        },
+        {
+         "v": 1430,
+         "m": "C’est la SOMME du fichier brut : elle ignore trois textes et compte deux doublons. Deux erreurs se cachent l’une l’autre."
+        }
+       ],
+       "e": "1 462 boîtes. Le fichier brut donne 1 430 : un écart assez petit pour passer inaperçu."
+      },
+      {
+       "l": "Total des ventes HT, après nettoyage",
+       "r": 6566.8,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 7970.8,
+         "m": "Vérifiez le prix de CMD-1316 : 1 404 € de trop."
+        },
+        {
+         "v": 7006.8,
+         "m": "Il reste les deux doublons : 440 € de trop."
+        },
+        {
+         "v": 8410.8,
+         "m": "Il reste les doublons et le prix de CMD-1316."
+        },
+        {
+         "v": 5972.8,
+         "m": "Trois quantités sont encore du texte : elles ne sont pas multipliées."
+        }
+       ],
+       "e": "Quantité × prix sur chaque ligne, puis SOMME : 6 566,80 €. Notez ce chiffre, il servira de contrôle toute la semaine."
+      }
+     ]
+    },
+    {
+     "id": "m4s1f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Dire ce que vous avez changé",
+     "travail": "m4-nettoyage",
+     "nom": "Note de nettoyage du fichier",
+     "consigne": "Écrivez à Claire dans le chat d’équipe : le total fiable, ce que vous avez corrigé, et un point à confirmer. De 50 à 95 mots.",
+     "aide": "Export brut : 33 lignes. Après nettoyage : 31 lignes, 28 commandes, 1 462 boîtes, 6 566,80 € HT. Doublons : CMD-1309 et CMD-1318. Prix de CMD-1316 : 52,00 € au lieu de 5,20 €. Vous ne savez pas si la facture de CMD-1316 est déjà partie.",
+     "amorces": [
+      "Le total fiable pour mars est de…",
+      "J’ai corrigé…",
+      "Un point à vérifier :…"
+     ],
+     "min": 50,
+     "max": 95,
+     "verifs": [
+      "Le total arrive en premier",
+      "Chaque correction a un numéro de commande",
+      "Je distingue ce que j’ai corrigé et ce que je ne sais pas",
+      "L’unité et « HT » sont écrits"
+     ],
+     "depart": "Claire, ",
+     "modele": "Claire, le fichier de mars est propre : 6 566,80 € HT, pour 28 commandes et 1 462 boîtes.\n\nJ’ai supprimé deux doublons (CMD-1309 et CMD-1318) et unifié les noms des clients. J’ai aussi corrigé le prix de CMD-1316 : 5,20 € au lieu de 52,00 €.\n\nUn point à vérifier : si cette facture est déjà partie avec le mauvais prix, il faudra la rectifier. Je demande à Paul ce matin ? L’export d’origine reste intact dans le dossier."
+    },
+    {
+     "id": "m4s1g",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Une note qui rassure ?",
+     "travail": "m4-nettoyage",
+     "sujet": "message court dans le chat d’équipe à Claire après le nettoyage d’un export. Données exactes : 33 lignes brutes, 31 après nettoyage, 28 commandes, 1 462 boîtes, 6 566,80 € HT ; doublons CMD-1309 et CMD-1318 ; prix de CMD-1316 corrigé de 52,00 € à 5,20 € ; on ignore si la facture est partie",
+     "criteres": {
+      "essentiel": "Le total fiable en premier",
+      "tracabilite": "Corrections précises et vérifiables",
+      "prudence": "Point incertain signalé sans l’inventer",
+      "francais": "Français et ton de collègue"
+     }
+    },
+    {
+     "id": "m4s1h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "On nettoie avant de calculer, sur une copie, et on note ses corrections.",
+      "SOMME ignore en silence un nombre écrit avec du texte.",
+      "Même numéro et produits différents : une commande de deux lignes, pas un doublon."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4s2",
+   "jour": "Mardi",
+   "titre": "Le dollar qui change tout",
+   "couleur": "bleu",
+   "gommette": "soleil",
+   "resume": "Trier, filtrer, recopier une formule sans la casser.",
+   "etapes": [
+    {
+     "id": "m4s2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4s2b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Relative ou absolue ?",
+     "texte": [
+      "Quand vous recopiez une formule vers le bas, le tableur décale les cellules : =F2*G2 devient =F3*G3. C’est une **référence relative**, et c’est ce qu’on veut presque toujours.",
+      "Mais si votre taux de hausse est dans une seule cellule, J1, il ne doit pas bouger. Sinon, la deuxième ligne cherche J2, qui est vide, et une cellule vide vaut zéro.",
+      "## Le dollar bloque",
+      "- **J1** : la colonne et la ligne se décalent.\n- **$J$1** : rien ne bouge. C’est la **référence absolue**.\n- **J$1** : seule la ligne est bloquée. Utile dans un tableau à deux entrées.",
+      "> =G2*(1+$J$1), recopiée jusqu’en bas, applique le même taux à chaque prix. Claire hésite entre 3 % et 5 % ? Vous changez une seule cellule.",
+      "## Trier et filtrer",
+      "**Filtrer** cache des lignes. **Trier** change leur ordre. Avant de trier, sélectionnez ==tout le tableau== : si vous triez une seule colonne, les prix changent de ligne et plus rien ne correspond. Et après un filtre, SOMME continue d’additionner les lignes cachées. SOUS.TOTAL(109;…), lui, ne compte que ce qui est visible.",
+      "Trier du plus grand au plus petit sert aussi de contrôle : les valeurs absurdes montent en haut."
+     ]
+    },
+    {
+     "id": "m4s2c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Prévoir avant de recopier",
+     "q": [
+      {
+       "q": "En H2, vous écrivez =F2*G2, puis vous recopiez vers le bas. Que contient H5 ?",
+       "r": [
+        "=F5*G5"
+       ],
+       "e": "Trois lignes plus bas, tout se décale de trois lignes."
+      },
+      {
+       "q": "En H2, vous écrivez =G2*$J$1. Que contient H4 après recopie ?",
+       "o": [
+        "=G4*$J$1",
+        "=G4*$J$3",
+        "=G2*$J$1"
+       ],
+       "e": "G se décale, J1 est bloquée par les dollars."
+      },
+      {
+       "q": "Le taux est en J1. Vous recopiez =G2*(1+J1) vers le bas. Les lignes 3 et suivantes affichent l’ancien prix. Pourquoi ?",
+       "o": [
+        "La formule cherche le taux dans J2, J3, etc., qui sont vides",
+        "Le taux de J1 est trop petit pour changer un prix",
+        "Le tableur attend que vous enregistriez le fichier"
+       ],
+       "e": "Une cellule vide vaut zéro : prix × (1 + 0) = ancien prix. Aucun message d’erreur."
+      },
+      {
+       "q": "Vous filtrez la colonne Pays sur « Espagne ». Sous le tableau, =SOMME(H2:H32) affiche :",
+       "o": [
+        "le total de tous les pays",
+        "le total de l’Espagne",
+        "une erreur"
+       ],
+       "e": "Un filtre cache, il ne supprime pas. Pour les seules lignes visibles : SOUS.TOTAL avec 109."
+      },
+      {
+       "q": "Vous triez seulement la colonne Prix, pas le reste du tableau. Résultat :",
+       "o": [
+        "chaque prix se retrouve face à une autre commande",
+        "les commandes suivent leur prix automatiquement",
+        "les lignes les moins chères disparaissent"
+       ],
+       "e": "Le logiciel pose parfois la question. Lisez-la : il faut étendre la sélection. Sinon, annulez tout de suite."
+      }
+     ]
+    },
+    {
+     "id": "m4s2d",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Et si les prix montaient de 4 % ?",
+     "consigne": "Claire : « On prépare le prochain tarif. Sur les volumes de mars, combien rapporterait une hausse de 4 % ? » Le fichier est propre. Ajoutez une colonne Montant, écrivez 4 % dans une cellule isolée, puis calculez le nouveau prix arrondi au centime avec ARRONDI(… ; 2) : c’est le prix arrondi que le client paiera.",
+     "fichier": "mars-propre.csv",
+     "colonnes": [
+      "Commande",
+      "Client",
+      "Pays",
+      "Produit",
+      "Date",
+      "Quantité",
+      "Prix HT (€)"
+     ],
+     "lignes": [
+      [
+       "CMD-1301",
+       "Épicerie Lutz",
+       "France",
+       "Tisane des Vosges",
+       "01/03/2027",
+       "40",
+       "4,50"
+      ],
+      [
+       "CMD-1302",
+       "Casa Verde",
+       "Espagne",
+       "Verveine-menthe",
+       "01/03/2027",
+       "75",
+       "4,00"
+      ],
+      [
+       "CMD-1303",
+       "Hôtel du Parc",
+       "France",
+       "Nuit calme",
+       "02/03/2027",
+       "24",
+       "5,20"
+      ],
+      [
+       "CMD-1304",
+       "Bio Neudorf",
+       "France",
+       "Verveine-menthe",
+       "02/03/2027",
+       "30",
+       "4,00"
+      ],
+      [
+       "CMD-1305",
+       "Té y Más",
+       "Espagne",
+       "Tisane des Vosges",
+       "03/03/2027",
+       "80",
+       "4,50"
+      ],
+      [
+       "CMD-1306",
+       "Herboristería Sol",
+       "Espagne",
+       "Verveine-menthe",
+       "04/03/2027",
+       "100",
+       "4,00"
+      ],
+      [
+       "CMD-1307",
+       "Casa Verde",
+       "Espagne",
+       "Nuit calme",
+       "04/03/2027",
+       "50",
+       "5,20"
+      ],
+      [
+       "CMD-1307",
+       "Casa Verde",
+       "Espagne",
+       "Tisane des Vosges",
+       "04/03/2027",
+       "36",
+       "4,50"
+      ],
+      [
+       "CMD-1308",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Tisane des Vosges",
+       "05/03/2027",
+       "48",
+       "4,50"
+      ],
+      [
+       "CMD-1309",
+       "Épicerie Lutz",
+       "France",
+       "Verveine-menthe",
+       "08/03/2027",
+       "20",
+       "4,00"
+      ],
+      [
+       "CMD-1310",
+       "Hôtel du Parc",
+       "France",
+       "Tisane des Vosges",
+       "08/03/2027",
+       "24",
+       "4,50"
+      ],
+      [
+       "CMD-1311",
+       "Té y Más",
+       "Espagne",
+       "Nuit calme",
+       "09/03/2027",
+       "60",
+       "5,20"
+      ],
+      [
+       "CMD-1312",
+       "Bio Neudorf",
+       "France",
+       "Nuit calme",
+       "10/03/2027",
+       "36",
+       "5,20"
+      ],
+      [
+       "CMD-1313",
+       "Casa Verde",
+       "Espagne",
+       "Verveine-menthe",
+       "10/03/2027",
+       "60",
+       "4,00"
+      ],
+      [
+       "CMD-1314",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Nuit calme",
+       "11/03/2027",
+       "50",
+       "5,20"
+      ],
+      [
+       "CMD-1315",
+       "Herboristería Sol",
+       "Espagne",
+       "Tisane des Vosges",
+       "11/03/2027",
+       "72",
+       "4,50"
+      ],
+      [
+       "CMD-1315",
+       "Herboristería Sol",
+       "Espagne",
+       "Verveine-menthe",
+       "11/03/2027",
+       "48",
+       "4,00"
+      ],
+      [
+       "CMD-1316",
+       "Épicerie Lutz",
+       "France",
+       "Nuit calme",
+       "12/03/2027",
+       "30",
+       "5,20"
+      ],
+      [
+       "CMD-1317",
+       "Hôtel du Parc",
+       "France",
+       "Verveine-menthe",
+       "15/03/2027",
+       "18",
+       "4,00"
+      ],
+      [
+       "CMD-1318",
+       "Té y Más",
+       "Espagne",
+       "Verveine-menthe",
+       "15/03/2027",
+       "90",
+       "4,00"
+      ],
+      [
+       "CMD-1319",
+       "Bio Neudorf",
+       "France",
+       "Tisane des Vosges",
+       "16/03/2027",
+       "45",
+       "4,50"
+      ],
+      [
+       "CMD-1320",
+       "Casa Verde",
+       "Espagne",
+       "Tisane des Vosges",
+       "17/03/2027",
+       "64",
+       "4,50"
+      ],
+      [
+       "CMD-1321",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Verveine-menthe",
+       "18/03/2027",
+       "36",
+       "4,00"
+      ],
+      [
+       "CMD-1322",
+       "Herboristería Sol",
+       "Espagne",
+       "Nuit calme",
+       "18/03/2027",
+       "40",
+       "5,20"
+      ],
+      [
+       "CMD-1322",
+       "Herboristería Sol",
+       "Espagne",
+       "Tisane des Vosges",
+       "18/03/2027",
+       "30",
+       "4,50"
+      ],
+      [
+       "CMD-1323",
+       "Épicerie Lutz",
+       "France",
+       "Tisane des Vosges",
+       "19/03/2027",
+       "52",
+       "4,50"
+      ],
+      [
+       "CMD-1324",
+       "Hôtel du Parc",
+       "France",
+       "Nuit calme",
+       "22/03/2027",
+       "24",
+       "5,20"
+      ],
+      [
+       "CMD-1325",
+       "Té y Más",
+       "Espagne",
+       "Tisane des Vosges",
+       "23/03/2027",
+       "55",
+       "4,50"
+      ],
+      [
+       "CMD-1326",
+       "Bio Neudorf",
+       "France",
+       "Verveine-menthe",
+       "24/03/2027",
+       "50",
+       "4,00"
+      ],
+      [
+       "CMD-1327",
+       "Casa Verde",
+       "Espagne",
+       "Nuit calme",
+       "25/03/2027",
+       "45",
+       "5,20"
+      ],
+      [
+       "CMD-1328",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Tisane des Vosges",
+       "25/03/2027",
+       "30",
+       "4,50"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Total HT avec les prix actuels (votre contrôle de lundi)",
+       "r": 6566.8,
+       "tol": 0.05,
+       "u": "€",
+       "e": "Le même total que lundi : le fichier est bien complet. Un total connu est le meilleur contrôle."
+      },
+      {
+       "l": "Nouveau prix de Nuit calme, arrondi au centime",
+       "r": 5.41,
+       "tol": 0.001,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 5.408,
+         "m": "Arrondissez au centime : ARRONDI(… ; 2)."
+        },
+        {
+         "v": 9.2,
+         "m": "Vous avez ajouté 4 €. Une hausse de 4 %, c’est × 1,04."
+        }
+       ],
+       "e": "5,20 × 1,04 = 5,408, donc 5,41 €."
+      },
+      {
+       "l": "Nouveau total HT",
+       "r": 6830.19,
+       "tol": 0.2,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 6829.47,
+         "m": "Vous avez arrondi trop tard. Le client paie 5,41 € la boîte, pas 5,408 €."
+        },
+        {
+         "v": 6574,
+         "m": "Seule la première ligne a augmenté : votre taux n’est pas bloqué. Ajoutez les dollars."
+        }
+       ],
+       "e": "6 830,19 €. Avec le taux sans dollars, seule CMD-1301 augmenterait et vous annonceriez 6 574 €."
+      },
+      {
+       "l": "Gain par rapport au tarif actuel",
+       "r": 263.39,
+       "tol": 0.2,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 262.67,
+         "m": "C’est le gain avant arrondi des prix."
+        }
+       ],
+       "e": "6 830,19 − 6 566,80 = 263,39 €, si les clients commandent autant qu’avant. Ce « si » doit figurer dans votre réponse."
+      },
+      {
+       "l": "Combien de lignes de 50 boîtes ou plus ? (filtre)",
+       "r": 13,
+       "tol": 0,
+       "pieges": [
+        {
+         "v": 10,
+         "m": "« 50 ou plus » inclut 50. Votre filtre dit sans doute « supérieur à »."
+        }
+       ],
+       "e": "13 lignes, dont trois de 50 boîtes exactement. « Dès 50 » veut dire 50 compris."
+      },
+      {
+       "l": "Quantité moyenne par ligne",
+       "r": 47.16,
+       "tol": 0.05,
+       "u": "boîtes",
+       "pieges": [
+        {
+         "v": 52.21,
+         "m": "Vous avez divisé par 28 commandes. Ici, on demande la moyenne par ligne."
+        }
+       ],
+       "e": "=MOYENNE(F2:F32), soit 1 462 ÷ 31 = 47,2 boîtes."
+      }
+     ]
+    },
+    {
+     "id": "m4s2e",
+     "phase": "mission",
+     "type": "segment",
+     "titre": "Qui appeler avant la hausse ?",
+     "consigne": "Karim veut prévenir lui-même certains clients. Filtrez la base comme vous le feriez dans un tableur.",
+     "objectif": "Les clients espagnols qui ont passé au moins 3 commandes en trois mois et dont la remise actuelle est de 0 %. Pour ceux qui ont déjà une remise, Claire s’en charge.",
+     "colonnes": [
+      {
+       "n": "Client"
+      },
+      {
+       "n": "Ville"
+      },
+      {
+       "n": "Pays"
+      },
+      {
+       "n": "Commandes sur 3 mois",
+       "num": true
+      },
+      {
+       "n": "Remise (%)",
+       "num": true
+      },
+      {
+       "n": "Dernier achat (jours)",
+       "num": true
+      }
+     ],
+     "lignes": [
+      [
+       "Casa Verde",
+       "Barcelone",
+       "Espagne",
+       "9",
+       "5",
+       "18"
+      ],
+      [
+       "Té y Más",
+       "Valence",
+       "Espagne",
+       "8",
+       "0",
+       "20"
+      ],
+      [
+       "Herboristería Sol",
+       "Séville",
+       "Espagne",
+       "6",
+       "0",
+       "25"
+      ],
+      [
+       "La Hoja",
+       "Madrid",
+       "Espagne",
+       "4",
+       "0",
+       "33"
+      ],
+      [
+       "Hotel Mirador",
+       "Gérone",
+       "Espagne",
+       "2",
+       "0",
+       "48"
+      ],
+      [
+       "El Rincón del Té",
+       "Saragosse",
+       "Espagne",
+       "3",
+       "3",
+       "41"
+      ],
+      [
+       "Balneario Azul",
+       "Alicante",
+       "Espagne",
+       "1",
+       "0",
+       "12"
+      ],
+      [
+       "Tienda Lola",
+       "Bilbao",
+       "Espagne",
+       "3",
+       "0",
+       "37"
+      ],
+      [
+       "Épicerie Lutz",
+       "Strasbourg",
+       "France",
+       "8",
+       "0",
+       "16"
+      ],
+      [
+       "Hôtel du Parc",
+       "Strasbourg",
+       "France",
+       "7",
+       "0",
+       "21"
+      ],
+      [
+       "Bio Neudorf",
+       "Strasbourg",
+       "France",
+       "8",
+       "2",
+       "19"
+      ],
+      [
+       "Hôtel Les Tilleuls",
+       "Colmar",
+       "France",
+       "6",
+       "0",
+       "17"
+      ],
+      [
+       "Café des Tanneurs",
+       "Colmar",
+       "France",
+       "2",
+       "0",
+       "55"
+      ],
+      [
+       "Hôtel de la Doller",
+       "Mulhouse",
+       "France",
+       "3",
+       "5",
+       "62"
+      ],
+      [
+       "Au Fil du Thé",
+       "Metz",
+       "France",
+       "4",
+       "0",
+       "30"
+      ],
+      [
+       "Maison Garance",
+       "Lyon",
+       "France",
+       "5",
+       "3",
+       "22"
+      ],
+      [
+       "Gîtes du Hohneck",
+       "Munster",
+       "France",
+       "2",
+       "0",
+       "70"
+      ],
+      [
+       "Le Comptoir Vert",
+       "Besançon",
+       "France",
+       "1",
+       "0",
+       "80"
+      ]
+     ],
+     "solution": [
+      {
+       "c": 2,
+       "op": "=",
+       "v": "Espagne"
+      },
+      {
+       "c": 3,
+       "op": ">=",
+       "v": 3
+      },
+      {
+       "c": 4,
+       "op": "=",
+       "v": "0"
+      }
+     ],
+     "e": "Té y Más, Herboristería Sol, La Hoja et Tienda Lola. Trois critères reliés par « et » : chaque filtre réduit la liste. Le nombre de jours depuis le dernier achat n’était pas demandé : on n’ajoute pas un critère parce que la colonne existe."
+    },
+    {
+     "id": "m4s2f",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "Karim veut un chiffre tout de suite",
+     "qui": "Karim",
+     "tours": [
+      {
+       "dit": "Slt ! La hausse de 4 %, ça rapporte combien par an ?? Je vois Claire dans 10 min",
+       "o": [
+        "263 € HT sur les volumes de mars. Pour l’année, je n’ai pas assez de données.",
+        "263 € par mois, donc 263 × 12 : environ 3 160 € par an. Tu peux l’annoncer à Claire.",
+        "Je préfère ne pas donner de chiffre maintenant. Vois ça directement avec Claire."
+       ],
+       "e": "Vous donnez le chiffre sûr et sa limite. Multiplier mars par douze suppose que tous les mois se ressemblent."
+      },
+      {
+       "dit": "Ok mais en gros ? 3 000 ?",
+       "o": [
+        "C’est un ordre de grandeur si tous les mois ressemblent à mars, et ça, je ne l’ai pas vérifié.",
+        "Oui, 3 000 € par an, c’est à peu près ça, tu peux partir là-dessus.",
+        "Non, 3 000, c’est faux, et je te l’ai déjà dit : je n’ai pas le chiffre."
+       ],
+       "e": "Karim a besoin d’un ordre de grandeur : vous le lui laissez, avec la condition. Un « oui » nu deviendrait « elle a calculé 3 000 € »."
+      },
+      {
+       "dit": "Et si des clients commandent moins à cause du prix ?",
+       "o": [
+        "Alors le gain baisse. À 4 % de volume en moins, il disparaît presque.",
+        "Aucun risque : 4 %, c’est trop peu pour changer une commande.",
+        "On ne peut pas le savoir, donc on ne le compte pas."
+       ],
+       "e": "Bonne question de sa part. 1,04 × 0,96 = 0,998 : le chiffre d’affaires revient au point de départ."
+      },
+      {
+       "dit": "Ah oui quand même. Tu m’envoies le tableau ?",
+       "o": [
+        "Je te l’envoie dans 5 min. Le taux est en J1 : change-le, tout se recalcule.",
+        "Oui, mais ne touche à rien dedans : la dernière fois, tout a été cassé.",
+        "Il est dans le dossier partagé, tu cherches « mars », tu devrais trouver."
+       ],
+       "e": "Un tableau utile est un tableau que l’autre peut utiliser sans vous."
+      }
+     ]
+    },
+    {
+     "id": "m4s2g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "$J$1 ne bouge pas quand on recopie ; J1 se décale.",
+      "« Dès 50 » inclut 50 : le filtre est « supérieur ou égal ».",
+      "Une simulation se donne avec sa condition : « à volume égal »."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4s3",
+   "jour": "Mercredi",
+   "titre": "Compter sous condition",
+   "couleur": "vert",
+   "gommette": "colis",
+   "resume": "SI, NB.SI et SOMME.SI pour suivre les livraisons.",
+   "etapes": [
+    {
+     "id": "m4s3a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4s3b",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 6
+    },
+    {
+     "id": "m4s3c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Trois fonctions, une même logique",
+     "texte": [
+      "Trois fonctions répondent à la plupart des questions de Claire. Elles commencent toutes par un test.",
+      "- **SI** décide, ligne par ligne : =SI(G2>=50;0;12) écrit 0 € de port dès 50 boîtes, sinon 12 €.\n- **NB.SI** compte les lignes : =NB.SI(C2:C29;\"Espagne\").\n- **SOMME.SI** additionne : =SOMME.SI(C2:C29;\"Espagne\";H2:H29). D’abord où chercher, puis quoi, enfin ce qu’on additionne.",
+      "## Quatre détails qui bloquent",
+      "- Un **texte** se met entre guillemets droits, un nombre non.\n- Un **critère de comparaison** aussi : =NB.SI(G2:G29;\">=50\").\n- Majuscule ou minuscule, peu importe. Mais un espace en trop, et la ligne n’est pas comptée.\n- En français, on sépare par des **points-virgules**. Si votre feuille Google Sheets est réglée sur un autre pays, elle peut attendre des virgules.",
+      "## Penser à la cellule vide",
+      "Une commande pas encore livrée n’a pas de date de livraison. ==« Pas en retard » ne veut pas dire « à l’heure ».== Il faut trois cas, donc deux SI :",
+      "> =SI(F2=\"\";\"En attente\";SI(F2>E2;\"En retard\";\"À l’heure\"))\n> « Si F2 est vide, écris En attente. Sinon, si F2 est après E2, écris En retard. Sinon, À l’heure. »",
+      "Lisez toujours votre formule à voix haute en français. Si la phrase est bancale, la formule l’est aussi."
+     ]
+    },
+    {
+     "id": "m4s3d",
+     "phase": "lecon",
+     "type": "fiche",
+     "titre": "Écrire la formule",
+     "consigne": "Le tableau occupe les lignes 2 à 29. Colonnes : **A** Commande, **B** Client, **C** Pays, **D** Transporteur, **E** Date promise, **F** Date livrée, **G** Boîtes, **H** Montant HT. Tapez chaque formule en entier, avec le signe égal.",
+     "document": {
+      "de": "Claire Muller",
+      "objet": "Quatre questions pour ce matin",
+      "texte": "Combien de commandes sont parties avec Rapidis ?\n\nCombien de commandes font 50 boîtes ou plus ?\n\nQuel est le montant HT total pour la France ?\n\nEt sur chaque ligne, mets-moi « Offert » dès 50 boîtes, « Payant » sinon."
+     },
+     "ecran": "Suivi des livraisons, barre de formule",
+     "bouton": "Valider les formules",
+     "champs": [
+      {
+       "l": "Commandes confiées à Rapidis",
+       "r": [
+        "=NB.SI(D2:D29;\"Rapidis\")",
+        "=NB.SI(D:D;\"Rapidis\")",
+        "=NB.SI($D$2:$D$29;\"Rapidis\")"
+       ],
+       "e": "On compte des lignes : NB.SI, avec le texte entre guillemets."
+      },
+      {
+       "l": "Nombre de commandes de 50 boîtes ou plus",
+       "r": [
+        "=NB.SI(G2:G29;\">=50\")",
+        "=NB.SI(G:G;\">=50\")",
+        "=NB.SI($G$2:$G$29;\">=50\")"
+       ],
+       "e": "Le critère entier, signe compris, est entre guillemets."
+      },
+      {
+       "l": "Montant HT de la France",
+       "r": [
+        "=SOMME.SI(C2:C29;\"France\";H2:H29)",
+        "=SOMME.SI(C:C;\"France\";H:H)",
+        "=SOMME.SI($C$2:$C$29;\"France\";$H$2:$H$29)"
+       ],
+       "e": "On cherche dans C, on additionne H. Les deux plages ont la même hauteur."
+      },
+      {
+       "l": "Port « Offert » ou « Payant » pour la ligne 2",
+       "r": [
+        "=SI(G2>=50;\"Offert\";\"Payant\")",
+        "=SI(G2<50;\"Payant\";\"Offert\")"
+       ],
+       "e": "50 compris : c’est la règle de la maison."
+      }
+     ]
+    },
+    {
+     "id": "m4s3e",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Qui livre en retard ?",
+     "consigne": "Inès a ajouté les dates de livraison des commandes de mars. Deux commandes ne sont pas encore livrées. Construisez une colonne Statut avec SI, puis répondez avec NB.SI et SOMME.SI. Pour plusieurs critères à la fois, il existe NB.SI.ENS et SOMME.SI.ENS.",
+     "fichier": "suivi-livraisons.csv",
+     "colonnes": [
+      "Commande",
+      "Client",
+      "Pays",
+      "Transporteur",
+      "Promise",
+      "Livrée",
+      "Boîtes",
+      "Montant HT (€)"
+     ],
+     "lignes": [
+      [
+       "CMD-1301",
+       "Épicerie Lutz",
+       "France",
+       "Cigogne Fret",
+       "04/03/2027",
+       "04/03/2027",
+       "40",
+       "180,00"
+      ],
+      [
+       "CMD-1302",
+       "Casa Verde",
+       "Espagne",
+       "Pyrénéa",
+       "08/03/2027",
+       "08/03/2027",
+       "75",
+       "300,00"
+      ],
+      [
+       "CMD-1303",
+       "Hôtel du Parc",
+       "France",
+       "Cigogne Fret",
+       "05/03/2027",
+       "05/03/2027",
+       "24",
+       "124,80"
+      ],
+      [
+       "CMD-1304",
+       "Bio Neudorf",
+       "France",
+       "Cigogne Fret",
+       "05/03/2027",
+       "05/03/2027",
+       "30",
+       "120,00"
+      ],
+      [
+       "CMD-1305",
+       "Té y Más",
+       "Espagne",
+       "Pyrénéa",
+       "09/03/2027",
+       "09/03/2027",
+       "80",
+       "360,00"
+      ],
+      [
+       "CMD-1306",
+       "Herboristería Sol",
+       "Espagne",
+       "Pyrénéa",
+       "10/03/2027",
+       "12/03/2027",
+       "100",
+       "400,00"
+      ],
+      [
+       "CMD-1307",
+       "Casa Verde",
+       "Espagne",
+       "Pyrénéa",
+       "10/03/2027",
+       "10/03/2027",
+       "86",
+       "422,00"
+      ],
+      [
+       "CMD-1308",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Cigogne Fret",
+       "09/03/2027",
+       "09/03/2027",
+       "48",
+       "216,00"
+      ],
+      [
+       "CMD-1309",
+       "Épicerie Lutz",
+       "France",
+       "Cigogne Fret",
+       "11/03/2027",
+       "11/03/2027",
+       "20",
+       "80,00"
+      ],
+      [
+       "CMD-1310",
+       "Hôtel du Parc",
+       "France",
+       "Rapidis",
+       "11/03/2027",
+       "12/03/2027",
+       "24",
+       "108,00"
+      ],
+      [
+       "CMD-1311",
+       "Té y Más",
+       "Espagne",
+       "Pyrénéa",
+       "15/03/2027",
+       "18/03/2027",
+       "60",
+       "312,00"
+      ],
+      [
+       "CMD-1312",
+       "Bio Neudorf",
+       "France",
+       "Cigogne Fret",
+       "15/03/2027",
+       "15/03/2027",
+       "36",
+       "187,20"
+      ],
+      [
+       "CMD-1313",
+       "Casa Verde",
+       "Espagne",
+       "Pyrénéa",
+       "16/03/2027",
+       "16/03/2027",
+       "60",
+       "240,00"
+      ],
+      [
+       "CMD-1314",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Cigogne Fret",
+       "16/03/2027",
+       "16/03/2027",
+       "50",
+       "260,00"
+      ],
+      [
+       "CMD-1315",
+       "Herboristería Sol",
+       "Espagne",
+       "Pyrénéa",
+       "17/03/2027",
+       "22/03/2027",
+       "120",
+       "516,00"
+      ],
+      [
+       "CMD-1316",
+       "Épicerie Lutz",
+       "France",
+       "Cigogne Fret",
+       "17/03/2027",
+       "17/03/2027",
+       "30",
+       "156,00"
+      ],
+      [
+       "CMD-1317",
+       "Hôtel du Parc",
+       "France",
+       "Rapidis",
+       "18/03/2027",
+       "18/03/2027",
+       "18",
+       "72,00"
+      ],
+      [
+       "CMD-1318",
+       "Té y Más",
+       "Espagne",
+       "Pyrénéa",
+       "19/03/2027",
+       "22/03/2027",
+       "90",
+       "360,00"
+      ],
+      [
+       "CMD-1319",
+       "Bio Neudorf",
+       "France",
+       "Cigogne Fret",
+       "19/03/2027",
+       "19/03/2027",
+       "45",
+       "202,50"
+      ],
+      [
+       "CMD-1320",
+       "Casa Verde",
+       "Espagne",
+       "Pyrénéa",
+       "23/03/2027",
+       "23/03/2027",
+       "64",
+       "288,00"
+      ],
+      [
+       "CMD-1321",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Rapidis",
+       "23/03/2027",
+       "23/03/2027",
+       "36",
+       "144,00"
+      ],
+      [
+       "CMD-1322",
+       "Herboristería Sol",
+       "Espagne",
+       "Pyrénéa",
+       "23/03/2027",
+       "25/03/2027",
+       "70",
+       "343,00"
+      ],
+      [
+       "CMD-1323",
+       "Épicerie Lutz",
+       "France",
+       "Cigogne Fret",
+       "24/03/2027",
+       "24/03/2027",
+       "52",
+       "234,00"
+      ],
+      [
+       "CMD-1324",
+       "Hôtel du Parc",
+       "France",
+       "Rapidis",
+       "24/03/2027",
+       "25/03/2027",
+       "24",
+       "124,80"
+      ],
+      [
+       "CMD-1325",
+       "Té y Más",
+       "Espagne",
+       "Pyrénéa",
+       "25/03/2027",
+       "25/03/2027",
+       "55",
+       "247,50"
+      ],
+      [
+       "CMD-1326",
+       "Bio Neudorf",
+       "France",
+       "Cigogne Fret",
+       "25/03/2027",
+       "25/03/2027",
+       "50",
+       "200,00"
+      ],
+      [
+       "CMD-1327",
+       "Casa Verde",
+       "Espagne",
+       "Pyrénéa",
+       "01/04/2027",
+       "",
+       "45",
+       "234,00"
+      ],
+      [
+       "CMD-1328",
+       "Hôtel Les Tilleuls",
+       "France",
+       "Cigogne Fret",
+       "01/04/2027",
+       "",
+       "30",
+       "135,00"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Combien de commandes livrées en retard ?",
+       "r": 7,
+       "tol": 0,
+       "pieges": [
+        {
+         "v": 9,
+         "m": "Vous comptez aussi les deux commandes en attente. Elles ne sont pas livrées : on ne sait pas encore."
+        }
+       ],
+       "e": "Sept commandes : date livrée après date promise."
+      },
+      {
+       "l": "Taux de retard sur les commandes livrées",
+       "r": 26.92,
+       "tol": 0.15,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 25,
+         "m": "Vous avez divisé par 28. Seules 26 commandes sont livrées."
+        },
+        {
+         "v": 36.84,
+         "m": "Vous avez divisé par les commandes à l’heure. On divise par toutes les commandes livrées."
+        }
+       ],
+       "e": "7 ÷ 26 = 26,9 %. Le choix du dénominateur change le message : précisez toujours « sur les commandes livrées »."
+      },
+      {
+       "l": "Retards chez le transporteur Pyrénéa",
+       "r": 5,
+       "tol": 0,
+       "e": "=NB.SI.ENS(D2:D29;\"Pyrénéa\";I2:I29;\"En retard\"), si votre statut est en colonne I. Cinq retards sur onze livraisons."
+      },
+      {
+       "l": "Montant HT total des commandes livrées en retard",
+       "r": 2163.8,
+       "tol": 0.05,
+       "u": "€",
+       "e": "SOMME.SI sur la colonne Statut : 2 163,80 €."
+      },
+      {
+       "l": "Montant HT des clients espagnols",
+       "r": 4022.5,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 2544.3,
+         "m": "C’est le total de la France."
+        },
+        {
+         "v": 3788.5,
+         "m": "Vous avez retiré CMD-1327, qui est en attente. Ici, on demande toutes les commandes."
+        }
+       ],
+       "e": "4 022,50 €. Avec les 2 544,30 € de la France, on retrouve 6 566,80 € : le contrôle est bon."
+      },
+      {
+       "l": "Avec 12 € de port sous 50 boîtes, combien de commandes paient le port ?",
+       "r": 14,
+       "tol": 0,
+       "pieges": [
+        {
+         "v": 16,
+         "m": "Vous avez inclus les commandes de 50 boîtes exactement. Elles ont la livraison offerte."
+        }
+       ],
+       "e": "14 commandes, donc 168 € de port. Avec « <=50 » au lieu de « <50 », deux clients auraient payé à tort."
+      }
+     ]
+    },
+    {
+     "id": "m4s3f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Le point livraisons",
+     "travail": "m4-suivi",
+     "nom": "Suivi des commandes de mars",
+     "consigne": "Envoyez votre point à Claire, avec Inès en copie. Inès lira ce message : décrivez les faits, ne désignez pas de coupable. De 80 à 130 mots.",
+     "aide": "26 commandes livrées sur 28, dont 7 en retard (26,9 %) : 5 retards sur 11 livraisons chez Pyrénéa, 2 sur 4 chez Rapidis, 0 sur 11 chez Cigogne Fret. Montant des commandes en retard : 2 163,80 € HT. En attente : CMD-1327 (Casa Verde) et CMD-1328 (Hôtel Les Tilleuls), promises le 1er avril. Attention : Pyrénéa fait toutes les livraisons vers l’Espagne, et seulement celles-là.",
+     "amorces": [
+      "Sur 26 commandes livrées en mars,…",
+      "Les retards se concentrent sur…",
+      "Nous ne pouvons pas encore dire si…",
+      "Je propose de…"
+     ],
+     "min": 80,
+     "max": 130,
+     "verifs": [
+      "Le taux avec son dénominateur",
+      "Les faits séparés de l’hypothèse",
+      "Les deux commandes en attente et leur date",
+      "Une action, une personne, une date"
+     ],
+     "depart": "Objet : \n\nBonjour Claire, bonjour Inès,\n\n",
+     "modele": "Objet : Livraisons de mars : 7 retards sur 26\n\nBonjour Claire, bonjour Inès,\n\nSur les 26 commandes de mars déjà livrées, 7 sont arrivées en retard, soit 26,9 %. Elles représentent 2 163,80 € HT.\n\nCinq retards sur sept concernent Pyrénéa, qui assure toutes nos livraisons vers l’Espagne. Le transporteur ou le trajet : à ce stade, les chiffres ne permettent pas de trancher.\n\nDeux commandes restent à livrer : CMD-1327 pour Casa Verde et CMD-1328 pour l’Hôtel Les Tilleuls, promises le 1er avril.\n\nInès, peux-tu demander à Pyrénéa la cause de ces cinq retards d’ici vendredi ? De mon côté, j’appelle les deux clients en attente ce matin.\n\nBonne journée,"
+    },
+    {
+     "id": "m4s3g",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Un suivi qui fait agir",
+     "travail": "m4-suivi",
+     "sujet": "e-mail à Claire, avec Inès en copie, sur les livraisons de mars. Données exactes : 28 commandes, 26 livrées, 7 en retard (26,9 % des livrées), 5 retards sur 11 chez Pyrénéa, 2 sur 4 chez Rapidis, 0 sur 11 chez Cigogne Fret, 2 163,80 € HT en retard, CMD-1327 et CMD-1328 en attente, promises le 1er avril. Pyrénéa fait toute l’Espagne et rien d’autre : on ne peut donc pas séparer l’effet du transporteur et celui du trajet",
+     "criteres": {
+      "chiffres": "Chiffres exacts et dénominateur clair",
+      "prudence": "Faits et hypothèses séparés",
+      "action": "Action, personne et date",
+      "ton": "Ton correct envers Inès",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m4s3h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "NB.SI compte des lignes, SOMME.SI additionne des montants.",
+      "Une cellule vide est un troisième cas : ni à l’heure, ni en retard.",
+      "Un taux se donne avec son dénominateur : « sur les commandes livrées »."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4s4",
+   "jour": "Jeudi",
+   "titre": "Pour cent, mais de quoi ?",
+   "couleur": "rose",
+   "gommette": "feuille",
+   "resume": "Évolution, part, points : choisir le bon calcul et le bon mot.",
+   "etapes": [
+    {
+     "id": "m4s4a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4s4b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Sans regarder",
+     "consigne": "Écrivez de mémoire la formule qui compte les commandes dont le pays (colonne C, lignes 2 à 29) est « Espagne », puis celle qui additionne leur montant (colonne H).",
+     "reponse": "=NB.SI(C2:C29;\"Espagne\") puis =SOMME.SI(C2:C29;\"Espagne\";H2:H29). La plage où l’on cherche vient en premier, la plage à additionner en dernier."
+    },
+    {
+     "id": "m4s4c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le bon pourcentage, le bon mot",
+     "texte": [
+      "Les tableaux sont rarement faux par la formule, plus souvent par ==le mauvais dénominateur ou le mauvais mot==.",
+      "## Trois calculs à ne pas confondre",
+      "- **La part** : partie ÷ total. « L’Espagne pèse 49 % de nos ventes. »\n- **L’évolution** : (nouveau − ancien) ÷ ancien. « Les ventes progressent de 16 %. »\n- **L’écart entre deux pourcentages** se dit en **points**. De 41 % à 49 %, la part gagne 8 points. Dire « + 8 % » est faux.",
+      "## Trois pièges",
+      "- **La moyenne des pourcentages.** Un client passé de 100 à 200 € (+ 100 %) et un autre de 10 000 à 9 000 € (− 10 %) ne donnent pas « + 45 % ». Repartez des totaux.\n- **Hausse puis baisse.** 100 € plus 10 %, puis moins 10 %, donnent 99 €.\n- **Diviser par zéro.** Un nouveau client n’a pas d’évolution : le tableur affiche #DIV/0!. Écrivez « nouveau ».",
+      "## Retirer la TVA",
+      "Pour passer du TTC au HT à 5,5 %, on divise par 1,055. Retirer 5,5 % du TTC donne un résultat proche, mais faux.",
+      "> « En hausse de 16 % » se dit aussi « progresse de 16 % ». Attention à la préposition : ==passer **à** 21 500 €== est un niveau, ==augmenter **de** 3 000 €== est un écart."
+     ]
+    },
+    {
+     "id": "m4s4d",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "De, à, points ou pour cent ?",
+     "q": [
+      {
+       "q": "La part de l’Espagne passe de 41 % à 49 %. Vous écrivez :",
+       "o": [
+        "« Elle gagne 8 points. »",
+        "« Elle augmente de 8 %. »",
+        "« Elle augmente à 8 points. »"
+       ],
+       "e": "La différence entre deux pourcentages s’exprime en points."
+      },
+      {
+       "q": "Un produit coûte 21,10 € TTC, avec une TVA de 5,5 %. Quel est son prix HT ? (en euros)",
+       "r": [
+        "20",
+        "20 €",
+        "20,00",
+        "20,00 €"
+       ],
+       "e": "21,10 ÷ 1,055 = 20 €. En retirant 5,5 %, on trouve 19,94 € : c’est faux."
+      },
+      {
+       "q": "Les ventes passent de 200 € à 300 €. Quelle est l’évolution, en pourcentage ?",
+       "r": [
+        "50",
+        "50 %",
+        "+50 %",
+        "+50",
+        "+ 50 %"
+       ],
+       "e": "(300 − 200) ÷ 200 = 50 %. On divise par le départ."
+      },
+      {
+       "q": "Complétez : « Le chiffre d’affaires est passé ___ 21 500 €. »",
+       "o": [
+        "à",
+        "de",
+        "en"
+       ],
+       "e": "« À » indique le niveau d’arrivée. « De » indiquerait le départ ou l’écart."
+      },
+      {
+       "q": "Un prix augmente de 20 %, puis baisse de 20 %. Il est :",
+       "o": [
+        "plus bas qu’au départ",
+        "revenu au départ",
+        "plus haut qu’au départ"
+       ],
+       "e": "100, puis 120, puis 96 : la baisse s’applique à un nombre plus grand."
+      },
+      {
+       "q": "Un client n’a rien acheté l’an dernier, puis 640 € cette année. Dans la colonne Évolution, vous mettez :",
+       "o": [
+        "« nouveau »",
+        "+ 640 %",
+        "+ 100 %"
+       ],
+       "e": "On ne peut pas diviser par zéro. Un mot est plus honnête qu’un faux pourcentage."
+      }
+     ]
+    },
+    {
+     "id": "m4s4e",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Le premier trimestre, contre l’an dernier",
+     "consigne": "Claire présente le portefeuille à la direction demain : ventes HT du premier trimestre, comparées à celles du même trimestre l’an dernier. Calculez l’évolution totale, puis cherchez ce qui se cache dessous.",
+     "fichier": "portefeuille-clients.csv",
+     "colonnes": [
+      "Client",
+      "Ville",
+      "Pays",
+      "Type",
+      "An dernier HT (€)",
+      "Cette année HT (€)"
+     ],
+     "lignes": [
+      [
+       "Épicerie Lutz",
+       "Strasbourg",
+       "France",
+       "Épicerie",
+       "1180",
+       "1240"
+      ],
+      [
+       "Hôtel du Parc",
+       "Strasbourg",
+       "France",
+       "Hôtel",
+       "940",
+       "860"
+      ],
+      [
+       "Bio Neudorf",
+       "Strasbourg",
+       "France",
+       "Épicerie",
+       "1050",
+       "1310"
+      ],
+      [
+       "Hôtel Les Tilleuls",
+       "Colmar",
+       "France",
+       "Hôtel",
+       "1620",
+       "1430"
+      ],
+      [
+       "Café des Tanneurs",
+       "Colmar",
+       "France",
+       "Café",
+       "380",
+       "420"
+      ],
+      [
+       "Les Paniers d’Ici",
+       "Mulhouse",
+       "France",
+       "Épicerie",
+       "760",
+       "790"
+      ],
+      [
+       "Hôtel de la Doller",
+       "Mulhouse",
+       "France",
+       "Hôtel",
+       "1900",
+       "1140"
+      ],
+      [
+       "La Bonne Heure",
+       "Nancy",
+       "France",
+       "Café",
+       "240",
+       "96"
+      ],
+      [
+       "Au Fil du Thé",
+       "Metz",
+       "France",
+       "Boutique",
+       "680",
+       "730"
+      ],
+      [
+       "Gîtes du Hohneck",
+       "Munster",
+       "France",
+       "Hôtel",
+       "520",
+       "545"
+      ],
+      [
+       "Épicerie Volta",
+       "Dijon",
+       "France",
+       "Épicerie",
+       "430",
+       "470"
+      ],
+      [
+       "Maison Garance",
+       "Lyon",
+       "France",
+       "Boutique",
+       "890",
+       "1015"
+      ],
+      [
+       "Spa des Trois Lacs",
+       "Annecy",
+       "France",
+       "Hôtel",
+       "0",
+       "640"
+      ],
+      [
+       "Le Comptoir Vert",
+       "Besançon",
+       "France",
+       "Épicerie",
+       "310",
+       "285"
+      ],
+      [
+       "Casa Verde",
+       "Barcelone",
+       "Espagne",
+       "Boutique",
+       "1720",
+       "2690"
+      ],
+      [
+       "Té y Más",
+       "Valence",
+       "Espagne",
+       "Boutique",
+       "1980",
+       "2410"
+      ],
+      [
+       "Herboristería Sol",
+       "Séville",
+       "Espagne",
+       "Boutique",
+       "1540",
+       "2275"
+      ],
+      [
+       "La Hoja",
+       "Madrid",
+       "Espagne",
+       "Boutique",
+       "870",
+       "1120"
+      ],
+      [
+       "Hotel Mirador",
+       "Gérone",
+       "Espagne",
+       "Hôtel",
+       "640",
+       "610"
+      ],
+      [
+       "El Rincón del Té",
+       "Saragosse",
+       "Espagne",
+       "Boutique",
+       "350",
+       "524"
+      ],
+      [
+       "Balneario Azul",
+       "Alicante",
+       "Espagne",
+       "Hôtel",
+       "0",
+       "300"
+      ],
+      [
+       "Tienda Lola",
+       "Bilbao",
+       "Espagne",
+       "Épicerie",
+       "500",
+       "600"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Évolution des ventes totales",
+       "r": 16.22,
+       "tol": 0.12,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 13.95,
+         "m": "Vous avez divisé par cette année. On divise par l’an dernier."
+        },
+        {
+         "v": 8.56,
+         "m": "Vous avez fait la moyenne des évolutions de chaque client. Un petit client y pèse autant qu’un grand : repartez des deux totaux."
+        }
+       ],
+       "e": "(21 500 − 18 500) ÷ 18 500 = + 16,2 %."
+      },
+      {
+       "l": "Part de l’Espagne cette année",
+       "r": 48.97,
+       "tol": 0.12,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 41.08,
+         "m": "C’est la part de l’an dernier."
+        }
+       ],
+       "e": "10 529 ÷ 21 500 = 49,0 %."
+      },
+      {
+       "l": "Gain de l’Espagne en points de part",
+       "r": 7.89,
+       "tol": 0.12,
+       "u": "points",
+       "pieges": [
+        {
+         "v": 38.54,
+         "m": "C’est l’évolution des ventes en Espagne. On demande l’écart entre les deux parts."
+        },
+        {
+         "v": 19.21,
+         "m": "Vous avez divisé une part par l’autre. Faites une simple soustraction."
+        }
+       ],
+       "e": "49,0 − 41,1 = 7,9 points."
+      },
+      {
+       "l": "Évolution des ventes en France",
+       "r": 0.65,
+       "tol": 0.06,
+       "u": "%",
+       "e": "10 900 € l’an dernier, 10 971 € cette année : + 0,7 %. La croissance vient presque entièrement d’Espagne."
+      },
+      {
+       "l": "Un client coûte à Brumelle plus que les autres par sa baisse. De combien d’euros a-t-il reculé ?",
+       "r": 760,
+       "tol": 0.5,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 144,
+         "m": "La Bonne Heure a la plus forte baisse en pourcentage (− 60 %), mais elle ne pèse que 144 €. Triez par écart en euros."
+        }
+       ],
+       "e": "Hôtel de la Doller : de 1 900 € à 1 140 €, soit − 760 € et − 40 %. En pourcentage, La Bonne Heure tombe plus bas, mais l’enjeu est ailleurs."
+      },
+      {
+       "l": "Combien de clients sont en baisse ?",
+       "r": 6,
+       "tol": 0,
+       "e": "Hôtel du Parc, Hôtel Les Tilleuls, Hôtel de la Doller, La Bonne Heure, Le Comptoir Vert et Hotel Mirador. Quatre sur six sont des hôtels : à regarder de près."
+      }
+     ]
+    },
+    {
+     "id": "m4s4f",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Trente secondes dans le couloir",
+     "consigne": "Claire vous croise et demande : « Alors, le portefeuille ? » Répondez en 30 à 45 secondes, sans lire : le chiffre principal, ce qui l’explique, ce qui vous inquiète. Prononcez bien les décimales : « seize virgule deux pour cent ».",
+     "modele": "Les ventes progressent de seize virgule deux pour cent sur le trimestre : on passe à vingt et un mille cinq cents euros. Presque toute la hausse vient d’Espagne, qui gagne huit points et pèse maintenant près de la moitié. La France, elle, est stable. Un point m’inquiète : quatre hôtels sont en baisse, dont l’Hôtel de la Doller, qui recule de sept cent soixante euros à lui seul. Je peux les appeler cette semaine, si tu es d’accord.",
+     "grille": [
+      "J’ai commencé par le résultat, pas par ma méthode",
+      "J’ai dit « points » pour l’écart entre deux parts",
+      "J’ai signalé un risque et proposé une action",
+      "J’ai tenu entre 30 et 45 secondes"
+     ]
+    },
+    {
+     "id": "m4s4g",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Claire vous pose des questions",
+     "situation": "Tu es Claire, responsable commerciale de Brumelle, précise et pressée ; tu me tutoies. Je te présente les ventes du premier trimestre : total 21 500 € HT contre 18 500 € l’an dernier (+ 16,2 %) ; l’Espagne passe de 41,1 % à 49,0 % des ventes ; la France est stable (+ 0,7 %) ; les achats de l’Hôtel de la Doller reculent de 760 €. Pose-moi quatre questions courtes, une à la fois, comme : « 8 points ou 8 % ? », « Pourquoi les hôtels baissent ? », « Et si on perdait un client espagnol ? ». Si je donne une cause que les chiffres ne prouvent pas, demande-moi d’où je la tiens. À la fin, corrige trois phrases de mon français"
+    },
+    {
+     "id": "m4s4h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "L’écart entre deux pourcentages se dit en points.",
+      "On repart des totaux, jamais de la moyenne des pourcentages.",
+      "La plus forte baisse en pourcentage n’est pas toujours la plus coûteuse."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4s5",
+   "jour": "Vendredi",
+   "titre": "Le désaccord avec Paul",
+   "couleur": "jaune",
+   "gommette": "tasse",
+   "resume": "Défendre un chiffre, relire un message, et préparer le test Excel des recruteurs.",
+   "etapes": [
+    {
+     "id": "m4s5a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4s5b",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Toute la semaine, dans le désordre",
+     "n": 8
+    },
+    {
+     "id": "m4s5c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le test Excel en entretien",
+     "texte": [
+      "Pour un poste d’assistante commerciale, beaucoup d’employeurs font passer un petit test : 15 à 30 minutes, un fichier, quelques questions. Ils demandent rarement des prouesses. ==Ils regardent comment vous travaillez.==",
+      "## Ce qui revient souvent",
+      "- nettoyer et trier une liste, repérer un doublon ;\n- SOMME, MOYENNE, SI, NB.SI, SOMME.SI ;\n- une recherche entre deux tableaux et un tableau croisé dynamique : c’est votre programme de la semaine prochaine.",
+      "## Pendant le test",
+      "- Lisez **toutes** les questions avant de commencer.\n- Gardez une copie du fichier de départ.\n- Bloquée plus de trois minutes ? Passez, puis revenez.\n- Écrivez vos hypothèses : « J’ai compté les commandes annulées à part. »",
+      "## « Quel est votre niveau d’Excel ? »",
+      "« Moyen » ne dit rien. Dites ce que vous savez faire, et sur quoi vous l’avez fait.",
+      "> « Je nettoie un export, je calcule avec SI, NB.SI et SOMME.SI, et je commente le résultat. Je me suis entraînée sur des fichiers de commandes de trente à quarante lignes. J’apprends en ce moment la recherche entre deux tableaux. »"
+     ]
+    },
+    {
+     "id": "m4s5d",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "« Vos chiffres sont faux »",
+     "intro": "Vous avez envoyé à Paul Weiss, le comptable, votre total de mars : **6 566,80 €**, sans autre précision. Votre fichier donne aussi le détail : France **2 544,30 €**, Espagne **4 022,50 €**. Vos trois clients espagnols ont tous un numéro de TVA valide, celui de Carmen compris. Paul vous appelle.",
+     "qui": "Paul Weiss, comptabilité",
+     "ton": 0.85,
+     "debit": 0.98,
+     "tours": [
+      {
+       "dit": "Oui, bonjour. Paul Weiss. J’ai six mille sept cent six euros et soixante-quatorze centimes pour mars. Vous avez six mille cinq cent soixante-six. Vos chiffres sont faux.",
+       "o": [
+        "Bonjour Paul. Vous avez 6 706,74 €, j’ai 6 566,80 € : cherchons d’où vient l’écart.",
+        "Non, Paul, j’ai tout vérifié deux fois lundi. L’erreur vient de votre côté.",
+        "Ah, je suis vraiment désolée. Je corrige tout de suite et je mets votre chiffre."
+       ],
+       "e": "Ni attaque, ni excuse automatique. Vous répétez les deux chiffres et vous passez au problème."
+      },
+      {
+       "dit": "L’écart, c’est cent trente-neuf euros quatre-vingt-quatorze. Ce n’est pas rien.",
+       "o": [
+        "Mon total est hors taxes. Le vôtre est-il TTC ?",
+        "C’est à peine 2 %, on peut arrondir, non ?",
+        "Il manque sûrement une commande chez vous."
+       ],
+       "e": "Avant de chercher une erreur, on vérifie que l’on parle de la même chose : HT ou TTC, même période, mêmes clients."
+      },
+      {
+       "dit": "Toutes taxes comprises, évidemment. Mais à cinq et demi pour cent, la taxe sur six mille cinq cents, ça ferait plus de trois cent soixante euros. Donc ça ne colle pas.",
+       "o": [
+        "Sauf que nos clients espagnols sont facturés sans TVA. Seule la France compte.",
+        "Alors il y a peut-être un doublon dans votre logiciel, comme en décembre.",
+        "C’est peut-être que le taux de TVA a changé au cours du mois de mars."
+       ],
+       "e": "Ventes à des professionnels espagnols identifiés à la TVA : facturées sans TVA française. Vous l’avez vu au module 3."
+      },
+      {
+       "dit": "Mmh. Et ça fait combien, sur la France ?",
+       "o": [
+        "2 544,30 € × 5,5 % = 139,94 €. C’est exactement notre écart.",
+        "4 022,50 € × 5,5 % = 221,24 €. C’est à peu près notre écart.",
+        "Je ne sais pas, il faut que je demande le détail à Claire."
+       ],
+       "e": "L’écart s’explique au centime près : le dossier est clos."
+      },
+      {
+       "dit": "Bon. Au temps pour moi. Mais la prochaine fois, écrivez-le.",
+       "o": [
+        "Vous avez raison : j’aurais dû préciser « HT ». Je vous renvoie le message corrigé.",
+        "D’accord. Mais de votre côté, vérifiez la base du calcul avant d’appeler.",
+        "Ce n’était pas vraiment une erreur de ma part, mais je le noterai si vous voulez."
+       ],
+       "e": "« Au temps pour moi » : Paul reconnaît son erreur. Vous reconnaissez la vôtre, et la relation y gagne."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Total selon Paul",
+       "n": 6706.74,
+       "tol": 0.005,
+       "u": "€",
+       "e": "Six mille sept cent six, soixante-quatorze."
+      },
+      {
+       "l": "D’où vient l’écart ?",
+       "r": [
+        "tva",
+        "ttc",
+        "taxe",
+        "taxes",
+        "ht"
+       ],
+       "e": "Il compare du TTC avec du HT."
+      },
+      {
+       "l": "Sur quel pays porte cette TVA ?",
+       "r": [
+        "france"
+       ],
+       "e": "Les clients professionnels espagnols sont facturés sans TVA française."
+      },
+      {
+       "l": "Que promettez-vous à Paul ?",
+       "r": [
+        "renvoyer",
+        "renvoie",
+        "message",
+        "mail",
+        "e mail",
+        "corriger",
+        "corrigé",
+        "préciser",
+        "ht"
+       ],
+       "e": "Un message qui précise « HT »."
+      }
+     ]
+    },
+    {
+     "id": "m4s5e",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "Relisez avant Claire",
+     "consigne": "Une collègue en stage a préparé ce message pour la direction. Comparez avec vos chiffres et trouvez les cinq erreurs : calcul, mot juste, conclusion.",
+     "document": {
+      "de": "Votre tableau",
+      "objet": "Portefeuille, premier trimestre, HT",
+      "texte": "Total : 18 500 € l’an dernier, 21 500 € cette année.\n\nEspagne : 7 600 € l’an dernier, 10 529 € cette année. Part : 41,1 %, puis 49,0 %.\n\nFrance : 10 900 € l’an dernier, 10 971 € cette année.\n\nHôtel de la Doller : 1 900 €, puis 1 140 €."
+     },
+     "texte": "Bonjour à tous,\n\nLes ventes du premier trimestre progressent de {{14 %|16,2 %|Elle a divisé par 21 500 €. L’évolution se calcule sur la valeur de départ, 18 500 €.}} par rapport à l’an dernier et atteignent 21 500 € {{TTC|HT|Le tableau est hors taxes. Paul vous l’a appris : on précise toujours, et on précise juste.}}.\n\nL’Espagne représente désormais 49,0 % de nos ventes, soit une hausse de {{7,9 %|7,9 points|De 41,1 % à 49,0 %, c’est un écart entre deux parts : il s’exprime en points.}}. En France, les ventes sont {{en forte hausse|stables|De 10 900 à 10 971 €, l’évolution est de 0,7 %.}}.\n\nLes achats de l’Hôtel de la Doller ont reculé de 760 € {{car il n’aime plus nos produits|, pour une raison que nous ignorons encore|Le tableau montre la baisse, pas la cause. Il faut appeler le client avant d’écrire une explication.}}.\n\nBonne lecture,"
+    },
+    {
+     "id": "m4s5f",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Que demandent vos offres ?",
+     "consigne": "Relisez deux offres de votre liste et repérez ce qu’elles disent d’Excel : « maîtrise », « bonne connaissance », « tableaux croisés »… Dans **Ce que j’ai déjà**, écrivez une phrase vraie avec un exemple. Dans **Ce qui me manque**, notez ce que vous apprenez lundi. Envoyez ou relancez une candidature aujourd’hui."
+    },
+    {
+     "id": "m4s5g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan de la semaine",
+     "points": [
+      "Deux totaux différents : on compare d’abord HT ou TTC, période et périmètre.",
+      "Un tableau montre une baisse, pas sa cause.",
+      "Mon niveau d’Excel se dit en actions, pas en adjectifs."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4s6",
+   "jour": "Lundi",
+   "titre": "Aller chercher le bon prix",
+   "couleur": "bleu",
+   "gommette": "citron",
+   "resume": "RECHERCHEV et RECHERCHEX : relier deux tableaux par un code.",
+   "etapes": [
+    {
+     "id": "m4s6a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4s6b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "La part d’un pays passe de 41 % à 49 %. Quelle phrase écrivez-vous ? Et pourquoi écrit-on parfois $J$1 plutôt que J1 dans une formule ?",
+     "reponse": "« Sa part gagne 8 points. » Les dollars bloquent la cellule : quand on recopie la formule, elle continue de lire J1."
+    },
+    {
+     "id": "m4s6c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un code, deux tableaux",
+     "texte": [
+      "Dans une liste de commandes, il y a souvent un code produit mais pas de prix. Le prix est dans le tarif. Recopier à la main 200 prix, c’est 200 occasions de se tromper. Une fonction va les chercher.",
+      "## RECHERCHEV, la plus répandue",
+      "=RECHERCHEV(C2;$F$2:$H$8;3;FAUX)",
+      "- **C2** : le code que je cherche.\n- **$F$2:$H$8** : le tarif, bloqué par des dollars. Le code doit être dans sa ==première colonne==.\n- **3** : je veux la troisième colonne de cette plage, le prix.\n- **FAUX** : le code exact, ou rien.",
+      "Si vous oubliez FAUX, la fonction accepte une valeur approchante. ==Elle donne alors un prix faux, sans aucune alerte.== C’est l’erreur la plus chère de la semaine.",
+      "## RECHERCHEX, la plus récente",
+      "=RECHERCHEX(C2;$F$2:$F$8;$H$2:$H$8;\"Code inconnu\")",
+      "Où chercher, quoi rapporter, et quoi écrire si rien n’est trouvé. Elle est exacte par défaut et peut chercher vers la gauche. Elle existe dans Excel pour le web et dans Google Sheets, mais pas dans Excel 2016 ni 2019. En entreprise, il faut donc savoir lire les deux.",
+      "> #N/A veut dire « je n’ai pas trouvé ce code ». C’est une information utile : ne la remplacez pas par zéro, cherchez pourquoi le code manque."
+     ]
+    },
+    {
+     "id": "m4s6d",
+     "phase": "lecon",
+     "type": "fiche",
+     "titre": "Lire une formule de recherche",
+     "consigne": "Karim a hérité d’un fichier et ne comprend rien à la formule. Répondez-lui, puis corrigez-la.",
+     "document": {
+      "de": "Karim",
+      "objet": "C’est quoi ce truc ??",
+      "texte": "Dans ma feuille, en E2, j’ai : =RECHERCHEV(C2;G2:I8;3)\n\nEn G il y a les codes, en H les noms, en I les prix. Quand je la recopie vers le bas, ça marche au début, puis j’ai des #N/A. Et un prix est bizarre."
+     },
+     "ecran": "Feuille de Karim, cellule E2",
+     "bouton": "Valider",
+     "champs": [
+      {
+       "l": "Que contient la colonne numéro 3 de la plage G2:I8 ?",
+       "o": [
+        "Les prix",
+        "Les noms",
+        "Les commandes"
+       ],
+       "e": "On compte à partir de la première colonne de la plage : G = 1, H = 2, I = 3."
+      },
+      {
+       "l": "Pourquoi #N/A apparaît-il plus bas ?",
+       "o": [
+        "La plage du tarif se décale à chaque ligne",
+        "Le tarif contient trop de produits",
+        "Les prix ont une virgule"
+       ],
+       "e": "En ligne 8, la formule cherche dans G8:I14 : presque tout le tarif est sorti de la plage."
+      },
+      {
+       "l": "Pourquoi un prix peut-il être faux ?",
+       "o": [
+        "Sans FAUX, la recherche est approximative",
+        "Le numéro de colonne est trop grand",
+        "La cellule C2 est en majuscules"
+       ],
+       "e": "Par défaut, RECHERCHEV accepte une valeur approchante."
+      },
+      {
+       "l": "La formule corrigée pour E2",
+       "r": [
+        "=RECHERCHEV(C2;$G$2:$I$8;3;FAUX)",
+        "=RECHERCHEV(C2;$G$2:$I$8;3;0)",
+        "=RECHERCHEV($C2;$G$2:$I$8;3;FAUX)",
+        "=RECHERCHEV(C2;G$2:I$8;3;FAUX)",
+        "=RECHERCHEX(C2;$G$2:$G$8;$I$2:$I$8)"
+       ],
+       "e": "Deux corrections : des dollars autour du tarif, et FAUX à la fin."
+      }
+     ]
+    },
+    {
+     "id": "m4s6e",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "24 commandes sans prix",
+     "consigne": "Les commandes du début du mois d’avril sont arrivées avec un code, mais sans prix. Le tarif est à droite, dans les colonnes F à H du même fichier. Ajoutez une colonne Prix avec RECHERCHEV ou RECHERCHEX, puis une colonne Montant (par exemple en I et J).",
+     "fichier": "commandes-avril-codes.csv",
+     "colonnes": [
+      "Commande",
+      "Client",
+      "Code",
+      "Quantité",
+      "(vide)",
+      "Code tarif",
+      "Désignation",
+      "Prix HT (€)"
+     ],
+     "lignes": [
+      [
+       "CMD-1331",
+       "Épicerie Lutz",
+       "TV020",
+       "40",
+       "",
+       "NC020",
+       "Nuit calme, boîte de 20",
+       "5,20"
+      ],
+      [
+       "CMD-1332",
+       "Casa Verde",
+       "VM020",
+       "72",
+       "",
+       "NC100",
+       "Nuit calme, vrac 100 g",
+       "8,90"
+      ],
+      [
+       "CMD-1333",
+       "Hôtel du Parc",
+       "NC020",
+       "24",
+       "",
+       "TV020",
+       "Tisane des Vosges, boîte de 20",
+       "4,50"
+      ],
+      [
+       "CMD-1334",
+       "Té y Más",
+       "TV100",
+       "30",
+       "",
+       "TV100",
+       "Tisane des Vosges, vrac 100 g",
+       "7,60"
+      ],
+      [
+       "CMD-1335",
+       "Herboristería Sol",
+       "VM500",
+       "6",
+       "",
+       "VM020",
+       "Verveine-menthe, boîte de 20",
+       "4,00"
+      ],
+      [
+       "CMD-1336",
+       "Bio Neudorf",
+       "NC100",
+       "18",
+       "",
+       "VM100",
+       "Verveine-menthe, vrac 100 g",
+       "6,80"
+      ],
+      [
+       "CMD-1337",
+       "Hôtel Les Tilleuls",
+       "TV020",
+       "48",
+       "",
+       "VM500",
+       "Verveine-menthe, vrac 500 g",
+       "29,50"
+      ],
+      [
+       "CMD-1338",
+       "Casa Verde",
+       "NC020",
+       "60",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1339",
+       "Épicerie Lutz",
+       "VM100",
+       "25",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1340",
+       "Té y Más",
+       "NC250",
+       "12",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1341",
+       "Herboristería Sol",
+       "VM020",
+       "90",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1342",
+       "Hôtel du Parc",
+       "TV020",
+       "20",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1343",
+       "Bio Neudorf",
+       "VM020",
+       "35",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1344",
+       "Hôtel Les Tilleuls",
+       "NC020",
+       "50",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1345",
+       "Casa Verde",
+       "TV100",
+       "24",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1346",
+       "Té y Más",
+       "VM500",
+       "4",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1347",
+       "Herboristería Sol",
+       "NC100",
+       "20",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1348",
+       "Épicerie Lutz",
+       "NC020",
+       "30",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1349",
+       "Hôtel du Parc",
+       "VM020",
+       "16",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1350",
+       "Bio Neudorf",
+       "TV020",
+       "45",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1351",
+       "Casa Verde",
+       "VM100",
+       "32",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1352",
+       "Hôtel Les Tilleuls",
+       "NC250",
+       "8",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1353",
+       "Té y Más",
+       "NC020",
+       "55",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "CMD-1354",
+       "Herboristería Sol",
+       "TV020",
+       "70",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Combien de lignes renvoient #N/A ?",
+       "r": 2,
+       "tol": 0,
+       "pieges": [
+        {
+         "v": 0,
+         "m": "Aucune erreur ? C’est mauvais signe : votre recherche est sans doute approximative. Ajoutez FAUX."
+        }
+       ],
+       "e": "CMD-1340 et CMD-1352 : le code NC250 n’existe pas dans le tarif."
+      },
+      {
+       "l": "Total HT des lignes dont le code est connu",
+       "r": 4425.5,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 4603.5,
+         "m": "178 € de trop : la recherche approximative a donné à NC250 le prix de NC100. Ajoutez FAUX."
+        }
+       ],
+       "e": "4 425,50 €. Si la somme affiche #N/A, c’est que SOMME ne supporte pas les erreurs : isolez d’abord les deux lignes concernées."
+      },
+      {
+       "l": "Montant HT de la commande CMD-1335",
+       "r": 177,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 40.8,
+         "m": "Vous avez pris le prix du vrac 100 g. Le code est VM500."
+        },
+        {
+         "v": 24,
+         "m": "Vous avez pris le prix de la boîte. Le code est VM500."
+        }
+       ],
+       "e": "6 × 29,50 = 177 €."
+      },
+      {
+       "l": "Montant HT de Nuit calme en boîte (code NC020)",
+       "r": 1138.8,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 1476.8,
+         "m": "Vous avez ajouté le vrac (NC100). Ici, seulement les boîtes."
+        }
+       ],
+       "e": "219 boîtes à 5,20 €. SOMME.SI sur la colonne Code."
+      },
+      {
+       "l": "Part du code NC020 dans ce total",
+       "r": 25.73,
+       "tol": 0.15,
+       "u": "%",
+       "e": "1 138,80 ÷ 4 425,50 = 25,7 %. À lire avec prudence : il manque encore deux commandes au total."
+      }
+     ]
+    },
+    {
+     "id": "m4s6f",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "NC250, ça existe ?",
+     "qui": "Inès Roth, logistique",
+     "tours": [
+      {
+       "dit": "",
+       "o": [
+        "Bonjour Inès. Le code NC250 est sur deux commandes, mais pas dans le tarif : CMD-1340, 12 unités, et CMD-1352, 8 unités. Tu le connais ?",
+        "Bonjour Inès. J’ai un problème de codes dans les commandes d’avril : certains ne sont pas dans le tarif. Tu peux regarder le fichier ?",
+        "Bonjour Inès. Le tarif est faux, il manque des produits et je suis bloquée. Est-ce que tu peux le refaire avant ce soir, s’il te plaît ?"
+       ],
+       "e": "Référence, quantité, question : Inès peut répondre sans ouvrir le fichier."
+      },
+      {
+       "dit": "Oui, vrac 250 g. Créé lundi. Prix pas encore validé par Claire.",
+       "o": [
+        "Merci. Donc je laisse ces deux commandes en attente et je demande le prix à Claire.",
+        "D’accord, je mets 22,25 €, c’est 2,5 fois le prix du vrac 100 g.",
+        "D’accord. Je mets le prix du NC100 pour avancer, et on corrigera sur la facture."
+       ],
+       "e": "Le calcul 8,90 × 2,5 est logique, mais un prix se valide, il ne se devine pas."
+      },
+      {
+       "dit": "Les deux clients attendent un départ jeudi.",
+       "o": [
+        "Noté. Je demande à Claire une réponse avant demain midi pour garder le départ de jeudi.",
+        "Alors prépare-les quand même pour jeudi, on verra le prix sur la facture.",
+        "D’accord, j’écris aux deux clients que leur livraison est retardée."
+       ],
+       "e": "Vous partez de la contrainte et remontez à l’heure limite de la décision."
+      },
+      {
+       "dit": "OK. Préviens-moi dans les deux cas.",
+       "o": [
+        "Oui, demain midi au plus tard, prix validé ou non.",
+        "Bien sûr, je te réponds dès que possible.",
+        "Oui, je pense, si Claire me répond."
+       ],
+       "e": "« Dans les deux cas » : elle veut une réponse même si rien n’est décidé. Une heure vaut mieux que « dès que possible »."
+      }
+     ]
+    },
+    {
+     "id": "m4s6g",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Expliquer FAUX à Karim",
+     "situation": "Tu es Karim, commercial, pressé, pas du tout à l’aise avec Excel. Tu me demandes pourquoi un prix est faux dans ton fichier alors qu’il n’y a pas de message d’erreur. La cause : une RECHERCHEV sans FAUX à la fin, qui a pris le prix d’un code voisin. Je dois te l’expliquer en français simple, avec une comparaison de la vie courante. Interromps-moi si j’utilise un mot technique sans l’expliquer. Pose trois questions naïves, une à la fois, puis reformule ce que tu as compris, avec une petite erreur que je dois corriger"
+    },
+    {
+     "id": "m4s6h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "RECHERCHEV : le code cherché, la plage bloquée, le numéro de colonne, FAUX.",
+      "Sans FAUX, on peut obtenir un prix voisin, sans alerte.",
+      "#N/A est une information : ce code manque, il faut savoir pourquoi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4s7",
+   "jour": "Mardi",
+   "titre": "Le tableau qui résume tout",
+   "couleur": "rose",
+   "gommette": "cible",
+   "resume": "Construire un tableau croisé dynamique et lui poser les bonnes questions.",
+   "etapes": [
+    {
+     "id": "m4s7a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4s7b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Croiser sans formule",
+     "texte": [
+      "Un tableau croisé dynamique (on dit souvent ==un TCD==) regroupe une longue liste en un petit tableau. Il répond à des questions du type « combien, par quoi ? » : ventes par pays, commandes par client, boîtes par produit et par mois.",
+      "## Quatre zones à remplir",
+      "- **Lignes** : ce que je compare (les sources).\n- **Colonnes** : le deuxième critère, si j’en ai un (nouveau client ou client connu).\n- **Valeurs** : ce que je calcule (la somme des montants).\n- **Filtres** : ce que je garde (seulement mars).",
+      "Pour choisir, dites votre question à voix haute : « Je veux la **somme des montants** par **source** et par **type de client**. » Ce qui suit « par » va en lignes ou en colonnes.",
+      "## Somme ou nombre ?",
+      "La même zone Valeurs peut additionner, compter ou faire une moyenne. Vérifiez toujours laquelle est choisie : si une colonne contient du texte, l’outil compte souvent les lignes au lieu d’additionner.",
+      "## Deux réflexes",
+      "- Comparez le total général avec votre total connu.\n- Si vous corrigez les données, pensez à [[actualiser|mettre à jour, pour relire les données]] le TCD dans Excel : il peut garder les anciennes valeurs. Google Sheets le fait en général seul.",
+      "> Un TCD compte des lignes, pas des commandes. Une commande de deux lignes compte deux fois."
+     ]
+    },
+    {
+     "id": "m4s7c",
+     "phase": "lecon",
+     "type": "fiche",
+     "titre": "Préparer votre TCD",
+     "consigne": "Voici la question de Claire. Remplissez les zones comme dans l’éditeur de tableau croisé.",
+     "document": {
+      "de": "Claire Muller",
+      "objet": "D’où viennent nos acheteurs ?",
+      "texte": "J’ai les 40 commandes de la boutique en ligne de la semaine dernière. Colonnes : Commande, Source, Client (nouveau ou connu), Produit, Boîtes, Montant TTC.\n\nJe veux voir combien d’argent apporte chaque source, en séparant les nouveaux clients des clients connus. Tous les produits ensemble."
+     },
+     "ecran": "Éditeur de tableau croisé dynamique",
+     "bouton": "Créer le tableau",
+     "champs": [
+      {
+       "l": "Lignes",
+       "o": [
+        "Source",
+        "Montant TTC",
+        "Commande",
+        "Boîtes"
+       ],
+       "e": "« Chaque source » : une ligne par source."
+      },
+      {
+       "l": "Colonnes",
+       "o": [
+        "Client",
+        "Source",
+        "Produit",
+        "Montant TTC"
+       ],
+       "e": "Nouveaux et connus côte à côte : deux colonnes."
+      },
+      {
+       "l": "Valeurs",
+       "o": [
+        "Montant TTC",
+        "Commande",
+        "Boîtes",
+        "Client"
+       ],
+       "e": "« Combien d’argent » : c’est le montant."
+      },
+      {
+       "l": "Résumer par",
+       "o": [
+        "Somme",
+        "Nombre",
+        "Moyenne",
+        "Maximum"
+       ],
+       "e": "La somme. Avec « Nombre », vous répondriez à une autre question : combien de commandes."
+      },
+      {
+       "l": "Filtre",
+       "o": [
+        "Aucun",
+        "Produit",
+        "Source",
+        "Client"
+       ],
+       "e": "« Tous les produits ensemble » : rien à exclure."
+      }
+     ]
+    },
+    {
+     "id": "m4s7d",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "D’où viennent les acheteurs ?",
+     "consigne": "À vous de construire ce tableau croisé dans Excel ou Google Sheets. Il vous en faudra deux : l’un avec la somme des montants, l’autre avec le nombre de commandes. Ici, chaque ligne est une commande.",
+     "fichier": "boutique-en-ligne.csv",
+     "colonnes": [
+      "Commande",
+      "Source",
+      "Client",
+      "Produit",
+      "Boîtes",
+      "Montant TTC (€)"
+     ],
+     "lignes": [
+      [
+       "WEB-601",
+       "Newsletter",
+       "Connu",
+       "Nuit calme",
+       "6",
+       "46,30"
+      ],
+      [
+       "WEB-602",
+       "Instagram",
+       "Nouveau",
+       "Verveine-menthe",
+       "2",
+       "15,90"
+      ],
+      [
+       "WEB-603",
+       "Moteur de recherche",
+       "Nouveau",
+       "Tisane des Vosges",
+       "3",
+       "22,60"
+      ],
+      [
+       "WEB-604",
+       "Instagram",
+       "Nouveau",
+       "Nuit calme",
+       "1",
+       "11,80"
+      ],
+      [
+       "WEB-605",
+       "Newsletter",
+       "Connu",
+       "Tisane des Vosges",
+       "8",
+       "47,20"
+      ],
+      [
+       "WEB-606",
+       "Instagram",
+       "Nouveau",
+       "Verveine-menthe",
+       "1",
+       "10,40"
+      ],
+      [
+       "WEB-607",
+       "Lien direct",
+       "Connu",
+       "Nuit calme",
+       "4",
+       "32,50"
+      ],
+      [
+       "WEB-608",
+       "Moteur de recherche",
+       "Nouveau",
+       "Nuit calme",
+       "2",
+       "18,70"
+      ],
+      [
+       "WEB-609",
+       "Instagram",
+       "Connu",
+       "Verveine-menthe",
+       "2",
+       "15,90"
+      ],
+      [
+       "WEB-610",
+       "Newsletter",
+       "Connu",
+       "Verveine-menthe",
+       "6",
+       "37,90"
+      ],
+      [
+       "WEB-611",
+       "Moteur de recherche",
+       "Connu",
+       "Tisane des Vosges",
+       "4",
+       "28,50"
+      ],
+      [
+       "WEB-612",
+       "Instagram",
+       "Nouveau",
+       "Nuit calme",
+       "2",
+       "18,70"
+      ],
+      [
+       "WEB-613",
+       "Newsletter",
+       "Nouveau",
+       "Nuit calme",
+       "3",
+       "25,60"
+      ],
+      [
+       "WEB-614",
+       "Lien direct",
+       "Connu",
+       "Tisane des Vosges",
+       "5",
+       "34,40"
+      ],
+      [
+       "WEB-615",
+       "Instagram",
+       "Nouveau",
+       "Tisane des Vosges",
+       "1",
+       "10,80"
+      ],
+      [
+       "WEB-616",
+       "Moteur de recherche",
+       "Nouveau",
+       "Verveine-menthe",
+       "2",
+       "15,90"
+      ],
+      [
+       "WEB-617",
+       "Newsletter",
+       "Connu",
+       "Nuit calme",
+       "10",
+       "69,00"
+      ],
+      [
+       "WEB-618",
+       "Instagram",
+       "Nouveau",
+       "Verveine-menthe",
+       "2",
+       "15,90"
+      ],
+      [
+       "WEB-619",
+       "Lien direct",
+       "Nouveau",
+       "Nuit calme",
+       "2",
+       "18,70"
+      ],
+      [
+       "WEB-620",
+       "Moteur de recherche",
+       "Nouveau",
+       "Tisane des Vosges",
+       "2",
+       "16,70"
+      ],
+      [
+       "WEB-621",
+       "Instagram",
+       "Connu",
+       "Nuit calme",
+       "3",
+       "25,60"
+      ],
+      [
+       "WEB-622",
+       "Newsletter",
+       "Connu",
+       "Tisane des Vosges",
+       "5",
+       "34,40"
+      ],
+      [
+       "WEB-623",
+       "Instagram",
+       "Nouveau",
+       "Verveine-menthe",
+       "1",
+       "10,40"
+      ],
+      [
+       "WEB-624",
+       "Moteur de recherche",
+       "Connu",
+       "Nuit calme",
+       "5",
+       "39,40"
+      ],
+      [
+       "WEB-625",
+       "Newsletter",
+       "Connu",
+       "Verveine-menthe",
+       "4",
+       "26,90"
+      ],
+      [
+       "WEB-626",
+       "Instagram",
+       "Nouveau",
+       "Tisane des Vosges",
+       "2",
+       "16,70"
+      ],
+      [
+       "WEB-627",
+       "Lien direct",
+       "Connu",
+       "Verveine-menthe",
+       "6",
+       "37,90"
+      ],
+      [
+       "WEB-628",
+       "Moteur de recherche",
+       "Nouveau",
+       "Nuit calme",
+       "3",
+       "25,60"
+      ],
+      [
+       "WEB-629",
+       "Instagram",
+       "Nouveau",
+       "Nuit calme",
+       "1",
+       "11,80"
+      ],
+      [
+       "WEB-630",
+       "Newsletter",
+       "Nouveau",
+       "Tisane des Vosges",
+       "4",
+       "28,50"
+      ],
+      [
+       "WEB-631",
+       "Moteur de recherche",
+       "Nouveau",
+       "Verveine-menthe",
+       "1",
+       "10,40"
+      ],
+      [
+       "WEB-632",
+       "Instagram",
+       "Nouveau",
+       "Verveine-menthe",
+       "3",
+       "21,40"
+      ],
+      [
+       "WEB-633",
+       "Lien direct",
+       "Connu",
+       "Nuit calme",
+       "3",
+       "25,60"
+      ],
+      [
+       "WEB-634",
+       "Newsletter",
+       "Connu",
+       "Nuit calme",
+       "7",
+       "53,20"
+      ],
+      [
+       "WEB-635",
+       "Instagram",
+       "Connu",
+       "Tisane des Vosges",
+       "2",
+       "16,70"
+      ],
+      [
+       "WEB-636",
+       "Moteur de recherche",
+       "Connu",
+       "Verveine-menthe",
+       "3",
+       "21,40"
+      ],
+      [
+       "WEB-637",
+       "Instagram",
+       "Nouveau",
+       "Nuit calme",
+       "2",
+       "18,70"
+      ],
+      [
+       "WEB-638",
+       "Newsletter",
+       "Connu",
+       "Tisane des Vosges",
+       "6",
+       "40,30"
+      ],
+      [
+       "WEB-639",
+       "Moteur de recherche",
+       "Nouveau",
+       "Tisane des Vosges",
+       "3",
+       "22,60"
+      ],
+      [
+       "WEB-640",
+       "Lien direct",
+       "Connu",
+       "Tisane des Vosges",
+       "2",
+       "16,70"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Total général, toutes sources",
+       "r": 1017.6,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 40,
+         "m": "Votre tableau compte les commandes. Changez « Nombre » en « Somme »."
+        }
+       ],
+       "e": "1 017,60 € : comparez-le à une simple SOMME de la colonne. Les deux doivent être identiques."
+      },
+      {
+       "l": "Montant apporté par la newsletter",
+       "r": 409.3,
+       "tol": 0.05,
+       "u": "€",
+       "e": "409,30 €, soit 40 % des ventes avec un quart des commandes."
+      },
+      {
+       "l": "Panier moyen des commandes venues d’Instagram",
+       "r": 15.76,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 8.83,
+         "m": "Vous avez divisé par le nombre de boîtes. Le panier moyen se calcule par commande."
+        },
+        {
+         "v": 14.77,
+         "m": "Ce sont seulement les nouveaux clients. Prenez les 14 commandes d’Instagram."
+        }
+       ],
+       "e": "220,70 ÷ 14 = 15,76 €."
+      },
+      {
+       "l": "Panier moyen des commandes venues de la newsletter",
+       "r": 40.93,
+       "tol": 0.05,
+       "u": "€",
+       "e": "409,30 ÷ 10 = 40,93 €, plus de deux fois et demie celui d’Instagram."
+      },
+      {
+       "l": "Part de nouveaux clients parmi les commandes d’Instagram",
+       "r": 78.57,
+       "tol": 0.6,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 52.38,
+         "m": "Vous avez divisé par tous les nouveaux clients. On demande : parmi les commandes d’Instagram."
+        },
+        {
+         "v": 73.63,
+         "m": "C’est la part en euros. La question porte sur le nombre de commandes."
+        }
+       ],
+       "e": "11 commandes sur 14 = 78,6 %."
+      }
+     ]
+    },
+    {
+     "id": "m4s7e",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Que conclure, honnêtement ?",
+     "document": {
+      "de": "Votre tableau croisé",
+      "objet": "40 commandes de la boutique en ligne, une semaine",
+      "texte": "Newsletter : 10 commandes, 409,30 €, 2 nouveaux clients.\n\nInstagram : 14 commandes, 220,70 €, 11 nouveaux clients.\n\nMoteur de recherche : 10 commandes, 221,80 €, 7 nouveaux clients.\n\nLien direct : 6 commandes, 165,80 €, 1 nouveau client."
+     },
+     "q": [
+      {
+       "q": "Karim : « Instagram ne sert à rien, on arrête. » Que répondez-vous ?",
+       "o": [
+        "« Il apporte peu d’euros, mais 11 de nos 21 nouveaux clients. »",
+        "« Tu as raison, le panier moyen est trop faible. »",
+        "« Au contraire, c’est notre meilleure source de ventes. »"
+       ],
+       "e": "Une source peut servir à attirer, une autre à faire revenir. Le montant seul ne dit pas tout."
+      },
+      {
+       "q": "Pourquoi le panier de la newsletter est-il plus élevé ?",
+       "o": [
+        "Peut-être parce que 8 acheteurs sur 10 nous connaissent déjà",
+        "Parce que nos e-mails donnent envie d’acheter plus",
+        "Parce que la newsletter coûte moins cher qu’Instagram"
+       ],
+       "e": "Hypothèse raisonnable, avec un « peut-être ». Le tableau ne prouve pas l’effet des e-mails eux-mêmes."
+      },
+      {
+       "q": "Quelle est la principale limite de ces chiffres ?",
+       "o": [
+        "Ils couvrent une seule semaine et 40 commandes",
+        "Ils mélangent des montants HT et TTC",
+        "Ils sont calculés avec un tableau croisé"
+       ],
+       "e": "Deux grosses commandes de plus pourraient changer le classement. On regarde un mois ou deux avant de décider."
+      },
+      {
+       "q": "Quelle question pose-t-on ensuite à Claire ?",
+       "o": [
+        "« Peut-on refaire ce tableau sur trois mois ? »",
+        "« Quel budget donne-t-on à Instagram ? »",
+        "« Peut-on supprimer le lien direct ? »"
+       ],
+       "e": "On vérifie d’abord si le résultat est stable. Le budget vient après."
+      }
+     ]
+    },
+    {
+     "id": "m4s7f",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Expliquer un TCD en réunion",
+     "consigne": "Une collègue n’a jamais utilisé de tableau croisé. En moins d’une minute, expliquez-lui à quoi il sert, avec l’exemple des sources de la boutique en ligne. Pas de menu, pas de bouton : l’idée.",
+     "modele": "Imagine que tu as quarante tickets de caisse sur ton bureau. Tu fais une pile pour Instagram, une pour la newsletter, une pour chaque source. Ensuite, tu additionnes chaque pile. Le tableau croisé fait exactement ça, en une seconde. Et si tu veux séparer les nouveaux clients des anciens, il coupe chaque pile en deux. Chez nous, il a montré qu’Instagram apporte surtout des nouveaux clients, alors que la newsletter apporte les plus gros paniers.",
+     "grille": [
+      "J’ai utilisé une image concrète",
+      "J’ai donné un résultat réel de Brumelle",
+      "J’ai évité les mots techniques",
+      "J’ai parlé moins d’une minute"
+     ]
+    },
+    {
+     "id": "m4s7g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Lignes, colonnes, valeurs, filtres : ce qui suit « par » va en lignes ou en colonnes.",
+      "Somme ou nombre : je vérifie toujours ce que le tableau calcule.",
+      "Peu de ventes ne veut pas dire inutile : Instagram apporte de nouveaux clients."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4s8",
+   "jour": "Mercredi",
+   "titre": "Montrer sans tromper",
+   "couleur": "orange",
+   "gommette": "bulle",
+   "resume": "Faire ressortir l’urgent avec des couleurs, et choisir un graphique honnête.",
+   "etapes": [
+    {
+     "id": "m4s8a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4s8b",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 6
+    },
+    {
+     "id": "m4s8c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une couleur, une décision",
+     "texte": [
+      "Un tableau de 24 factures, personne ne le lit. Votre travail : guider l’œil vers les lignes qui demandent une action.",
+      "## La mise en forme conditionnelle",
+      "La couleur dépend d’une règle, et change toute seule quand les données changent. ==Une couleur doit répondre à la question « et alors, je fais quoi ? ».== Rouge : j’appelle aujourd’hui. Orange : j’envoie un rappel. Le reste : aucune couleur. Un tableau à sept couleurs n’alerte plus personne.",
+      "Pour colorer toute la ligne, on écrit une formule qui répond VRAI ou FAUX :",
+      "> =ET($D2=\"À payer\";$E2<$J$1)\n> $D bloque la colonne : toute la ligne 2 regarde la cellule D2. J1 contient la date du jour.",
+      "N’oubliez pas que certaines personnes distinguent mal le rouge et le vert : ajoutez un mot, comme « En retard ».",
+      "## Choisir un graphique",
+      "- **Comparer** des catégories : des barres, triées de la plus grande à la plus petite.\n- **Suivre** dans le temps : une courbe.\n- **Montrer une part** : un camembert, avec trois ou quatre morceaux au plus.\n- **Un seul chiffre** : pas de graphique, une phrase.",
+      "Le titre donne le message, pas le sujet : « Nuit calme chute en mars », et non « Ventes par produit »."
+     ]
+    },
+    {
+     "id": "m4s8d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Quel graphique pour quelle question ?",
+     "consigne": "Choisissez la forme la plus lisible pour Claire.",
+     "cats": [
+      "Barres",
+      "Courbe",
+      "Une phrase suffit"
+     ],
+     "items": [
+      {
+       "t": "Comparer les ventes de nos 22 clients",
+       "c": 0,
+       "e": "Des barres horizontales triées : les noms longs restent lisibles. Un camembert de 22 parts est illisible."
+      },
+      {
+       "t": "Suivre les ventes de Nuit calme sur huit semaines",
+       "c": 1,
+       "e": "Du temps, un rythme régulier : la courbe montre la pente et la rupture."
+      },
+      {
+       "t": "Dire que la France est stable : 10 900 €, puis 10 971 €",
+       "c": 2,
+       "e": "Deux nombres presque égaux : un graphique n’ajoute rien."
+      },
+      {
+       "t": "Comparer le taux de retard de trois transporteurs",
+       "c": 0,
+       "e": "Trois catégories, une mesure. Écrivez aussi le nombre de livraisons : 2 retards sur 4 pèse peu."
+      },
+      {
+       "t": "Montrer si les réclamations augmentent de mois en mois depuis un an",
+       "c": 1,
+       "e": "Douze points dans le temps : une courbe."
+      }
+     ]
+    },
+    {
+     "id": "m4s8e",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Les factures à relancer",
+     "consigne": "Paul : « Nous sommes le 15 avril 2027. Dites-moi qui est en retard. » Une facture est en retard si elle est « À payer » et si son échéance est passée avant le 15 avril. Pour les jours de retard, soustrayez simplement les deux dates.",
+     "fichier": "factures-ouvertes.csv",
+     "colonnes": [
+      "Facture",
+      "Client",
+      "Pays",
+      "Statut",
+      "Échéance",
+      "Montant à régler (€)"
+     ],
+     "lignes": [
+      [
+       "FAC-2101",
+       "Épicerie Lutz",
+       "France",
+       "Payée",
+       "15/02/2027",
+       "189,90"
+      ],
+      [
+       "FAC-2102",
+       "Casa Verde",
+       "Espagne",
+       "Payée",
+       "18/02/2027",
+       "300,00"
+      ],
+      [
+       "FAC-2103",
+       "Hôtel du Parc",
+       "France",
+       "Payée",
+       "20/02/2027",
+       "131,66"
+      ],
+      [
+       "FAC-2104",
+       "Hôtel de la Doller",
+       "France",
+       "À payer",
+       "22/02/2027",
+       "412,72"
+      ],
+      [
+       "FAC-2105",
+       "Té y Más",
+       "Espagne",
+       "Payée",
+       "25/02/2027",
+       "360,00"
+      ],
+      [
+       "FAC-2106",
+       "Herboristería Sol",
+       "Espagne",
+       "Payée",
+       "26/02/2027",
+       "640,00"
+      ],
+      [
+       "FAC-2107",
+       "Bio Neudorf",
+       "France",
+       "Payée",
+       "01/03/2027",
+       "126,60"
+      ],
+      [
+       "FAC-2108",
+       "Hôtel Les Tilleuls",
+       "France",
+       "À payer",
+       "05/03/2027",
+       "227,88"
+      ],
+      [
+       "FAC-2109",
+       "Casa Verde",
+       "Espagne",
+       "Payée",
+       "08/03/2027",
+       "422,00"
+      ],
+      [
+       "FAC-2110",
+       "Épicerie Lutz",
+       "France",
+       "Payée",
+       "10/03/2027",
+       "84,40"
+      ],
+      [
+       "FAC-2111",
+       "Hôtel de la Doller",
+       "France",
+       "À payer",
+       "12/03/2027",
+       "316,50"
+      ],
+      [
+       "FAC-2112",
+       "Té y Más",
+       "Espagne",
+       "Payée",
+       "16/03/2027",
+       "312,00"
+      ],
+      [
+       "FAC-2113",
+       "Hôtel du Parc",
+       "France",
+       "Payée",
+       "19/03/2027",
+       "113,94"
+      ],
+      [
+       "FAC-2114",
+       "Bio Neudorf",
+       "France",
+       "Payée",
+       "22/03/2027",
+       "197,50"
+      ],
+      [
+       "FAC-2115",
+       "Herboristería Sol",
+       "Espagne",
+       "À payer",
+       "26/03/2027",
+       "516,00"
+      ],
+      [
+       "FAC-2116",
+       "Casa Verde",
+       "Espagne",
+       "Payée",
+       "01/04/2027",
+       "240,00"
+      ],
+      [
+       "FAC-2117",
+       "Hôtel Les Tilleuls",
+       "France",
+       "À payer",
+       "03/04/2027",
+       "274,30"
+      ],
+      [
+       "FAC-2118",
+       "Épicerie Lutz",
+       "France",
+       "Payée",
+       "08/04/2027",
+       "164,58"
+      ],
+      [
+       "FAC-2119",
+       "Té y Más",
+       "Espagne",
+       "À payer",
+       "12/04/2027",
+       "360,00"
+      ],
+      [
+       "FAC-2120",
+       "Bio Neudorf",
+       "France",
+       "À payer",
+       "15/04/2027",
+       "213,64"
+      ],
+      [
+       "FAC-2121",
+       "Casa Verde",
+       "Espagne",
+       "À payer",
+       "19/04/2027",
+       "288,00"
+      ],
+      [
+       "FAC-2122",
+       "Herboristería Sol",
+       "Espagne",
+       "À payer",
+       "24/04/2027",
+       "343,00"
+      ],
+      [
+       "FAC-2123",
+       "Hôtel du Parc",
+       "France",
+       "À payer",
+       "29/04/2027",
+       "131,66"
+      ],
+      [
+       "FAC-2124",
+       "Hôtel de la Doller",
+       "France",
+       "À payer",
+       "30/04/2027",
+       "158,25"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Combien de factures sont en retard ?",
+       "r": 6,
+       "tol": 0,
+       "pieges": [
+        {
+         "v": 11,
+         "m": "Ce sont toutes les factures à payer. Certaines ne sont pas encore échues."
+        },
+        {
+         "v": 7,
+         "m": "FAC-2120 arrive à échéance le 15 avril : le client a encore la journée."
+        }
+       ],
+       "e": "Six factures. Avec NB.SI.ENS : statut « À payer » et échéance avant le 15 avril."
+      },
+      {
+       "l": "Montant total en retard",
+       "r": 2107.4,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 3241.95,
+         "m": "Vous avez inclus les factures qui ne sont pas encore échues."
+        },
+        {
+         "v": 2321.04,
+         "m": "Vous avez inclus FAC-2120, qui échoit aujourd’hui."
+        }
+       ],
+       "e": "2 107,40 €."
+      },
+      {
+       "l": "Quel est le retard le plus long, en jours ?",
+       "r": 52,
+       "tol": 0,
+       "u": "jours",
+       "pieges": [
+        {
+         "v": 59,
+         "m": "C’est FAC-2101, mais elle est payée."
+        },
+        {
+         "v": 51,
+         "m": "Vérifiez la soustraction : du 22 février au 15 avril."
+        }
+       ],
+       "e": "FAC-2104, échue le 22 février : 6 jours jusqu’au 28 février, 31 en mars, 15 en avril."
+      },
+      {
+       "l": "Combien d’euros le client le plus préoccupant doit-il, factures non échues comprises ?",
+       "r": 887.47,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 729.22,
+         "m": "C’est seulement la part en retard. Il y a aussi une facture à venir."
+        },
+        {
+         "v": 859,
+         "m": "Herboristería Sol doit 859 €, mais une seule facture a un retard, de 20 jours. Un autre client a deux retards de plus de 30 jours."
+        }
+       ],
+       "e": "Hôtel de la Doller : 412,72 + 316,50 + 158,25 = 887,47 €. Et souvenez-vous de jeudi : ses achats ont reculé de 40 %. Deux signaux sur le même client."
+      }
+     ]
+    },
+    {
+     "id": "m4s8f",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "La règle de couleur",
+     "consigne": "Créez la règle pour les factures de plus de 30 jours de retard. Le tableau est en A2:F25 ; la date du jour est en J1. Colonnes : **D** Statut, **E** Échéance.",
+     "document": {
+      "de": "Paul Weiss",
+      "objet": "Couleurs",
+      "texte": "Je veux voir en rouge, sur toute la ligne, les factures à payer dont l’échéance est dépassée de plus de 30 jours.\n\nPas les payées. Pas les autres. Et sans devoir changer la règle tous les matins."
+     },
+     "ecran": "Mise en forme conditionnelle, nouvelle règle",
+     "bouton": "Appliquer",
+     "champs": [
+      {
+       "l": "Appliquer à la plage",
+       "r": [
+        "A2:F25",
+        "$A$2:$F$25",
+        "=$A$2:$F$25"
+       ],
+       "e": "Toute la ligne, donc toutes les colonnes, mais pas les titres."
+      },
+      {
+       "l": "Formule de la règle",
+       "o": [
+        "=ET($D2=\"À payer\";$J$1-$E2>30)",
+        "=ET(D2=\"À payer\";J1-E2>30)",
+        "=OU($D2=\"À payer\";$J$1-$E2>30)"
+       ],
+       "e": "ET : les deux conditions à la fois. $D et $E : chaque cellule de la ligne regarde les bonnes colonnes."
+      },
+      {
+       "l": "Pour que la date change seule, J1 contient",
+       "r": [
+        "=AUJOURDHUI()"
+       ],
+       "e": "AUJOURDHUI() renvoie la date du jour à chaque ouverture. Pour un document à archiver, écrivez plutôt une date fixe."
+      },
+      {
+       "l": "Combien de lignes deviennent rouges au 15 avril ?",
+       "n": 3,
+       "tol": 0,
+       "e": "FAC-2104 (52 jours), FAC-2108 (41 jours) et FAC-2111 (34 jours)."
+      }
+     ]
+    },
+    {
+     "id": "m4s8g",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "Le graphique dit autre chose",
+     "consigne": "Karim a écrit ce commentaire sous son graphique. Comparez avec les données et trouvez les quatre erreurs.",
+     "document": {
+      "de": "Données du graphique",
+      "objet": "Livraisons de mars par transporteur",
+      "texte": "Cigogne Fret : 11 livraisons, 0 retard. France uniquement.\n\nPyrénéa : 11 livraisons, 5 retards. Espagne uniquement.\n\nRapidis : 4 livraisons, 2 retards. France uniquement."
+     },
+     "texte": "Taux de retard par transporteur, mars\n\nCigogne Fret est {{toujours ponctuel|à l’heure sur ses 11 livraisons de mars|« Toujours » dépasse les données : on a un mois, pas toute l’histoire.}}. Pyrénéa livre en retard dans {{5 % des cas|45 % des cas|5 retards sur 11 livraisons, soit 45,5 %. Cinq est un nombre, pas un pourcentage.}}.\n\nAvec 50 % de retards, Rapidis est {{clairement le pire transporteur|à surveiller|Deux retards sur quatre livraisons : l’échantillon est trop petit pour un classement.}}.\n\nPyrénéa est moins fiable que Cigogne Fret {{sur les mêmes trajets|sur des trajets différents|L’un va en Espagne, l’autre reste en France. La distance peut expliquer une partie de l’écart.}}."
+    },
+    {
+     "id": "m4s8h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une couleur doit déclencher une action ; sinon, on l’enlève.",
+      "Barres pour comparer, courbe pour suivre dans le temps, phrase pour un seul chiffre.",
+      "50 % de quatre livraisons : on donne toujours le nombre avec le pourcentage."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4s9",
+   "jour": "Jeudi",
+   "titre": "Constat, cause, action",
+   "couleur": "vert",
+   "gommette": "enveloppe",
+   "resume": "Contrôler un tableau, puis écrire la synthèse que Claire peut transmettre telle quelle.",
+   "etapes": [
+    {
+     "id": "m4s9a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4s9b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Trois phrases que Claire peut utiliser",
+     "texte": [
+      "Claire n’attend pas un tableau commenté ligne par ligne. Elle veut décider. Votre commentaire tient en trois temps.",
+      "- **Constat** : un fait chiffré. « Nuit calme recule de 36 % en mars. »\n- **Cause possible** : ce qui peut l’expliquer, avec le bon degré de certitude.\n- **Action** : qui fait quoi, pour quand.",
+      "## Doser la certitude",
+      "- Sûr : « s’explique par », « est dû à ».\n- Probable : « s’explique sans doute en grande partie par ».\n- À vérifier : « pourrait être lié à », « coïncide avec ».",
+      "==Deux événements au même moment ne prouvent pas que l’un cause l’autre.== Une rupture de stock et une chute des ventes la même semaine : lien très probable. Une nouvelle photo sur le site et une hausse : simple coïncidence, jusqu’à preuve du contraire.",
+      "## Cinq contrôles avant d’envoyer",
+      "- Le total est-il égal à un total connu ?\n- L’ordre de grandeur est-il plausible ?\n- Les sous-totaux sont-ils comptés deux fois ?\n- Période, HT ou TTC, périmètre : est-ce écrit ?\n- Que ne dit pas cette donnée ?",
+      "> Avant : « Les ventes sont mauvaises à cause de Nuit calme. »\n> Après : « Les ventes reculent de 14 %. La baisse vient uniquement de Nuit calme, en rupture deux semaines sur quatre. »"
+     ]
+    },
+    {
+     "id": "m4s9c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Jusqu’où peut-on affirmer ?",
+     "q": [
+      {
+       "q": "Un produit est en rupture deux semaines, et ses ventes chutent ces deux semaines-là. Vous écrivez :",
+       "o": [
+        "« La baisse s’explique sans doute en grande partie par la rupture. »",
+        "« La baisse n’a aucun rapport établi avec la rupture. »",
+        "« La baisse prouve que les clients se lassent du produit. »"
+       ],
+       "e": "Le mécanisme est clair et les dates coïncident. « En grande partie » laisse la place à d’autres causes."
+      },
+      {
+       "q": "On a changé la photo d’un produit lundi. Les ventes montent de 5 % cette semaine. Vous écrivez :",
+       "o": [
+        "« La hausse coïncide avec la nouvelle photo ; à suivre sur un mois. »",
+        "« La nouvelle photo a fait monter les ventes de 5 %. »",
+        "« Rien ne permet de dire que les ventes ont vraiment bougé. »"
+       ],
+       "e": "5 % sur une semaine peut être le hasard. « Coïncide avec » décrit sans affirmer."
+      },
+      {
+       "q": "Votre total est exactement le double de celui de la comptabilité. Vous cherchez d’abord :",
+       "o": [
+        "des sous-totaux comptés avec le détail",
+        "une TVA ajoutée d’un seul côté",
+        "une grosse commande oubliée"
+       ],
+       "e": "Un écart de TVA serait de 5,5 % ; une commande oubliée donnerait un écart quelconque."
+      },
+      {
+       "q": "Quelle phrase contient une vraie action ?",
+       "o": [
+        "« J’envoie la liste à Inès avant mardi midi. »",
+        "« Il faudrait surveiller le stock de près. »",
+        "« Le stock doit être mieux géré à l’avenir. »"
+       ],
+       "e": "Qui, quoi, quand. « Il faudrait » ne désigne personne."
+      }
+     ]
+    },
+    {
+     "id": "m4s9d",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Huit semaines de boutique en ligne",
+     "consigne": "Claire : « La boutique en ligne a baissé en mars. Tu peux me dire pourquoi ? » Le fichier vient du site, en TTC, hors frais de port. Regardez-le bien avant d’additionner.",
+     "fichier": "boutique-8-semaines.csv",
+     "colonnes": [
+      "Mois",
+      "Semaine",
+      "Produit",
+      "Remarque",
+      "Boîtes",
+      "Ventes TTC (€)"
+     ],
+     "lignes": [
+      [
+       "Février",
+       "S5",
+       "Tisane des Vosges",
+       "",
+       "62",
+       "365,80"
+      ],
+      [
+       "Février",
+       "S5",
+       "Verveine-menthe",
+       "",
+       "48",
+       "264,00"
+      ],
+      [
+       "Février",
+       "S5",
+       "Nuit calme",
+       "",
+       "70",
+       "483,00"
+      ],
+      [
+       "Février",
+       "S6",
+       "Tisane des Vosges",
+       "",
+       "58",
+       "342,20"
+      ],
+      [
+       "Février",
+       "S6",
+       "Verveine-menthe",
+       "",
+       "50",
+       "275,00"
+      ],
+      [
+       "Février",
+       "S6",
+       "Nuit calme",
+       "",
+       "74",
+       "510,60"
+      ],
+      [
+       "Février",
+       "S7",
+       "Tisane des Vosges",
+       "",
+       "65",
+       "383,50"
+      ],
+      [
+       "Février",
+       "S7",
+       "Verveine-menthe",
+       "",
+       "47",
+       "258,50"
+      ],
+      [
+       "Février",
+       "S7",
+       "Nuit calme",
+       "",
+       "72",
+       "496,80"
+      ],
+      [
+       "Février",
+       "S8",
+       "Tisane des Vosges",
+       "",
+       "60",
+       "354,00"
+      ],
+      [
+       "Février",
+       "S8",
+       "Verveine-menthe",
+       "",
+       "51",
+       "280,50"
+      ],
+      [
+       "Février",
+       "S8",
+       "Nuit calme",
+       "",
+       "76",
+       "524,40"
+      ],
+      [
+       "Sous-total février",
+       "",
+       "",
+       "",
+       "733",
+       "4538,30"
+      ],
+      [
+       "Mars",
+       "S9",
+       "Tisane des Vosges",
+       "",
+       "63",
+       "371,70"
+      ],
+      [
+       "Mars",
+       "S9",
+       "Verveine-menthe",
+       "",
+       "49",
+       "269,50"
+      ],
+      [
+       "Mars",
+       "S9",
+       "Nuit calme",
+       "",
+       "71",
+       "489,90"
+      ],
+      [
+       "Mars",
+       "S10",
+       "Tisane des Vosges",
+       "",
+       "61",
+       "359,90"
+      ],
+      [
+       "Mars",
+       "S10",
+       "Verveine-menthe",
+       "",
+       "52",
+       "286,00"
+      ],
+      [
+       "Mars",
+       "S10",
+       "Nuit calme",
+       "Rupture",
+       "28",
+       "193,20"
+      ],
+      [
+       "Mars",
+       "S11",
+       "Tisane des Vosges",
+       "",
+       "66",
+       "389,40"
+      ],
+      [
+       "Mars",
+       "S11",
+       "Verveine-menthe",
+       "",
+       "50",
+       "275,00"
+      ],
+      [
+       "Mars",
+       "S11",
+       "Nuit calme",
+       "Rupture",
+       "19",
+       "131,10"
+      ],
+      [
+       "Mars",
+       "S12",
+       "Tisane des Vosges",
+       "",
+       "64",
+       "377,60"
+      ],
+      [
+       "Mars",
+       "S12",
+       "Verveine-menthe",
+       "",
+       "53",
+       "291,50"
+      ],
+      [
+       "Mars",
+       "S12",
+       "Nuit calme",
+       "",
+       "68",
+       "469,20"
+      ],
+      [
+       "Sous-total mars",
+       "",
+       "",
+       "",
+       "644",
+       "3904,00"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Total des ventes sur les huit semaines",
+       "r": 8442.3,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 16884.6,
+         "m": "Exactement le double ! Le fichier contient des lignes de sous-total : elles sont comptées en plus."
+        }
+       ],
+       "e": "4 538,30 + 3 904,00 = 8 442,30 €. Un résultat pile deux fois trop grand trahit presque toujours des sous-totaux."
+      },
+      {
+       "l": "Évolution des ventes de mars par rapport à février",
+       "r": -13.98,
+       "tol": 0.12,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 13.98,
+         "m": "Le calcul est bon, mais les ventes baissent : il manque le signe moins."
+        },
+        {
+         "v": -16.25,
+         "m": "Vous avez divisé par mars. On part de février."
+        }
+       ],
+       "e": "(3 904,00 − 4 538,30) ÷ 4 538,30 = − 14,0 %."
+      },
+      {
+       "l": "Évolution de Nuit calme",
+       "r": -36.3,
+       "tol": 0.15,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 36.3,
+         "m": "Il manque le signe moins : c’est une baisse."
+        },
+        {
+         "v": -56.99,
+         "m": "Vous avez divisé par mars."
+        }
+       ],
+       "e": "De 2 014,80 à 1 283,40 €, soit − 36,3 %."
+      },
+      {
+       "l": "Évolution des deux autres produits réunis",
+       "r": 3.85,
+       "tol": 0.12,
+       "u": "%",
+       "e": "De 2 523,50 à 2 620,60 € : + 3,8 %. La baisse vient donc uniquement de Nuit calme."
+      },
+      {
+       "l": "Si les semaines 10 et 11 avaient ressemblé à la moyenne de février (73 boîtes), combien de boîtes de Nuit calme aurait-on vendues en plus ?",
+       "r": 99,
+       "tol": 0,
+       "u": "boîtes",
+       "pieges": [
+        {
+         "v": 106,
+         "m": "C’est l’écart entre février et mars sur le mois entier. On demande seulement les semaines 10 et 11."
+        }
+       ],
+       "e": "2 × 73 − (28 + 19) = 99 boîtes, soit 683,10 €. C’est une estimation, pas un fait : dites-le."
+      }
+     ]
+    },
+    {
+     "id": "m4s9e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "La synthèse pour Claire",
+     "travail": "m4-synthese",
+     "nom": "Synthèse : la boutique en ligne en mars",
+     "consigne": "Écrivez la synthèse que Claire transmettra à la direction : constat, cause possible, action, et une limite de vos données. De 110 à 170 mots, chiffres arrondis.",
+     "aide": "Ventes TTC : 4 538,30 € en février, 3 904,00 € en mars (− 14,0 %). Nuit calme : 2 014,80 €, puis 1 283,40 € (− 36,3 %), en rupture en semaines 10 et 11. Autres produits : + 3,8 %. Manque estimé : 99 boîtes, environ 680 €. En semaine 12, Nuit calme remonte à 68 boîtes, contre 73 en moyenne en février. Le fichier ne dit pas combien de clients ont renoncé, ni s’ils sont revenus.",
+     "amorces": [
+      "Les ventes de la boutique en ligne reculent de…",
+      "Cette baisse vient uniquement de…",
+      "D’après notre estimation,…",
+      "Ces chiffres ne disent pas…"
+     ],
+     "min": 110,
+     "max": 170,
+     "verifs": [
+      "Le constat tient en une phrase chiffrée",
+      "La cause est formulée avec le bon degré de certitude",
+      "L’estimation est présentée comme une estimation",
+      "Une action, une personne, une date",
+      "Une limite des données est indiquée"
+     ],
+     "depart": "Objet : \n\nBonjour Claire,\n\n",
+     "modele": "Objet : Boutique en ligne : − 14 % en mars, une rupture en cause\n\nBonjour Claire,\n\nLes ventes de la boutique en ligne reculent de 14 % en mars : 3 904 € TTC, contre 4 538 € en février.\n\nCette baisse vient uniquement de Nuit calme (− 36 %). Les deux autres produits progressent même de près de 4 %.\n\nLa cause principale est sans doute la rupture de stock des semaines 10 et 11. Si le produit avait été disponible, nous aurions pu vendre une centaine de boîtes de plus, soit environ 680 €. C’est une estimation, fondée sur la moyenne de février. En semaine 12, les ventes sont presque revenues à leur niveau habituel.\n\nCes chiffres ne disent pas combien de clients ont renoncé à leur achat.\n\nJe propose un seuil d’alerte : dès que le stock descend sous deux semaines de ventes, Inès et moi recevons un message. Je lui en parle demain et je te confirme le seuil lundi.\n\nBonne journée,"
+    },
+    {
+     "id": "m4s9f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Prête pour la direction ?",
+     "travail": "m4-synthese",
+     "sujet": "synthèse écrite pour Claire, qui la transmettra à la direction. Données exactes : boutique en ligne, ventes TTC hors port, février 4 538,30 €, mars 3 904,00 € (− 14,0 %) ; Nuit calme 2 014,80 € puis 1 283,40 € (− 36,3 %), rupture en semaines 10 et 11 ; autres produits + 3,8 % ; manque estimé 99 boîtes, environ 683 € ; semaine 12 : 68 boîtes de Nuit calme contre 73 en moyenne en février. Le nombre de clients perdus est inconnu",
+     "criteres": {
+      "constat": "Constat chiffré et exact",
+      "cause": "Cause nuancée, sans fausse certitude",
+      "action": "Action précise et datée",
+      "limite": "Limite des données indiquée",
+      "francais": "Français professionnel"
+     }
+    },
+    {
+     "id": "m4s9g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Constat chiffré, cause possible, action datée.",
+      "Un total exactement doublé : je cherche des sous-totaux.",
+      "« Coïncide avec » décrit ; « est dû à » affirme."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4s10",
+   "jour": "Vendredi",
+   "titre": "Le test du recruteur",
+   "couleur": "rose",
+   "gommette": "theiere",
+   "resume": "Trente minutes, un fichier inconnu, puis il faut expliquer sa méthode.",
+   "etapes": [
+    {
+     "id": "m4s10a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4s10b",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Deux semaines, tout mélangé",
+     "n": 8
+    },
+    {
+     "id": "m4s10c",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Test Excel : 30 minutes",
+     "consigne": "Une entreprise fictive de vaisselle pour professionnels vous fait passer ce test. Mettez un minuteur sur 30 minutes. « Voici une semaine de ventes et notre tarif, à droite. Répondez aux six questions. Les commandes annulées ne comptent pas dans le chiffre d’affaires. » Lisez toutes les questions avant de commencer.",
+     "fichier": "test-recrutement.csv",
+     "colonnes": [
+      "Commande",
+      "Client",
+      "Statut",
+      "Article",
+      "Zone",
+      "Quantité",
+      "(vide)",
+      "Code tarif",
+      "Désignation",
+      "Prix HT (€)"
+     ],
+     "lignes": [
+      [
+       "V-5001",
+       "Hôtel Bellerive",
+       "Livrée",
+       "AS12",
+       "Nord",
+       "60",
+       "",
+       "AS12",
+       "Assiette 27 cm",
+       "6,90"
+      ],
+      [
+       "V-5002",
+       "Le Petit Zinc",
+       "Livrée",
+       "VE06",
+       "Est",
+       "120",
+       "",
+       "BO08",
+       "Bol 45 cl",
+       "4,20"
+      ],
+      [
+       "V-5003",
+       "Traiteur Aubin",
+       "Livrée",
+       "PL30",
+       "Est",
+       "24",
+       "",
+       "PL30",
+       "Plat 32 cm",
+       "14,50"
+      ],
+      [
+       "V-5004",
+       "Brasserie du Quai",
+       "Livrée",
+       "BO08",
+       "Nord",
+       "80",
+       "",
+       "TA04",
+       "Tasse 20 cl",
+       "3,80"
+      ],
+      [
+       "V-5005",
+       "Café Lumière",
+       "Livrée",
+       "TA04",
+       "Ouest",
+       "96",
+       "",
+       "VE06",
+       "Verre 30 cl",
+       "2,60"
+      ],
+      [
+       "V-5006",
+       "Hôtel Bellerive",
+       "Livrée",
+       "VE06",
+       "Nord",
+       "144",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5007",
+       "Le Petit Zinc",
+       "En cours",
+       "AS12",
+       "Est",
+       "48",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5008",
+       "Auberge du Lac",
+       "Livrée",
+       "BO08",
+       "Est",
+       "60",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5009",
+       "Traiteur Aubin",
+       "Livrée",
+       "AS12",
+       "Est",
+       "100",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5010",
+       "Café Lumière",
+       "Livrée",
+       "VE06",
+       "Ouest",
+       "72",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5011",
+       "Brasserie du Quai",
+       "En cours",
+       "PL30",
+       "Nord",
+       "18",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5012",
+       "Résidence Azalée",
+       "Livrée",
+       "TA04",
+       "Ouest",
+       "150",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5013",
+       "Hôtel Bellerive",
+       "Livrée",
+       "TA04",
+       "Nord",
+       "60",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5014",
+       "Auberge du Lac",
+       "Livrée",
+       "AS12",
+       "Est",
+       "40",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5015",
+       "Le Petit Zinc",
+       "Annulée",
+       "BO08",
+       "Est",
+       "50",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5015",
+       "Le Petit Zinc",
+       "Annulée",
+       "BO08",
+       "Est",
+       "50",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5016",
+       "Résidence Azalée",
+       "Livrée",
+       "AS12",
+       "Ouest",
+       "80",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5017",
+       "Traiteur Aubin",
+       "Livrée",
+       "VE06",
+       "Est",
+       "200",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5018",
+       "Café Lumière",
+       "En cours",
+       "BO08",
+       "Ouest",
+       "36",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5019",
+       "Brasserie du Quai",
+       "Livrée",
+       "AS12",
+       "Nord",
+       "72",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5020",
+       "Auberge du Lac",
+       "Livrée",
+       "PL30",
+       "Est",
+       "12",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5020",
+       "Auberge du Lac",
+       "Livrée",
+       "VE06",
+       "Est",
+       "48",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5021",
+       "Hôtel Bellerive",
+       "Livrée",
+       "BO08",
+       "Nord",
+       "90",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5022",
+       "Résidence Azalée",
+       "Annulée",
+       "VE06",
+       "Ouest",
+       "110",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5023",
+       "Café Lumière",
+       "Livrée",
+       "PL30",
+       "Ouest",
+       "10",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "V-5024",
+       "Brasserie du Quai",
+       "Livrée",
+       "VE06",
+       "Nord",
+       "160",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "champs": [
+      {
+       "l": "1. Combien de lignes en double faut-il supprimer ?",
+       "r": 1,
+       "tol": 0,
+       "pieges": [
+        {
+         "v": 2,
+         "m": "V-5020 contient deux articles différents : ce n’est pas un doublon."
+        }
+       ],
+       "e": "V-5015, présente deux fois à l’identique."
+      },
+      {
+       "l": "2. Combien de commandes restent, sans doublon ni commande annulée ?",
+       "r": 22,
+       "tol": 0,
+       "pieges": [
+        {
+         "v": 23,
+         "m": "Vous comptez des lignes. V-5020 en occupe deux."
+        },
+        {
+         "v": 24,
+         "m": "Vous avez gardé les commandes annulées."
+        }
+       ],
+       "e": "24 numéros différents, moins V-5015 et V-5022, annulées : 22."
+      },
+      {
+       "l": "3. Chiffre d’affaires HT, hors annulations",
+       "r": 7902.4,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 8398.4,
+         "m": "Vous avez gardé les commandes annulées."
+        },
+        {
+         "v": 8608.4,
+         "m": "Vous avez gardé le doublon et les commandes annulées."
+        }
+       ],
+       "e": "Prix par RECHERCHEV ou RECHERCHEX, montant par ligne, puis somme sans les annulations : 7 902,40 €."
+      },
+      {
+       "l": "4. Part de la zone Nord dans ce chiffre d’affaires",
+       "r": 36.75,
+       "tol": 0.15,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 34.58,
+         "m": "Votre total contient encore les commandes annulées."
+        }
+       ],
+       "e": "2 904,20 ÷ 7 902,40 = 36,8 %."
+      },
+      {
+       "l": "5. Chiffre d’affaires du premier client, hors annulations",
+       "r": 1558,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 1509.8,
+         "m": "C’est le deuxième client. Triez votre tableau croisé du plus grand au plus petit."
+        }
+       ],
+       "e": "Traiteur Aubin : 1 558,00 €, juste devant Brasserie du Quai (1 509,80 €)."
+      },
+      {
+       "l": "6. Montant HT des commandes encore « En cours »",
+       "r": 743.4,
+       "tol": 0.05,
+       "u": "€",
+       "e": "V-5007, V-5011 et V-5018 : 331,20 + 261,00 + 151,20 = 743,40 €."
+      }
+     ]
+    },
+    {
+     "id": "m4s10d",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "« Expliquez-moi comment vous avez fait »",
+     "qui": "Madame Costa, recruteuse",
+     "ton": 1.08,
+     "debit": 1,
+     "tours": [
+      {
+       "dit": "Merci pour votre test. Première question : votre chiffre d’affaires est de sept mille neuf cent deux euros quarante. Un autre candidat trouve huit mille six cent huit euros quarante. Qui a raison ?",
+       "o": [
+        "Le mien exclut deux annulations et un doublon. C’est sans doute l’origine de l’écart.",
+        "Le mien est juste, j’ai utilisé RECHERCHEV et vérifié toutes mes formules une à une.",
+        "Je ne sais pas, je n’ai pas vu son fichier."
+       ],
+       "e": "L’écart s’explique par des choix de méthode. Vous ne dites pas que l’autre est mauvais : vous montrez ce que vous avez exclu, et pourquoi."
+      },
+      {
+       "dit": "D’accord. Et comment avez-vous contrôlé votre résultat ?",
+       "o": [
+        "J’ai additionné les trois zones et j’ai retrouvé le total général.",
+        "J’ai relu mes formules et tout avait l’air correct.",
+        "Excel ne fait pas d’erreur de calcul, donc c’est bon."
+       ],
+       "e": "Un contrôle indépendant : arriver au même total par un autre chemin. Relire ne suffit pas."
+      },
+      {
+       "dit": "Vous avez combien d’années d’expérience sur Excel ?",
+       "o": [
+        "Je l’utilise depuis peu, mais chaque semaine : nettoyage, recherches, tableaux croisés.",
+        "Environ trois ans, surtout en entreprise, avec des tableaux assez complexes.",
+        "Très peu, je suis désolée, mais je suis motivée et j’apprends très vite."
+       ],
+       "e": "Vrai et précis. Inventer trois ans se découvre à la première question technique ; s’excuser vous dessert."
+      },
+      {
+       "dit": "Et si vous ne savez pas faire quelque chose que je vous demande ?",
+       "o": [
+        "Je cherche vingt minutes, puis je demande, en disant ce que j’ai déjà essayé.",
+        "Je demande tout de suite à un collègue, pour être sûre de ne pas me tromper.",
+        "Je trouve toujours une solution, je n’abandonne jamais."
+       ],
+       "e": "Autonome, mais pas bloquée trois heures en silence : c’est l’équilibre attendu d’une débutante."
+      },
+      {
+       "dit": "Très bien. Avez-vous une question ?",
+       "o": [
+        "Oui : quels tableaux devrais-je tenir à jour chaque semaine ?",
+        "Non, tout était très clair. Merci beaucoup pour votre temps.",
+        "Oui : est-ce que j’ai réussi le test, à votre avis ?"
+       ],
+       "e": "Vous parlez déjà du travail réel. Et la réponse vous dira si le poste est surtout du suivi ou de la vente."
+      }
+     ]
+    },
+    {
+     "id": "m4s10e",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Votre méthode en une minute",
+     "consigne": "Question classique : « Racontez-moi un fichier que vous avez nettoyé et analysé. » Répondez en une minute, à la première personne. Dites clairement qu’il s’agit d’un cas d’entraînement.",
+     "modele": "Dans ma formation, j’ai travaillé sur un export de trente-trois lignes de commandes, pour une entreprise fictive. Trois personnes l’avaient saisi. D’abord, j’ai gardé l’original et corrigé les noms des clients, parce que certains avaient deux ou trois orthographes. Ensuite, j’ai supprimé deux doublons et repéré un prix dix fois trop élevé. À la fin, mon total n’était pas celui du comptable. J’ai compris que nous comparions du hors taxes et du toutes taxes comprises. Depuis, je précise toujours la base de mes chiffres.",
+     "grille": [
+      "J’ai dit que c’était un cas d’entraînement",
+      "J’ai raconté dans l’ordre : situation, actions, résultat",
+      "J’ai cité au moins deux chiffres",
+      "J’ai terminé par ce que j’ai appris"
+     ]
+    },
+    {
+     "id": "m4s10f",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Mettre Excel dans vos candidatures",
+     "consigne": "Dans votre CV, remplacez « Excel » tout seul par une ligne vraie et précise, par exemple : « Excel : nettoyage de données, SI, SOMME.SI, RECHERCHEV, tableaux croisés dynamiques (cas pratiques) ». Puis envoyez une candidature, ou relancez celle qui attend depuis plus de dix jours."
+    },
+    {
+     "id": "m4s10g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan du module",
+     "points": [
+      "Je lis toutes les questions, je note mes hypothèses, je contrôle par un autre chemin.",
+      "J’explique mes choix : ce que j’ai exclu et pourquoi.",
+      "Mon suivi et ma synthèse sont dans mon portfolio."
+     ]
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "id": "m4c01",
+   "s": "m4s1",
+   "t": "un export",
+   "def": "Un fichier de données que l’on sort d’un logiciel pour l’utiliser ailleurs.",
+   "ex": "J’ai téléchargé l’export de mars."
+  },
+  {
+   "id": "m4c02",
+   "s": "m4s1",
+   "t": "SUPPRESPACE",
+   "def": "La fonction qui enlève les espaces en trop autour d’un texte.",
+   "ex": "=SUPPRESPACE(B2)"
+  },
+  {
+   "id": "m4c03",
+   "s": "m4s1",
+   "q": "Une cellule contient « 52 boîtes ». Que fait SOMME avec elle ?",
+   "a": "Elle l’ignore, sans message d’erreur : c’est du texte."
+  },
+  {
+   "id": "m4c04",
+   "s": "m4s1",
+   "q": "Le même numéro de commande apparaît deux fois. Que vérifiez-vous avant de supprimer ?",
+   "a": "Le produit et la quantité : c’est peut-être une commande de deux lignes."
+  },
+  {
+   "id": "m4c05",
+   "s": "m4s2",
+   "q": "Que change $J$1 par rapport à J1 quand on recopie une formule ?",
+   "a": "$J$1 reste fixe ; J1 se décale."
+  },
+  {
+   "id": "m4c06",
+   "s": "m4s2",
+   "t": "une référence absolue",
+   "def": "L’adresse d’une cellule qui ne change pas quand on recopie la formule.",
+   "ex": "Le taux de TVA est en $J$1."
+  },
+  {
+   "id": "m4c07",
+   "s": "m4s2",
+   "q": "« Livraison offerte dès 50 boîtes » : 50 est-il inclus ? Quel signe utilisez-vous ?",
+   "a": "Oui. >=50"
+  },
+  {
+   "id": "m4c08",
+   "s": "m4s2",
+   "t": "un ordre de grandeur",
+   "def": "Une valeur approximative qui donne une idée de la taille d’un chiffre.",
+   "ex": "En ordre de grandeur, c’est 3 000 € par an."
+  },
+  {
+   "id": "m4c09",
+   "s": "m4s3",
+   "q": "Quelle fonction compte les cellules qui remplissent un critère ?",
+   "a": "NB.SI"
+  },
+  {
+   "id": "m4c10",
+   "s": "m4s3",
+   "q": "Dans SOMME.SI, quels sont les trois éléments, dans l’ordre ?",
+   "a": "Où chercher, quoi chercher, quoi additionner."
+  },
+  {
+   "id": "m4c11",
+   "s": "m4s3",
+   "q": "Écrivez la formule : « Offert » si G2 vaut 50 ou plus, sinon « Payant ».",
+   "a": "=SI(G2>=50;\"Offert\";\"Payant\")"
+  },
+  {
+   "id": "m4c12",
+   "s": "m4s3",
+   "q": "7 retards, 26 commandes livrées, 28 commandes en tout. Quel dénominateur pour le taux de retard ?",
+   "a": "26 : une commande non livrée n’est ni à l’heure ni en retard."
+  },
+  {
+   "id": "m4c13",
+   "s": "m4s4",
+   "q": "Une part passe de 20 % à 25 %. Quelle phrase ?",
+   "a": "« Elle gagne 5 points. »"
+  },
+  {
+   "id": "m4c14",
+   "s": "m4s4",
+   "q": "Comment passe-t-on du TTC au HT avec une TVA de 5,5 % ?",
+   "a": "On divise par 1,055."
+  },
+  {
+   "id": "m4c15",
+   "s": "m4s4",
+   "q": "« Passer à 500 € » ou « passer de 500 € » : lequel donne le niveau d’arrivée ?",
+   "a": "Passer à 500 €"
+  },
+  {
+   "id": "m4c16",
+   "s": "m4s4",
+   "q": "Pourquoi ne fait-on pas la moyenne des évolutions de chaque client ?",
+   "a": "Un petit client y pèserait autant qu’un grand. On repart des totaux."
+  },
+  {
+   "id": "m4c17",
+   "s": "m4s5",
+   "t": "le périmètre",
+   "def": "Ce que l’on inclut ou non dans un chiffre : quels clients, quels pays, quels produits.",
+   "ex": "Comparons à périmètre égal."
+  },
+  {
+   "id": "m4c18",
+   "s": "m4s5",
+   "q": "Deux services trouvent deux totaux différents. Que compare-t-on d’abord ?",
+   "a": "La base : HT ou TTC, période, clients inclus."
+  },
+  {
+   "id": "m4c19",
+   "s": "m4s5",
+   "t": "au temps pour moi",
+   "def": "Expression orale pour reconnaître sa propre erreur.",
+   "ex": "Au temps pour moi, j’avais oublié la TVA."
+  },
+  {
+   "id": "m4c20",
+   "s": "m4s6",
+   "q": "Quel mot termine une RECHERCHEV pour exiger le code exact ?",
+   "a": "FAUX"
+  },
+  {
+   "id": "m4c21",
+   "s": "m4s6",
+   "q": "Que veut dire #N/A après une recherche ?",
+   "a": "La valeur cherchée n’a pas été trouvée."
+  },
+  {
+   "id": "m4c22",
+   "s": "m4s6",
+   "q": "Citez un avantage de RECHERCHEX sur RECHERCHEV.",
+   "a": "Exacte par défaut ; elle peut chercher vers la gauche ; elle prévoit un texte si rien n’est trouvé."
+  },
+  {
+   "id": "m4c23",
+   "s": "m4s6",
+   "t": "un tarif",
+   "def": "La liste officielle des prix d’une entreprise.",
+   "ex": "Le prix du vrac n’est pas encore dans la liste."
+  },
+  {
+   "id": "m4c24",
+   "s": "m4s7",
+   "t": "un tableau croisé dynamique",
+   "def": "L’outil qui regroupe une longue liste en un petit tableau, par catégorie. On l’abrège TCD.",
+   "ex": "Je l’ai fait par source et par type de client."
+  },
+  {
+   "id": "m4c25",
+   "s": "m4s7",
+   "q": "Citez les quatre zones d’un TCD.",
+   "a": "Lignes, colonnes, valeurs, filtres."
+  },
+  {
+   "id": "m4c26",
+   "s": "m4s7",
+   "q": "Votre TCD affiche 40 au lieu de 1 017,60 €. Que s’est-il passé ?",
+   "a": "Il compte les lignes au lieu d’additionner les montants."
+  },
+  {
+   "id": "m4c27",
+   "s": "m4s7",
+   "t": "actualiser",
+   "def": "Mettre à jour un tableau ou une page pour voir les données récentes.",
+   "ex": "Pense à actualiser le TCD avant la réunion."
+  },
+  {
+   "id": "m4c28",
+   "s": "m4s8",
+   "t": "la mise en forme conditionnelle",
+   "def": "Le réglage qui change la couleur d’une cellule selon une règle.",
+   "ex": "Les retards passent en rouge tout seuls."
+  },
+  {
+   "id": "m4c29",
+   "s": "m4s8",
+   "q": "Quel graphique pour une évolution sur huit semaines ?",
+   "a": "Une courbe"
+  },
+  {
+   "id": "m4c30",
+   "s": "m4s8",
+   "t": "une facture échue",
+   "def": "Une facture dont la date limite de paiement est passée.",
+   "ex": "Nous avons six factures échues."
+  },
+  {
+   "id": "m4c31",
+   "s": "m4s8",
+   "q": "« 50 % de retards » : quelle information manque ?",
+   "a": "Le nombre de livraisons. 2 sur 4, ce n’est pas 200 sur 400."
+  },
+  {
+   "id": "m4c32",
+   "s": "m4s9",
+   "q": "Citez les trois temps d’un commentaire de chiffres.",
+   "a": "Constat, cause possible, action."
+  },
+  {
+   "id": "m4c33",
+   "s": "m4s9",
+   "t": "coïncider avec",
+   "def": "Se produire au même moment que quelque chose, sans preuve de cause.",
+   "ex": "La hausse coïncide avec la nouvelle photo."
+  },
+  {
+   "id": "m4c34",
+   "s": "m4s9",
+   "q": "Votre total est exactement le double du total attendu. Que cherchez-vous ?",
+   "a": "Des sous-totaux additionnés avec le détail."
+  },
+  {
+   "id": "m4c35",
+   "s": "m4s9",
+   "t": "un seuil d’alerte",
+   "def": "La limite à partir de laquelle on doit être prévenu.",
+   "ex": "On fixe la limite à deux semaines de stock."
+  },
+  {
+   "id": "m4c36",
+   "s": "m4s10",
+   "q": "« Quel est votre niveau d’Excel ? » Que dites-vous à la place de « moyen » ?",
+   "a": "Ce que je sais faire, et sur quel type de fichier."
+  },
+  {
+   "id": "m4c37",
+   "s": "m4s10",
+   "q": "Comment contrôler un total sans refaire le même calcul ?",
+   "a": "Y arriver par un autre chemin, par exemple en additionnant les zones."
+  },
+  {
+   "id": "m4c38",
+   "s": "m4s10",
+   "t": "une hypothèse de travail",
+   "def": "Un choix que l’on fait et que l’on écrit, quand une consigne n’est pas complète.",
+   "ex": "La mienne : les annulations ne comptent pas."
+  }
+ ],
+ "examen": [
+  {
+   "c": "m4c03",
+   "q": "Une colonne contient 20, 30 et « 10 boîtes ». Qu’affiche la SOMME ?",
+   "r": [
+    "50"
+   ],
+   "e": "« 10 boîtes » est du texte : 20 + 30 = 50."
+  },
+  {
+   "c": "m4c04",
+   "q": "CMD-1307 est sur deux lignes : Nuit calme, 50 boîtes, et Tisane des Vosges, 36 boîtes. Vous :",
+   "o": [
+    "gardez les deux lignes",
+    "supprimez la deuxième ligne",
+    "supprimez la plus petite quantité"
+   ],
+   "e": "Deux produits : une commande de deux lignes."
+  },
+  {
+   "c": "m4c05",
+   "q": "En B2, vous écrivez =A2*$D$1. Que devient la formule recopiée en B6 ?",
+   "r": [
+    "=A6*$D$1"
+   ],
+   "e": "A2 se décale de quatre lignes, D1 reste bloquée."
+  },
+  {
+   "c": "m4c07",
+   "q": "Écrivez la formule qui compte, dans G2:G29, les quantités de 50 ou plus.",
+   "r": [
+    "=NB.SI(G2:G29;\">=50\")", "=NB.SI($G$2:$G$29;\">=50\")"
+   ],
+   "e": "Le critère entier est entre guillemets."
+  },
+  {
+   "c": "m4c10",
+   "q": "Dans =SOMME.SI(C2:C29;\"France\";H2:H29), à quoi sert H2:H29 ?",
+   "o": [
+    "Ce sont les montants à additionner",
+    "C’est l’endroit où chercher « France »",
+    "C’est la liste des résultats à afficher"
+   ],
+   "e": "Où chercher, quoi chercher, quoi additionner."
+  },
+  {
+   "c": "m4c12",
+   "q": "Sur 40 commandes, 30 sont livrées, dont 6 en retard. Quel est le taux de retard sur les commandes livrées, en % ?",
+   "r": [
+    "20",
+    "20 %"
+   ],
+   "e": "6 ÷ 30 = 20 %."
+  },
+  {
+   "c": "m4c13",
+   "q": "Un produit pesait 30 % des ventes, il en pèse 36 %. Il gagne :",
+   "o": [
+    "6 points",
+    "6 %",
+    "36 points"
+   ],
+   "e": "Un écart entre deux pourcentages se dit en points."
+  },
+  {
+   "c": "m4c14",
+   "q": "Un montant TTC de 211 € contient une TVA de 5,5 %. Montant HT, en euros ?",
+   "r": [
+    "200",
+    "200 €"
+   ],
+   "e": "211 ÷ 1,055 = 200."
+  },
+  {
+   "c": "m4c20",
+   "q": "Une RECHERCHEV donne un prix faux, sans erreur, pour un code absent du tarif. Que manque-t-il ?",
+   "o": [
+    "FAUX en dernier argument",
+    "Des guillemets autour du code",
+    "Un tri du tarif par prix"
+   ],
+   "e": "Sans FAUX, la recherche est approximative."
+  },
+  {
+   "c": "m4c21",
+   "q": "Après une recherche, une cellule affiche #N/A. Que faites-vous ?",
+   "o": [
+    "Je cherche pourquoi ce code manque dans le tarif",
+    "J’écris zéro pour que le total fonctionne",
+    "Je recopie le prix de la ligne au-dessus"
+   ],
+   "e": "#N/A signale une valeur introuvable. Zéro cacherait le problème."
+  },
+  {
+   "c": "m4c25",
+   "q": "« Je veux le nombre de commandes par pays. » Dans un TCD, le pays va dans :",
+   "o": [
+    "les lignes",
+    "les valeurs",
+    "les filtres"
+   ],
+   "e": "Ce qui suit « par » va en lignes, ou en colonnes."
+  },
+  {
+   "c": "m4c29",
+   "q": "Vous voulez montrer la baisse des ventes d’un produit semaine après semaine. Vous choisissez :",
+   "o": [
+    "une courbe",
+    "un camembert",
+    "un tableau coloré"
+   ],
+   "e": "Une courbe montre une évolution dans le temps."
+  },
+  {
+   "c": "m4c18",
+   "q": "Vous avez 1 000 €, le comptable a 1 055 €. Première hypothèse ?",
+   "o": [
+    "Je suis en HT, il est en TTC",
+    "Il a compté une commande deux fois",
+    "J’ai oublié un client"
+   ],
+   "e": "5,5 % d’écart exactement : c’est la TVA des infusions."
+  },
+  {
+   "c": "m4c33",
+   "q": "Les ventes montent la semaine où le site change de couleur. Quelle phrase est honnête ?",
+   "o": [
+    "« La hausse coïncide avec le nouveau site. »",
+    "« Le nouveau site a fait monter les ventes. »",
+    "« La hausse est due au changement de couleur. »"
+   ],
+   "e": "Même moment ne veut pas dire même cause."
+  },
+  {
+   "c": "m4c36",
+   "q": "Quelle réponse convainc le mieux un recruteur sur Excel ?",
+   "o": [
+    "« Je nettoie un export et je fais un TCD. »",
+    "« Je suis très à l’aise avec tous les outils. »",
+    "« J’ai un niveau intermédiaire, je pense. »"
+   ],
+   "e": "Des actions vérifiables, pas un adjectif."
+  }
+ ]
+}

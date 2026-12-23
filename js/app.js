@@ -1,7 +1,8 @@
 import { S, garder, stockageOk, exporter, importer, effacer, jour, ecart, enLettres, cartesDues, ajouterCarte } from './store.js';
-import { $, $$, typo, esc, brut, norm, dire, taire, telecharger } from './outils.js';
+import { $, $$, typo, riche, esc, brut, norm, dire, taire, telecharger } from './outils.js';
 import { dessin } from './dessins.js';
 import { A, quiz, carteFaces, editerCV, apercuCV, tableauNiveaux } from './activites.js';
+import { editerCandidatures } from './simulateurs.js';
 import { ROLES, promptRole, blocIA, rendreRetour } from './tutrice.js';
 
 import * as sync from './sync.js';
@@ -10,7 +11,7 @@ const page = $('#page');
 let modules, contenus = {}, menage = [];
 
 const PHASES = [['rappel', 'Rappel', 8], ['lecon', 'Leçon', 9], ['mission', 'Mission', 14], ['tutrice', 'Tutrice', 7], ['bilan', 'Bilan', 2]];
-const seances = () => Object.values(contenus).flatMap(m => m.seances.map(s => ({ s, m })));
+const seances = () => modules.map(x => contenus[x.id]).filter(Boolean).flatMap(m => m.seances.map(s => ({ s, m })));
 const carte = id => { for (const m of Object.values(contenus)) { const c = m.cartes.find(c => c.id === id); if (c) return c; } };
 const finModule = m => m.seances.every(s => S.fait[s.id]) ? m.seances.map(s => S.fait[s.id]).sort().at(-1) : null;
 const pret = m => modules.find(x => x.id === m.id);
@@ -36,19 +37,20 @@ function accueil() {
   const alerte = !stockageOk ? '<p>Ce navigateur n’enregistre pas vos progrès. Quittez la navigation privée ou libérez de l’espace.</p>'
     : sync.etat.erreur ? `<p>${esc(sync.etat.erreur)} <a href="#/reglages">Voir les réglages</a></p>`
     : !sync.connecte() && Object.keys(S.fait).length >= 2 && (!S.sauvegarde || ecart(S.sauvegarde, auj) >= 7) ? '<p>Vos progrès n’existent que dans ce navigateur. <a href="#/reglages">Faire une copie de sauvegarde</a></p>' : '';
-  const semaine = m.seances.map(y => { const ok = S.fait[y.id], ouvert = ok || y === s; const dans = `${dessin(y.gommette)}<b>${esc(y.jour)}</b><span>${esc(y.titre)}</span>${ok ? '<em>Terminée</em>' : ''}`; return `<li class="${ok ? 'ok' : y === s && suite ? 'ici' : 'apres'}">${ouvert ? `<a href="#/seance/${y.id}">${dans}</a>` : `<div>${dans}</div>`}</li>`; }).join('');
+  const sem = Math.floor(i / 5), repos = [0, 6].includes(new Date().getDay());
+  const semaine = m.seances.slice(sem * 5, sem * 5 + 5).map(y => { const ok = S.fait[y.id], ouvert = ok || y === s; const dans = `${dessin(y.gommette)}<b>${esc(y.jour)}</b><span>${esc(y.titre)}</span>${ok ? '<em>Terminée</em>' : ''}`; return `<li class="${ok ? 'ok' : y === s && suite ? 'ici' : 'apres'}">${ouvert ? `<a href="#/seance/${y.id}">${dans}</a>` : `<div>${dans}</div>`}</li>`; }).join('');
   page.innerHTML = `
   ${alerte ? `<aside class="postit large">${alerte}</aside>` : ''}
   <section class="affiche ${s.couleur}">
     <div class="mots"><p class="salut">Bonjour${S.prenom ? ` ${brut(S.prenom)}` : ''} ! Nous sommes ${esc(enLettres(auj))}.</p>
-      <h1 tabindex="-1">${suite ? esc(s.titre) : 'Semaine terminée !'}</h1>
-      <p class="resume">${suite ? esc(s.resume) : 'Continuez vos cartes chaque jour : le module suivant arrive bientôt.'}</p>
+      <h1 tabindex="-1">${suite ? esc(s.titre) : 'Parcours terminé !'}</h1>
+      <p class="resume">${suite ? esc(s.resume) : 'Continuez vos cartes chaque jour : c’est ce qui garde vos acquis.'}</p>
       <a class="btn grand" href="${suite ? `#/seance/${s.id}` : '#/portfolio'}">${!suite ? 'Voir mes travaux' : enCours ? 'Reprendre la séance' : faitAuj ? 'Prendre de l’avance' : 'Commencer la séance'}</a>
       ${suite ? `<p class="duree">${esc(s.jour)}, séance ${i + 1} sur ${m.seances.length}, environ 40 minutes</p>` : ''}</div>
     ${scene(s.gommette)}
   </section>
-  ${faitAuj && suite ? '<p class="chapo">C’est fait pour aujourd’hui. Une nuit entre deux séances aide à retenir.</p>' : ''}
-  <section><h2>${esc(mod.titre)}</h2><ol class="semaine">${semaine}</ol></section>
+  ${faitAuj && suite ? '<p class="chapo">C’est fait pour aujourd’hui. Une nuit entre deux séances aide à retenir.</p>' : repos && suite ? '<p class="chapo">C’est le week-end : reposez-vous. Vos cartes suffisent, et la séance vous attend lundi.</p>' : ''}
+  <section><h2>${esc(mod.titre)}, semaine ${mod.sem[0] + sem}</h2><ol class="semaine">${semaine}</ol></section>
   <div class="suites">
     <section><h2>Mes rappels</h2><p>${dues ? `<strong>${dues} carte${dues > 1 ? 's' : ''}</strong> à revoir aujourd’hui.` : 'Aucune carte à revoir aujourd’hui.'}</p>${dues ? '<a class="btn clair" href="#/reviser">Réviser mes cartes</a>' : ''}</section>
     ${S.attente.length ? `<section><h2>Corrections en attente</h2><ul class="liens">${S.attente.map(id => { const z = etape(id); return z ? `<li><a href="#/correction/${id}">${esc(z.e.titre)}</a></li>` : ''; }).join('')}</ul></section>` : ''}
@@ -56,8 +58,8 @@ function accueil() {
   </div>`;
 }
 // Un grand dessin et ses compagnons
-const COMPAGNONS = { tasse: ['citron', 'fleur'], oiseau: ['telephone', 'enveloppe'], soleil: ['crayon', 'citron'], feuille: ['colis', 'tasse'], etoile: ['crayon', 'maison'] };
-const scene = nom => `<div class="scene" aria-hidden="true">${dessin(nom, 'g')}${COMPAGNONS[nom].map((n, i) => dessin(n, 'c' + (i + 1))).join('')}${[1, 2, 3, 4].map(i => dessin('mini', 'e' + i)).join('')}</div>`;
+const COMPAGNONS = { tasse: ['citron', 'fleur'], oiseau: ['telephone', 'enveloppe'], soleil: ['crayon', 'citron'], feuille: ['colis', 'tasse'], etoile: ['crayon', 'maison'], telephone: ['enveloppe', 'bulle'], crayon: ['etoile', 'enveloppe'], bulle: ['fleur', 'telephone'], theiere: ['citron', 'fleur'], maison: ['fleur', 'etoile'], enveloppe: ['crayon', 'etoile'], fleur: ['citron', 'tasse'], citron: ['theiere', 'fleur'], cible: ['etoile', 'crayon'], barres: ['cible', 'crayon'], colis: ['enveloppe', 'maison'] };
+const scene = nom => `<div class="scene" aria-hidden="true">${dessin(nom, 'g')}${(COMPAGNONS[nom] || ['fleur', 'citron']).map((n, i) => dessin(n, 'c' + (i + 1))).join('')}${[1, 2, 3, 4].map(i => dessin('mini', 'e' + i)).join('')}</div>`;
 function etape(id) { for (const { s, m } of seances()) { const e = s.etapes.find(e => e.id === id); if (e) return { e, s, m }; } }
 
 // ---------- Séance ----------
@@ -84,7 +86,7 @@ function seance(id) {
   };
   aller(n);
 }
-function monter(el, e, ctx) { A[e.type](el, e, { nettoyer: f => menage.push(f), ok() { }, attendre() { }, plusTard() { }, finir() { }, carte, ...ctx }); }
+function monter(el, e, ctx) { A[e.type](el, e, { nettoyer: f => menage.push(f), ok() { }, attendre() { }, plusTard() { }, finir() { }, carte, tout: seances, ...ctx }); }
 function nettoyer() { taire(); menage.splice(0).forEach(f => f()); }
 function haut() { scrollTo(0, 0); $('h1', page)?.focus({ preventScroll: true }); }
 
@@ -105,14 +107,14 @@ function parcours() {
     const m = contenus[x.id], e = etatModule(x), c = ['bleu', 'jaune', 'rouge', 'rose', 'vert', 'orange'][i % 6], d = ['tasse', 'telephone', 'bulle', 'colis', 'barres', 'maison', 'cible', 'enveloppe', 'crayon', 'etoile'][i];
     return `<li class="${m ? '' : 'futur'}"><div class="vignette ${c}">${dessin(d)}</div><div><p class="petit">Module ${i}. ${x.sem[0] === x.sem[1] ? `Semaine ${x.sem[0]}` : `Semaines ${x.sem[0]} à ${x.sem[1]}`}</p><h2>${esc(x.titre)}</h2><p>${esc(x.but)}</p><p><strong>À la fin :</strong> ${esc(x.livrable)}</p>
       <p class="tampon ${e.c || ''}">${esc(e.t)}</p>${e.examen ? `<a class="btn" href="#/examen/${x.id}">Passer l’examen</a>` : ''}
-      ${m ? `<ul class="liens">${m.seances.map((s, k) => { const ouvert = S.fait[s.id] || k === 0 || S.fait[m.seances[k - 1].id]; return `<li>${ouvert ? `<a href="#/seance/${s.id}">${esc(s.jour)} : ${esc(s.titre)}</a>` : `<span>${esc(s.jour)} : ${esc(s.titre)}</span>`}${S.fait[s.id] ? ' (terminée)' : ''}</li>`; }).join('')}</ul>${finModule(m) ? `<details><summary>Mon point de départ</summary>${tableauNiveaux(m)}</details>` : ''}` : ''}</div></li>`;
+      ${m ? `<details ${m.seances.some(s => !S.fait[s.id]) && (i === 0 || finModule(contenus[modules[i - 1].id])) ? 'open' : ''}><summary>${m.seances.length} séances</summary><ul class="liens">${m.seances.map((s, k) => { const ouvert = S.fait[s.id] || (k ? S.fait[m.seances[k - 1].id] : i === 0 || finModule(contenus[modules[i - 1].id])); return `<li>${ouvert ? `<a href="#/seance/${s.id}">${esc(s.jour)} : ${esc(s.titre)}</a>` : `<span>${esc(s.jour)} : ${esc(s.titre)}</span>`}${S.fait[s.id] ? ' (terminée)' : ''}${k % 5 === 4 && k + 1 < m.seances.length ? '</li><li class="saut-sem">' : ''}</li>`; }).join('')}</ul></details>${finModule(m) && m.competences ? `<details><summary>Mon point de départ</summary>${tableauNiveaux(m)}</details>` : ''}` : ''}</div></li>`;
   }).join('')}</ol>`;
 }
 function examen(id) {
   const x = modules.find(m => m.id === id), m = contenus[id];
   if (!m || !etatModule(x).examen) return introuvable('Cet examen n’est pas encore ouvert.');
   page.innerHTML = `<h1 tabindex="-1">Examen de mémoire</h1><p class="chapo">${esc(x.titre)}. ${m.examen.length} questions, sans vos notes. Il faut 80 % pour valider.</p><div class="act"></div>`;
-  quiz($('.act', page), m.examen, { reprise: false, fin: (j, n, rates) => {
+  quiz($('.act', page), m.examen, { cle: 'examen', reprise: false, fin: (j, n, rates) => {
     const acquis = j / n >= 0.8;
     S.examens[id] = { acquis, note: j / n, date: jour() };
     rates.forEach(q => { ajouterCarte(q.c); S.cartes[q.c].due = jour(1); }); garder();
@@ -122,17 +124,17 @@ function examen(id) {
 
 // ---------- Bureau ----------
 function bureau() {
-  const recus = seances().flatMap(({ s }) => s.etapes.filter(e => e.document || e.type === 'tableur' || (e.type === 'ecoute' && e.texte)).map(e => ({ s, e }))).filter(x => S.fait[x.s.id] || (S.pos[x.s.id] || 0) >= x.s.etapes.indexOf(x.e) && S.pos[x.s.id] !== undefined);
+  const recus = seances().flatMap(({ s }) => s.etapes.filter(e => e.document || e.documents || e.type === 'tableur' || (e.type === 'ecoute' && e.texte)).flatMap(e => e.documents ? e.documents.map(d => ({ s, e: { ...e, document: d, documents: null } })) : [{ s, e }])).filter(x => S.fait[x.s.id] || (S.pos[x.s.id] || 0) >= x.s.etapes.findIndex(z => z.id === x.e.id) && S.pos[x.s.id] !== undefined);
   const vus = new Set();
   const l = recus.filter(x => { const k = x.e.document?.objet || x.e.id; return !vus.has(k) && vus.add(k); });
   const envois = Object.entries(S.travaux).filter(([k, t]) => k !== 'cv' && t.v1);
   page.innerHTML = `<h1 tabindex="-1">Le bureau Brumelle</h1><p class="chapo">Tout ce que vous recevez et envoyez pendant les missions se range ici.</p>
-  <div class="bureau"><section><h2>Reçus</h2>${l.length ? l.map(({ s, e }) => e.document ? message(e.document.de, e.document.objet, e.document.texte) : e.type === 'ecoute' ? message('Karim Haddad', 'Message vocal, Casa Verde', S.fait[s.id] ? e.texte : 'La transcription apparaît quand la séance est terminée.') : `<article class="mail"><header><b>Claire Muller</b><span>${esc(e.titre)}</span></header><p><button class="btn clair" data-csv="${e.id}">Télécharger ${esc(e.fichier)}</button></p></article>`).join('') : '<p>Votre boîte est vide. Le premier message arrive pendant la séance de lundi.</p>'}</section>
+  <div class="bureau"><section><h2>Reçus</h2>${l.length ? l.map(({ s, e }) => e.document ? message(e.document.de, e.document.objet, e.document.texte) : e.type === 'ecoute' ? message(e.de || 'Message vocal', e.titre, S.fait[s.id] ? e.texte : 'La transcription apparaît quand la séance est terminée.') : `<article class="mail"><header><b>Claire Muller</b><span>${esc(e.titre)}</span></header><p><button class="btn clair" data-csv="${e.id}">Télécharger ${esc(e.fichier)}</button></p></article>`).join('') : '<p>Votre boîte est vide. Le premier message arrive pendant la séance de lundi.</p>'}</section>
   <section><h2>Envoyés</h2>${envois.length ? envois.map(([, t]) => message('Vous', t.nom, t.v2 || t.v1)).join('') : '<p>Vos réponses apparaîtront ici après votre première mission.</p>'}</section></div>
   <section class="equipe"><h2>L’équipe</h2><dl><div><dt>Claire Muller</dt><dd>Responsable commerciale et marketing. Elle aime les réponses courtes, avec des chiffres.</dd></div><div><dt>Karim Haddad</dt><dd>Commercial, France et Espagne. Il lit ses messages entre deux rendez-vous.</dd></div><div><dt>Inès Roth</dt><dd>Logistique. Donnez-lui toujours la référence, la quantité et la date.</dd></div></dl></section>`;
   $$('[data-csv]', page).forEach(b => b.onclick = () => { const { e } = etape(b.dataset.csv); telecharger(e.fichier, '\ufeff' + [e.colonnes, ...e.lignes].map(l => l.join(';')).join('\r\n'), 'text/csv;charset=utf-8'); });
 }
-const message = (de, objet, texte) => `<details class="mail"><summary><b>${esc(de)}</b><span>${esc(objet)}</span></summary>${texte.split('\n\n').map(p => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('')}</details>`;
+const message = (de, objet, texte) => `<details class="mail"><summary><b>${esc(de)}</b><span>${esc(objet)}</span></summary>${texte.split('\n\n').map(p => `<p>${riche(p).replace(/\n/g, '<br>')}</p>`).join('')}</details>`;
 
 // ---------- Tutrice ----------
 function tutrice(id) {
@@ -218,7 +220,12 @@ function introuvable(t = 'Cette page n’existe pas.') { page.innerHTML = `<h1 t
 const finesse = r => { const w = document.createTreeWalker(r, NodeFilter.SHOW_TEXT); for (let t; (t = w.nextNode());) { if (t.parentElement?.closest('textarea,pre,.texte,.cv')) continue; const v = typo(t.data); if (v !== t.data) t.data = v; } };
 new MutationObserver(l => l.forEach(m => m.addedNodes.forEach(n => n.nodeType === 1 && finesse(n)))).observe(page, { childList: true, subtree: true });
 
-const ROUTES = { '': accueil, seance, correction, reviser, parcours, examen, bureau, tutrice, lexique, portfolio, reglages };
+function candidatures() {
+  page.innerHTML = '<h1 tabindex="-1">Mes candidatures</h1><p class="chapo">Chaque offre, ce qu’elle demande, et où vous en êtes. Pensez à relancer après dix jours sans réponse.</p><div class="cands"></div>';
+  editerCandidatures($('.cands', page));
+}
+
+const ROUTES = { candidatures, '': accueil, seance, correction, reviser, parcours, examen, bureau, tutrice, lexique, portfolio, reglages };
 function router() {
   nettoyer();
   if (!sync.aChoisi()) { bienvenue(); document.title = 'Bienvenue | Brumelle'; haut(); return; }
@@ -230,6 +237,8 @@ function router() {
   $('.menu [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   haut();
 }
+
+page.addEventListener('click', ev => { const b = ev.target.closest('.mot'); if (b) { const d = b.nextElementSibling; d.hidden = !d.hidden; b.setAttribute('aria-expanded', !d.hidden); } });
 
 try {
   const lire = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f); return r.json(); };

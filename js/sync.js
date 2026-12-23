@@ -117,6 +117,7 @@ export function fusion(a, b) {
   par('examens', (x, y) => x.acquis !== y.acquis ? (x.acquis ? x : y) : x.date >= y.date ? x : y);
   const poids = t => JSON.stringify([t.v1, t.v2, t.champs]).length;
   par('travaux', (x, y) => !!x.v2 !== !!y.v2 ? (x.v2 ? x : y) : x.date !== y.date ? (x.date > y.date ? x : y) : poids(x) >= poids(y) ? x : y);
+  par('candidatures', (x, y) => (x.maj || '') >= (y.maj || '') ? x : y);
   r.attente = [...new Set([...(a.attente || []), ...(b.attente || [])])];
   const vus = new Set();
   r.histo = [...(a.histo || []), ...(b.histo || [])].filter(h => { const k = JSON.stringify([h.date, h.titre, h.retour]); return !vus.has(k) && vus.add(k); }).sort((x, y) => x.date < y.date ? 1 : x.date > y.date ? -1 : 0).slice(0, 60);

@@ -1,13 +1,12 @@
 // Chaque activité reçoit (el, e, ctx) et appelle ctx.ok() quand on peut continuer.
 import { S, garder, jour, enLettres, noter, cartesDues, ajouterCarte } from './store.js';
-import { $, $$, esc, brut, md, norm, mots, melanger, nombres, telecharger, dire, voixOk } from './outils.js';
+import { $, $$, esc, brut, md, norm, mots, melanger, nombres, telecharger, riche, estFormule, memeFormule } from './outils.js';
+import { documents, verdict, boutonsVoix, brancherVoix } from './communs.js';
+import { SIM } from './simulateurs.js';
 import { dessin } from './dessins.js';
 import { promptCorrection, blocIA } from './tutrice.js';
 
 const diag = (id, s, ok) => { if (s && !S.diag[id]) { S.diag[id] = { s, ok: !!ok }; garder(); } };
-const doc = d => d ? `<article class="mail"><header><b>${esc(d.de)}</b><span>${esc(d.objet)}</span></header>${d.texte.split('\n\n').map(p => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('')}</article>` : '';
-const verdict = (ok, t) => `<div class="verdict ${ok ? 'juste' : 'faux'}"><b>${ok ? 'C’est juste.' : 'Pas encore.'}</b> ${esc(t)}</div>`;
-
 export function carteFaces(id, ctx) {
   const perso = S.cartes[id], c = ctx.carte(id);
   if (perso?.r) return { r: perso.r, v: perso.v };
@@ -16,7 +15,7 @@ export function carteFaces(id, ctx) {
 }
 
 // ---------- Quiz (réutilisé par l'écoute et l'examen) ----------
-export function quiz(el, liste, { cle, diagnostic, reprise = true, fin }) {
+export function quiz(el, liste, { cle, diagnostic, reprise = true, enCartes, fin }) {
   const file = liste.map((q, i) => ({ q, i, neuf: true }));
   let justes = 0; const rates = [];
   const suivante = () => {
@@ -24,13 +23,14 @@ export function quiz(el, liste, { cle, diagnostic, reprise = true, fin }) {
     if (!x) return fin(justes, liste.length, rates);
     const { q, i, neuf } = x;
     const faits = liste.length - file.filter(f => f.neuf).length;
-    el.innerHTML = `<form class="question"><p class="petit">${neuf ? `Question ${faits} sur ${liste.length}` : 'On y revient'}</p><fieldset><legend>${esc(q.q)}</legend>${q.o
+    el.innerHTML = `<form class="question"><p class="petit">${neuf ? `Question ${faits} sur ${liste.length}` : 'On y revient'}</p><fieldset><legend>${esc(q.q)}</legend>${q.dit ? boutonsVoix() : ''}${q.o
       ? `<div class="choix">${melanger(q.o.map((o, n) => [o, n])).map(([o, n]) => `<button type="button" data-n="${n}">${esc(o)}</button>`).join('')}</div>`
       : `<div class="saisie"><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Votre réponse"><button class="btn">Vérifier</button></div>`}</fieldset><div role="status"></div></form>`;
     const f = $('form', el);
     f.onsubmit = ev => ev.preventDefault();
+    if (q.dit) brancherVoix(f, () => q.dit);
     const juger = ok => {
-      if (neuf) { if (ok) justes++; else rates.push(q); if (diagnostic) diag(`${cle}.${i}`, q.s, ok); }
+      if (neuf) { if (ok) justes++; else rates.push(q); if (diagnostic) diag(`${cle}.${i}`, q.s, ok); if (!ok && enCartes && !q.dit) ajouterCarte(`q-${q.cle || `${cle}.${i}`}`, { r: q.q + (q.o ? ` (${[...q.o].sort().join(' / ')})` : ''), v: `${q.o ? q.o[0] : q.r[0]}. ${q.e}` }); }
       if (!ok && reprise) file.push({ q, i, neuf: false });
       $$('button,input', f).forEach(b => b.disabled = true);
       $('[role=status]', f).innerHTML = verdict(ok, (!ok && q.r ? `Réponse : ${q.r[0]}. ` : '') + q.e) + `<button type="button" class="btn suite">${file.length ? 'Question suivante' : 'Terminer'}</button>`;
@@ -42,7 +42,7 @@ export function quiz(el, liste, { cle, diagnostic, reprise = true, fin }) {
     });
     else {
       const inp = $('input', f);
-      f.onsubmit = ev => { ev.preventDefault(); if (inp.value.trim() && !inp.disabled) juger(q.r.some(r => norm(r) === norm(inp.value))); };
+      f.onsubmit = ev => { ev.preventDefault(); if (inp.value.trim() && !inp.disabled) juger(q.r.some(estFormule) ? memeFormule(inp.value, q.r) : q.r.some(r => q.exact ? r === inp.value.replace(/\s/g, '').toLowerCase() : norm(r) === norm(inp.value))); };
       if (faits > 1 || !neuf) inp.focus({ preventScroll: true });
     }
   };
@@ -50,6 +50,19 @@ export function quiz(el, liste, { cle, diagnostic, reprise = true, fin }) {
 }
 
 export const A = {
+  ...SIM,
+  // Questions tirées des séances déjà terminées, les plus anciennes d'abord
+  melange(el, e, ctx) {
+    const poids = Object.fromEntries(ctx.tout().map(({ s, m }) => [s.id, m.id]));
+    const reserve = melanger(ctx.tout().filter(({ s }) => S.fait[s.id] && s.id !== ctx.seance?.id).flatMap(({ s }) => s.etapes.filter(x => x.type === 'quiz' && !x.document && !x.documents).flatMap(x => x.q.map((q, i) => ({ ...q, s: undefined, cle: `${x.id}.${i}`, seance: s.id })))));
+    const par = {}; reserve.forEach(q => (par[poids[q.seance]] ||= []).push(q));
+    const tas = Object.values(par), choix = [];
+    while (choix.length < (e.n || 8) && tas.some(t => t.length)) for (const t of tas) if (t.length && choix.length < (e.n || 8)) choix.push(t.pop());
+    if (!choix.length) { el.innerHTML = '<p>Rien à mélanger pour le moment.</p>'; return ctx.ok(); }
+    el.innerHTML = '<p>Des questions de toutes vos séances, dans le désordre. C’est plus difficile, et c’est pour cela que ça marche.</p><div class="zone"></div>';
+    quiz($('.zone', el), melanger(choix), { cle: 'mel', enCartes: true, fin: (j, n) => { $('.zone', el).innerHTML = `<div class="verdict juste"><b>${j} sur ${n} du premier coup.</b> ${j === n ? 'Votre mémoire tient bon.' : 'Les questions manquées reviendront dans vos cartes.'}</div>`; ctx.ok(true); } });
+  },
+
   info(el, e, ctx) { el.innerHTML = `<div class="lecture-page">${md(e.texte)}</div>`; ctx.ok(); },
 
   autoeval(el, e, ctx) {
@@ -61,8 +74,8 @@ export const A = {
   },
 
   quiz(el, e, ctx) {
-    el.innerHTML = `${e.intro ? `<p>${esc(e.intro)}</p>` : ''}${doc(e.document)}<div class="zone"></div>`;
-    quiz($('.zone', el), e.q, { cle: e.id, diagnostic: e.diag, fin: (j, n) => { $('.zone', el).innerHTML = `<div class="verdict juste"><b>${j} sur ${n} du premier coup.</b> ${j === n ? 'Rien à ajouter.' : 'Vous avez ensuite retrouvé les autres.'}</div>`; ctx.ok(true); } });
+    el.innerHTML = `${e.intro ? `<p>${esc(e.intro)}</p>` : ''}${documents(e)}<div class="zone"></div>`;
+    quiz($('.zone', el), e.q, { cle: e.id, diagnostic: e.diag, enCartes: !e.document && !e.documents, fin: (j, n) => { $('.zone', el).innerHTML = `<div class="verdict juste"><b>${j} sur ${n} du premier coup.</b> ${j === n ? 'Rien à ajouter.' : 'Les questions manquées reviendront dans vos cartes.'}</div>`; ctx.ok(true); } });
   },
 
   ecoute(el, e, ctx) {
@@ -115,7 +128,7 @@ export const A = {
     let reste = melanger(e.items.map((_, i) => i)), mis = [];
     if (reste.every((x, i) => x === i)) reste.reverse();
     const peindre = msg => {
-      el.innerHTML = `<p>${esc(e.consigne)}</p><ol class="pile">${mis.map((i, k) => `<li><button data-m="${k}" aria-label="Retirer : ${esc(e.items[i])}">${esc(e.items[i])}</button></li>`).join('') || '<li class="attend">Votre e-mail apparaîtra ici.</li>'}</ol><div class="blocs">${reste.map(i => `<button data-r="${i}">${esc(e.items[i])}</button>`).join('')}</div><div role="status">${msg || ''}</div>`;
+      el.innerHTML = `<p>${esc(e.consigne)}</p><ol class="pile">${mis.map((i, k) => `<li><button data-m="${k}" aria-label="Retirer : ${esc(e.items[i])}">${esc(e.items[i])}</button></li>`).join('') || '<li class="attend">Les blocs choisis apparaîtront ici.</li>'}</ol><div class="blocs">${reste.map(i => `<button data-r="${i}">${esc(e.items[i])}</button>`).join('')}</div><div role="status">${msg || ''}</div>`;
       $$('[data-r]', el).forEach(b => b.onclick = () => { reste = reste.filter(x => x !== +b.dataset.r); mis.push(+b.dataset.r); reste.length ? peindre() : verifier(); });
       $$('[data-m]', el).forEach(b => b.onclick = () => { reste.push(...mis.splice(+b.dataset.m, 1)); peindre(); });
     };
@@ -123,15 +136,17 @@ export const A = {
       const bon = mis.every((x, i) => x === i);
       if (bon) { peindre(verdict(true, e.e)); $$('button', el).forEach(b => b.disabled = true); return ctx.ok(true); }
       const n = mis.findIndex((x, i) => x !== i);
-      reste = melanger(mis.splice(n)); peindre(verdict(false, n ? `Les ${n > 1 ? `${n} premiers blocs sont bien placés` : 'premier bloc est bien placé'}. Reprenez à partir de là.`.replace('Les premier', 'Le premier') : 'Que voit-on en premier quand on reçoit un e-mail ?'));
+      reste = melanger(mis.splice(n)); peindre(verdict(false, n ? `Les ${n > 1 ? `${n} premiers blocs sont bien placés` : 'premier bloc est bien placé'}. Reprenez à partir de là.`.replace('Les premier', 'Le premier') : 'Ce n’est pas le premier bloc. Demandez-vous ce qui doit venir avant tout le reste.'));
     };
     peindre();
   },
 
   tableur(el, e, ctx) {
+    // Une colonne est numérique si la plupart de ses cellules remplies sont des nombres
+    const nombre = i => { const v = e.lignes.map(l => l[i]).filter(Boolean); return v.filter(x => /^-?[\d\s\u00a0\u202f]+([.,]\d+)?\s*[€%]?$/.test(x)).length > v.length / 2; };
     const csv = '\ufeff' + [e.colonnes, ...e.lignes].map(l => l.join(';')).join('\r\n');
     el.innerHTML = `<p>${esc(e.consigne)}</p><button class="btn clair dl">Télécharger ${esc(e.fichier)}</button>
-      <div class="defile" tabindex="0" role="region" aria-label="Tableau des commandes"><table><thead><tr>${e.colonnes.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${e.lignes.map(l => `<tr>${l.map((c, i) => `<td${i > 3 ? ' class="n"' : ''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+      <div class="defile" tabindex="0" role="region" aria-label="Tableau des commandes"><table><thead><tr>${e.colonnes.map((c, i) => `<th${nombre(i) ? ' class="n"' : ''}>${esc(c)}</th>`).join('')}</tr></thead><tbody>${e.lignes.map(l => `<tr>${l.map((c, i) => `<td${nombre(i) ? ' class="n"' : ''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
       <div class="champs">${e.champs.map((c, i) => `<form data-i="${i}"><label for="ch${i}">${esc(c.l)}</label><div class="saisie">${c.prefixe ? `<span>${c.prefixe}</span>` : ''}<input id="ch${i}" inputmode="decimal" autocomplete="off">${c.u ? `<span>${c.u}</span>` : ''}<button class="btn">Vérifier</button></div><div role="status"></div></form>`).join('')}</div>`;
     $('.dl', el).onclick = () => telecharger(e.fichier, csv, 'text/csv;charset=utf-8');
     let finis = 0;
@@ -143,7 +158,7 @@ export const A = {
         if (!v.length) { st.innerHTML = '<p class="souci">Écrivez un nombre.</p>'; return; }
         const pres = r => v.some(x => Math.abs(x - r) <= (r === c.r ? c.tol : 0.6 * Math.min(1, Math.abs(r) / 10)));
         const ok = pres(c.r); essais++;
-        if (essais === 1) diag(`${e.id}.${f.dataset.i}`, 'chiffres', ok);
+        if (essais === 1 && e.diag) diag(`${e.id}.${f.dataset.i}`, 'chiffres', ok);
         if (ok || essais === 3) {
           st.innerHTML = verdict(ok, c.e); $$('input,button', f).forEach(b => b.disabled = true);
           if (++finis === e.champs.length) ctx.ok(true);
@@ -165,7 +180,7 @@ export const A = {
   redaction(el, e, ctx) {
     const t = S.travaux[e.travail] ||= { nom: e.nom, module: ctx.module.id, v1: e.depart, date: jour() };
     const fige = !!t.v2;
-    el.innerHTML = `${doc(e.document)}<p>${esc(e.consigne)}</p>${e.aide ? `<aside class="postit"><p>${esc(e.aide)}</p></aside>` : ''}
+    el.innerHTML = `${documents(e)}<p>${riche(e.consigne)}</p>${e.aide ? `<aside class="postit"><p>${riche(e.aide)}</p></aside>` : ''}${e.amorces && !fige ? `<details><summary>Besoin d’un début de phrase ?</summary><div class="amorces">${e.amorces.map(a => `<button type="button">${esc(a)}</button>`).join('')}</div></details>` : ''}
       <label for="texte" class="petit">${fige ? 'Votre version 1 (la version 2 est dans le portfolio)' : 'Votre version 1, enregistrée automatiquement'}</label><textarea id="texte" rows="12" class="ecrire" ${fige ? 'readonly' : ''}>${brut(t.v1)}</textarea><p class="petit compte" role="status"></p>
       <fieldset class="verifs"><legend>Relisez-vous</legend>${e.verifs.map(v => `<label><input type="checkbox"><span>${esc(v)}</span></label>`).join('')}</fieldset>
       <button class="btn clair voir">J’ai fini : voir un exemple</button><div class="modele"></div>`;
@@ -177,9 +192,10 @@ export const A = {
     const maj = () => { if (compter() >= e.min * 0.7 && $$('.verifs input', el).every(c => c.checked)) ctx.ok(); else ctx.attendre('Atteignez la longueur demandée et cochez votre relecture.'); };
     $('#texte', el).oninput = ev => { t.v1 = ev.target.value; t.date = jour(); garder(); maj(); };
     $('.verifs', el).onchange = maj;
+    $$('.amorces button', el).forEach((b, i) => b.onclick = () => { const z = $('#texte', el); z.setRangeText(e.amorces[i].replace('…', '') + ' ', z.selectionStart, z.selectionEnd, 'end'); z.focus(); z.dispatchEvent(new Event('input', { bubbles: true })); });
     $('.voir', el).onclick = () => {
       $('.modele', el).innerHTML = compter() < e.min * 0.7 ? '<p class="souci" role="alert">Écrivez d’abord votre version : l’exemple vous aidera davantage ensuite.</p>'
-        : `<article class="mail"><header><b>Un exemple parmi d’autres</b><span>Repérez une idée à reprendre, sans recopier.</span></header>${e.modele.split('\n\n').map(p => `<p>${esc(p)}</p>`).join('')}</article>`;
+        : `<article class="mail"><header><b>Un exemple parmi d’autres</b><span>Repérez une idée à reprendre, sans recopier.</span></header>${e.modele.split('\n\n').map(p => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('')}</article>`;
     };
     if (fige) $$('.verifs input', el).forEach(c => c.checked = true);
     maj();
@@ -190,7 +206,7 @@ export const A = {
       <fieldset class="verifs"><legend>Réécoutez-vous et cochez ce qui est vrai</legend>${e.grille.map(v => `<label><input type="checkbox"><span>${esc(v)}</span></label>`).join('')}</fieldset>
       <details><summary>Écouter et lire un exemple</summary>${boutonsVoix()}<p>${esc(e.modele)}</p></details>
       <button class="btn clair fini">J’ai parlé à voix haute et je me suis évaluée</button>`;
-    brancherVoix($('details', el), () => e.modele);
+    brancherVoix($('details', el), () => e.modele, 0.92, 1, e.langue);
     $('.fini', el).onclick = ev => { ev.target.disabled = true; ctx.ok(true); };
     let r, flux, prises = 0;
     const st = $('.micro [role=status]', el), b = $('.rec', el);
@@ -298,7 +314,7 @@ export const A = {
 };
 
 // ---------- CV ----------
-const CV = [['nom', 'Nom et prénom', 1], ['contact', 'Ville, téléphone, e-mail', 1], ['titre', 'Poste visé', 1, 'Assistante commerciale bilingue français-espagnol'], ['profil', 'Profil en deux phrases', 3, 'Diplômée en marketing, je parle espagnol de naissance…'], ['experience', 'Expérience', 6, 'Créatrice de contenu, entreprise, dates\n- Créé …\n- Suivi …'], ['formation', 'Formation', 3, 'Diplôme (titre original), établissement, pays, année'], ['langues', 'Langues', 3, 'Espagnol : langue maternelle\nFrançais : B2'], ['outils', 'Outils', 2, 'Canva, Excel (bases)…']];
+const CV = [['nom', 'Nom et prénom', 1], ['contact', 'Ville, téléphone, e-mail', 1], ['titre', 'Poste visé', 1, 'Assistante commerciale bilingue français-espagnol'], ['profil', 'Profil en deux phrases', 3, 'Diplômée en marketing, je parle espagnol de naissance…'], ['experience', 'Expérience', 6, 'Créatrice de contenu, entreprise, dates\n- Créé …\n- Suivi …'], ['formation', 'Formation', 3, 'Diplôme (titre original), établissement, pays, année'], ['langues', 'Langues', 3, 'Espagnol : langue maternelle\nFrançais : B1, en progression'], ['outils', 'Outils', 2, 'Canva, Excel (bases)…']];
 export function texteCV() {
   const c = S.travaux.cv?.champs || {};
   return CV.filter(x => !['nom', 'contact'].includes(x[0]) && c[x[0]]).map(x => `${x[1].toUpperCase()}\n${c[x[0]]}`).join('\n\n');
@@ -324,16 +340,6 @@ export function tableauNiveaux(module) {
     const n = !l.length ? ['Pas encore mesuré', 'x'] : t >= 0.8 ? ['Déjà acquis', 'haut'] : t >= 0.5 ? ['À consolider', 'mi'] : ['À construire', 'bas'];
     return `<div><h3>${esc(v.nom)}</h3><div class="jauge" role="img" aria-label="${Math.round(t * 100)} % de réussite"><i class="${n[1]}" style="width:${Math.max(3, t * 100)}%"></i></div><p><strong>${n[0]}</strong>${l.length ? `, ${l.filter(d => d.ok).length} sur ${l.length}` : ''}${S.autoeval[k] ? `. Lundi, vous vous sentiez : ${ressenti[S.autoeval[k]].toLowerCase()}` : ''}.</p><p class="petit">${esc(v.suite)}</p></div>`;
   }).join('')}</div>`;
-}
-
-// ---------- Voix ----------
-const boutonsVoix = () => `<div class="voix"><button type="button" class="btn ecouter">Écouter</button><button type="button" class="btn clair lent">Plus lentement</button><span class="petit" role="status"></span></div>`;
-function brancherVoix(el, texte) {
-  const lire = v => {
-    if (!voixOk()) $('.voix [role=status]', el).textContent = 'Aucune voix française trouvée. Sur Mac : Réglages Système, Accessibilité, Contenu énoncé, puis ajoutez une voix française.';
-    dire(texte(), v);
-  };
-  $('.ecouter', el).onclick = () => lire(0.95); $('.lent', el).onclick = () => lire(0.7);
 }
 
 // Dictée : alignement mot à mot (plus longue sous-suite commune)

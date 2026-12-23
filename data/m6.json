@@ -1,0 +1,2655 @@
+{
+ "id": "m6",
+ "seances": [
+  {
+   "id": "m6s1",
+   "jour": "Lundi",
+   "titre": "Choisir, donc renoncer",
+   "couleur": "bleu",
+   "gommette": "cible",
+   "resume": "Passer au marketing et décider à qui Nuit calme doit parler en priorité.",
+   "etapes": [
+    {
+     "id": "m6s1r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6s1a",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Vos études, version française",
+     "intro": "Vous rejoignez l’équipe marketing de Claire. Vous connaissez les notions ; voyons si les mots français répondent aussi vite, avec leurs faux amis.",
+     "q": [
+      {
+       "q": "« La concurrence » désigne :",
+       "o": [
+        "les entreprises qui visent les mêmes clients",
+        "les compétences d’une équipe commerciale",
+        "les concours organisés par une marque"
+       ],
+       "e": "Attention au faux ami : « competencia » se dit « concurrence ». En français, une compétence est un savoir-faire."
+      },
+      {
+       "q": "Claire dit : « On fait une promo en mars. » Elle parle :",
+       "o": [
+        "d’une réduction de prix limitée dans le temps",
+        "d’une campagne de communication sans offre",
+        "d’un changement de poste dans l’équipe"
+       ],
+       "e": "Dans l’usage courant, « une promo » est une offre sur le prix. Pour parler de l’ensemble des messages, on dit « la communication »."
+      },
+      {
+       "q": "Quel terme désigne le total des ventes d’une entreprise sur une période ?",
+       "r": [
+        "chiffre d’affaires",
+        "le chiffre d’affaires",
+        "CA",
+        "le CA"
+       ],
+       "e": "Le chiffre d’affaires, écrit « CA ». « La facturation », en français, est surtout l’action d’émettre des factures."
+      },
+      {
+       "q": "Une marque réalise 12 % des ventes d’infusions du pays. Ces 12 % sont :",
+       "o": [
+        "sa part de marché",
+        "sa marge commerciale",
+        "son taux de conversion"
+       ],
+       "e": "Part de marché = ventes de la marque ÷ ventes totales du marché. La marge compare un prix de vente et un coût."
+      },
+      {
+       "q": "« Le cœur de cible », c’est :",
+       "o": [
+        "la partie de la cible à convaincre en priorité",
+        "la zone la plus visible d’une affiche",
+        "le client qui dépense le plus chaque année"
+       ],
+       "e": "On peut toucher une cible large, mais on construit le message pour son cœur."
+      },
+      {
+       "q": "Dans quel ordre travaille-t-on ?",
+       "o": [
+        "segmenter, cibler, positionner",
+        "cibler, positionner, segmenter",
+        "positionner, segmenter, cibler"
+       ],
+       "e": "On découpe le marché, on choisit un ou plusieurs groupes, puis on décide quelle place occuper dans leur esprit."
+      }
+     ]
+    },
+    {
+     "id": "m6s1b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un segment n’est utile que s’il change une décision",
+     "texte": [
+      "« Femmes de 30 à 50 ans » ressemble à une cible. Pourtant, deux femmes de 40 ans peuvent acheter la même infusion pour des raisons opposées : l’une pour sa soirée, l’autre pour l’offrir. ==C’est la raison d’achat qui sépare le mieux les groupes==, l’âge vient ensuite.",
+      "## Quatre questions avant de choisir",
+      "- **Est-il assez gros ?** Regardez le chiffre d’affaires, et aussi le nombre de clients.\n- **Progresse-t-il ?** Un gros segment qui recule demande une explication avant un budget.\n- **Peut-on l’atteindre ?** Un message, un canal, un coût raisonnable.\n- **Sommes-nous crédibles ?** Avons-nous un avantage réel pour ce groupe ?",
+      "## Cibler, c’est accepter une perte",
+      "Les autres clients pourront toujours acheter. Mais le message, le visuel et le budget seront pensés pour un seul groupe. Une cible qui ne fâche personne n’est souvent pas une cible.",
+      "## Pour le dire en réunion",
+      "- « Je recommande de **donner la priorité à**… »\n- « Ce segment **pèse** 22 % du chiffre d’affaires. »\n- « Je **laisse de côté**…, **pour l’instant**, parce que… »",
+      "> Trop vague : « Notre cible, ce sont les gens qui aiment les infusions. »\n> Utile : « Nous visons les personnes qui cherchent une boisson sans caféine pour leur fin de soirée. »"
+     ]
+    },
+    {
+     "id": "m6s1c",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Quatre segments, un seul budget",
+     "consigne": "Claire veut relancer Nuit calme et vous envoie les ventes de cette référence sur douze mois. Elle ne financera qu’une priorité. Calculez avant de vous faire une opinion.",
+     "fichier": "nuit-calme-segments.csv",
+     "colonnes": [
+      "Segment",
+      "Clients",
+      "Commandes",
+      "Année précédente (€ HT)",
+      "12 derniers mois (€ HT)"
+     ],
+     "lignes": [
+      [
+       "Particuliers, pour soi",
+       "420",
+       "780",
+       "14300",
+       "17160"
+      ],
+      [
+       "Particuliers, cadeau",
+       "310",
+       "341",
+       "12130",
+       "12617"
+      ],
+      [
+       "Hôtels indépendants",
+       "18",
+       "72",
+       "11520",
+       "14976"
+      ],
+      [
+       "Épiceries et boutiques",
+       "26",
+       "130",
+       "25170",
+       "23660"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Part des hôtels dans le chiffre d’affaires des 12 derniers mois",
+       "r": 21.9,
+       "tol": 0.15,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 2.3,
+         "m": "Vous avez calculé la part des hôtels dans le nombre de clients. Ici, on cherche leur part dans le chiffre d’affaires."
+        },
+        {
+         "v": 18.3,
+         "m": "Vous avez utilisé l’année précédente. Prenez la dernière colonne."
+        }
+       ],
+       "e": "14 976 ÷ 68 413 = 21,9 %, avec seulement 18 clients sur 774."
+      },
+      {
+       "l": "Évolution du chiffre d’affaires des épiceries (avec le signe moins si c’est une baisse)",
+       "r": -6,
+       "tol": 0.1,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 6,
+         "m": "Le chiffre est bon, mais c’est une baisse : ajoutez le signe moins."
+        },
+        {
+         "v": -6.4,
+         "m": "Vous avez divisé par la nouvelle valeur. On divise par la valeur de départ, 25 170."
+        }
+       ],
+       "e": "(23 660 − 25 170) ÷ 25 170 = − 6 %. Le plus gros segment est aussi le seul qui recule."
+      },
+      {
+       "l": "Nombre moyen de commandes par client, particuliers « pour soi »",
+       "r": 1.86,
+       "tol": 0.02,
+       "pieges": [
+        {
+         "v": 0.54,
+         "m": "La division est inversée. On cherche des commandes par client : commandes ÷ clients."
+        }
+       ],
+       "e": "780 ÷ 420 = 1,86. Pour les cadeaux, on trouve 1,1 : ces clients reviennent rarement."
+      },
+      {
+       "l": "Montant moyen d’une commande d’hôtel",
+       "r": 208,
+       "tol": 0.5,
+       "u": "€ HT",
+       "pieges": [
+        {
+         "v": 832,
+         "m": "832 €, c’est le montant par client et par an. Divisez par le nombre de commandes."
+        }
+       ],
+       "e": "14 976 ÷ 72 = 208 €, soit 40 boîtes à 5,20 €."
+      }
+     ]
+    },
+    {
+     "id": "m6s1d",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "Karim n’est pas convaincu",
+     "qui": "Karim Haddad",
+     "ton": 0.95,
+     "tours": [
+      {
+       "dit": "Nuit calme, tout le monde peut en boire. Pourquoi choisir une cible ?",
+       "o": [
+        "Tout le monde pourra l’acheter. Mais le budget ne paie qu’un bon message.",
+        "Tu as raison, avec un message très large, on touchera forcément plus de monde.",
+        "Parce que c’est la méthode : on segmente, on cible, puis on positionne."
+       ],
+       "e": "On répond à l’objection par une conséquence concrète. Réciter la méthode ne convainc pas un commercial."
+      },
+      {
+       "dit": "Alors les épiceries. C’est notre plus gros chiffre.",
+       "o": [
+        "C’est vrai, 23 660 €. Mais elles reculent de 6 %. Tu sais pourquoi ?",
+        "Elles reculent de 6 %, donc on arrête de s’en occuper cette année.",
+        "D’accord, le plus logique est toujours de choisir le plus gros segment."
+       ],
+       "e": "Vous reconnaissez le fait, vous ajoutez celui qui manque et vous demandez ce que Karim sait du terrain."
+      },
+      {
+       "dit": "Deux d’entre elles ont pris une marque moins chère. Et les hôtels ? J’en ai 18, c’est rien.",
+       "o": [
+        "18 clients, mais 832 € chacun par an, et + 30 %. On peut les appeler un par un.",
+        "C’est vrai, 18 clients, c’est trop peu pour justifier un vrai travail marketing.",
+        "Oui, mais chacun d’eux nous rapporte déjà plus qu’une épicerie en une année."
+       ],
+       "e": "14 976 ÷ 18 = 832 €. La troisième réponse est fausse : une épicerie rapporte en moyenne 910 € par an."
+      },
+      {
+       "dit": "OK. Tu attends quoi de moi ?",
+       "o": [
+        "Deux hôteliers prêts à me parler vingt minutes. Tu peux me donner les noms d’ici jeudi ?",
+        "Que tu me racontes tout ce que tu sais sur les hôtels, quand tu auras un moment.",
+        "Rien pour le moment, je voulais surtout te tenir au courant de notre réflexion."
+       ],
+       "e": "Une demande précise, une quantité, une date : Karim peut répondre entre deux rendez-vous."
+      }
+     ]
+    },
+    {
+     "id": "m6s1e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Votre recommandation à Claire",
+     "travail": "m6-ciblage",
+     "nom": "Recommandation de ciblage",
+     "consigne": "Claire hésite entre les particuliers qui achètent pour eux-mêmes et les hôtels. Les deux choix se défendent. Recommandez une priorité, dites ce que vous laissez de côté, et reconnaissez une limite. De 80 à 140 mots.",
+     "aide": "Pour soi : 420 clients, 17 160 €, + 20 %, 1,86 commande par client. Cadeau : 310 clients, 12 617 €, + 4 %. Hôtels : 18 clients, 14 976 €, + 30 %, 208 € par commande. Épiceries : 26 clients, 23 660 €, − 6 %.",
+     "amorces": [
+      "Je recommande de donner la priorité à…",
+      "Ce segment pèse… et progresse de…",
+      "Je laisse de côté…, pour l’instant, car…",
+      "La limite de ce choix :…"
+     ],
+     "min": 80,
+     "max": 140,
+     "verifs": [
+      "Ma recommandation est dans la première phrase",
+      "Deux chiffres exacts la justifient",
+      "J’écris ce que nous ne ferons pas",
+      "Je cite une limite ou une question ouverte"
+     ],
+     "depart": "Objet : \n\nBonjour Claire,\n\n",
+     "modele": "Objet : Nuit calme : priorité aux particuliers qui achètent pour eux\n\nBonjour Claire,\n\nJe recommande de donner la priorité aux particuliers qui achètent Nuit calme pour eux-mêmes. Ce segment pèse 17 160 €, soit un quart du chiffre d’affaires, et progresse de 20 % en un an. Surtout, ces clients reviennent : 1,86 commande par an, contre 1,1 pour les achats cadeaux.\n\nJe laisse de côté les épiceries, pour l’instant. Elles restent notre premier segment, mais elles reculent de 6 % et nous devons d’abord comprendre pourquoi.\n\nLa limite : les hôtels progressent encore plus vite (+ 30 %), avec 18 clients seulement. Je propose de les étudier en parallèle, par quelques entretiens, sans budget publicitaire.\n\nEs-tu d’accord avec cette priorité ?"
+    },
+    {
+     "id": "m6s1f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Claire peut-elle décider ?",
+     "travail": "m6-ciblage",
+     "sujet": "e-mail interne qui recommande un segment prioritaire pour l’infusion Nuit calme. Les choix « particuliers pour soi » et « hôtels » sont tous deux acceptables s’ils sont justifiés. Données exactes sur 12 mois : particuliers pour soi 420 clients, 780 commandes, 17 160 €, + 20 % ; cadeau 310 clients, 341 commandes, 12 617 €, + 4 % ; hôtels 18 clients, 72 commandes, 14 976 €, + 30 %, 208 € par commande ; épiceries 26 clients, 130 commandes, 23 660 €, − 6 %. Total 68 413 €",
+     "criteres": {
+      "decision": "Choix clair",
+      "preuves": "Chiffres exacts et utiles",
+      "renoncement": "Renoncement et limite",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m6s1z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Un segment est utile s’il change le message, le canal ou l’offre.",
+      "Taille, évolution, accès, crédibilité : quatre questions avant de cibler.",
+      "Une recommandation dit aussi ce qu’on ne fera pas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6s2",
+   "jour": "Mardi",
+   "titre": "« Et alors ? »",
+   "couleur": "jaune",
+   "gommette": "tasse",
+   "resume": "Transformer une caractéristique en bénéfice, sans promettre n’importe quoi.",
+   "etapes": [
+    {
+     "id": "m6s2r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6s2a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Vous devez comparer deux segments. Quelles quatre questions vous posez-vous ? Écrivez-les, puis appliquez-en une aux hôtels.",
+     "reponse": "Est-il assez gros ? Progresse-t-il ? Peut-on l’atteindre ? Sommes-nous crédibles ? Exemple : les hôtels progressent de 30 % et, avec 18 clients, on peut les appeler un par un."
+    },
+    {
+     "id": "m6s2b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le client n’achète pas un sachet",
+     "texte": [
+      "Une fiche produit décrit ce que le produit **est**. Un client achète ce que le produit **change** pour lui. Entre les deux, une question suffit : ==« Et alors ? »==",
+      "## Trois niveaux",
+      "- **La caractéristique** : un fait vérifiable. « Sachets sous enveloppe individuelle. »\n- **L’avantage** : ce que ce fait permet. « Chaque sachet reste propre et se pose n’importe où. »\n- **Le bénéfice** : ce que le client y gagne. « Vos chambres sont prêtes sans vaisselle ni vrac à gérer. »",
+      "Le même fait donne ==un bénéfice différent selon la cible==. Pour un particulier, cette enveloppe permet de glisser un sachet dans son sac.",
+      "## Le besoin vient du client",
+      "Un besoin s’écrit avec un verbe et ne contient jamais le produit. « Elle a besoin d’une infusion » n’apprend rien. « Elle cherche à marquer la fin de sa journée » ouvre des idées.",
+      "## La limite à ne pas franchir",
+      "Une infusion est un aliment. En France et dans l’Union européenne, on ne peut pas lui attribuer le pouvoir de prévenir, traiter ou guérir une maladie. Les autres promesses de santé sont encadrées. Au moindre doute, parlez du goût, du moment et du geste, puis ==faites valider==.",
+      "> Risqué : « Fini l’insomnie avec Nuit calme ! »\n> Mieux : « Tilleul, camomille, fleur d’oranger : la tasse qui ferme la journée. »"
+     ]
+    },
+    {
+     "id": "m6s2c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Fait, bénéfice ou phrase à jeter ?",
+     "consigne": "Karim a noté toutes ses phrases de vente sur Nuit calme. Classez-les avant de les utiliser.",
+     "cats": [
+      "Caractéristique",
+      "Bénéfice",
+      "À ne pas publier"
+     ],
+     "items": [
+      {
+       "t": "20 sachets par boîte, sans caféine",
+       "c": 0,
+       "e": "Deux faits vérifiables. Demandez-vous « et alors ? » : on peut en boire même tard."
+      },
+      {
+       "t": "Vous pouvez vous servir une tasse à 22 h sans penser au café",
+       "c": 1,
+       "e": "On parle de la soirée du client et de ce qu’il peut faire. Le fait « sans caféine » devient concret."
+      },
+      {
+       "t": "Supprime les insomnies en une semaine",
+       "c": 2,
+       "e": "L’insomnie est un trouble de santé : attribuer à un aliment le pouvoir de la traiter est interdit."
+      },
+      {
+       "t": "Mélangée et mise en sachets près de Strasbourg",
+       "c": 0,
+       "e": "C’est un fait. Il servira de preuve si le client cherche une marque locale."
+      },
+      {
+       "t": "Des plantes 100 % alsaciennes",
+       "c": 2,
+       "e": "Seul l’assemblage est fait en Alsace ; la fleur d’oranger vient d’ailleurs. Une origine inexacte est trompeuse."
+      },
+      {
+       "t": "Vos clients trouvent une attention dans leur chambre, sans travail en plus pour l’équipe",
+       "c": 1,
+       "e": "Un bénéfice pour l’hôtelier : image soignée et temps préservé."
+      },
+      {
+       "t": "Le seul moyen naturel de se détendre après le travail",
+       "c": 2,
+       "e": "« Le seul » est impossible à prouver. Un superlatif sans preuve fragilise tout le message."
+      }
+     ]
+    },
+    {
+     "id": "m6s2d",
+     "phase": "mission",
+     "type": "ecoute",
+     "titre": "Une objection rapportée par Karim",
+     "consigne": "Karim sort de l’Hôtel du Parc. Repérez ce que M. Klein dit, et ce qu’il veut vraiment.",
+     "texte": "Salut, c’est Karim. Je sors de chez monsieur Klein. Je lui ai parlé du tilleul, de la fleur d’oranger, de la boîte en carton recyclé… Il m’a coupé au bout d’une minute. Il m’a dit : « Votre recette, c’est votre affaire. Moi, j’ai quarante-deux chambres et une gouvernante qui n’a pas le temps. Le vrac, on a essayé, c’était sale partout. » Par contre, il a sorti son téléphone quand j’ai dit que des clients demandaient où acheter la boîte. Il veut deux ou trois lignes par écrit avant vendredi. Pas une brochure, hein. Merci !",
+     "q": [
+      {
+       "q": "Quel est le vrai problème de M. Klein ?",
+       "o": [
+        "Le temps et la propreté",
+        "Le prix et la qualité",
+        "Le goût et la recette"
+       ],
+       "e": "« Une gouvernante qui n’a pas le temps », « c’était sale partout ». Karim parlait de la recette, M. Klein pensait à l’organisation."
+      },
+      {
+       "q": "Combien de chambres a l’hôtel ?",
+       "r": [
+        "42",
+        "quarante deux",
+        "42 chambres"
+       ],
+       "e": "Quarante-deux chambres."
+      },
+      {
+       "q": "Quel argument a retenu son attention ?",
+       "o": [
+        "Des clients demandent où acheter la boîte",
+        "La boîte est en carton recyclé",
+        "La recette contient de la fleur d’oranger"
+       ],
+       "e": "« Il a sorti son téléphone » : un geste en dit parfois plus qu’un compliment."
+      },
+      {
+       "q": "Que faut-il lui envoyer ?",
+       "o": [
+        "Quelques lignes avant vendredi",
+        "Une brochure complète vendredi",
+        "Un devis détaillé dans la semaine"
+       ],
+       "e": "« Deux ou trois lignes par écrit avant vendredi. Pas une brochure. »"
+      }
+     ]
+    },
+    {
+     "id": "m6s2e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Un produit, deux messages",
+     "travail": "m6-benefices",
+     "nom": "Deux messages pour Nuit calme",
+     "consigne": "Écrivez deux textes courts : quelques lignes pour M. Klein, puis quelques lignes pour la page en ligne destinée aux particuliers. Le produit est le même, le bénéfice change. De 70 à 130 mots au total.",
+     "aide": "Faits autorisés : tilleul, camomille, fleur d’oranger ; sans caféine ; 20 sachets sous enveloppe individuelle ; assemblée près de Strasbourg ; carton recyclé. M. Klein : 42 chambres, gouvernante pressée, mauvais souvenir du vrac.",
+     "amorces": [
+      "Vos équipes…",
+      "Chaque sachet…",
+      "La journée est finie…",
+      "Une tasse pour…"
+     ],
+     "min": 70,
+     "max": 130,
+     "verifs": [
+      "Chaque texte commence par le client, pas par la recette",
+      "Chaque bénéfice s’appuie sur un fait",
+      "Aucune promesse de santé",
+      "Les deux textes ne sont pas interchangeables"
+     ],
+     "depart": "Pour M. Klein :\n\n",
+     "modele": "Pour M. Klein :\n\nVos chambres gagnent une attention du soir, sans travail supplémentaire pour votre gouvernante. Chaque sachet de Nuit calme est sous enveloppe individuelle : on le pose, on le remplace, rien à nettoyer. Et si un client souhaite retrouver l’infusion chez lui, il sait où l’acheter. Voulez-vous essayer sur dix chambres ?\n\nPour la page en ligne :\n\nL’ordinateur est fermé, la maison se calme. C’est le moment de faire chauffer l’eau. Tilleul, camomille, fleur d’oranger : Nuit calme est une infusion douce, sans caféine, que l’on peut se servir même tard. Mélangée près de Strasbourg, dans une boîte en carton recyclé. Vingt sachets, vingt fins de journée."
+    },
+    {
+     "id": "m6s2f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "La question « et alors ? »",
+     "travail": "m6-benefices",
+     "sujet": "deux textes courts pour la même infusion, Nuit calme : un pour un hôtelier pressé (42 chambres, manque de temps, le vrac était sale), un pour des particuliers en ligne. Faits autorisés seulement : tilleul, camomille, fleur d’oranger ; sans caféine ; 20 sachets sous enveloppe individuelle ; assemblée près de Strasbourg ; carton recyclé. Signaler toute promesse de santé (sommeil, insomnie, stress) et toute origine « plantes alsaciennes »",
+     "criteres": {
+      "benefice": "Bénéfice pour la cible",
+      "preuve": "Appui sur un fait",
+      "prudence": "Aucune promesse risquée",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m6s2z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Caractéristique, avantage, bénéfice : on avance en demandant « et alors ? »",
+      "Un besoin s’écrit avec un verbe, sans nommer le produit.",
+      "Une infusion ne soigne pas : goût, moment, geste, puis validation."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6s3",
+   "jour": "Mercredi",
+   "titre": "Ne soufflez pas la réponse",
+   "couleur": "vert",
+   "gommette": "bulle",
+   "resume": "Mener un entretien client et repérer les questions qui faussent tout.",
+   "etapes": [
+    {
+     "id": "m6s3r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6s3a",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Tout mélanger",
+     "n": 5
+    },
+    {
+     "id": "m6s3b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Demandez le passé, pas l’avenir",
+     "texte": [
+      "« Achèteriez-vous une boîte plus grande ? » Presque tout le monde répond oui, par politesse. Cette réponse ne prévoit aucun achat. ==Un comportement passé vaut mieux qu’une intention.==",
+      "## Deux outils, deux usages",
+      "- **L’entretien** aide à comprendre pourquoi. Cinq conversations font déjà apparaître des thèmes, mais ne donnent pas de pourcentage.\n- **Le questionnaire** aide à compter combien. Il ne sert que si l’on connaît déjà les bonnes réponses à proposer.",
+      "On commence donc souvent par écouter, puis on mesure.",
+      "## Trois questions qui font parler",
+      "- « **Racontez-moi** la dernière fois que vous… »\n- « **Qu’est-ce qui vous a fait** choisir…, ce jour-là ? »\n- « **C’est-à-dire ?** », puis trois secondes de silence. Le silence travaille pour vous.",
+      "## Le cadre, en France",
+      "Dites qui vous êtes, à quoi serviront les réponses et que la personne peut refuser ou s’arrêter. ==Demandez son accord avant d’enregistrer.== Ne notez que ce qui sert à l’étude : inutile de garder l’adresse ou des détails de santé.",
+      "> Question orientée : « Vous aimez notre nouvelle boîte, n’est-ce pas ? »\n> Question neutre : « Que pensez-vous de cette boîte ? »"
+     ]
+    },
+    {
+     "id": "m6s3c",
+     "phase": "lecon",
+     "type": "erreurs",
+     "titre": "Le questionnaire de Karim",
+     "consigne": "Karim a préparé un questionnaire en ligne pour les clients de Nuit calme. Touchez les passages qui faussent les réponses ou posent problème.",
+     "texte": "Bonjour, nous réalisons une courte enquête sur Nuit calme. Vos réponses {{sont obligatoires|sont facultatives|Une enquête repose sur le volontariat. Le dire clairement met aussi en confiance.}} et serviront à améliorer notre offre.\n\n1. {{À quel point adorez-vous|Que pensez-vous de|La question suppose déjà un avis positif : elle est orientée.}} Nuit calme ?\n\n2. La dernière fois, à quel moment de la journée en avez-vous bu ?\n\n3. Êtes-vous satisfait {{du goût et du prix|du goût|Deux sujets dans une question : si la personne répond « non », on ne sait pas pourquoi. Il faut deux questions.}} ?\n\n4. Combien de boîtes avez-vous commandées la dernière fois : {{1 à 3, 3 à 5, 5 et plus|1 ou 2, 3 à 5, 6 et plus|Les tranches se chevauchent : où répond une personne qui a commandé 3 boîtes ?}} ?\n\n5. Comment avez-vous connu Brumelle ? Recommandation d’un proche, hôtel ou épicerie, réseaux sociaux, moteur de recherche, autre.\n\n6. {{Quels médicaments prenez-vous|Que buviez-vous le soir avant|Une donnée de santé est sensible et inutile ici. On ne collecte que ce qui sert à l’étude.}} ?"
+    },
+    {
+     "id": "m6s3d",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "Le déroulé d’un entretien",
+     "consigne": "Remettez dans l’ordre cet entretien de vingt minutes, du premier mot au dernier.",
+     "items": [
+      "Se présenter, expliquer le but et rappeler que tout est facultatif",
+      "Demander l’accord pour enregistrer",
+      "Poser une question large sur ses soirées, sans parler de la marque",
+      "Faire raconter le dernier achat de Nuit calme",
+      "Revenir sur un détail : « Vous avez parlé des frais de port… »",
+      "Demander s’il manque quelque chose, puis remercier"
+     ],
+     "e": "On va du cadre vers le large, puis du large vers le précis. Si vous nommez la marque trop tôt, la personne parle pour vous faire plaisir."
+    },
+    {
+     "id": "m6s3e",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Vingt minutes avec Mme Perrin",
+     "qui": "Élodie Perrin, cliente en ligne",
+     "ton": 1.12,
+     "debit": 0.95,
+     "sortant": true,
+     "tours": [
+      {
+       "dit": "",
+       "o": [
+        "Bonjour madame Perrin, je travaille chez Brumelle. Vous aviez accepté de parler de vos achats. C’est toujours possible ?",
+        "Bonjour madame Perrin, je travaille chez Brumelle. Je vous appelle parce que nous avons une offre pour vous ce mois-ci.",
+        "Bonjour madame Perrin, c’est Brumelle. J’ai vingt questions à vous poser, vous êtes prête à commencer tout de suite ?"
+       ],
+       "e": "Vous rappelez son accord et vous vérifiez que le moment convient. Mélanger étude et vente ferait perdre sa confiance."
+      },
+      {
+       "dit": "Oui, j’ai un quart d’heure. Vous enregistrez ?",
+       "o": [
+        "Seulement si vous êtes d’accord. Sinon, je prends des notes.",
+        "Oui, c’est obligatoire pour toutes nos études de clientèle.",
+        "Oui, mais ne vous inquiétez pas, presque personne n’écoute."
+       ],
+       "e": "L’accord se demande avant, et un refus ne change rien à l’entretien."
+      },
+      {
+       "dit": "Prenez des notes, je préfère. Alors, que voulez-vous savoir ?",
+       "o": [
+        "Racontez-moi votre soirée d’hier, à partir du dîner.",
+        "Buvez-vous Nuit calme pour vous détendre le soir ?",
+        "Combien de tasses de Nuit calme buvez-vous par an ?"
+       ],
+       "e": "Une question large sur un moment précis. La deuxième souffle la réponse, la troisième demande un calcul impossible."
+      },
+      {
+       "dit": "Oh, comme d’habitude ! Je couche les enfants vers vingt et une heures, je ferme l’ordinateur, et là je fais chauffer l’eau. Pour moi, c’est le signal : le travail est fini.",
+       "o": [
+        "Le signal ? C’est-à-dire ?",
+        "Donc vous êtes stressée ?",
+        "Très bien. Et le goût ?"
+       ],
+       "e": "Reprendre son mot exact l’invite à continuer. « Stressée » est votre interprétation, pas la sienne."
+      },
+      {
+       "dit": "Eh bien, avant, je regardais encore mes messages à vingt-trois heures. Une collègue m’a offert une boîte, et j’ai pris l’habitude. Je ne sais pas si ça fait dormir, mais ça me fait poser le téléphone.",
+       "o": [
+        "Et votre dernière commande, comment s’est-elle passée ?",
+        "Donc Nuit calme vous aide à mieux dormir, n’est-ce pas ?",
+        "Vous achèteriez une boîte plus grande si elle existait ?"
+       ],
+       "e": "Vous revenez à un fait passé. La deuxième phrase lui attribue une idée qu’elle vient de refuser : « je ne sais pas si ça fait dormir »."
+      },
+      {
+       "dit": "J’en ai pris trois. À la fin, j’ai découvert quatre euros quatre-vingt-dix de livraison. J’ai failli abandonner. Je commande sur mon téléphone, je n’avais rien vu avant.",
+       "o": [
+        "Qu’est-ce qui vous a fait continuer ?",
+        "Oui, tous nos clients nous le disent.",
+        "Je suis désolée, je vous rembourse."
+       ],
+       "e": "C’est le moment le plus riche : elle hésite, puis achète. On cherche la raison, sans se défendre ni promettre un geste."
+      },
+      {
+       "dit": "J’avais presque fini ma boîte ! Et trois boîtes, ça amortit un peu le port.",
+       "o": [
+        "Je comprends. Ai-je oublié quelque chose d’important ?",
+        "Parfait. Vous nous recommanderez à vos collègues ?",
+        "Très bien. Je vous rappelle demain avec une offre."
+       ],
+       "e": "La question de fin laisse une place à ce que vous n’aviez pas prévu."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Quand boit-elle son infusion ?",
+       "o": [
+        "Quand les enfants sont couchés",
+        "Pendant le dîner en famille",
+        "Vers 23 h, devant ses messages"
+       ],
+       "e": "Vers 21 h, après avoir fermé l’ordinateur."
+      },
+      {
+       "l": "Son mot exact pour ce moment",
+       "r": [
+        "signal"
+       ],
+       "e": "« C’est le signal : le travail est fini. » Les mots des clients valent de l’or pour écrire un message."
+      },
+      {
+       "l": "Comment a-t-elle connu Nuit calme ?",
+       "o": [
+        "Par une collègue",
+        "Par une publicité",
+        "Dans un hôtel"
+       ],
+       "e": "Une collègue lui a offert une boîte."
+      },
+      {
+       "l": "Nombre de boîtes de sa dernière commande",
+       "n": 3,
+       "tol": 0,
+       "e": "Trois boîtes, pour amortir les frais de port."
+      },
+      {
+       "l": "Ce qui a failli l’arrêter",
+       "o": [
+        "Les frais découverts à la fin",
+        "Le prix trop élevé de la boîte",
+        "Un bug pendant le paiement"
+       ],
+       "e": "4,90 € de livraison, vus à la dernière étape, sur téléphone."
+      }
+     ],
+     "travail": "m6-entretien",
+     "nom": "Notes d’entretien client"
+    },
+    {
+     "id": "m6s3f",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Un client qui répond à moitié",
+     "situation": "Tu es Thomas Renaud, 37 ans, client en ligne de Brumelle, une petite entreprise d’infusions. L’utilisatrice travaille au marketing et mène avec toi un entretien d’étude de dix minutes environ. Tu es aimable mais bref : à une question fermée, tu réponds « oui », « non » ou « ça dépend ». À une question orientée, tu approuves poliment sans rien apprendre d’utile. Seules les bonnes questions ouvertes ou de relance (« racontez-moi », « c’est-à-dire ? », un exemple précis) te font donner ces informations, une à la fois : tu as arrêté le café après 16 h ; tu cherchais une boisson bonne, pas un médicament ; tu bois Nuit calme en lisant ; tu l’as découverte sur les réseaux sociaux ; tu as abandonné une commande la semaine dernière à cause des frais de livraison. À la fin, dis combien de ces cinq informations elle a obtenues, cite sa meilleure question et réécris une question trop fermée ou orientée."
+    },
+    {
+     "id": "m6s3z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "L’entretien explique pourquoi, le questionnaire compte combien.",
+      "« Racontez-moi la dernière fois » vaut mieux que « achèteriez-vous ».",
+      "On informe, on demande l’accord avant d’enregistrer, on ne note que l’utile."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6s4",
+   "jour": "Jeudi",
+   "titre": "Ce que disent les autres",
+   "couleur": "rose",
+   "gommette": "barres",
+   "resume": "Exploiter des avis et comparer trois concurrents pour trouver une place libre.",
+   "etapes": [
+    {
+     "id": "m6s4r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6s4a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Transformez cette mauvaise question en une bonne : « Vous aimez commander sur notre site, n’est-ce pas ? » Puis expliquez en une phrase ce qui n’allait pas.",
+     "reponse": "Exemple : « Racontez-moi votre dernière commande sur notre site. » La première question était fermée et orientée : elle soufflait la réponse. La seconde demande un fait passé."
+    },
+    {
+     "id": "m6s4b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un benchmark n’est pas une collection de captures d’écran",
+     "texte": [
+      "En entreprise, on vous demandera « un petit **benchmark** » : une comparaison de concurrents. Le tableau est la partie facile. ==Ce qui compte, c’est la phrase finale : « donc, nous pouvons… ».==",
+      "## Qui comparer ?",
+      "- **Concurrent direct** : même produit, même client. Une autre infusion du soir.\n- **Concurrent indirect** : autre produit, même besoin. Un déca, un chocolat chaud, une série.",
+      "## Quoi comparer ?",
+      "La cible visée, la promesse, le prix ==ramené à la même unité==, les lieux de vente, puis les plaintes des clients. Un prix par boîte trompe si les boîtes n’ont pas le même nombre de sachets.",
+      "## Lire des avis sans se tromper",
+      "Codez chaque avis par **thème**, comptez, puis gardez une citation. N’oubliez pas la limite : les personnes très contentes ou très fâchées écrivent plus que les autres.",
+      "## Deux règles françaises utiles",
+      "- Publier ou commander de **faux avis** est une pratique commerciale trompeuse, punie par la loi.\n- La **publicité comparative** est permise, sous conditions : une comparaison objective, vérifiable et non trompeuse. Faites-la toujours valider.",
+      "> Constat : « Ce concurrent livre en cinq jours. »\n> Analyse : « Ses clients se plaignent du délai. Nous livrons en deux jours, donc nous pouvons le dire et le prouver. »"
+     ]
+    },
+    {
+     "id": "m6s4c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Coder les avis de Nuit calme",
+     "consigne": "Voici huit avis reçus sur la boutique. Classez chacun selon son thème principal : c’est ce qu’on fait avant de compter.",
+     "cats": [
+      "Moment, rituel",
+      "Goût",
+      "Livraison",
+      "Prix"
+     ],
+     "items": [
+      {
+       "t": "« Ma tasse de 21 h. Quand je la prépare, tout le monde sait que je ne réponds plus aux mails. »",
+       "c": 0,
+       "e": "Le client décrit un geste et une heure. Le produit passe presque au second plan."
+      },
+      {
+       "t": "« Très bon, on sent vraiment la fleur d’oranger. »",
+       "c": 1,
+       "e": "Un ingrédient cité spontanément : c’est un argument à garder."
+      },
+      {
+       "t": "« Produit parfait, mais 4,90 € de port découverts au moment de payer, non merci. »",
+       "c": 2,
+       "e": "L’avis commence par un compliment, mais la plainte porte sur les frais de livraison."
+      },
+      {
+       "t": "« Un peu cher par rapport au supermarché, je la garde pour le week-end. »",
+       "c": 3,
+       "e": "La comparaison avec le supermarché donne aussi un concurrent réel."
+      },
+      {
+       "t": "« Je l’ai toujours sur ma table de nuit avec mon livre. »",
+       "c": 0,
+       "e": "Une habitude, un lieu, un objet : des détails précieux pour un visuel."
+      },
+      {
+       "t": "« Trop léger pour moi, je laisse infuser dix minutes. »",
+       "c": 1,
+       "e": "Critique du goût. À surveiller : un conseil de préparation pourrait suffire."
+      },
+      {
+       "t": "« Colis arrivé en six jours, boîte écrasée. »",
+       "c": 2,
+       "e": "Le délai et l’état du colis relèvent de la livraison, donc d’Inès."
+      },
+      {
+       "t": "« Le soir, ça remplace le verre de vin devant la télé. »",
+       "c": 0,
+       "e": "Un concurrent indirect inattendu : le besoin est de se poser, pas de boire une infusion."
+      }
+     ]
+    },
+    {
+     "id": "m6s4d",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Trois concurrents, un tableau",
+     "consigne": "Complétez la grille de comparaison. Calculez le prix par tasse (un sachet = une tasse) et arrondissez à deux décimales. Les marques sont fictives.",
+     "documents": [
+      {
+       "de": "Relevé en ligne",
+       "objet": "Infusions du soir : trois concurrents",
+       "texte": "Douce Heure. En supermarché. Boîte de 25 sachets à 2,95 €. Message : « La pause détente à petit prix ». Avis fréquents : pratique, goût assez neutre.\n\nMaison Orvane. En épicerie fine et dans des hôtels haut de gamme. Coffret métal de 20 sachets à 14,50 €. Message : « L’art de recevoir ». Avis fréquents : superbe cadeau, trop cher pour tous les jours.\n\nRacine et Lune. Uniquement en ligne, sur abonnement. Boîte de 20 sachets à 9,90 €, certifiée bio. Message : « Votre dose de plantes chaque mois ». Avis fréquents : bon goût, abonnement difficile à arrêter."
+      },
+      {
+       "de": "Claire Muller",
+       "objet": "Notre prix public",
+       "texte": "Nuit calme est à 7,90 € TTC sur notre boutique, pour 20 sachets. Ne confonds pas avec 5,20 €, notre prix HT pour les professionnels."
+      }
+     ],
+     "ecran": "Benchmark, infusions du soir",
+     "champs": [
+      {
+       "l": "Douce Heure, prix par tasse",
+       "n": 0.12,
+       "tol": 0.003,
+       "u": "€",
+       "e": "2,95 ÷ 25 = 0,118, soit 0,12 €."
+      },
+      {
+       "l": "Maison Orvane, prix par tasse",
+       "n": 0.73,
+       "tol": 0.006,
+       "u": "€",
+       "e": "14,50 ÷ 20 = 0,725, soit 0,73 €."
+      },
+      {
+       "l": "Racine et Lune, prix par tasse",
+       "n": 0.5,
+       "tol": 0.006,
+       "u": "€",
+       "e": "9,90 ÷ 20 = 0,495, soit 0,50 €."
+      },
+      {
+       "l": "Nuit calme, prix par tasse",
+       "n": 0.4,
+       "tol": 0.006,
+       "u": "€",
+       "e": "7,90 ÷ 20 = 0,395, soit 0,40 €. Avec 5,20 €, vous auriez comparé un prix professionnel hors taxe à des prix publics."
+      },
+      {
+       "l": "Occasion visée par Maison Orvane",
+       "o": [
+        "Offrir ou recevoir",
+        "Se faire plaisir chaque soir",
+        "Acheter vite au supermarché"
+       ],
+       "e": "« L’art de recevoir », coffret, avis « superbe cadeau » : trois indices concordants."
+      },
+      {
+       "l": "Faiblesse la plus utile à exploiter chez Racine et Lune",
+       "o": [
+        "L’abonnement contraignant",
+        "Le goût jugé trop neutre",
+        "L’absence de certification bio"
+       ],
+       "e": "Brumelle vend sans abonnement : c’est un avantage vrai et facile à prouver."
+      },
+      {
+       "l": "Place laissée libre par les trois messages",
+       "o": [
+        "Le rituel de fin de journée",
+        "Le prix le plus bas du marché",
+        "Le cadeau raffiné et élégant"
+       ],
+       "e": "Le petit prix est pris par Douce Heure, le cadeau par Maison Orvane. Et le rituel est justement ce que racontent nos clients."
+      }
+     ],
+     "bouton": "Enregistrer le benchmark"
+    },
+    {
+     "id": "m6s4e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "La synthèse que Claire lira",
+     "travail": "m6-benchmark",
+     "nom": "Synthèse concurrence et avis",
+     "consigne": "Claire n’ouvrira pas votre tableau. Écrivez l’essentiel : où se situe Nuit calme, ce que disent les clients, l’occasion à saisir et une limite de votre analyse. De 90 à 150 mots.",
+     "aide": "Prix par tasse : Douce Heure 0,12 €, Nuit calme 0,40 €, Racine et Lune 0,50 €, Maison Orvane 0,73 €. Sur les huit avis lus : trois parlent du moment, deux du goût, deux de la livraison, un du prix.",
+     "amorces": [
+      "Nuit calme se situe entre…",
+      "Aucun des trois concurrents ne…",
+      "Nous pourrions donc…",
+      "À prendre avec prudence :…"
+     ],
+     "min": 90,
+     "max": 150,
+     "verifs": [
+      "La conclusion arrive au début",
+      "Les prix sont comparés par tasse",
+      "Je sépare le constat et la proposition",
+      "Je signale la limite : huit avis, c’est peu"
+     ],
+     "depart": "Objet : \n\nBonjour Claire,\n\n",
+     "modele": "Objet : Nuit calme : une place à prendre, la fin de journée\n\nBonjour Claire,\n\nAucun des trois concurrents étudiés ne parle du rituel du soir. C’est pourtant le premier sujet de nos clients : trois avis sur les huit que j’ai lus.\n\nCôté prix, Nuit calme revient à 0,40 € la tasse. Elle se situe entre Douce Heure (0,12 €, en supermarché) et Racine et Lune (0,50 €, sur abonnement). Maison Orvane, à 0,73 €, vise surtout le cadeau.\n\nNous pourrions donc parler de la fin de journée et préciser « sans abonnement », ce que Racine et Lune ne peut pas dire.\n\nUn point à régler : deux avis critiquent la livraison, dont les frais découverts au paiement.\n\nÀ prendre avec prudence : huit avis ne représentent pas tous nos clients. Je te propose un questionnaire pour vérifier."
+    },
+    {
+     "id": "m6s4f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Constat ou analyse ?",
+     "travail": "m6-benchmark",
+     "sujet": "synthèse de concurrence et d’avis clients pour une responsable marketing. Données exactes, prix par tasse : Douce Heure 0,12 € (supermarché, petit prix), Nuit calme 0,40 €, Racine et Lune 0,50 € (en ligne, bio, abonnement difficile à arrêter), Maison Orvane 0,73 € (coffret cadeau). Huit avis lus : 3 sur le moment ou le rituel, 2 sur le goût, 2 sur la livraison, 1 sur le prix. Un si petit nombre d’avis ne permet pas de généraliser",
+     "criteres": {
+      "exactitude": "Données exactes",
+      "analyse": "Une conclusion utile",
+      "prudence": "Limite signalée",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m6s4z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Concurrent indirect : autre produit, même besoin.",
+      "On compare les prix sur la même unité, ici la tasse.",
+      "Un benchmark se termine par « donc, nous pouvons… »."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6s5",
+   "jour": "Vendredi",
+   "titre": "Une place dans la tête du client",
+   "couleur": "orange",
+   "gommette": "etoile",
+   "resume": "Rassembler la semaine dans une fiche de positionnement, puis la défendre.",
+   "etapes": [
+    {
+     "id": "m6s5r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6s5a",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Tout mélanger",
+     "n": 8
+    },
+    {
+     "id": "m6s5b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une phrase, puis des choix",
+     "texte": [
+      "Le positionnement n’est pas un slogan. C’est ==une décision interne== qui aide à choisir un mot, une photo, un prix ou un partenaire. Le slogan vient après, et le client ne lit jamais votre fiche.",
+      "## La phrase de travail",
+      "> Pour **[cible]** qui **[besoin]**, **[produit]** est **[catégorie]** qui **[bénéfice]**, parce que **[preuve]**. Contrairement à **[concurrent]**, **[différence]**.",
+      "## Trois tests",
+      "- **Crédible** : pouvons-nous le prouver aujourd’hui ?\n- **Distinctif** : remplacez notre nom par celui d’un concurrent. Si la phrase reste vraie, recommencez.\n- **Utile à la cible** : est-ce que cela répond à ce que les clients ont dit, avec leurs mots ?",
+      "« De qualité », « authentique » ou « proche de vous » échouent presque toujours au deuxième test."
+     ]
+    },
+    {
+     "id": "m6s5c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Quatre idées sur la table",
+     "intro": "Chacun propose sa version pour Nuit calme. Faites-leur passer les tests.",
+     "q": [
+      {
+       "q": "Karim propose, pour l’infusion Nuit calme : « Des infusions de qualité, proches de vous. » Quel test échoue en premier ?",
+       "o": [
+        "Distinctif : tout concurrent peut le dire",
+        "Crédible : Brumelle est loin de ses clients",
+        "Utile : personne ne cherche la qualité"
+       ],
+       "e": "Remplacez Brumelle par n’importe quelle marque : la phrase reste vraie. Elle n’aide à choisir ni une photo ni un prix."
+      },
+      {
+       "q": "Une marque à 0,40 € la tasse veut se dire « la moins chère du marché », où un concurrent est à 0,12 €. Le problème est :",
+       "o": [
+        "la crédibilité : c’est faux",
+        "la longueur : c’est trop court",
+        "la cible : le prix n’intéresse personne"
+       ],
+       "e": "Un positionnement repose sur une preuve. Ici, la preuve dit le contraire."
+      },
+      {
+       "q": "« L’infusion qui marque la fin de la journée, sans abonnement. » Pourquoi « sans abonnement » est-il utile ?",
+       "o": [
+        "Il nous distingue d’un concurrent précis",
+        "Il décrit la recette et son origine",
+        "Il promet un prix toujours plus bas"
+       ],
+       "e": "La différence vise Racine et Lune, dont les clients critiquent l’abonnement. On peut la prouver en un clic."
+      },
+      {
+       "q": "Quelle différence entre un positionnement et un slogan ?",
+       "o": [
+        "Le positionnement guide l’équipe, le slogan parle au client",
+        "Le positionnement est court, le slogan peut être plus long",
+        "Le positionnement change à chaque campagne, le slogan reste"
+       ],
+       "e": "Le positionnement dure et sert à décider. Le slogan est l’une de ses expressions possibles."
+      },
+      {
+       "q": "Notre meilleure preuve pour « le rituel du soir » est :",
+       "o": [
+        "ce que des clients racontent spontanément",
+        "ce que l’équipe marketing en pense",
+        "ce qu’un concurrent écrit sur sa boîte"
+       ],
+       "e": "Un mot revenu dans les avis et les entretiens pèse plus que notre conviction. Il reste à le mesurer sur davantage de clients."
+      }
+     ]
+    },
+    {
+     "id": "m6s5d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Votre fiche de positionnement",
+     "travail": "m6-positionnement",
+     "nom": "Fiche de positionnement de Nuit calme",
+     "document": {
+      "de": "Votre dossier de la semaine",
+      "objet": "Nuit calme : ce que nous savons",
+      "texte": "Cible validée par Claire : les particuliers qui achètent pour eux-mêmes. Les hôtels seront étudiés en parallèle.\n\nProduit : tilleul, camomille, fleur d’oranger ; sans caféine ; 20 sachets sous enveloppe individuelle ; assemblée près de Strasbourg ; carton recyclé ; 7,90 € TTC, soit 0,40 € la tasse ; vente sans abonnement.\n\nClients : « C’est le signal : le travail est fini. » « Je ne sais pas si ça fait dormir, mais ça me fait poser le téléphone. » « Ma tasse de 21 h. »\n\nConcurrents : Douce Heure (0,12 €, petit prix), Racine et Lune (0,50 €, bio, abonnement), Maison Orvane (0,73 €, cadeau)."
+     },
+     "consigne": "Remplissez la fiche. Chaque ligne doit s’appuyer sur le dossier, sans rien inventer. De 100 à 180 mots, sans compter les titres.",
+     "amorces": [
+      "Pour les personnes qui…",
+      "est l’infusion qui…",
+      "parce que…",
+      "Contrairement à…"
+     ],
+     "min": 100,
+     "max": 180,
+     "verifs": [
+      "Le besoin ne contient pas le mot « infusion »",
+      "Le bénéfice a au moins une preuve du dossier",
+      "La phrase échoue si je mets le nom d’un concurrent",
+      "J’ai écrit ce que nous ne dirons pas"
+     ],
+     "depart": "Fiche de positionnement : Nuit calme\n\nCible : \nBesoin : \nConcurrents : \nBénéfice principal : \nPreuves : \nCe que nous ne dirons pas : \n\nPhrase de positionnement : ",
+     "modele": "Fiche de positionnement : Nuit calme\n\nCible : les adultes qui achètent en ligne pour eux-mêmes et travaillent souvent jusqu’au soir.\nBesoin : marquer une vraie coupure entre le travail et la soirée.\nConcurrents : Douce Heure sur le prix, Racine et Lune en ligne. Indirectement, le déca ou le verre de vin devant la télé.\nBénéfice principal : un geste simple qui ferme la journée.\nPreuves : une cliente parle d’un « signal », un avis de sa « tasse de 21 h ». Recette sans caféine, donc possible même tard. Achat sans abonnement.\nCe que nous ne dirons pas : que Nuit calme fait dormir, que toutes ses plantes sont alsaciennes, qu’elle est la moins chère.\n\nPhrase de positionnement : Pour les personnes qui ont du mal à couper après le travail, Nuit calme est l’infusion du soir qui marque la fin de la journée, parce qu’elle est douce, sans caféine et prête en un geste. Contrairement à Racine et Lune, elle s’achète quand on veut, sans abonnement."
+    },
+    {
+     "id": "m6s5e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Les trois tests, par votre tutrice",
+     "travail": "m6-positionnement",
+     "sujet": "fiche de positionnement de l’infusion Nuit calme pour des particuliers qui achètent pour eux-mêmes. Faits autorisés : tilleul, camomille, fleur d’oranger ; sans caféine ; 20 sachets sous enveloppe individuelle ; assemblée près de Strasbourg ; carton recyclé ; 7,90 € TTC, 0,40 € la tasse ; sans abonnement. Concurrents : Douce Heure (0,12 €), Racine et Lune (0,50 €, abonnement), Maison Orvane (0,73 €, cadeau). Paroles de clients : « le signal », « ma tasse de 21 h », « ça me fait poser le téléphone ». Refuser toute promesse sur le sommeil et tout fait inventé. Remplacer mentalement le nom par celui d’un concurrent pour juger la différence",
+     "criteres": {
+      "credible": "Crédible et prouvé",
+      "distinctif": "Distinctif",
+      "cible": "Ancré dans les mots des clients",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m6s5f",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Une minute devant Claire",
+     "consigne": "Claire entre dans votre bureau : « Alors, on dit quoi de Nuit calme ? » Répondez en une minute environ, sans lire la fiche : le choix, la preuve, ce que vous écartez.",
+     "modele": "Je propose de faire de Nuit calme l’infusion qui marque la fin de la journée. Pourquoi ? Parce que nos clients le disent eux-mêmes. Une cliente parle d’un « signal » : le travail est fini. Un autre parle de sa « tasse de vingt et une heures ». Chez les trois concurrents que j’ai regardés, personne n’occupe cette place : le premier parle du prix, le deuxième vend un abonnement, le troisième vise le cadeau. En revanche, je ne veux pas promettre un meilleur sommeil. Ce serait une promesse de santé, donc très encadrée, et une cliente nous a dit qu’elle n’en savait rien. Il reste une vérification à faire : ces paroles viennent de quelques clients. La semaine prochaine, je regarde les résultats du questionnaire pour voir si c’est une vraie tendance.",
+     "grille": [
+      "Mon choix arrive dans les dix premières secondes",
+      "Je cite les mots d’un client",
+      "Je dis ce que j’écarte, et pourquoi",
+      "Je termine par la prochaine étape"
+     ]
+    },
+    {
+     "id": "m6s5z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Le positionnement guide l’équipe ; le slogan parle au client.",
+      "Crédible, distinctif, utile à la cible.",
+      "Si la phrase marche avec le nom d’un concurrent, on recommence."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6s6",
+   "jour": "Lundi",
+   "titre": "Une cliente qui n’est pas un cliché",
+   "couleur": "bleu",
+   "gommette": "fleur",
+   "resume": "Construire un premier persona avec des preuves, et laisser vides les cases inconnues.",
+   "etapes": [
+    {
+     "id": "m6s6r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6s6a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Écrivez la phrase de positionnement de Nuit calme sans regarder votre fiche. Puis citez les trois tests qu’elle doit passer.",
+     "reponse": "Exemple : « Pour les personnes qui ont du mal à couper après le travail, Nuit calme est l’infusion du soir qui marque la fin de la journée, parce que… Contrairement à…, … » Les tests : crédible, distinctif, utile à la cible."
+    },
+    {
+     "id": "m6s6b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Chaque ligne répond à « comment le savez-vous ? »",
+     "texte": [
+      "Un **persona** est un personnage qui représente un groupe de clients. Il aide l’équipe à décider : quel mot choisir, quand envoyer, quel obstacle lever. Le danger est connu : « Julie, 34 ans, aime le yoga et son chat ». On le lit, on sourit, ==on ne change aucune décision==.",
+      "## Ce qu’on garde",
+      "- **La situation** dans laquelle elle achète.\n- **Le but** qu’elle poursuit.\n- **Les freins** qui peuvent l’arrêter.\n- **Ses mots**, cités entre guillemets.\n- **Les preuves** : combien de réponses, quels entretiens.",
+      "## Trois niveaux de certitude",
+      "- **Établi** : une donnée le montre. « 41 personnes sur 60. »\n- **À confirmer** : une ou deux personnes l’ont dit.\n- **Inconnu** : on l’écrit aussi. Une case vide honnête vaut mieux qu’un détail inventé.",
+      "Le prénom et l’âge sont fictifs, mais l’âge doit tomber dans la tranche la plus fréquente. Et on ne reprend jamais le vrai nom d’une personne interrogée.",
+      "> Décoratif : « Elle adore la nature. »\n> Utile : « Elle commande au téléphone, le soir. Les frais de port la surprennent à la dernière étape. »"
+     ]
+    },
+    {
+     "id": "m6s6c",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Soixante réponses",
+     "consigne": "Le questionnaire corrigé est parti chez 240 clients « pour soi » ; 60 ont répondu à toutes les questions. Chaque personne donnait une seule réponse par question. Calculez les parts utiles à votre persona.",
+     "fichier": "questionnaire-nuit-calme.csv",
+     "colonnes": [
+      "Question",
+      "Réponse",
+      "Nombre"
+     ],
+     "lignes": [
+      [
+       "Moment de la dernière tasse",
+       "Après 20 h",
+       "41"
+      ],
+      [
+       "Moment de la dernière tasse",
+       "Entre 17 h et 20 h",
+       "11"
+      ],
+      [
+       "Moment de la dernière tasse",
+       "Plus tôt dans la journée",
+       "8"
+      ],
+      [
+       "Raison principale",
+       "Couper avec la journée",
+       "33"
+      ],
+      [
+       "Raison principale",
+       "Le goût",
+       "15"
+      ],
+      [
+       "Raison principale",
+       "Éviter la caféine",
+       "8"
+      ],
+      [
+       "Raison principale",
+       "Autre",
+       "4"
+      ],
+      [
+       "Découverte de la marque",
+       "Un proche ou un collègue",
+       "24"
+      ],
+      [
+       "Découverte de la marque",
+       "Un hôtel ou une épicerie",
+       "18"
+      ],
+      [
+       "Découverte de la marque",
+       "Les réseaux sociaux",
+       "11"
+      ],
+      [
+       "Découverte de la marque",
+       "Un moteur de recherche",
+       "7"
+      ],
+      [
+       "Âge",
+       "Moins de 35 ans",
+       "12"
+      ],
+      [
+       "Âge",
+       "35 à 49 ans",
+       "27"
+      ],
+      [
+       "Âge",
+       "50 à 64 ans",
+       "16"
+      ],
+      [
+       "Âge",
+       "65 ans et plus",
+       "5"
+      ],
+      [
+       "Appareil utilisé pour visiter le site",
+       "Téléphone",
+       "42"
+      ],
+      [
+       "Appareil utilisé pour visiter le site",
+       "Ordinateur ou tablette",
+       "18"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Taux de réponse au questionnaire",
+       "r": 25,
+       "tol": 0.1,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 400,
+         "m": "La division est inversée : réponses reçues ÷ questionnaires envoyés."
+        }
+       ],
+       "e": "60 ÷ 240 = 25 %. Les 180 autres pensent peut-être autrement : gardez cette limite en tête."
+      },
+      {
+       "l": "Part des personnes qui ont bu leur dernière tasse après 20 h",
+       "r": 68.3,
+       "tol": 0.4,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 13.7,
+         "m": "Vous avez divisé par le total de toutes les lignes. Chaque question a son propre total : 60."
+        },
+        {
+         "v": 17.1,
+         "m": "Vous avez divisé par les 240 envois. Les parts se calculent sur les 60 réponses."
+        }
+       ],
+       "e": "41 ÷ 60 = 68,3 %, soit environ deux personnes sur trois."
+      },
+      {
+       "l": "Part de « couper avec la journée »",
+       "r": 55,
+       "tol": 0.1,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 11,
+         "m": "Vous avez divisé par le total de toutes les lignes. Le total de cette question est 60."
+        },
+        {
+         "v": 13.8,
+         "m": "Le total à utiliser est 60, le nombre de réponses, pas 240."
+        }
+       ],
+       "e": "33 ÷ 60 = 55 %. L’idée entendue en entretien se confirme auprès de plus de la moitié des personnes."
+      },
+      {
+       "l": "Part des découvertes grâce à un hôtel ou une épicerie",
+       "r": 30,
+       "tol": 0.1,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 40,
+         "m": "40 %, c’est la part des proches et collègues. Prenez la ligne suivante."
+        },
+        {
+         "v": 70,
+         "m": "Vous avez ajouté les proches. On cherche seulement hôtels et épiceries."
+        }
+       ],
+       "e": "18 ÷ 60 = 30 %. Vos clients professionnels font aussi connaître la marque aux particuliers. Retenez ce lien."
+      }
+     ]
+    },
+    {
+     "id": "m6s6d",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "Le persona trop beau",
+     "consigne": "Une IA a rédigé ce persona à partir de vos données. Il se lit bien, mais plusieurs passages contredisent le dossier ou l’inventent. Touchez-les.",
+     "document": {
+      "de": "Dossier d’étude",
+      "objet": "Questionnaire (60 réponses) et cinq entretiens",
+      "texte": "Âge le plus fréquent : 35 à 49 ans (27 sur 60). Dernière tasse après 20 h : 41 sur 60. Raison principale : couper avec la journée, 33 sur 60 ; le goût, 15 sur 60. Découverte : un proche ou un collègue, 24 sur 60 ; les réseaux sociaux, 11 sur 60. Visite sur téléphone : 42 sur 60.\n\nEntretiens : trois personnes sur cinq citent les frais de livraison de 4,90 €, découverts à la fin. Personne n’a parlé de revenus ni de loisirs sportifs. Une cliente : « Je ne sais pas si ça fait dormir. »"
+     },
+     "texte": "Camille a {{28 ans|42 ans|La tranche la plus fréquente est 35 à 49 ans. À 28 ans, Camille représenterait une minorité des réponses.}}. Le soir, après 20 h, elle se prépare une tasse de Nuit calme. Elle cherche d’abord {{un goût original|à couper avec sa journée|33 réponses sur 60 pour la coupure, 15 pour le goût. L’IA a inversé l’importance.}}.\n\nElle {{gagne 3 200 € par mois et|(information inconnue)|Personne n’a parlé de revenus. Un chiffre précis et inventé paraît vrai : c’est le piège habituel.}} visite le site sur son téléphone. Elle a découvert la marque {{grâce aux réseaux sociaux|grâce à une collègue|Proches et collègues : 24 sur 60. Réseaux sociaux : 11 sur 60.}}.\n\nSon principal frein : les frais de livraison, qu’elle découvre à la fin de sa commande. Elle est fidèle, car Nuit calme {{l’aide à mieux dormir|marque la fin de sa journée|Le dossier ne le montre pas : « Je ne sais pas si ça fait dormir. » C’est aussi une promesse de santé.}}."
+    },
+    {
+     "id": "m6s6e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Votre persona, preuves à l’appui",
+     "travail": "m6-persona-1",
+     "nom": "Persona 1 : particulier, achat pour soi",
+     "document": {
+      "de": "Dossier d’étude",
+      "objet": "Extraits des cinq entretiens et chiffres clés",
+      "texte": "Élodie, 41 ans : « Je couche les enfants, je ferme l’ordinateur, et là je fais chauffer l’eau. C’est le signal. » A failli abandonner à cause de 4,90 € de livraison. Trois boîtes par commande.\n\nThomas, 37 ans : « J’ai arrêté le café après 16 h. Je voulais quelque chose de bon, pas un médicament. » A abandonné une commande à cause des frais de port.\n\nSylvie, 56 ans : « Je l’ai goûtée à l’hôtel, puis j’ai cherché la marque sur mon téléphone. »\n\nMehdi, 33 ans : « Ma tasse, c’est quand la maison dort. Les frais à la fin, ça m’a énervé. »\n\nAnne, 47 ans : « J’attends d’avoir fini la boîte, et souvent j’oublie de recommander. »\n\nQuestionnaire, 60 réponses : après 20 h, 68 % ; couper avec la journée, 55 % ; 35 à 49 ans, 45 % ; découverte par un proche, 40 %, par un hôtel ou une épicerie, 30 % ; visite sur téléphone, 70 %. Ventes : 1,86 commande par client et par an."
+     },
+     "consigne": "Rédigez le persona des particuliers qui achètent pour eux-mêmes. Donnez-lui un prénom fictif. Terminez par une décision que ce persona nous aide à prendre. De 110 à 190 mots, sans compter les titres.",
+     "amorces": [
+      "Le soir, une fois que…",
+      "Ce qui peut l’arrêter :…",
+      "D’après… réponses sur 60,…",
+      "Nous ne savons pas encore…"
+     ],
+     "min": 110,
+     "max": 190,
+     "verifs": [
+      "Le prénom n’est pas celui d’une personne interrogée",
+      "Au moins trois éléments sont prouvés par un chiffre ou une citation",
+      "J’ai séparé ce qui est établi et ce qui reste à confirmer",
+      "La décision finale découle du persona"
+     ],
+     "depart": "Persona 1 : \n\nSituation : \nBut : \nFreins : \nSes mots : \nPreuves : \nÀ confirmer : \nDécision : ",
+     "modele": "Persona 1 : Camille, 42 ans, « la tasse du signal »\n\nSituation : le soir, après 20 h, quand la maison se calme. Elle ferme l’ordinateur et fait chauffer l’eau. Elle visite notre site sur son téléphone et commande un peu moins de deux fois par an.\nBut : marquer une coupure nette entre sa journée et sa soirée.\nFreins : les frais de livraison de 4,90 €, découverts à la dernière étape. Elle oublie aussi de recommander quand la boîte est vide.\nSes mots : « C’est le signal. » « Je voulais quelque chose de bon, pas un médicament. »\nPreuves : 60 réponses, dont 68 % après 20 h, 55 % pour couper avec la journée et 70 % de visites sur téléphone. Trois entretiens sur cinq citent les frais de port.\nÀ confirmer : l’oubli de recommander, cité par une seule personne. Nous ne savons rien de son métier ni de ses revenus.\nDécision : afficher les frais de livraison dès la page produit, dans la version téléphone, avant de payer de nouvelles publicités."
+    },
+    {
+     "id": "m6s6f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "« Comment le savez-vous ? »",
+     "travail": "m6-persona-1",
+     "sujet": "persona de particuliers qui achètent l’infusion Nuit calme pour eux-mêmes. Données exactes : 60 réponses sur 240 envois ; après 20 h 68 % ; raison principale couper avec la journée 55 %, goût 25 % ; 35 à 49 ans 45 % ; découverte par un proche 40 %, par un hôtel ou une épicerie 30 %, par les réseaux sociaux 18 % ; téléphone 70 % ; 1,86 commande par an ; trois entretiens sur cinq citent les frais de port de 4,90 €. L’oubli de recommander n’est cité que par une personne. Pour chaque ligne, demander « comment le savez-vous ? » et signaler tout détail inventé (revenus, loisirs, métier) ou toute promesse sur le sommeil",
+     "criteres": {
+      "preuves": "Fondé sur les données",
+      "utilite": "Aide à décider",
+      "prudence": "Incertitudes signalées",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m6s6z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Un persona utile change une décision.",
+      "Établi, à confirmer, inconnu : on écrit les trois.",
+      "Une part se calcule sur les réponses à la question, pas sur toutes les lignes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6s7",
+   "jour": "Mardi",
+   "titre": "Même boîte, autre marketing",
+   "couleur": "vert",
+   "gommette": "maison",
+   "resume": "Interroger un hôtelier et adapter les 4P à un client professionnel.",
+   "etapes": [
+    {
+     "id": "m6s7r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6s7a",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Avant d’appeler",
+     "intro": "Un tour rapide de ce que vous avez construit depuis lundi dernier.",
+     "q": [
+      {
+       "q": "Dans un persona, une information donnée par une seule personne interrogée se note :",
+       "o": [
+        "à confirmer",
+        "établie",
+        "à supprimer"
+       ],
+       "e": "On la garde comme piste, sans la présenter comme une vérité."
+      },
+      {
+       "q": "Vous interrogez un hôtelier. Quelle question donne la réponse la plus fiable ?",
+       "o": [
+        "« Comment avez-vous choisi votre dernier fournisseur ? »",
+        "« Seriez-vous prêt à commander plus souvent chez nous ? »",
+        "« Le service est important pour vous, j’imagine ? »"
+       ],
+       "e": "Elle porte sur un fait passé. La deuxième demande une intention, la troisième souffle la réponse."
+      },
+      {
+       "q": "60 personnes répondent à une question, 24 choisissent « un proche ». Quelle part ?",
+       "r": [
+        "40 %",
+        "40",
+        "40%"
+       ],
+       "e": "24 ÷ 60 = 0,40, soit 40 %."
+      },
+      {
+       "q": "Quel mot anglais les équipes françaises emploient-elles pour une comparaison de concurrents ?",
+       "r": [
+        "benchmark",
+        "un benchmark",
+        "le benchmark"
+       ],
+       "e": "Un benchmark. On entend aussi le verbe « benchmarker » à l’oral ; à l’écrit, « comparer » suffit."
+      }
+     ]
+    },
+    {
+     "id": "m6s7b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Les 4P, au service d’une cible",
+     "texte": [
+      "Vous connaissez les 4P. En France, on parle aussi de **mix marketing**, et deux mots changent : « place » devient ==distribution==, « promotion » devient ==communication==. La question utile n’est pas « quels sont nos 4P ? », mais « sont-ils cohérents entre eux, pour cette cible ? ».",
+      "## Le même produit, deux mix",
+      "- **Produit** : boîte de 20 sachets pour un particulier ; lot de 40 boîtes pour un hôtel.\n- **Prix** : 7,90 € TTC en ligne ; 5,20 € HT pour un professionnel.\n- **Distribution** : boutique en ligne ; vente directe par Karim.\n- **Communication** : page produit, réseaux sociaux ; rendez-vous, échantillons.",
+      "## Le prix, vu par un revendeur",
+      "Une épicerie achète la boîte 5,20 € HT et la vend 7,90 € TTC. La TVA (5,5 %) n’est pas pour elle : 7,90 ÷ 1,055 = 7,49 € HT. Il lui reste 2,29 €, soit ==environ 31 % du prix de vente HT==. C’est son [[taux de marque|marge divisée par le prix de vente hors taxes]].",
+      "Si nous baissons notre prix en ligne à 5,90 €, nous concurrençons nos propres revendeurs. Un P bouge, les autres réagissent.",
+      "> Incohérent : un coffret élégant, un prix de luxe et une promo permanente.\n> Question de Claire : « Et ça change quoi pour les trois autres P ? »"
+     ]
+    },
+    {
+     "id": "m6s7c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Quel P bouge ?",
+     "consigne": "Des idées arrivent de toute l’équipe. Rattachez chacune au levier qu’elle modifie d’abord.",
+     "cats": [
+      "Produit",
+      "Prix",
+      "Distribution",
+      "Communication"
+     ],
+     "items": [
+      {
+       "t": "**Inès** : « On pourrait préparer des cartons de 400 sachets sans boîte, pour les hôtels. »",
+       "c": 0,
+       "e": "Le format et l’emballage font partie du produit, même si l’idée vient de la logistique."
+      },
+      {
+       "t": "**Karim** : « Laissez-moi faire 10 % dès 80 boîtes. »",
+       "c": 1,
+       "e": "Une remise sur volume touche le prix. Chez Brumelle, elle passe toujours par Claire."
+      },
+      {
+       "t": "**Claire** : « Et si l’hôtel vendait la boîte à la réception ? »",
+       "c": 2,
+       "e": "Un nouveau point de vente : c’est la distribution."
+      },
+      {
+       "t": "**Sofia** : « Une petite carte dans la chambre, avec l’histoire de la recette. »",
+       "c": 3,
+       "e": "La carte transmet un message : communication."
+      },
+      {
+       "t": "**Paul** : « Moins 20 % pendant une semaine, barré sur le site. »",
+       "c": 1,
+       "e": "C’est une « promo », donc un prix. En France, le prix barré est en principe le plus bas des 30 jours précédents : Paul doit vérifier l’historique."
+      },
+      {
+       "t": "**Karim** : « Un grossiste pourrait livrer les hôtels d’Allemagne à notre place. »",
+       "c": 2,
+       "e": "On change le circuit : direct avant, avec un intermédiaire maintenant."
+      }
+     ]
+    },
+    {
+     "id": "m6s7d",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "M. Vidal a vingt minutes",
+     "qui": "M. Vidal, hôtel Les Tilleuls",
+     "ton": 0.85,
+     "debit": 0.95,
+     "sortant": true,
+     "tours": [
+      {
+       "dit": "",
+       "o": [
+        "Bonjour monsieur Vidal, Karim Haddad m’a dit que vous acceptiez de me parler de vos achats. Est-ce le bon moment ?",
+        "Bonjour monsieur Vidal, je vous appelle de la part de Karim Haddad au sujet de votre prochaine commande.",
+        "Bonjour monsieur Vidal, je fais une étude de marché sur les hôtels alsaciens, ce sera un peu long."
+       ],
+       "e": "Le nom de Karim crée le lien, le but est clair et vous respectez son temps."
+      },
+      {
+       "dit": "Oui, allez-y. Mais à onze heures, j’ai un groupe qui arrive.",
+       "o": [
+        "Très bien. Comment se passe l’accueil du soir dans vos chambres ?",
+        "Très bien. Êtes-vous satisfait de nos infusions et de Karim ?",
+        "Très bien. Souhaitez-vous d’abord connaître nos nouveautés ?"
+       ],
+       "e": "On part de son métier, pas de notre produit. Demander s’il est satisfait de Karim, un interlocuteur direct, donne une réponse polie."
+      },
+      {
+       "dit": "On a trente-deux chambres. On pose deux sachets par chambre, et le ménage remplace ce qui a été utilisé. Avant, on avait une boîte ouverte dans le couloir. Une catastrophe.",
+       "o": [
+        "Une catastrophe ? Racontez-moi.",
+        "Je comprends, le vrac est toujours sale.",
+        "Nos sachets évitent justement ce souci."
+       ],
+       "e": "Un mot fort mérite une relance. Les deux autres réponses ferment la porte avec votre propre conclusion."
+      },
+      {
+       "dit": "Les sachets disparaissaient, on ne savait jamais ce qu’il restait. Et un soir, plus rien ! Un client l’a écrit dans un avis. Depuis, ma peur, c’est la rupture.",
+       "o": [
+        "Comment décidez-vous du moment de recommander ?",
+        "Voulez-vous une livraison automatique chaque mois ?",
+        "Est-ce que cet avis vous a fait perdre des clients ?"
+       ],
+       "e": "Vous cherchez son fonctionnement réel avant de proposer une solution."
+      },
+      {
+       "dit": "Franchement ? Quand la gouvernante me dit qu’il reste un carton. Je décide seul, tant que la commande ne dépasse pas trois cents euros. Au-delà, je demande au propriétaire.",
+       "o": [
+        "Donc, sous 300 €, vous commandez sans demander d’accord ?",
+        "Donc, votre budget est de 300 € par mois pour les infusions ?",
+        "Donc, il faudrait que j’appelle plutôt le propriétaire ?"
+       ],
+       "e": "Vous reformulez l’information clé. 300 € est un seuil de décision par commande, pas un budget mensuel."
+      },
+      {
+       "dit": "Exactement. Ah, et vos clients demandent souvent où acheter la boîte. Enfin, mes clients ! Je n’ai rien à leur répondre.",
+       "o": [
+        "C’est précieux. Que faites-vous dans ces cas-là ?",
+        "Je vous envoie cinquante boîtes pour la réception.",
+        "Ils peuvent aller sur notre site, c’est très simple."
+       ],
+       "e": "Encore une question sur ce qui se passe vraiment. La solution viendra après l’étude, avec Claire."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Nombre de chambres",
+       "n": 32,
+       "tol": 0,
+       "e": "Trente-deux chambres, deux sachets par chambre."
+      },
+      {
+       "l": "Sa plus grande crainte",
+       "o": [
+        "La rupture de stock",
+        "La hausse des prix",
+        "Le goût du produit"
+       ],
+       "e": "Un client l’a écrit dans un avis : sa peur a une histoire."
+      },
+      {
+       "l": "Montant jusqu’auquel il décide seul",
+       "n": 300,
+       "tol": 0,
+       "u": "€",
+       "e": "Une commande moyenne d’hôtel est de 208 € : elle reste sous son seuil."
+      },
+      {
+       "l": "Ce qui déclenche la commande",
+       "o": [
+        "L’alerte de la gouvernante",
+        "Une date fixe chaque mois",
+        "La visite de Karim"
+       ],
+       "e": "« Quand la gouvernante me dit qu’il reste un carton. »"
+      },
+      {
+       "l": "Question fréquente de ses clients",
+       "o": [
+        "Où acheter la boîte ?",
+        "Quel est le prix d’un sachet ?",
+        "D’où viennent les plantes ?"
+       ],
+       "e": "Elle relie vos deux cibles : l’hôtel fait découvrir, le particulier achète."
+      }
+     ],
+     "travail": "m6-entretien-hotel",
+     "nom": "Notes d’entretien hôtelier"
+    },
+    {
+     "id": "m6s7e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Le persona professionnel",
+     "travail": "m6-persona-2",
+     "nom": "Persona 2 : hôtelier indépendant",
+     "document": {
+      "de": "Dossier d’étude",
+      "objet": "Trois hôteliers et les ventes",
+      "texte": "M. Vidal, 32 chambres : peur de la rupture après un avis négatif ; la gouvernante l’alerte quand il reste un carton ; décide seul jusqu’à 300 € par commande ; ses clients demandent où acheter la boîte.\n\nM. Klein, 42 chambres (notes de Karim) : « Je n’ai pas le temps. Le vrac, c’était sale partout. » Répond aux messages très courts.\n\nMme Stoll, 19 chambres dans les Vosges (notes de Karim) : « Je veux un produit d’ici, que je peux raconter à mes clients. » Compare toujours deux fournisseurs. Ses clients demandent aussi où trouver l’infusion.\n\nVentes : 18 hôtels, 72 commandes en douze mois, soit 4 par hôtel et par an ; 40 boîtes et 208 € HT en moyenne ; + 30 % sur un an."
+     },
+     "consigne": "Rédigez le persona de l’hôtelier indépendant. C’est un acheteur professionnel : montrez comment il décide, qui l’influence et ce qu’il risque. Terminez par une conséquence sur deux des 4P. De 110 à 190 mots, sans compter les titres.",
+     "amorces": [
+      "Il décide seul quand…",
+      "Ce qu’il risque :…",
+      "Trois entretiens ne suffisent pas pour…",
+      "Côté produit,… Côté communication,…"
+     ],
+     "min": 110,
+     "max": 190,
+     "verifs": [
+      "Je décris une décision d’achat, pas une personnalité",
+      "Je nomme une personne qui influence l’achat",
+      "Je rappelle la taille de l’échantillon",
+      "Deux P changent, et je dis pourquoi"
+     ],
+     "depart": "Persona 2 : \n\nSituation : \nBut : \nComment il décide : \nFreins et risques : \nSes mots : \nPreuves : \nÀ confirmer : \nConséquences sur le mix : ",
+     "modele": "Persona 2 : Philippe, directeur d’un hôtel indépendant de 30 chambres\n\nSituation : il gère tout et lit ses messages entre deux arrivées.\nBut : offrir une attention du soir sans donner de travail à son équipe.\nComment il décide : seul, si la commande reste modeste. La gouvernante l’alerte quand le stock baisse ; c’est elle qui déclenche l’achat.\nFreins et risques : la rupture, car un client peut l’écrire dans un avis, et le vrac, jugé sale.\nSes mots : « Je n’ai pas le temps. » « Un produit d’ici, que je peux raconter. »\nPreuves : trois hôteliers interrogés sur 18 clients ; quatre commandes par an, 208 € HT en moyenne, + 30 % en un an.\nÀ confirmer : le seuil de 300 €, donné par un seul directeur, et l’importance de l’origine locale.\nConséquences sur le mix : côté produit, garder les enveloppes individuelles et proposer un lot de 40 boîtes, sous 300 €. Côté communication, un message de trois lignes et une carte de chambre qui indique où acheter la boîte."
+    },
+    {
+     "id": "m6s7f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Un acheteur, pas un portrait",
+     "travail": "m6-persona-2",
+     "sujet": "persona d’un hôtelier indépendant, acheteur professionnel de l’infusion Nuit calme. Données exactes : trois hôteliers sur 18 clients. M. Vidal, 32 chambres, craint la rupture, est alerté par la gouvernante, décide seul jusqu’à 300 €. M. Klein, 42 chambres, manque de temps, trouvait le vrac sale. Mme Stoll, 19 chambres, veut un produit local à raconter et compare deux fournisseurs. Deux des trois disent que leurs clients demandent où acheter la boîte. Ventes : 4 commandes par hôtel et par an, 40 boîtes, 208 € HT, + 30 %. Vérifier que les conséquences concernent deux des 4P (produit, prix, distribution, communication) et découlent du dossier",
+     "criteres": {
+      "decision": "Processus d’achat",
+      "preuves": "Fondé sur les données",
+      "mix": "Conséquences sur les 4P",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m6s7z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Produit, prix, distribution, communication : un P bouge, les autres réagissent.",
+      "Un acheteur professionnel : qui décide, qui influence, quel risque ?",
+      "« Une promo » concerne le prix, pas la communication."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6s8",
+   "jour": "Mercredi",
+   "titre": "Où les clients disparaissent",
+   "couleur": "rose",
+   "gommette": "oiseau",
+   "resume": "Suivre le parcours d’une cliente et trouver l’étape qui coûte le plus de ventes.",
+   "etapes": [
+    {
+     "id": "m6s8r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6s8a",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Tout mélanger",
+     "n": 6
+    },
+    {
+     "id": "m6s8b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le parcours raconte, l’entonnoir compte",
+     "texte": [
+      "Deux outils décrivent le même chemin. Le **parcours client** dit ce que la personne fait, pense et ressent. L’**entonnoir** (on dit aussi « tunnel de conversion » ou « funnel ») compte combien de personnes restent à chaque étape.",
+      "## Lire un entonnoir",
+      "- **Taux de conversion** : commandes ÷ visites × 100. Vérifiez toujours la définition utilisée, car certains outils divisent par le nombre de visiteurs.\n- **Taux de passage** : combien de personnes continuent d’une étape à la suivante.\n- **Taux d’abandon** : 100 % moins le taux de passage.",
+      "## La moyenne cache le problème",
+      "Un taux global ne dit pas où agir. ==Séparez téléphone et ordinateur, ou nouveaux et anciens clients.== C’est souvent là que l’écart apparaît.",
+      "## Du chiffre à l’hypothèse",
+      "L’entonnoir montre **où** les clients partent, jamais **pourquoi**. Le pourquoi se cherche dans les avis, les entretiens et les appels. Ensuite seulement, on propose un test.",
+      "> Trop rapide : « Le site est mauvais, il faut le refaire. »\n> Solide : « Sur téléphone, 6 paniers sur 10 s’arrêtent au paiement. Des clients citent les frais de port. Je propose de les afficher plus tôt et de comparer. »"
+     ]
+    },
+    {
+     "id": "m6s8c",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "Le parcours de Camille",
+     "consigne": "Reconstituez le parcours de Camille, notre cliente type, de la première tasse à la deuxième commande.",
+     "items": [
+      "Une collègue lui fait goûter Nuit calme (découverte)",
+      "Le soir, elle cherche le nom de la marque sur son téléphone (recherche)",
+      "Elle ouvre la page produit et lit deux avis (évaluation)",
+      "Elle met trois boîtes dans son panier (intention)",
+      "Elle découvre 4,90 € de livraison, hésite, puis paie (achat)",
+      "Elle prépare sa première tasse à la maison (usage)",
+      "La boîte est vide : elle recommande (fidélité)"
+     ],
+     "e": "L’achat n’est que la cinquième étape. Avant, on aide à choisir ; après, on donne une raison de revenir. Le module 7 travaillera surtout cette suite."
+    },
+    {
+     "id": "m6s8d",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "L’entonnoir de février",
+     "consigne": "Voici les données de la page Nuit calme. Remplissez le tableau de bord. Pour les taux, une décimale suffit.",
+     "document": {
+      "de": "Outil de mesure du site",
+      "objet": "Page Nuit calme, février",
+      "texte": "Téléphone : 2 800 visites, 196 paniers créés, 112 paiements commencés, 42 commandes.\n\nOrdinateur : 1 200 visites, 124 paniers créés, 88 paiements commencés, 54 commandes.\n\nTotal : 4 000 visites, 320 paniers créés, 200 paiements commencés, 96 commandes, 2 304 € TTC de ventes hors livraison.\n\nDéfinition : taux de conversion = commandes ÷ visites. Les frais de livraison (4,90 €) apparaissent à l’étape du paiement."
+     },
+     "ecran": "Tableau de bord, boutique en ligne",
+     "champs": [
+      {
+       "l": "Taux de conversion global",
+       "n": 2.4,
+       "tol": 0.05,
+       "u": "%",
+       "e": "96 ÷ 4 000 = 2,4 %."
+      },
+      {
+       "l": "Taux de conversion sur téléphone",
+       "n": 1.5,
+       "tol": 0.05,
+       "u": "%",
+       "e": "42 ÷ 2 800 = 1,5 %."
+      },
+      {
+       "l": "Taux de conversion sur ordinateur",
+       "n": 4.5,
+       "tol": 0.05,
+       "u": "%",
+       "e": "54 ÷ 1 200 = 4,5 %, soit trois fois plus que sur téléphone."
+      },
+      {
+       "l": "Panier moyen",
+       "n": 24,
+       "tol": 0.05,
+       "u": "€ TTC",
+       "e": "2 304 ÷ 96 = 24 €, soit environ trois boîtes."
+      },
+      {
+       "l": "Taux d’abandon au paiement sur téléphone",
+       "n": 62.5,
+       "tol": 0.6,
+       "u": "%",
+       "e": "42 ÷ 112 = 37,5 % finissent, donc 62,5 % abandonnent. Sur ordinateur : 38,6 %."
+      },
+      {
+       "l": "Quelle étape montre le plus grand écart entre téléphone et ordinateur ?",
+       "o": [
+        "Du paiement commencé à la commande",
+        "De la visite à la création du panier",
+        "Du panier créé au paiement commencé"
+       ],
+       "e": "Taux de passage au paiement final : 37,5 % contre 61,4 %, soit 24 points d’écart. Visite vers panier : 7 % contre 10,3 %. Panier vers paiement : 57,1 % contre 71 %."
+      },
+      {
+       "l": "Que peut-on affirmer avec ces seules données ?",
+       "o": [
+        "Où les clients partent, pas pourquoi",
+        "Les frais de port font fuir les clients",
+        "Les clients mobiles achètent moins cher"
+       ],
+       "e": "Les frais de port sont une hypothèse sérieuse, soutenue par les entretiens. Le tableau seul ne la prouve pas, et il ne donne pas le panier par appareil."
+      }
+     ],
+     "bouton": "Valider le tableau"
+    },
+    {
+     "id": "m6s8e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Expliquer la fuite",
+     "travail": "m6-entonnoir",
+     "nom": "Analyse de l’entonnoir",
+     "consigne": "Claire a lu « 2,4 % » et demande : « C’est bien ou pas ? » Répondez-lui en montrant où se trouve le problème, votre hypothèse et un test simple. De 80 à 140 mots.",
+     "aide": "Conversion : 2,4 % au total, 1,5 % sur téléphone, 4,5 % sur ordinateur. Paiement terminé : 42 sur 112 (37,5 %) sur téléphone, 54 sur 88 (61,4 %) sur ordinateur. Entretiens : trois personnes sur cinq citent les 4,90 € découverts à la fin. Si le téléphone atteignait 61,4 %, il y aurait environ 27 commandes de plus par mois.",
+     "amorces": [
+      "La moyenne cache…",
+      "C’est au moment de…",
+      "Mon hypothèse :…",
+      "Pour la vérifier, je propose…"
+     ],
+     "min": 80,
+     "max": 140,
+     "verifs": [
+      "Je réponds à sa question dès le début",
+      "Je sépare téléphone et ordinateur",
+      "J’emploie « hypothèse » ou « probablement » pour la cause",
+      "Mon test est limité et mesurable"
+     ],
+     "depart": "Objet : \n\nBonjour Claire,\n\n",
+     "modele": "Objet : Nuit calme : le problème est au paiement, sur téléphone\n\nBonjour Claire,\n\nLa moyenne de 2,4 % cache deux réalités : 4,5 % sur ordinateur, mais 1,5 % sur téléphone, d’où viennent 70 % de nos visites.\n\nL’écart se creuse surtout au paiement. Sur téléphone, 42 personnes sur 112 terminent leur commande, contre 54 sur 88 sur ordinateur.\n\nMon hypothèse : les 4,90 € de livraison apparaissent trop tard. Trois clients sur cinq en ont parlé en entretien, mais les données du site ne le prouvent pas.\n\nJe propose d’afficher ces frais dès la page produit pendant quatre semaines, puis de comparer le taux de commandes terminées. Si le téléphone rejoignait l’ordinateur, nous gagnerions environ 27 commandes par mois.\n\nPuis-je préparer ce test ?"
+    },
+    {
+     "id": "m6s8f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Fait, hypothèse, test",
+     "travail": "m6-entonnoir",
+     "sujet": "analyse d’un entonnoir de vente en ligne pour une responsable. Données exactes : conversion 2,4 % au total (96 commandes, 4 000 visites), 1,5 % sur téléphone (42 sur 2 800), 4,5 % sur ordinateur (54 sur 1 200) ; paiement terminé 37,5 % sur téléphone (42 sur 112), 61,4 % sur ordinateur (54 sur 88) ; gain possible d’environ 27 commandes par mois ; panier moyen 24 € TTC. Les frais de port sont une hypothèse soutenue par trois entretiens sur cinq, pas une preuve",
+     "criteres": {
+      "exactitude": "Chiffres exacts",
+      "logique": "Fait et hypothèse séparés",
+      "test": "Proposition mesurable",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m6s8z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Taux de conversion = commandes ÷ visites, si c’est la définition choisie.",
+      "L’entonnoir dit où, les clients disent pourquoi.",
+      "Une moyenne se découpe avant de s’expliquer."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6s9",
+   "jour": "Jeudi",
+   "titre": "Combien coûte un nouveau client ?",
+   "couleur": "jaune",
+   "gommette": "theiere",
+   "resume": "Fixer un objectif mesurable et répartir un budget selon le coût d’acquisition.",
+   "etapes": [
+    {
+     "id": "m6s9r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6s9a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Une page reçoit 500 visites, 40 paniers sont créés et 10 commandes sont passées, pour 260 €. Calculez le taux de conversion et le panier moyen. Que ne savez-vous toujours pas ?",
+     "reponse": "Taux de conversion : 10 ÷ 500 = 2 %. Panier moyen : 260 ÷ 10 = 26 €. On ne sait pas pourquoi 30 paniers sur 40 n’ont pas donné de commande, ni si ces clients sont nouveaux."
+    },
+    {
+     "id": "m6s9b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "« Plus de visibilité » n’est pas un objectif",
+     "texte": [
+      "Un objectif sert à savoir, à la date prévue, ==si l’on a réussi==. En France, on emploie le même sigle qu’ailleurs, **SMART** : spécifique, mesurable, atteignable, réaliste, limité dans le temps. En pratique, vérifiez quatre choses : quel résultat, combien, pour qui, avant quand.",
+      "## L’indicateur qui parle d’argent",
+      "Le **coût d’acquisition client**, ou **CAC**, répond à une question simple : combien dépensons-nous pour gagner un client qui n’avait jamais acheté ?",
+      "> Dépenses pour attirer ÷ nombre de **nouveaux** clients.\n> 500 € de publicité, 20 nouveaux clients : CAC de 25 €.",
+      "Précisez toujours ce que vous comptez. Un calcul complet ajoute les outils et le temps de travail.",
+      "## Est-ce trop cher ?",
+      "Comparez le CAC à la ==marge== rapportée par le client, pas à son panier. Un client qui revient peut rembourser en plusieurs commandes ce qu’il a coûté à la première.",
+      "## Un indicateur de protection",
+      "Un seul chiffre se manipule facilement : une remise de 50 % attire des clients et détruit la marge. Ajoutez une limite : « sans dépasser… ».",
+      "> Flou : « Développer Nuit calme sur le web. »\n> Clair : « Passer de 96 à 120 commandes en ligne par mois d’ici fin juin, sans remise. »"
+     ]
+    },
+    {
+     "id": "m6s9c",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Quel canal vaut son prix ?",
+     "consigne": "Voici les actions des trois derniers mois. Une commande de Nuit calme rapporte en moyenne 13 € de marge, avant les dépenses marketing. Un client « pour soi » passe 1,86 commande par an.",
+     "fichier": "canaux-nuit-calme.csv",
+     "colonnes": [
+      "Canal",
+      "Visites",
+      "Commandes",
+      "Dont nouveaux clients",
+      "Dépense (€)"
+     ],
+     "lignes": [
+      [
+       "Annonces sur moteur de recherche",
+       "600",
+       "21",
+       "18",
+       "360"
+      ],
+      [
+       "Publicité Instagram",
+       "1000",
+       "12",
+       "10",
+       "300"
+      ],
+      [
+       "Partenariat avec un blog",
+       "250",
+       "17",
+       "16",
+       "200"
+      ],
+      [
+       "E-mail à nos clients",
+       "400",
+       "30",
+       "0",
+       "40"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Coût d’acquisition, annonces sur moteur de recherche",
+       "r": 20,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 17.14,
+         "m": "Vous avez divisé par toutes les commandes. Le CAC ne compte que les nouveaux clients."
+        },
+        {
+         "v": 0.6,
+         "m": "0,60 €, c’est le coût par visite. Divisez par les nouveaux clients."
+        }
+       ],
+       "e": "360 ÷ 18 = 20 €."
+      },
+      {
+       "l": "Coût d’acquisition, partenariat avec le blog",
+       "r": 12.5,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 11.76,
+         "m": "Vous avez divisé par les 17 commandes. Seuls 16 clients sont nouveaux."
+        },
+        {
+         "v": 0.8,
+         "m": "0,80 €, c’est le coût par visite. Divisez par les nouveaux clients."
+        }
+       ],
+       "e": "200 ÷ 16 = 12,50 €. C’est le seul canal remboursé dès la première commande (13 € de marge)."
+      },
+      {
+       "l": "Coût d’acquisition moyen des trois canaux payants, sans l’e-mail",
+       "r": 19.55,
+       "tol": 0.06,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 20.83,
+         "m": "Vous avez fait la moyenne des trois CAC. Additionnez d’abord les dépenses, puis les clients."
+        },
+        {
+         "v": 17.2,
+         "m": "Vous avez divisé par les 50 commandes. Il y a 44 nouveaux clients."
+        }
+       ],
+       "e": "860 ÷ 44 = 19,55 €. La moyenne simple donne 20,83 € : elle oublie que les canaux n’ont pas la même taille."
+      },
+      {
+       "l": "Marge moyenne rapportée par un client en un an",
+       "r": 24.2,
+       "tol": 0.1,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 13,
+         "m": "13 €, c’est la marge d’une seule commande. Ce client en passe 1,86 par an."
+        }
+       ],
+       "e": "13 × 1,86 = 24,18 €. À 20 €, le moteur de recherche est remboursé dans l’année. À 30 €, Instagram ne l’est pas. L’e-mail ne gagne aucun nouveau client : il fidélise, on le juge autrement."
+      }
+     ]
+    },
+    {
+     "id": "m6s9d",
+     "phase": "mission",
+     "type": "budget",
+     "titre": "600 € pour avril",
+     "consigne": "Claire vous confie 600 €. Vos résultats passés servent d’estimation. Attention : les premiers euros touchent les personnes les plus intéressées, les suivants rapportent de moins en moins. Répartissez le budget.",
+     "total": 600,
+     "pas": 50,
+     "leviers": [
+      {
+       "n": "Partenariat avec un blog",
+       "note": "200 € ont apporté 16 nouveaux clients. Audience petite, mais très intéressée.",
+       "k": 1.1314
+      },
+      {
+       "n": "Annonces sur moteur de recherche",
+       "note": "360 € ont apporté 18 nouveaux clients. Des personnes qui cherchent déjà une infusion.",
+       "k": 0.9487
+      },
+      {
+       "n": "Publicité Instagram",
+       "note": "300 € ont apporté 10 nouveaux clients. Beaucoup de visites, peu d’achats.",
+       "k": 0.5774
+      }
+     ],
+     "resultat": "nouveaux clients",
+     "objectif": 36,
+     "e": "Même le meilleur canal s’épuise : tout mettre sur le blog donne moins de 28 clients. Une bonne répartition, par exemple 300 €, 200 € et 100 €, en donne environ 38. Ce modèle reste une estimation : on vérifie à mi-parcours et on déplace le budget."
+    },
+    {
+     "id": "m6s9e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "L’objectif d’avril, noir sur blanc",
+     "travail": "m6-objectif",
+     "nom": "Objectif et indicateurs d’avril",
+     "consigne": "Écrivez à Claire l’objectif de l’opération, le CAC maximal que cela implique, votre répartition et la règle qui vous fera arrêter ou déplacer une dépense. De 80 à 140 mots.",
+     "aide": "Budget : 600 €. Objectif : 36 nouveaux clients, du 1er au 30 avril. 600 ÷ 36 = 16,67 €. CAC des trois derniers mois : 19,55 € en moyenne. Marge : 13 € par commande, environ 24 € par client et par an.",
+     "amorces": [
+      "D’ici le 30 avril, nous voulons…",
+      "Cela suppose un CAC de…",
+      "Je propose de répartir…",
+      "Si, le 15 avril,…, alors…"
+     ],
+     "min": 80,
+     "max": 140,
+     "verifs": [
+      "Un résultat, un nombre, une cible, une date",
+      "Le CAC visé est calculé correctement",
+      "Ma répartition fait bien 600 €",
+      "Une règle de décision à mi-parcours"
+     ],
+     "depart": "Objet : \n\nBonjour Claire,\n\n",
+     "modele": "Objet : Nuit calme : 36 nouveaux clients en avril avec 600 €\n\nBonjour Claire,\n\nDu 1er au 30 avril, nous voulons gagner 36 nouveaux clients particuliers sur la boutique en ligne, avec 600 € et sans remise. Cela suppose un coût d’acquisition de 16,67 € au maximum, contre 19,55 € ces trois derniers mois.\n\nJe propose 300 € pour le partenariat avec le blog, 200 € pour les annonces sur moteur de recherche et 100 € pour Instagram.\n\nLe 15 avril, je ferai un point. Si un canal dépasse 24 € par nouveau client, soit la marge d’une année, je déplace le reste de son budget.\n\nUne limite : ces estimations viennent de petits volumes. Le résultat peut donc varier.\n\nMe donnes-tu ton accord avant vendredi ?"
+    },
+    {
+     "id": "m6s9f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Saura-t-on si c’est réussi ?",
+     "travail": "m6-objectif",
+     "sujet": "message à une responsable qui fixe un objectif d’acquisition. Données exactes : 600 €, 36 nouveaux clients, du 1er au 30 avril, soit un CAC maximal de 16,67 € ; CAC passé 19,55 € en moyenne (blog 12,50 €, moteur de recherche 20 €, Instagram 30 €) ; marge 13 € par commande, environ 24 € par client et par an. La répartition est libre, mais doit totaliser 600 € et rester crédible. Vérifier la présence d’une règle de décision à mi-parcours",
+     "criteres": {
+      "objectif": "Objectif mesurable",
+      "calcul": "Calculs exacts",
+      "decision": "Règle de décision",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m6s9z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Un objectif : quel résultat, combien, pour qui, avant quand.",
+      "CAC = dépenses ÷ nouveaux clients, à comparer à la marge.",
+      "La moyenne des moyennes trompe : on additionne d’abord."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6s10",
+   "jour": "Vendredi",
+   "titre": "Un brief sans aller-retour",
+   "couleur": "rouge",
+   "gommette": "enveloppe",
+   "resume": "Réunir vos deux personas dans un brief que Sofia peut suivre dès demain.",
+   "etapes": [
+    {
+     "id": "m6s10r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6s10a",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Les deux semaines, dans le désordre",
+     "intro": "Tous les sujets du module reviennent, dans des cas nouveaux.",
+     "q": [
+      {
+       "q": "Une marque de savons vend très bien aux touristes. Elle écrit : « Pour tous les Français. » Qu’est-ce qui manque ?",
+       "o": [
+        "un ciblage",
+        "une promo",
+        "un canal"
+       ],
+       "e": "« Tous les Français » ne permet de choisir ni un message, ni un lieu, ni un moment."
+      },
+      {
+       "q": "400 € de publicité, 25 commandes, dont 16 passées par de nouveaux clients. Quel est le coût d’acquisition ?",
+       "o": [
+        "25 €",
+        "16 €",
+        "9,76 €"
+       ],
+       "e": "400 ÷ 16 = 25 €. Avec les 25 commandes, on obtiendrait 16 €, le coût par commande."
+      },
+      {
+       "q": "« Couvercle vissé » est une caractéristique. Quel est le bénéfice pour un parent pressé ?",
+       "o": [
+        "Rien ne coule dans le sac",
+        "Le couvercle est solide",
+        "Le modèle existe en bleu"
+       ],
+       "e": "« Et alors ? » Le sac reste propre. « Solide » reste une qualité du produit."
+      },
+      {
+       "q": "Quel P change si une marque de biscuits entre dans les gares ?",
+       "r": [
+        "distribution",
+        "la distribution",
+        "place"
+       ],
+       "e": "La distribution : le lieu où le client trouve le produit."
+      },
+      {
+       "q": "Le taux de conversion baisse de 3 % à 2 %. Premier réflexe ?",
+       "o": [
+        "Chercher à quelle étape et sur quel appareil",
+        "Lancer une promo pour relancer les ventes",
+        "Demander une nouvelle version du site"
+       ],
+       "e": "On localise avant d’expliquer, et on explique avant de dépenser."
+      },
+      {
+       "q": "Votre concurrent indirect, si vous vendez des carnets de voyage en papier :",
+       "o": [
+        "une application de notes",
+        "une autre marque de carnets",
+        "un magasin qui vend vos carnets"
+       ],
+       "e": "Autre produit, même besoin : garder ses souvenirs. L’autre marque est un concurrent direct, le magasin est un distributeur."
+      }
+     ]
+    },
+    {
+     "id": "m6s10b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un brief donne un problème, pas un dessin",
+     "texte": [
+      "Un **brief** est un document court qui permet à quelqu’un de travailler sans vous rappeler trois fois. S’il est vague, on paie en versions : « finalement », « en fait », « on avait oublié de dire ».",
+      "## Une page, sept lignes",
+      "- **Contexte** : pourquoi maintenant, en deux phrases.\n- **Objectif** : un résultat mesurable.\n- **Cible** : une personne dans une situation.\n- **Message** : ==une seule idée== à retenir.\n- **Contraintes** : mentions, interdits, format.\n- **Livrables et budget** : ce que l’on reçoit, pour combien.\n- **Calendrier** : première version, retours, fichiers finaux, et le nom de la personne qui valide.",
+      "Dites ce que le visuel doit **faire comprendre**. Laissez à la graphiste le choix de la manière.",
+      "## Les mots du bureau",
+      "« Le **livrable** », c’est ce que l’on remet. « Un **aller-retour** », c’est une série de corrections. « **Valider** », c’est donner l’accord final. « La **deadline** » se dit aussi « la date limite ».",
+      "> Peu utile : « Fais-nous quelque chose de moderne, avec du bleu. »\n> Utile : « En trois secondes, le client doit comprendre où acheter l’infusion qu’il vient de boire. »"
+     ]
+    },
+    {
+     "id": "m6s10c",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "Sofia a des questions",
+     "qui": "Sofia Lang",
+     "ton": 1.1,
+     "intro": "Karim a écrit à Sofia Lang, graphiste indépendante : « On voudrait une jolie carte pour les hôtels, c’est urgent ! » Vous reprenez la conversation. Rappel : 30 % des clients interrogés ont découvert la marque dans un hôtel ou une épicerie.",
+     "tours": [
+      {
+       "dit": "Bonjour ! Karim me demande une carte « jolie et urgente ». Elle doit servir à quoi ?",
+       "o": [
+        "Un client a aimé l’infusion dans sa chambre. La carte lui dit où la racheter.",
+        "Elle doit renforcer l’image de Brumelle auprès des hôtels et de leurs clients.",
+        "Elle doit être élégante, plutôt verte, avec beaucoup de plantes et notre logo."
+       ],
+       "e": "Une situation et une action attendue. « Renforcer l’image » ne se dessine pas ; la troisième réponse fait le travail de Sofia à sa place."
+      },
+      {
+       "dit": "D’accord. Donc je parle à l’hôtelier ou à son client ?",
+       "o": [
+        "À son client. L’hôtelier doit seulement accepter de la poser.",
+        "Aux deux, la carte doit convaincre tout le monde à la fois.",
+        "À l’hôtelier, puisque c’est lui qui nous achète les sachets."
+       ],
+       "e": "Une cible pour le message, une contrainte pour l’autre : la carte doit être simple à poser pour l’équipe de l’hôtel."
+      },
+      {
+       "dit": "J’ai pensé à « Dormez enfin comme un bébé ». Ça accroche, non ?",
+       "o": [
+        "C’est accrocheur, mais on ne peut pas promettre le sommeil. Partons plutôt du moment.",
+        "J’adore ! On ajoute juste une petite étoile, avec une mention en bas de la carte.",
+        "Non, c’est interdit. Il faudra trouver une autre idée et me la renvoyer aujourd’hui."
+       ],
+       "e": "Vous reconnaissez l’idée, vous donnez la raison et une nouvelle direction. Une étoile ne rend pas une promesse acceptable."
+      },
+      {
+       "dit": "Compris. Et si j’ai trois idées, je vous les envoie toutes ?",
+       "o": [
+        "Deux pistes, le 4 avril. Je réunis les retours de Claire et je vous réponds le 9.",
+        "Oui, envoyez tout dès que possible. Chacun vous répondra directement par e-mail.",
+        "Une seule, s’il vous plaît, mais prévoyez plusieurs séries de corrections ensuite."
+       ],
+       "e": "Un nombre, une date, une seule personne qui réunit les retours : c’est ce qui évite les corrections contradictoires."
+      }
+     ]
+    },
+    {
+     "id": "m6s10d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Le brief de la carte",
+     "travail": "m6-brief",
+     "nom": "Brief : carte de chambre",
+     "document": {
+      "de": "Claire Muller",
+      "objet": "Carte de chambre : feu vert",
+      "texte": "Salut ! C’est bon pour moi, on teste. En vrac, tout ce que j’ai en tête : six hôtels sont d’accord. Le test dure du 1er mai au 30 juin. Je serais contente avec 40 commandes en ligne grâce au code CHAMBRE. Ce code offre la livraison, soit 4,90 € ; c’est une exception, je la valide.\n\nBudget : 450 € HT, dont 250 pour Sofia et 200 pour imprimer 1 000 cartes. Format 10 × 15 cm, recto verso, avec un QR code vers la page produit. Les dates du code doivent être lisibles.\n\nSofia envoie deux pistes le 4 avril, je te réponds, et tu lui donnes nos retours le 9. Fichiers prêts à imprimer le 14. Cartes dans les hôtels le 28 avril. C’est moi qui valide. Et rien sur le sommeil, évidemment !"
+     },
+     "consigne": "Transformez ce message en brief d’une page pour Sofia. Elle ne connaît ni nos personas ni nos décisions. Reliez les deux cibles et choisissez une seule idée à faire comprendre. De 140 à 220 mots, sans compter les titres.",
+     "amorces": [
+      "Dans nos hôtels partenaires,…",
+      "En trois secondes, le client doit comprendre…",
+      "À ne pas faire :…",
+      "Validation :…"
+     ],
+     "min": 140,
+     "max": 220,
+     "verifs": [
+      "Sofia comprend le projet sans m’appeler",
+      "L’objectif a un chiffre et des dates",
+      "Une seule idée principale",
+      "Les dates, le budget et la personne qui valide y sont"
+     ],
+     "depart": "Brief : \n\nContexte : \nObjectif : \nCible : \nMessage : \nContraintes : \nLivrables et budget : \nCalendrier et validation : ",
+     "modele": "Brief : carte de chambre Nuit calme\n\nContexte : des hôtels indépendants offrent notre infusion Nuit calme dans leurs chambres. Leurs clients demandent souvent où l’acheter, et personne ne sait répondre. Nous testons une carte dans six hôtels.\nObjectif : 40 commandes en ligne avec le code CHAMBRE, du 1er mai au 30 juin.\nCible : une personne qui vient de boire Nuit calme, le soir, dans sa chambre, avec son téléphone à portée de main. L’équipe de l’hôtel doit pouvoir poser la carte sans effort.\nMessage : cette pause du soir peut continuer chez vous.\nContraintes : aucune promesse sur le sommeil ou la santé. QR code vers la page produit. Le code offre la livraison ; ses dates doivent être lisibles. Le style reste votre choix.\nLivrables et budget : une carte de 10 × 15 cm, recto verso, en fichier prêt à imprimer. 250 € HT pour la création, sur un budget total de 450 € HT ; l’impression de 1 000 cartes est à notre charge.\nCalendrier et validation : deux pistes le 4 avril, nos retours groupés le 9, fichiers finaux le 14. Les cartes seront dans les hôtels le 28 avril. Je réunis les retours, Claire Muller valide."
+    },
+    {
+     "id": "m6s10e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Relu par une graphiste",
+     "travail": "m6-brief",
+     "sujet": "brief d’une page pour une graphiste indépendante. Données exactes : test dans six hôtels du 1er mai au 30 juin ; objectif 40 commandes en ligne avec le code CHAMBRE, qui offre la livraison (4,90 €) ; budget 450 € HT, dont 250 € pour la création et 200 € pour imprimer 1 000 cartes ; carte 10 × 15 cm, recto verso, QR code vers la page produit ; deux pistes le 4 avril, retours le 9, fichiers le 14, cartes dans les hôtels le 28 avril ; Claire Muller valide ; aucune promesse sur le sommeil. Relire comme la graphiste : quelles questions doit-elle encore poser ?",
+     "criteres": {
+      "complet": "Complet et exact",
+      "priorite": "Une seule idée",
+      "cible": "Cible en situation",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m6s10f",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Les offres marketing, crayon en main",
+     "consigne": "Cherchez deux offres de votre prochaine étape : « assistante marketing », « chargée de marketing » ou « assistante CRM », avec ou sans espagnol. Notez-les ici. Pour chacune, relevez les mots du module que vous comprenez déjà (cible, brief, taux de conversion…) et un travail de votre portfolio qui le montre. Présentez-le comme ce qu’il est : un cas pratique sur une entreprise fictive. Ne postulez que si l’offre correspond à votre projet."
+    },
+    {
+     "id": "m6s10z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Un brief donne le problème, la cible, l’idée, les limites et les dates.",
+      "Une seule personne réunit les retours, une seule valide.",
+      "Vos travaux du module sont des cas pratiques : dites-le ainsi en entretien."
+     ]
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "id": "m6c01",
+   "s": "m6s1",
+   "t": "la concurrence",
+   "def": "L’ensemble des entreprises qui visent les mêmes clients que nous. Faux ami en espagnol.",
+   "ex": "La concurrence a baissé ses prix."
+  },
+  {
+   "id": "m6c02",
+   "s": "m6s1",
+   "q": "Avant de choisir un segment, quelles quatre questions poser ?",
+   "a": "Est-il assez gros ? Progresse-t-il ? Peut-on l’atteindre ? Sommes-nous crédibles ?"
+  },
+  {
+   "id": "m6c03",
+   "s": "m6s1",
+   "t": "le cœur de cible",
+   "def": "La partie du public que l’on veut convaincre en priorité.",
+   "ex": "Notre cœur de cible commande le soir."
+  },
+  {
+   "id": "m6c04",
+   "s": "m6s1",
+   "q": "Complétez, pour parler d’un poids dans les ventes : « Ce segment ___ 22 % du chiffre d’affaires. »",
+   "a": "pèse (ou « représente »)"
+  },
+  {
+   "id": "m6c05",
+   "s": "m6s2",
+   "q": "Quelle question transforme une caractéristique en bénéfice ?",
+   "a": "« Et alors ? »"
+  },
+  {
+   "id": "m6c06",
+   "s": "m6s2",
+   "t": "un bénéfice client",
+   "def": "Ce que l’acheteur gagne concrètement grâce au produit.",
+   "ex": "Vos chambres sont prêtes sans vaisselle à gérer."
+  },
+  {
+   "id": "m6c07",
+   "s": "m6s2",
+   "q": "Reformulez ce besoin sans nommer le produit : « Elle a besoin d’une infusion le soir. »",
+   "a": "Exemple : « Elle cherche à marquer la fin de sa journée. »"
+  },
+  {
+   "id": "m6c08",
+   "s": "m6s2",
+   "q": "Pourquoi refuser « Cette tisane guérit l’insomnie » ?",
+   "a": "Un aliment ne peut pas être présenté comme capable de traiter une maladie."
+  },
+  {
+   "id": "m6c09",
+   "s": "m6s3",
+   "q": "Remplacez « Achèteriez-vous une grande boîte ? » par une question plus fiable.",
+   "a": "« Racontez-moi votre dernière commande. » (un fait passé)"
+  },
+  {
+   "id": "m6c10",
+   "s": "m6s3",
+   "t": "une question orientée",
+   "def": "Une demande qui souffle déjà la réponse attendue.",
+   "ex": "« Vous aimez notre boîte, n’est-ce pas ? »"
+  },
+  {
+   "id": "m6c11",
+   "s": "m6s3",
+   "q": "Entretien ou questionnaire : lequel explique pourquoi, lequel compte combien ?",
+   "a": "L’entretien explique pourquoi, le questionnaire compte combien."
+  },
+  {
+   "id": "m6c12",
+   "s": "m6s3",
+   "q": "Que demandez-vous à un client avant d’enregistrer l’entretien ?",
+   "a": "Son accord, après avoir expliqué le but."
+  },
+  {
+   "id": "m6c13",
+   "s": "m6s4",
+   "t": "un benchmark",
+   "def": "Une comparaison de concurrents, utile pour décider. Mot anglais très courant en entreprise.",
+   "ex": "Tu peux me faire un petit benchmark des prix ?"
+  },
+  {
+   "id": "m6c14",
+   "s": "m6s4",
+   "t": "un concurrent indirect",
+   "def": "Une entreprise dont l’offre est différente, mais répond au même besoin.",
+   "ex": "Pour une infusion du soir : le déca."
+  },
+  {
+   "id": "m6c15",
+   "s": "m6s4",
+   "q": "Une boîte de 25 sachets coûte 2,95 €, une autre de 20 coûte 7,90 €. Que faire avant de comparer ?",
+   "a": "Ramener les prix à la même unité, par exemple la tasse."
+  },
+  {
+   "id": "m6c16",
+   "s": "m6s4",
+   "q": "Quelle limite signaler quand on analyse des avis en ligne ?",
+   "a": "Les clients très contents ou très fâchés écrivent plus que les autres."
+  },
+  {
+   "id": "m6c17",
+   "s": "m6s5",
+   "t": "le positionnement",
+   "def": "La place précise que l’on veut occuper dans l’esprit du public visé, face aux concurrents.",
+   "ex": "Notre positionnement : la fin de journée, sans abonnement."
+  },
+  {
+   "id": "m6c18",
+   "s": "m6s5",
+   "q": "Quels sont les trois tests d’un bon positionnement ?",
+   "a": "Crédible, distinctif, utile à la cible."
+  },
+  {
+   "id": "m6c19",
+   "s": "m6s5",
+   "q": "Comment vérifier en cinq secondes qu’une phrase est distinctive ?",
+   "a": "On met le nom d’un concurrent. Si elle reste vraie, on recommence."
+  },
+  {
+   "id": "m6c20",
+   "s": "m6s6",
+   "t": "un persona",
+   "def": "Un personnage fictif, construit avec des données, qui représente un groupe de clients.",
+   "ex": "Que ferait notre cliente type devant ces frais de port ?"
+  },
+  {
+   "id": "m6c21",
+   "s": "m6s6",
+   "q": "Dans un persona, quels sont les trois niveaux de certitude ?",
+   "a": "Établi, à confirmer, inconnu."
+  },
+  {
+   "id": "m6c22",
+   "s": "m6s6",
+   "q": "240 questionnaires envoyés, 60 réponses, 33 pour « couper ». Quelle part, et sur quel total ?",
+   "a": "33 ÷ 60 = 55 %. Le total est le nombre de réponses."
+  },
+  {
+   "id": "m6c23",
+   "s": "m6s6",
+   "t": "un frein à l’achat",
+   "def": "Ce qui empêche ou ralentit la décision d’un client.",
+   "ex": "Les frais de port sont son principal frein."
+  },
+  {
+   "id": "m6c24",
+   "s": "m6s7",
+   "q": "Quels sont les 4P, avec les mots utilisés en France ?",
+   "a": "Produit, prix, distribution, communication."
+  },
+  {
+   "id": "m6c25",
+   "s": "m6s7",
+   "t": "une promo",
+   "def": "À l’oral, une réduction de prix pour une durée limitée.",
+   "ex": "On ne lance pas de promo sans l’accord de Claire."
+  },
+  {
+   "id": "m6c26",
+   "s": "m6s7",
+   "q": "Un acheteur professionnel : quelles trois choses chercher à comprendre ?",
+   "a": "Qui décide, qui influence, et ce qu’il risque."
+  },
+  {
+   "id": "m6c27",
+   "s": "m6s7",
+   "q": "Vous baissez fortement votre prix en ligne. Quel risque avec les épiceries qui vendent votre produit ?",
+   "a": "Vous concurrencez vos propres revendeurs."
+  },
+  {
+   "id": "m6c28",
+   "s": "m6s8",
+   "q": "Comment calcule-t-on un taux de conversion en ligne ?",
+   "a": "Commandes ÷ visites × 100 (en vérifiant la définition de l’outil)."
+  },
+  {
+   "id": "m6c29",
+   "s": "m6s8",
+   "t": "l’entonnoir de conversion",
+   "def": "Le schéma qui compte combien de personnes restent à chaque étape avant l’achat. On dit aussi « tunnel ».",
+   "ex": "Dans l’entonnoir, la perte se voit au paiement."
+  },
+  {
+   "id": "m6c30",
+   "s": "m6s8",
+   "q": "112 paiements commencés, 42 commandes. Quel est le taux d’abandon ?",
+   "a": "62,5 % (42 ÷ 112 = 37,5 % terminent)"
+  },
+  {
+   "id": "m6c31",
+   "s": "m6s8",
+   "q": "Un entonnoir montre où les clients partent. Où chercher pourquoi ?",
+   "a": "Dans les entretiens, les avis et les appels."
+  },
+  {
+   "id": "m6c32",
+   "s": "m6s9",
+   "t": "le coût d’acquisition client (CAC)",
+   "def": "Ce que l’on dépense, en moyenne, pour gagner une personne qui n’avait jamais acheté.",
+   "ex": "Notre CAC est passé de 20 à 17 €."
+  },
+  {
+   "id": "m6c33",
+   "s": "m6s9",
+   "q": "À quoi compare-t-on le CAC pour savoir s’il est trop élevé ?",
+   "a": "À la marge rapportée par le client, pas à son panier."
+  },
+  {
+   "id": "m6c34",
+   "s": "m6s9",
+   "q": "Rendez cet objectif mesurable : « Développer les ventes en ligne. »",
+   "a": "Exemple : « Passer de 96 à 120 commandes par mois d’ici fin juin, sans remise. »"
+  },
+  {
+   "id": "m6c35",
+   "s": "m6s9",
+   "q": "Trois canaux ont trois CAC différents. Comment calculer le CAC global ?",
+   "a": "Total des dépenses ÷ total des nouveaux clients. Pas la moyenne des trois."
+  },
+  {
+   "id": "m6c36",
+   "s": "m6s10",
+   "t": "un brief",
+   "def": "Un document court qui donne à un prestataire le problème, la cible, les limites et les dates.",
+   "ex": "Sofia attend le brief avant de commencer."
+  },
+  {
+   "id": "m6c37",
+   "s": "m6s10",
+   "t": "un livrable",
+   "def": "Ce que l’on doit remettre à la fin d’un travail.",
+   "ex": "Le livrable : une carte en fichier prêt à imprimer."
+  },
+  {
+   "id": "m6c38",
+   "s": "m6s10",
+   "q": "Complétez : « Pour éviter les allers-retours, une seule personne réunit les ___. »",
+   "a": "retours (les remarques de l’équipe)"
+  }
+ ],
+ "examen": [
+  {
+   "q": "« Nous surveillons la compétence » : quel mot faut-il à la place de « compétence » pour parler des entreprises rivales ?",
+   "r": [
+    "concurrence",
+    "la concurrence"
+   ],
+   "e": "La concurrence. Une compétence est un savoir-faire.",
+   "c": "m6c01"
+  },
+  {
+   "q": "Un groupe de clients est le plus gros, mais il recule de 6 %. Que faites-vous avant d’y mettre un budget ?",
+   "o": [
+    "Je cherche pourquoi il recule",
+    "Je l’abandonne pour un autre",
+    "Je double l’effort commercial"
+   ],
+   "e": "La taille ne suffit pas : l’évolution demande une explication.",
+   "c": "m6c02"
+  },
+  {
+   "q": "« Batterie de 5 000 mAh » devient « deux jours sans chargeur ». Vous êtes passée :",
+   "o": [
+    "d’une caractéristique à un bénéfice",
+    "d’un bénéfice à un positionnement",
+    "d’un avantage à une caractéristique"
+   ],
+   "e": "Le chiffre décrit le produit, les deux jours décrivent la vie du client.",
+   "c": "m6c05"
+  },
+  {
+   "q": "Quelle phrase pouvez-vous proposer pour une infusion du soir ?",
+   "o": [
+    "« Une tasse douce, sans caféine, pour finir la journée. »",
+    "« Une tasse douce, sans caféine, qui traite l’insomnie. »",
+    "« Une tasse douce qui soigne l’anxiété dès le premier soir. »"
+   ],
+   "e": "Les deux autres attribuent à un aliment le pouvoir de traiter un trouble de santé.",
+   "c": "m6c08"
+  },
+  {
+   "q": "Lequel de ces débuts de question donne les réponses les plus fiables en entretien ?",
+   "o": [
+    "« La dernière fois que vous… »",
+    "« Si nous lancions un jour… »",
+    "« Vous êtes d’accord que… »"
+   ],
+   "e": "Un fait passé est plus sûr qu’une intention ou qu’une approbation polie.",
+   "c": "m6c09"
+  },
+  {
+   "q": "Vous avez mené six entretiens. Votre collègue écrit : « 50 % des Français pensent que… » Que répondez-vous ?",
+   "o": [
+    "Six personnes donnent des pistes, pas un pourcentage",
+    "Il faut préciser l’âge et la ville des six personnes",
+    "50 % de six font trois, donc la phrase est correcte"
+   ],
+   "e": "L’entretien fait comprendre. Pour compter, il faut un questionnaire et bien plus de réponses.",
+   "c": "m6c11"
+  },
+  {
+   "q": "Une boîte de 40 dosettes coûte 10 €. Quel est le prix d’une dosette ?",
+   "o": [
+    "0,25 €",
+    "0,40 €",
+    "4,00 €"
+   ],
+   "e": "10 ÷ 40 = 0,25 €. C’est ce prix que l’on compare aux autres marques.",
+   "c": "m6c15"
+  },
+  {
+   "q": "Pour un cinéma, une plateforme de films à la maison est :",
+   "o": [
+    "un concurrent indirect",
+    "un segment voisin",
+    "un canal de distribution"
+   ],
+   "e": "Une offre différente pour le même besoin : passer une soirée devant un film.",
+   "c": "m6c14"
+  },
+  {
+   "q": "« Des produits authentiques, faits avec passion. » Pourquoi est-ce un mauvais positionnement ?",
+   "o": [
+    "N’importe quel concurrent peut le dire",
+    "Le mot « passion » est trop familier",
+    "Il manque le prix et le lieu de vente"
+   ],
+   "e": "La phrase n’est pas distinctive : elle reste vraie avec un autre nom.",
+   "c": "m6c19"
+  },
+  {
+   "q": "Aucune donnée ne parle du salaire de vos clients. Dans le persona, vous écrivez :",
+   "o": [
+    "que l’on ne sait pas",
+    "le salaire moyen français",
+    "une fourchette probable"
+   ],
+   "e": "Un détail inventé paraît vrai et finit par orienter une décision.",
+   "c": "m6c21"
+  },
+  {
+   "q": "En français, le P de « Place » s’appelle :",
+   "r": [
+    "distribution",
+    "la distribution"
+   ],
+   "e": "La distribution : les lieux et circuits de vente.",
+   "c": "m6c24"
+  },
+  {
+   "q": "Dans un hôtel, la gouvernante signale que le stock baisse et le directeur commande. Quel est le rôle de la gouvernante dans l’achat ?",
+   "o": [
+    "Elle influence et déclenche l’achat",
+    "Elle décide seule du fournisseur",
+    "Elle n’a aucun rôle dans l’achat"
+   ],
+   "e": "Un message ou un outil pensé pour elle peut accélérer la commande.",
+   "c": "m6c26"
+  },
+  {
+   "q": "2 500 visites, 50 commandes. Quel est le taux de conversion ?",
+   "r": [
+    "2 %",
+    "2",
+    "2%"
+   ],
+   "e": "50 ÷ 2 500 = 0,02, soit 2 %.",
+   "c": "m6c28"
+  },
+  {
+   "q": "300 € de publicité, 20 commandes, dont 12 de nouveaux clients. Le coût d’acquisition est de :",
+   "o": [
+    "25 €",
+    "15 €",
+    "9 €"
+   ],
+   "e": "300 ÷ 12 = 25 €. Avec 20, on obtient le coût par commande.",
+   "c": "m6c32"
+  },
+  {
+   "q": "Coût d’acquisition 20 €, panier 24 €, marge de 13 € par commande. Le client n’achète qu’une fois. L’opération est :",
+   "o": [
+    "perdante de 7 €",
+    "gagnante de 4 €",
+    "tout juste équilibrée"
+   ],
+   "e": "On compare à la marge : 13 − 20 = − 7 €. Le panier de 24 € donne une fausse impression de gain.",
+   "c": "m6c33"
+  },
+  {
+   "q": "Que doit contenir en priorité un message à une graphiste avant qu’elle commence ?",
+   "o": [
+    "L’objectif, la cible et l’idée à transmettre",
+    "Les couleurs, la police et la place du logo",
+    "L’histoire de l’entreprise et ses valeurs"
+   ],
+   "e": "On donne le problème et les limites ; la forme est son métier.",
+   "c": "m6c36"
+  }
+ ]
+}

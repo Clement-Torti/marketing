@@ -1,0 +1,3228 @@
+{
+ "id": "m1",
+ "seances": [
+  {
+   "id": "m1s1",
+   "jour": "Lundi",
+   "titre": "Décrocher sans paniquer",
+   "couleur": "jaune",
+   "gommette": "telephone",
+   "resume": "Les quatre temps d’un appel, et votre premier client au téléphone.",
+   "etapes": [
+    {
+     "id": "t1r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "t1a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un appel en quatre temps",
+     "texte": [
+      "Au téléphone, vous n’avez ni le visage ni les gestes de l’autre pour deviner ce qu’il veut dire. Les professionnels compensent avec une structure : ==toujours suivre le même chemin==, même quand le client part dans tous les sens.",
+      "- **Accueillir** : « Brumelle, bonjour ! » Le nom de l’entreprise d’abord : votre interlocuteur sait qu’il a composé le bon numéro.\n- **Écouter** : « Je vous écoute. » Vous notez les noms, les chiffres et les dates, pas les phrases entières.\n- **Reformuler** : « Si j’ai bien compris, vous souhaitez… » Vous répétez l’essentiel pour qu’il puisse corriger.\n- **Conclure** : « Je vous l’envoie cet après-midi. » Vous annoncez qui fait quoi, et quand.",
+      "## Votre accent n’est pas un problème",
+      "Ce qui gêne un client, c’est le débit et les chiffres mal articulés. ==Ralentissez, marquez des pauses, détachez les nombres.== On retient une personne claire, pas une personne rapide.",
+      "## Gagner quelques secondes",
+      "Un silence inexpliqué inquiète : le client se demande si vous êtes encore là. Dites ce que vous faites : « Un instant, s’il vous plaît, je le note » ou « Je consulte votre dossier ».",
+      "> Avant : « D’accord, d’accord… au revoir. »\n> Après : « Deux catalogues, par courrier : ils partent cet après-midi. Bonne journée, madame Lutz ! »"
+     ]
+    },
+    {
+     "id": "t1b",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "À quel moment de l’appel ?",
+     "consigne": "À quel temps de l’appel appartient chaque phrase ?",
+     "cats": [
+      "Accueillir",
+      "Écouter",
+      "Reformuler",
+      "Conclure"
+     ],
+     "items": [
+      {
+       "t": "« Service commercial de Brumelle, bonjour ! »",
+       "c": 0,
+       "e": "L’entreprise ou le service, puis « bonjour » : c’est l’usage dans presque toutes les entreprises françaises."
+      },
+      {
+       "t": "« Je vous laisse m’expliquer, je prends des notes. »",
+       "c": 1,
+       "e": "Vous donnez la parole au client et vous justifiez votre silence."
+      },
+      {
+       "t": "« Si j’ai bien compris, il vous faudrait deux catalogues. »",
+       "c": 2,
+       "e": "« Si j’ai bien compris » annonce une reformulation et invite à corriger."
+      },
+      {
+       "t": "« Vous recevrez ma réponse par e-mail avant 16 h. Bonne journée ! »",
+       "c": 3,
+       "e": "Une action, un moment, puis la salutation."
+      },
+      {
+       "t": "« Donc, on parle bien de jeudi, et non de vendredi ? »",
+       "c": 2,
+       "e": "Vous vérifiez une information qui coûterait cher si elle était fausse."
+      }
+     ]
+    },
+    {
+     "id": "t1c",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Premier appel : un catalogue",
+     "travail": "appel-1",
+     "nom": "Appel 1 : demande de catalogue",
+     "qui": "Mme Lutz, Épicerie Lutz",
+     "ton": 1.15,
+     "tours": [
+      {
+       "dit": "",
+       "o": [
+        "Brumelle, bonjour ! Je vous écoute.",
+        "Allô, bonjour ! Qui est à l’appareil ?",
+        "Oui, bonjour ! Que puis-je pour vous ?"
+       ],
+       "e": "Les trois phrases sont polies, mais une seule donne le nom de l’entreprise. Sans lui, la cliente doit demander si elle a fait le bon numéro."
+      },
+      {
+       "dit": "Bonjour, c’est madame Lutz, de l’épicerie Lutz. Je voudrais recevoir votre nouveau catalogue.",
+       "o": [
+        "Bien sûr, madame Lutz. Vous le préférez par e-mail ou par courrier ?",
+        "Bien sûr ! Il est sur notre site, vous pouvez le télécharger.",
+        "D’accord, madame Lutz, je vous l’envoie. Bonne journée !"
+       ],
+       "e": "Il manque une information : le mode d’envoi. Renvoyer la cliente vers le site lui laisse le travail ; conclure trop vite vous obligera à la rappeler."
+      },
+      {
+       "dit": "Par courrier, s’il vous plaît. Et j’en voudrais deux, un pour mon mari.",
+       "o": [
+        "Deux catalogues par courrier, à l’adresse de l’épicerie, c’est bien ça ?",
+        "Très bien, madame Lutz, c’est noté, je m’en occupe tout de suite.",
+        "Deux ? Un seul catalogue suffit peut-être pour une épicerie, non ?"
+       ],
+       "e": "Vous reformulez la quantité, le mode d’envoi et l’adresse. « C’est noté » ne permet pas à la cliente de corriger, et discuter sa demande la met mal à l’aise."
+      },
+      {
+       "dit": "Oui, c’est ça. Je les aurai quand ?",
+       "o": [
+        "Ils partent cet après-midi : vous devriez les avoir d’ici vendredi.",
+        "Très bientôt, madame Lutz, ne vous inquiétez pas pour ça.",
+        "Vous les aurez demain matin sans faute, madame Lutz."
+       ],
+       "e": "Vous vous engagez sur ce que vous maîtrisez (l’envoi) et vous estimez le reste. « Bientôt » est trop vague ; « demain sans faute » dépend de la poste, pas de vous."
+      },
+      {
+       "dit": "Parfait, merci beaucoup !",
+       "o": [
+        "Avec plaisir, madame Lutz. Bonne journée !",
+        "De rien, à la prochaine, et bonjour à votre mari !",
+        "Oh, c’est normal, je ne fais que mon travail."
+       ],
+       "e": "« Avec plaisir » est chaleureux et professionnel. « À la prochaine » est trop familier, et « je ne fais que mon travail » diminue le service rendu."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Nom de la cliente",
+       "r": [
+        "lutz"
+       ]
+      },
+      {
+       "l": "Combien de catalogues ?",
+       "r": [
+        "2",
+        "deux"
+       ]
+      },
+      {
+       "l": "Envoi par…",
+       "r": [
+        "courrier",
+        "la poste",
+        "poste"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t1d",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "À vous de décrocher",
+     "consigne": "Enregistrez les quatre temps à voix haute, comme si Mme Lutz vous appelait. Faites deux prises : dans la seconde, ralentissez et marquez une pause avant chaque information importante.",
+     "modele": "Brumelle, bonjour ! Je vous écoute. Si j’ai bien compris, vous souhaitez deux catalogues, par courrier, à l’adresse de l’épicerie. C’est noté : ils partent cet après-midi, vous devriez les recevoir d’ici vendredi. Bonne journée, madame Lutz !",
+     "grille": [
+      "J’ai dit le nom de l’entreprise",
+      "J’ai reformulé la demande",
+      "J’ai annoncé la suite",
+      "J’ai parlé plus lentement la deuxième fois"
+     ]
+    },
+    {
+     "id": "t1e",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Rejouer l’appel avec votre IA",
+     "situation": "Tu es un client de Brumelle, gérant d’une petite épicerie. Tu appelles pour recevoir des échantillons d’infusions. Tu es aimable, mais tu oublies de préciser les parfums, la quantité et l’adresse : ne les donne que si je les demande. Je réponds au téléphone. À la fin, dis-moi quelle information j’ai oublié de vérifier."
+    },
+    {
+     "id": "t1f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Accueillir, écouter, reformuler, conclure.",
+      "« Si j’ai bien compris… » laisse le client corriger.",
+      "S’engager sur un moment précis, jamais sur « bientôt »."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s2",
+   "jour": "Mardi",
+   "titre": "Épeler, compter, noter",
+   "couleur": "vert",
+   "gommette": "crayon",
+   "resume": "Noter un nom, un e-mail et un numéro sans erreur.",
+   "etapes": [
+    {
+     "id": "t2r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "t2a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Sans relire la leçon, retrouvez les quatre temps d’un appel et écrivez pour chacun une phrase que vous pourriez vraiment dire.",
+     "reponse": "Accueillir : « Brumelle, bonjour ! » Écouter : « Je vous écoute. » Reformuler : « Donc, vous souhaitez… » Conclure : « C’est noté, bonne journée ! »"
+    },
+    {
+     "id": "t2b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Les lettres et les chiffres qui trompent",
+     "texte": [
+      "Un nom mal noté, et la facture part à la mauvaise adresse. Quelques lettres et quelques nombres concentrent presque toutes les erreurs d’une hispanophone.",
+      "- **E** se dit « eu », un son qui n’existe pas en espagnol. **É** se dit « e accent aigu ».\n- **G** se dit « jé », **J** se dit « ji ». Retenez « J comme Julie, G comme Gérard ».\n- **B** et **V** : « bé », « vé ». Pour le V, les dents touchent la lèvre inférieure.\n- **W** : « double vé ». **Y** : « i grec ». « Deux L » : la lettre est doublée.",
+      "## Dicter une adresse e-mail",
+      "- **@** : arobase. **.** : point\n- **-** : tiret, ou « tiret du six »\n- **_** : tiret bas, « tiret du huit » ou [[underscore|le même signe, avec son nom anglais]]",
+      "« Six » et « huit » désignent les touches du clavier français.",
+      "## Les nombres de 70 à 99",
+      "Les numéros se dictent par deux chiffres. Après « soixante » ou « quatre-vingt », ==attendez la fin du nombre avant d’écrire== : « soixante… douze » donne 72, pas 60 puis 12. Un client belge ou suisse dira « septante » (70) et « nonante » (90).",
+      "> « B comme Bruno ou V comme Valérie ? » Tout le monde pose cette question, même les Français."
+     ]
+    },
+    {
+     "id": "t2c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Écoutez et notez",
+     "intro": "Vous pouvez réécouter autant de fois que nécessaire.",
+     "q": [
+      {
+       "q": "Écrivez le nom épelé.",
+       "dit": "Double vé, eu, bé, eu, erre.",
+       "r": [
+        "weber"
+       ],
+       "e": "W, E, B, E, R. « Double vé » s’écrit W : un nom très courant en Alsace."
+      },
+      {
+       "q": "Écrivez le prénom et le nom épelés.",
+       "dit": "Prénom : ji, eu, a, enne. Nom : jé, i grec, esse, i.",
+       "r": [
+        "jean gysi"
+       ],
+       "e": "« Ji » donne J, « jé » donne G, « i grec » donne Y. Notez toujours le prénom et le nom séparément."
+      },
+      {
+       "q": "Quel nombre entendez-vous ?",
+       "dit": "quatre-vingt-quatorze",
+       "r": [
+        "94"
+       ],
+       "e": "Quatre-vingt-quatorze = 80 + 14. Après « quatre-vingt », attendez la suite."
+      },
+      {
+       "q": "Quel nombre entendez-vous ?",
+       "dit": "soixante-seize",
+       "r": [
+        "76"
+       ],
+       "e": "Soixante-seize = 60 + 16. Si vous écrivez 6 dès « soixante », vous devrez corriger."
+      },
+      {
+       "q": "Écrivez le numéro de téléphone.",
+       "dit": "zéro six, trente-neuf, quatre-vingt-dix-huit, soixante-douze, quatre-vingt-un",
+       "r": [
+        "06 39 98 72 81",
+        "0639987281"
+       ],
+       "e": "98, puis 72, puis 81 : un nombre à deux chiffres par groupe."
+      },
+      {
+       "q": "Écrivez l’adresse e-mail.",
+       "dit": "contact, arobase, hotel, tiret du six, parc, point, exemple",
+       "r": [
+        "contact@hotel-parc.exemple"
+       ],
+       "exact": true,
+       "e": "Arobase = @, tiret du six = -, point = . Une adresse ne contient ni espace ni accent."
+      }
+     ]
+    },
+    {
+     "id": "t2d",
+     "phase": "mission",
+     "type": "ecoute",
+     "titre": "Un message sur le répondeur",
+     "consigne": "Un nouveau client a laissé un message. Notez tout ce qu’il faut pour le rappeler.",
+     "texte": "Bonjour, je suis monsieur Vidal, V, I, D, A, L, de l’hôtel Les Tilleuls à Colmar. Je voudrais un devis pour quatre-vingts boîtes de tisane des Vosges. Vous pouvez me rappeler demain matin, avant onze heures, au zéro trois, cinquante-trois, zéro un, soixante-dix-sept, quatre-vingt-douze. Merci, au revoir.",
+     "q": [
+      {
+       "q": "Écrivez le nom du client.",
+       "r": [
+        "vidal",
+        "monsieur vidal",
+        "m vidal"
+       ],
+       "e": "V comme Valérie : Vidal, et non Bidal. M. Vidal a épelé son nom : profitez-en."
+      },
+      {
+       "q": "Combien de boîtes veut-il ?",
+       "r": [
+        "80",
+        "quatre vingts"
+       ],
+       "e": "Quatre-vingts = 80. Une boîte de plus ou de moins change le devis."
+      },
+      {
+       "q": "Quand faut-il rappeler ?",
+       "o": [
+        "Demain, avant 11 h",
+        "Aujourd’hui, avant 11 h",
+        "Demain, à partir de 11 h"
+       ],
+       "e": "« Demain matin, avant onze heures » : après 11 h, il ne sera peut-être plus disponible."
+      },
+      {
+       "q": "Écrivez son numéro.",
+       "r": [
+        "03 53 01 77 92",
+        "0353017792"
+       ],
+       "e": "Soixante-dix-sept = 77, quatre-vingt-douze = 92. Relisez toujours le numéro avant de le transmettre."
+      }
+     ]
+    },
+    {
+     "id": "t2e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Transmettre le message à Karim",
+     "travail": "note-karim",
+     "nom": "Message téléphonique pour Karim",
+     "consigne": "Karim s’occupe des nouveaux clients. Il lira votre message sur son téléphone, entre deux rendez-vous : il doit pouvoir rappeler sans vous poser de question. De 25 à 60 mots.",
+     "aide": "M. Vidal, hôtel Les Tilleuls, Colmar. Devis pour 80 boîtes de tisane des Vosges. À rappeler demain avant 11 h au 03 53 01 77 92.",
+     "amorces": [
+      "M. Vidal, de l’hôtel…, a laissé un message.",
+      "Il souhaite…",
+      "Peux-tu le rappeler…"
+     ],
+     "min": 25,
+     "max": 60,
+     "verifs": [
+      "Qui a appelé, et de quelle entreprise",
+      "Ce qu’il veut",
+      "Quand et à quel numéro le rappeler"
+     ],
+     "depart": "Salut Karim,\n\n",
+     "modele": "Salut Karim,\n\nM. Vidal, de l’hôtel Les Tilleuls à Colmar, a laissé un message. C’est un nouveau client : il souhaite un devis pour 80 boîtes de tisane des Vosges.\n\nPeux-tu le rappeler demain matin, avant 11 h, au 03 53 01 77 92 ?\n\nMerci !"
+    },
+    {
+     "id": "t2f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Karim peut-il agir ?",
+     "travail": "note-karim",
+     "sujet": "message court à un collègue après un appel. Données exactes : M. Vidal, hôtel Les Tilleuls à Colmar, devis pour 80 boîtes de tisane des Vosges, rappeler demain avant 11 h au 03 53 01 77 92",
+     "criteres": {
+      "complet": "Informations complètes",
+      "action": "Demande claire",
+      "brievete": "Message court",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "t2g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "G se dit « jé », J se dit « ji ».",
+      "Attendre la fin du nombre avant d’écrire.",
+      "Un message utile : qui, quoi, quand, quel numéro."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s3",
+   "jour": "Mercredi",
+   "titre": "Pardon, vous pouvez répéter ?",
+   "couleur": "orange",
+   "gommette": "bulle",
+   "resume": "Faire répéter avec assurance et vérifier ce que vous avez compris.",
+   "etapes": [
+    {
+     "id": "t3r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m1s3m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "t3a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Faire répéter sans perdre la face",
+     "texte": [
+      "Tout le monde fait répéter au téléphone. La vraie erreur, c’est de dire « oui » pour en finir : la mauvaise quantité part, et il faut tout reprendre. ==Faire préciser montre que vous êtes sérieuse.==",
+      "## Demander seulement ce qui manque",
+      "Faire tout répéter agace un client pressé. Ciblez :",
+      "- **Un chiffre** : « Vous avez dit quinze ou cinquante ? »\n- **Un mot** : « Qu’entendez-vous par “colis en souffrance” ? »\n- **Le rythme** : « Pourriez-vous parler un peu plus lentement ? Je note en même temps. »\n- **La ligne** : « La ligne est mauvaise, je vous entends mal. »",
+      "« En souffrance » se dit d’un colis en attente, que personne n’a encore retiré.",
+      "## Reprendre ce qu’on a compris",
+      "« Je répète pour être sûre : vendredi, après 9 h… » Même incomplète, cette phrase rassure : le client corrige ou complète au lieu de tout recommencer.",
+      "> Avant : « Pardon ? Vous pouvez répéter ? »\n> Après : « J’ai bien noté le jour. C’est le jeudi 6 ou le jeudi 16 ? »"
+     ]
+    },
+    {
+     "id": "t3b",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Poli ou trop direct ?",
+     "consigne": "Vous parlez à un client. Quel effet produit chaque phrase ?",
+     "cats": [
+      "Ça passe bien",
+      "Trop direct"
+     ],
+     "items": [
+      {
+       "t": "« Pardon, pourriez-vous me redonner le numéro ? »",
+       "c": 0,
+       "e": "Une excuse légère, le conditionnel, et une demande qui porte sur un seul élément."
+      },
+      {
+       "t": "« Hein ? Combien vous avez dit ? »",
+       "c": 1,
+       "e": "« Hein ? » reste entre amis. Au travail : « Pardon, vous avez dit combien ? »"
+      },
+      {
+       "t": "« Vous parlez trop vite, je ne comprends rien. »",
+       "c": 1,
+       "e": "Le client se sent accusé. Parlez de votre besoin : « Je note en même temps, pourriez-vous ralentir un peu ? »"
+      },
+      {
+       "t": "« Excusez-moi, vous avez dit seize ou six ? »",
+       "c": 0,
+       "e": "Une question fermée et précise : le client répond en un mot."
+      },
+      {
+       "t": "« Répétez la date, merci. »",
+       "c": 1,
+       "e": "L’impératif reste un ordre, même suivi de « merci ». Préférez « Pourriez-vous me redonner la date ? »"
+      },
+      {
+       "t": "« Je répète pour être sûre : trente boîtes, mardi. »",
+       "c": 0,
+       "e": "Vous montrez ce que vous avez compris, et le client valide."
+      }
+     ]
+    },
+    {
+     "id": "t3c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Des nombres qui se ressemblent",
+     "intro": "Écoutez, puis choisissez.",
+     "q": [
+      {
+       "q": "Qu’avez-vous entendu ?",
+       "dit": "Il me faut seize boîtes.",
+       "o": [
+        "16",
+        "6",
+        "60"
+       ],
+       "e": "« Seize » finit par le son « z », « six » par le son « s », et « soixante » compte deux syllabes."
+      },
+      {
+       "q": "Qu’avez-vous entendu ?",
+       "dit": "On sera là à deux heures.",
+       "o": [
+        "2 h",
+        "12 h",
+        "10 h"
+       ],
+       "e": "« Deux », « douze » et « dix heures » ont le même son « z » : seule la voyelle change. Pour lever le doute, demandez « 14 h, donc ? »"
+      },
+      {
+       "q": "Qu’avez-vous entendu ?",
+       "dit": "Le total est de cent quatre-vingts euros.",
+       "o": [
+        "180 €",
+        "120 €",
+        "108 €"
+       ],
+       "e": "Cent quatre-vingts = 100 + 80. « Cent vingt » n’a pas le mot « quatre », et 108 se dit « cent huit »."
+      },
+      {
+       "q": "Qu’avez-vous entendu ?",
+       "dit": "La livraison est le treize.",
+       "o": [
+        "le 13",
+        "le 3",
+        "le 30"
+       ],
+       "e": "Treize, trois, trente : en cas de doute, faites préciser le jour de la semaine : « Le mercredi 13 ? »"
+      }
+     ]
+    },
+    {
+     "id": "t3d",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Un client très pressé",
+     "travail": "appel-2",
+     "nom": "Appel 2 : livraison à déplacer",
+     "qui": "M. Klein, Hôtel du Parc",
+     "ton": 0.8,
+     "debit": 1.12,
+     "tours": [
+      {
+       "dit": "",
+       "o": [
+        "Brumelle, bonjour ! Je vous écoute.",
+        "Bonjour, service commercial, un instant.",
+        "Bonjour ! C’est à quel sujet, s’il vous plaît ?"
+       ],
+       "e": "L’entreprise d’abord, puis la parole au client. Faire attendre ou questionner un client pressé dès la première seconde le crispe."
+      },
+      {
+       "dit": "Oui bonjour, Klein, Hôtel du Parc, écoutez, la livraison de jeudi ça ne va pas du tout, il faut la mettre vendredi, et pas avant neuf heures, on est en travaux.",
+       "o": [
+        "Pardon monsieur Klein, je note : la livraison passe de jeudi à vendredi ?",
+        "D’accord, pas de problème, monsieur Klein, c’est tout noté, merci.",
+        "Excusez-moi, pourriez-vous tout répéter depuis le début, s’il vous plaît ?"
+       ],
+       "e": "Vous reprenez l’élément principal et il complétera le reste. Dire « c’est noté » sans vérifier est risqué ; tout faire répéter à un client pressé l’agace."
+      },
+      {
+       "dit": "Vendredi, oui. Après neuf heures.",
+       "o": [
+        "Vendredi, après 9 h. Quel est le numéro de commande, s’il vous plaît ?",
+        "Vendredi, après 9 h, c’est noté. Je préviens tout de suite la logistique.",
+        "Vendredi, avant 9 h, parfait. Avez-vous le numéro de commande ?"
+       ],
+       "e": "Sans numéro de commande, Inès ne peut rien modifier. Et attention : « pas avant neuf heures » veut dire après 9 h."
+      },
+      {
+       "dit": "Alors, c’est la commande mille quarante-trois.",
+       "o": [
+        "1043, c’est bien ça ?",
+        "1430, c’est bien ça ?",
+        "C’est noté, merci."
+       ],
+       "e": "Mille quarante-trois = 1043. On relit toujours une référence à voix haute : une inversion envoie Inès sur la commande d’un autre client."
+      },
+      {
+       "dit": "C’est ça. Vous me confirmez par e-mail ?",
+       "o": [
+        "Oui. Je vois avec la logistique et je vous réponds par e-mail avant midi.",
+        "Oui, la livraison de vendredi est confirmée, vous recevrez un e-mail.",
+        "Oui, je vous écris dès que la logistique m’aura donné une réponse."
+       ],
+       "e": "Vous promettez une réponse avec une heure, pas un résultat. La livraison n’est pas confirmée tant qu’Inès n’a pas répondu, et « dès que » laisse le client dans le vague."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Nouveau jour de livraison",
+       "r": [
+        "vendredi"
+       ]
+      },
+      {
+       "l": "À partir de quelle heure ?",
+       "r": [
+        "9",
+        "9h",
+        "9 h",
+        "neuf heures"
+       ]
+      },
+      {
+       "l": "Numéro de commande",
+       "r": [
+        "1043",
+        "cmd 1043"
+       ]
+      },
+      {
+       "l": "Que devez-vous faire avant midi ?",
+       "r": [
+        "confirmer",
+        "e mail",
+        "mail",
+        "confirme",
+        "répondre"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3e",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Vos cinq phrases de secours",
+     "consigne": "Dites-les sans lire, comme en situation : faire répéter, faire ralentir, demander le sens d’un mot, vérifier un chiffre, signaler une mauvaise ligne.",
+     "modele": "Pardon, pourriez-vous répéter, s’il vous plaît ? Pourriez-vous parler un peu plus lentement ? Je note en même temps. Qu’entendez-vous par « colis en souffrance » ? Vous avez dit quinze ou cinquante ? La ligne est mauvaise, je vous entends mal.",
+     "grille": [
+      "J’ai dit les cinq phrases sans lire",
+      "Ma voix monte à la fin des questions fermées",
+      "Le ton reste assuré, sans excuses répétées"
+     ]
+    },
+    {
+     "id": "t3f",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Un client difficile à suivre",
+     "situation": "Tu es un restaurateur pressé, client de Brumelle. Tu donnes trop d’informations dans la même phrase : un jour, une quantité, un numéro de commande, une contrainte d’horaire. Je dois te faire préciser et reformuler. Si je dis oui sans vérifier, continue comme si j’avais tout compris, puis signale l’erreur à la fin de l’appel."
+    },
+    {
+     "id": "t3g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Mieux vaut faire répéter que dire « oui » trop vite.",
+      "« Je répète pour être sûre : … »",
+      "Promettre une réponse, pas un résultat."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s4",
+   "jour": "Jeudi",
+   "titre": "Ne quittez pas",
+   "couleur": "rose",
+   "gommette": "theiere",
+   "resume": "Faire patienter, transférer un appel et prendre un message complet.",
+   "etapes": [
+    {
+     "id": "t4r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "t4a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Un client parle vite et la ligne est mauvaise. Écrivez trois phrases pour lui faire préciser ce qui vous manque.",
+     "reponse": "« Pardon, pouvez-vous répéter, s’il vous plaît ? » « Vous avez dit quinze ou cinquante ? » « La ligne est mauvaise, je vous entends mal. »"
+    },
+    {
+     "id": "t4b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Quand le client demande quelqu’un d’autre",
+     "texte": [
+      "Beaucoup d’appels ne seront pas pour vous, mais c’est vous que le client entend. Votre rôle : ==filtrer sans bloquer, et ne perdre aucune information==.",
+      "## La personne est là",
+      "- « C’est de la part de qui ? » : pour connaître le nom.\n- « C’est à quel sujet ? » : pour connaître la raison.\n- « Ne quittez pas, je vous mets en relation. » : vous [[transférez|envoyez l’appel vers une autre personne]] l’appel.",
+      "## La personne n’est pas disponible",
+      "- Elle est **en ligne** : déjà au téléphone.\n- Elle est **en réunion** : au bureau, mais occupée.\n- Elle est **en déplacement** : elle travaille à l’extérieur.",
+      "Proposez toujours une suite : « Souhaitez-vous laisser un message ? » vaut mieux que « Rappelez plus tard », qui laisse le travail au client.",
+      "## Rester discrète",
+      "On ne donne aucun détail privé. « Elle est chez le médecin » devient ==« Elle est absente ce matin »==.",
+      "> « Il vous rappelle » : c’est lui qui téléphone. « Vous le rappelez » : c’est vous. Un pronom mal compris, et chacun attend l’appel de l’autre."
+     ]
+    },
+    {
+     "id": "t4c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Que dites-vous ?",
+     "q": [
+      {
+       "q": "Karim parle déjà au téléphone. Vous dites :",
+       "o": [
+        "« Il est en ligne. »",
+        "« Il est en réunion. »",
+        "« Il est en déplacement. »"
+       ],
+       "e": "« En ligne » a deux sens. Au téléphone, il signifie « occupé avec un autre appel » : le client peut patienter ou être rappelé vite."
+      },
+      {
+       "q": "Vous voulez connaître le nom de la personne :",
+       "o": [
+        "« C’est de la part de qui ? »",
+        "« Vous êtes qui, exactement ? »",
+        "« C’est à quel sujet ? »"
+       ],
+       "e": "La formule consacrée, qui ne semble pas méfiante. « C’est à quel sujet ? » demande la raison, pas le nom."
+      },
+      {
+       "q": "Claire est chez le dentiste. Vous dites :",
+       "o": [
+        "« Elle est absente ce matin. »",
+        "« Elle est chez le dentiste. »",
+        "« Elle n’est pas encore arrivée. »"
+       ],
+       "e": "Vrai, utile, sans détail privé. « Pas encore arrivée » laisse croire qu’elle est en retard."
+      },
+      {
+       "q": "Complétez : « Ne ___ pas, je vous mets en relation. »",
+       "r": [
+        "quittez"
+       ],
+       "e": "« Ne quittez pas » = restez en ligne, ne raccrochez pas."
+      },
+      {
+       "q": "« Pouvez-vous lui demander de me rappeler ? » Qui va téléphoner ?",
+       "o": [
+        "La personne absente",
+        "Le client lui-même",
+        "Vous, à son retour"
+       ],
+       "e": "« Lui demander de me rappeler » : « lui » est la personne absente, « me » est le client. C’est donc elle qui téléphone."
+      }
+     ]
+    },
+    {
+     "id": "t4d",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Claire est en réunion",
+     "travail": "appel-3",
+     "nom": "Appel 3 : message pour Claire",
+     "qui": "Mme Fabre, imprimerie Fabre",
+     "ton": 1.05,
+     "tours": [
+      {
+       "dit": "Bonjour, je voudrais parler à Claire Muller, s’il vous plaît.",
+       "o": [
+        "Bonjour ! C’est de la part de qui, s’il vous plaît ?",
+        "Bonjour ! Ne quittez pas, je vous la passe tout de suite.",
+        "Bonjour ! Elle est occupée, rappelez cet après-midi."
+       ],
+       "e": "On identifie d’abord la personne. Claire est en réunion : on ne peut pas la passer, et renvoyer l’appel sans savoir qui parle peut cacher une urgence."
+      },
+      {
+       "dit": "Madame Fabre, de l’imprimerie Fabre.",
+       "o": [
+        "Merci, madame Fabre. C’est à quel sujet ?",
+        "Très bien, je lui dirai que vous avez appelé.",
+        "Merci. Est-ce que Claire vous connaît ?"
+       ],
+       "e": "La raison de l’appel permet à Claire de préparer sa réponse et à vous de juger l’urgence. « Est-ce qu’elle vous connaît ? » semble méfiant."
+      },
+      {
+       "dit": "C’est pour les étiquettes de Nuit calme. J’ai besoin de son accord avant de les imprimer.",
+       "o": [
+        "Claire est en réunion. Souhaitez-vous lui laisser un message ?",
+        "Si c’est pressé, imprimez-les, je préviendrai Claire après.",
+        "Claire est en réunion. Pouvez-vous rappeler en fin de journée ?"
+       ],
+       "e": "Vous n’avez pas le droit de donner cet accord à sa place. Et faire rappeler Mme Fabre plus tard, c’est risquer de découvrir l’échéance trop tard."
+      },
+      {
+       "dit": "Oui. Il me faut sa réponse avant seize heures, sinon les étiquettes ne seront pas prêtes lundi.",
+       "o": [
+        "Je note : son accord avant 16 h, sinon rien ne sera prêt lundi.",
+        "Je note : son accord avant lundi, pour les étiquettes Nuit calme.",
+        "Je note : elle vous rappelle dès qu’elle sort de sa réunion."
+       ],
+       "e": "L’échéance (16 h aujourd’hui) et la conséquence (rien lundi) : Claire a besoin des deux pour décider si elle interrompt autre chose."
+      },
+      {
+       "dit": "Exactement. Elle peut m’appeler au zéro trois, cinquante-trois, zéro un, quatre-vingt-quinze, dix-huit.",
+       "o": [
+        "03 53 01 95 18. Je lui transmets le message tout de suite.",
+        "03 53 01 85 18. Je lui transmets le message tout de suite.",
+        "C’est noté, madame Fabre. Elle vous rappellera avant 16 h."
+       ],
+       "e": "95 = quatre-vingt-quinze : on relit le numéro en entier. Et on ne promet pas un appel à la place de Claire, seulement de transmettre."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Qui a appelé ?",
+       "r": [
+        "fabre"
+       ]
+      },
+      {
+       "l": "À quel sujet ?",
+       "r": [
+        "étiquettes",
+        "etiquette",
+        "nuit calme"
+       ]
+      },
+      {
+       "l": "Réponse avant quelle heure ?",
+       "r": [
+        "16",
+        "16h",
+        "16 h"
+       ]
+      },
+      {
+       "l": "Numéro",
+       "r": [
+        "0353019518"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t4e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Le message pour Claire",
+     "travail": "note-claire",
+     "nom": "Message urgent pour Claire",
+     "consigne": "Claire sort de réunion à 15 h 30 et trouvera quinze messages. Écrivez-lui dans le chat de l’équipe : l’urgence doit se voir dès la première ligne. De 25 à 60 mots.",
+     "aide": "Mme Fabre, imprimerie Fabre. Étiquettes Nuit calme. Accord avant 16 h, sinon pas prêtes lundi. 03 53 01 95 18.",
+     "amorces": [
+      "Urgent, avant 16 h :",
+      "Mme Fabre a besoin de…",
+      "Sinon, …"
+     ],
+     "min": 25,
+     "max": 60,
+     "verifs": [
+      "L’échéance au début",
+      "Ce que Claire doit faire",
+      "La conséquence si elle ne répond pas",
+      "Le numéro"
+     ],
+     "depart": "Bonjour Claire,\n\n",
+     "modele": "Bonjour Claire,\n\nUrgent, avant 16 h : Mme Fabre, de l’imprimerie, a besoin de ton accord pour les étiquettes Nuit calme. Sinon, elles ne seront pas prêtes lundi.\n\nTu peux l’appeler au 03 53 01 95 18.\n\nMerci !"
+    },
+    {
+     "id": "t4f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "L’urgence se voit-elle ?",
+     "travail": "note-claire",
+     "sujet": "message de chat à une responsable qui sort de réunion. Données exactes : Mme Fabre, imprimerie Fabre, accord pour les étiquettes Nuit calme avant 16 h, sinon pas prêtes lundi, 03 53 01 95 18",
+     "criteres": {
+      "urgence": "Urgence visible",
+      "action": "Action demandée",
+      "exactitude": "Informations exactes",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "t4g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "« C’est de la part de qui ? », « C’est à quel sujet ? »",
+      "En ligne = déjà au téléphone. En déplacement = hors du bureau.",
+      "Un message urgent commence par l’échéance."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s5",
+   "jour": "Vendredi",
+   "titre": "Lire une offre d’emploi",
+   "couleur": "bleu",
+   "gommette": "maison",
+   "resume": "Mélanger la semaine, puis comprendre ce qu’une offre demande vraiment.",
+   "etapes": [
+    {
+     "id": "t5r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "t5a",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Tout mélanger",
+     "intro": "Les sujets reviennent dans le désordre. Une question ratée revient à la fin.",
+     "q": [
+      {
+       "q": "Vous décrochez. Premiers mots ?",
+       "o": [
+        "« Brumelle, bonjour ! »",
+        "« Allô, bonjour ! »",
+        "« Oui, je vous écoute ? »"
+       ],
+       "e": "Le nom de l’entreprise, puis « bonjour » : l’interlocuteur sait où il est tombé."
+      },
+      {
+       "q": "Quel nombre entendez-vous ?",
+       "dit": "quatre-vingt-seize",
+       "r": [
+        "96"
+       ],
+       "e": "Quatre-vingt-seize = 80 + 16."
+      },
+      {
+       "q": "Écrivez le nom épelé.",
+       "dit": "Ji, o, elle, i grec.",
+       "r": [
+        "joly",
+        "gerard joly"
+       ],
+       "e": "J, O, L, Y : « ji » donne J, « jé » donnerait G."
+      },
+      {
+       "q": "Un collègue travaille chez un client aujourd’hui. Il est :",
+       "o": [
+        "en déplacement",
+        "en télétravail",
+        "en congé"
+       ],
+       "e": "« En télétravail » : il travaille chez lui. « En congé » : il ne travaille pas."
+      },
+      {
+       "q": "De 80 à 100 commandes, l’évolution est de :",
+       "o": [
+        "+ 25 %",
+        "+ 20 %",
+        "+ 80 %"
+       ],
+       "e": "(100 - 80) ÷ 80 = 25 %. On divise par la valeur de départ ; diviser par 100 donnerait 20 %, l’erreur classique."
+      },
+      {
+       "q": "Le client demande une date que vous ne connaissez pas. Vous dites :",
+       "o": [
+        "« Je vérifie et je vous réponds avant midi. »",
+        "« Normalement lundi, mais ce n’est pas sûr. »",
+        "« Je l’ignore, il faudrait rappeler demain. »"
+       ],
+       "e": "On s’engage sur une réponse, avec une heure. Une date « pas sûre » sera retenue comme une promesse."
+      }
+     ]
+    },
+    {
+     "id": "t5b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Lire entre les lignes d’une offre",
+     "texte": [
+      "Une offre mélange trois niveaux d’exigence. Les distinguer évite de renoncer trop vite.",
+      "- **Ce que vous ferez** : les missions. Les premières citées occupent souvent l’essentiel de vos journées.\n- **Ce qui est exigé** : « indispensable », « impératif », « vous maîtrisez ».\n- **Ce qui aide** : « souhaité », « apprécié », « un plus », « idéalement ».",
+      "## Faut-il postuler ?",
+      "Une offre décrit un candidat idéal, qui existe rarement. Un bon repère : si vous avez ==environ les deux tiers des critères exigés==, postulez. Une exception : une compétence vraiment centrale, comme l’espagnol dans un poste bilingue.",
+      "## Les abréviations",
+      "- **CDI** : contrat à durée indéterminée, sans date de fin.\n- **CDD** : contrat à durée déterminée.\n- **H/F** : poste ouvert aux hommes et aux femmes.\n- **Bac+2, Bac+3** : deux ou trois ans d’études après le lycée.\n- **ADV** : administration des ventes, le suivi des commandes et des factures.",
+      "> « Français courant » correspond souvent à un B2. Vous n’y êtes pas encore ? Dites-le avec un fait : « Bon niveau B1, je travaille chaque jour pour atteindre le B2. »"
+     ]
+    },
+    {
+     "id": "t5c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Comprendre une offre",
+     "document": {
+      "de": "Offre d’emploi fictive",
+      "objet": "Assistante commerciale bilingue espagnol (H/F), CDD 6 mois",
+      "texte": "Notre PME de 30 personnes, près de Strasbourg, vend du matériel de cuisine en France et en Espagne.\n\nVos missions : saisir les commandes, répondre aux clients par téléphone et par e-mail, suivre les livraisons, mettre à jour les fiches clients.\n\nVotre profil : espagnol courant indispensable, bon niveau de français, à l’aise avec Excel. Une première expérience en relation client est appréciée. L’anglais est un plus.\n\nSalaire : 2 100 € bruts par mois. Poste possible en CDI ensuite."
+     },
+     "q": [
+      {
+       "q": "Qu’est-ce qui est obligatoire ?",
+       "o": [
+        "L’espagnol courant",
+        "Un bon niveau d’anglais",
+        "Une expérience du métier"
+       ],
+       "e": "« Indispensable » = exigé. L’anglais est « un plus » et l’expérience « appréciée »."
+      },
+      {
+       "q": "« L’anglais est un plus » signifie :",
+       "o": [
+        "il aide, sans être obligatoire",
+        "il compte plus que le reste",
+        "il faudra l’apprendre vite"
+       ],
+       "e": "« Un plus » départage deux candidats proches. Vous pouvez postuler avec un anglais faible, sans le cacher."
+      },
+      {
+       "q": "Dans un bureau, « saisir les commandes », c’est :",
+       "o": [
+        "les entrer dans le logiciel",
+        "les préparer dans l’entrepôt",
+        "les négocier avec le client"
+       ],
+       "e": "Au bureau, « saisir » = entrer des données dans un logiciel. Dans l’entrepôt, on « prépare » les commandes."
+      },
+      {
+       "q": "D’après l’offre, que se passe-t-il après les 6 mois ?",
+       "o": [
+        "Un CDI est possible, mais pas garanti",
+        "Le contrat se transforme en CDI",
+        "Le CDD est renouvelé pour six mois"
+       ],
+       "e": "« Poste possible en CDI » n’engage pas l’entreprise. En entretien, demandez de quoi cela dépend."
+      },
+      {
+       "q": "2 100 € bruts, c’est :",
+       "o": [
+        "le salaire avant les cotisations",
+        "la somme versée sur le compte",
+        "le salaire avec les primes"
+       ],
+       "e": "Les cotisations sociales sont retirées du brut pour obtenir le net. Comparez toujours deux offres en brut, l’usage dans les annonces françaises."
+      }
+     ]
+    },
+    {
+     "id": "t5d",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Votre première vraie offre",
+     "consigne": "Cherchez « assistante commerciale espagnol » ou « assistante ADV espagnol » sur France Travail, HelloWork ou Indeed. Choisissez une offre, repérez ce qui est exigé et ce qui est seulement souhaité, puis remplissez cette fiche. Vous n’avez pas besoin de postuler aujourd’hui."
+    },
+    {
+     "id": "t5e",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan de la semaine",
+     "points": [
+      "Indispensable = exigé. Apprécié, un plus = facultatif.",
+      "Environ deux tiers des critères exigés : je postule.",
+      "CDI : sans date de fin. CDD : durée déterminée."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s6",
+   "jour": "Lundi",
+   "titre": "Demander poliment",
+   "couleur": "vert",
+   "gommette": "enveloppe",
+   "resume": "Tu ou vous, le conditionnel, et un e-mail de demande qui obtient une réponse.",
+   "etapes": [
+    {
+     "id": "t6r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "t6a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Tu, vous et la politesse",
+     "texte": [
+      "Un e-mail trop direct vexe, un e-mail trop prudent n’obtient rien. L’équilibre tient à deux choses : le ton et la date.",
+      "## Tu ou vous ?",
+      "- Avec un client ou un fournisseur : **vous**, sauf s’il vous propose le tutoiement.\n- Entre collègues : souvent **tu**, mais laissez les autres vous le proposer.\n- Dans le doute : **vous**. Il est facile de passer au « tu », gênant de faire l’inverse.",
+      "## Le conditionnel adoucit",
+      "- Je **veux** un devis → Je **voudrais** un devis.\n- **Pouvez**-vous m’envoyer… → **Pourriez**-vous m’envoyer…\n- Il me **faut** la réponse… → Il me **faudrait** la réponse…",
+      "« Merci de m’envoyer… » paraît poli, mais se lit souvent comme une consigne. Gardez-le pour une demande déjà acceptée.",
+      "## Une demande qui obtient une réponse",
+      "==Une question + une raison + une date.== La raison justifie la date : votre demande ne semble plus être un caprice.",
+      "> Avant : « Merci de me répondre rapidement. »\n> Après : « Pourriez-vous me confirmer le tarif avant jeudi ? Nous devons envoyer un devis à un client. »"
+     ]
+    },
+    {
+     "id": "t6b",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Le bon ton",
+     "q": [
+      {
+       "q": "Complétez : « Je ___ recevoir votre tarif, s’il vous plaît. » (vouloir)",
+       "r": [
+        "voudrais"
+       ],
+       "e": "« Je voudrais » (conditionnel) exprime un souhait ; « je veux » sonne comme une exigence."
+      },
+      {
+       "q": "Complétez : « ___-vous me rappeler demain ? » (pouvoir)",
+       "r": [
+        "pourriez",
+        "pouvez"
+       ],
+       "e": "« Pourriez-vous » est plus doux que « pouvez-vous ». Les deux sont corrects."
+      },
+      {
+       "q": "À un fournisseur que vous ne connaissez pas, vous écrivez :",
+       "o": [
+        "« Pourriez-vous m’envoyer… »",
+        "« Peux-tu m’envoyer… »",
+        "« Je veux que vous m’envoyiez… »"
+       ],
+       "e": "Premier contact : « vous » et conditionnel. « Je veux que » est correct en grammaire, mais autoritaire."
+      },
+      {
+       "q": "Quelle demande a le plus de chances d’avoir une réponse ?",
+       "o": [
+        "« Pourriez-vous me répondre avant jeudi midi ? »",
+        "« Merci de me répondre le plus vite possible. »",
+        "« N’hésitez pas à me répondre quand vous pourrez. »"
+       ],
+       "e": "Une date précise permet de s’organiser. « Le plus vite possible » met la pression sans rien fixer, « quand vous pourrez » autorise à oublier."
+      },
+      {
+       "q": "Votre collègue dit : « On peut se tutoyer ! » Vous répondez :",
+       "o": [
+        "« Avec plaisir ! Tu es ici depuis longtemps ? »",
+        "« Avec plaisir, c’est gentil de votre part. »",
+        "« Merci, mais je préfère garder le “vous”. »"
+       ],
+       "e": "Vous acceptez et vous passez tout de suite au « tu ». Garder le « vous », même gentiment, remet la distance que votre collègue voulait supprimer."
+      }
+     ]
+    },
+    {
+     "id": "t6c",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "Construire la demande",
+     "consigne": "Remettez cet e-mail dans l’ordre : le lecteur doit comprendre qui écrit avant de lire la demande.",
+     "items": [
+      "Objet : Tarif de livraison Strasbourg-Barcelone",
+      "Bonjour,",
+      "Nous sommes une entreprise d’infusions et nous livrons chaque mois à Barcelone.",
+      "Pourriez-vous m’envoyer votre tarif pour 10 cartons de 8 kg ?",
+      "Il me faudrait cette information avant jeudi, pour répondre à un client.",
+      "Je vous remercie par avance. Cordialement,"
+     ],
+     "e": "L’objet, la salutation, qui nous sommes, la demande, la date avec sa raison, puis le remerciement. Le lecteur sait à qui il répond avant de savoir quoi."
+    },
+    {
+     "id": "t6d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "E-mail type 1 : demander",
+     "travail": "mail-demande",
+     "nom": "E-mail type 1 : demander une information",
+     "consigne": "Inès cherche un transporteur pour livrer un client à Valence, en Espagne. Écrivez à l’entreprise TransRhin (fictive), qui ne connaît pas Brumelle, pour demander un tarif et un délai. De 45 à 90 mots.",
+     "aide": "6 cartons de 10 kg, une fois par mois. Départ : Strasbourg. Arrivée : Valence. Réponse souhaitée avant mercredi.",
+     "amorces": [
+      "Nous sommes…",
+      "Pourriez-vous m’indiquer…",
+      "Il me faudrait cette information avant…",
+      "Je vous remercie par avance."
+     ],
+     "min": 45,
+     "max": 90,
+     "verifs": [
+      "Un objet précis",
+      "Je dis qui nous sommes",
+      "Une demande au conditionnel",
+      "Une date de réponse",
+      "« Vous » du début à la fin"
+     ],
+     "depart": "Objet : \n\nBonjour,\n\n",
+     "modele": "Objet : Demande de tarif, Strasbourg-Valence\n\nBonjour,\n\nNous sommes une entreprise alsacienne d’infusions et nous cherchons un transporteur pour livrer un client à Valence, en Espagne.\n\nPourriez-vous m’indiquer votre tarif et votre délai de livraison pour 6 cartons de 10 kg, une fois par mois, au départ de Strasbourg ?\n\nIl me faudrait ces informations avant mercredi, afin de confirmer une date à notre client.\n\nJe vous remercie par avance.\n\nCordialement,"
+    },
+    {
+     "id": "t6e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Corriger votre demande",
+     "travail": "mail-demande",
+     "sujet": "premier e-mail à un transporteur pour demander un tarif et un délai : 6 cartons de 10 kg par mois, de Strasbourg à Valence, réponse avant mercredi",
+     "criteres": {
+      "demande": "Demande claire",
+      "politesse": "Politesse",
+      "complet": "Informations complètes",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "t6f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Je voudrais, pourriez-vous, il me faudrait.",
+      "Une question + une raison + une date.",
+      "Dans le doute : vous."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s7",
+   "jour": "Mardi",
+   "titre": "Annoncer un problème",
+   "couleur": "rouge",
+   "gommette": "fleur",
+   "resume": "S’excuser, expliquer en une phrase et proposer une solution.",
+   "etapes": [
+    {
+     "id": "t7r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "t7a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Rendez ces deux messages professionnels, avec une date et une raison : « Je veux le tarif. » et « Répondez-moi jeudi. »",
+     "reponse": "« Je voudrais recevoir votre tarif avant mardi, s’il vous plaît, car nous préparons un devis. » « Pourriez-vous me répondre avant jeudi ? Je dois confirmer la date à un client. »"
+    },
+    {
+     "id": "t7b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Excuse, fait, solution",
+     "texte": [
+      "Un client pardonne un retard. Il pardonne moins ==le silence==, ou trois paragraphes d’excuses sans solution.",
+      "- **L’excuse, une seule fois** : « Nous vous prions de nous excuser pour ce retard. »\n- **Le fait, en une phrase** : « Votre commande partira jeudi au lieu de mardi. »\n- **La solution** : « Je vous propose de livrer une première partie demain. »\n- **La suite** : « Je vous enverrai le numéro de suivi dès le départ du colis. »",
+      "L’ordre de l’excuse et du fait peut changer. L’essentiel est que le client trouve la nouvelle date sans la chercher.",
+      "## Assumer sans accuser",
+      "« Notre logistique a encore fait une erreur » révèle vos problèmes internes. Pour le client, il n’y a qu’une entreprise : « Une erreur s’est produite de notre côté. »",
+      "## Relier la cause et la conséquence",
+      "- **en raison de** + nom : « en raison d’une panne »\n- **car** + phrase : « car le stock est épuisé »\n- **c’est pourquoi** + conséquence\n- **cependant** : une idée qui s’oppose à la précédente",
+      "> « Je suis désolée » convient au téléphone. Dans un e-mail à un client, « Nous vous prions de nous excuser » engage toute l’entreprise. Évitez « Je m’excuse », que certains jugent maladroit."
+     ]
+    },
+    {
+     "id": "t7c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Relier et s’excuser",
+     "q": [
+      {
+       "q": "« Le colis est bloqué ___ une grève. »",
+       "o": [
+        "en raison d’",
+        "car",
+        "c’est pourquoi"
+       ],
+       "e": "« En raison de » est suivi d’un nom : « une grève ». « Car » demande une phrase complète, et « c’est pourquoi » annonce une conséquence."
+      },
+      {
+       "q": "« Je vous appelle ___ votre colis est en retard. »",
+       "o": [
+        "car",
+        "en raison de",
+        "malgré"
+       ],
+       "e": "« Car » est suivi d’une phrase avec un verbe conjugué. « En raison de » et « malgré » demandent un nom."
+      },
+      {
+       "q": "« Le stock est épuisé. ___, nous pouvons vous livrer un autre produit. »",
+       "o": [
+        "Cependant",
+        "Car",
+        "En raison de"
+       ],
+       "e": "« Cependant » introduit une idée opposée : le produit manque, mais il existe une solution."
+      },
+      {
+       "q": "Quelle phrase protège le client et l’entreprise ?",
+       "o": [
+        "« Une erreur s’est produite de notre côté. »",
+        "« Notre logistique a encore fait une erreur. »",
+        "« Vous avez peut-être mal lu notre message. »"
+       ],
+       "e": "On assume au nom de l’entreprise. Accuser un service montre un problème interne ; accuser le client le perd."
+      },
+      {
+       "q": "Un produit « en rupture de stock » :",
+       "o": [
+        "n’est plus disponible",
+        "n’est plus fabriqué",
+        "est arrivé endommagé"
+       ],
+       "e": "Rupture de stock = il n’en reste plus pour le moment, mais il peut revenir. S’il n’est plus fabriqué, il est « arrêté »."
+      }
+     ]
+    },
+    {
+     "id": "t7x",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "Relire avant d’envoyer",
+     "consigne": "Un stagiaire a préparé cet e-mail. Il contient cinq erreurs : ton, chiffres ou langue. Comparez avec le message d’Inès et touchez chaque erreur.",
+     "document": {
+      "de": "Inès Roth",
+      "objet": "Hôtel du Parc",
+      "texte": "La commande CMD-1047 (20 boîtes de tisane des Vosges) part jeudi au lieu de mercredi. Panne de l’étiqueteuse. Je peux ajouter un échantillon gratuit."
+     },
+     "texte": "Bonjour Monsieur Klein,\n\nNous vous prions de nous excuser : votre commande {{CMD-1074|CMD-1047|Deux chiffres sont inversés. On recopie une référence, on ne la tape pas de mémoire.}} partira jeudi au lieu de {{mardi|mercredi|Inès a écrit « au lieu de mercredi ».}}, {{car|en raison d’|« Car » est suivi d’une phrase complète. Devant un nom, on écrit « en raison de ».}} une panne de machine. {{C’est la faute d’Inès.|(à supprimer)|On n’accuse jamais une collègue devant un client.}}\n\nPour nous faire pardonner, nous ajoutons un échantillon gratuit. J’attends {{pour votre|votre|En français, on attend quelque chose, sans préposition.}} réponse.\n\nCordialement,"
+    },
+    {
+     "id": "t7d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "E-mail type 2 : s’excuser",
+     "travail": "mail-excuse",
+     "nom": "E-mail type 2 : annoncer un retard",
+     "consigne": "La verveine-menthe est presque épuisée. Prévenez Bio Neudorf avant que le magasin ne s’en rende compte, et proposez la solution d’Inès. De 50 à 100 mots.",
+     "document": {
+      "de": "Inès Roth",
+      "objet": "Rupture verveine-menthe",
+      "texte": "Il ne me reste que 10 boîtes de verveine-menthe, le réassort arrive jeudi. Les 30 boîtes de Bio Neudorf (CMD-1045) ne partiront donc que vendredi, au lieu de mercredi.\n\nJe peux envoyer les 10 premières demain si le client veut. Il me faut sa réponse aujourd’hui.\n\nInès"
+     },
+     "amorces": [
+      "Nous vous prions de nous excuser pour…",
+      "En raison de…, votre commande partira…",
+      "Je vous propose de…",
+      "Pourriez-vous me dire si cela vous convient ?"
+     ],
+     "min": 50,
+     "max": 100,
+     "verifs": [
+      "Une seule excuse",
+      "L’ancien jour et le nouveau jour",
+      "La solution : 10 boîtes demain",
+      "Une question pour connaître son choix"
+     ],
+     "depart": "Objet : \n\nBonjour,\n\n",
+     "modele": "Objet : Votre commande CMD-1045 : départ vendredi\n\nBonjour,\n\nEn raison d’une rupture de stock, vos 30 boîtes de verveine-menthe ne pourront partir que vendredi, au lieu de mercredi. Nous vous prions de nous excuser pour ce retard.\n\nSi cela vous arrange, je vous propose d’envoyer 10 boîtes dès demain, puis les 20 autres vendredi.\n\nPourriez-vous me dire aujourd’hui si cette solution vous convient ? Je vous enverrai le numéro de suivi dès le départ du colis.\n\nCordialement,"
+    },
+    {
+     "id": "t7e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Le client reste-t-il confiant ?",
+     "travail": "mail-excuse",
+     "sujet": "e-mail à un magasin pour annoncer un retard. Données : 30 boîtes de verveine-menthe, CMD-1045, départ vendredi au lieu de mercredi, rupture de stock, possibilité d’envoyer 10 boîtes demain et les 20 autres vendredi, réponse du client nécessaire aujourd’hui",
+     "criteres": {
+      "clarte": "Fait clair",
+      "solution": "Solution proposée",
+      "ton": "Ton professionnel",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "t7f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une excuse, un fait, une solution, une suite.",
+      "En raison de + nom. Car + phrase.",
+      "Prévenir avant que le client ne découvre le problème."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s8",
+   "jour": "Mercredi",
+   "titre": "Relancer sans gêner",
+   "couleur": "bleu",
+   "gommette": "citron",
+   "resume": "Rappeler un client qui ne répond pas, à l’écrit et au téléphone.",
+   "etapes": [
+    {
+     "id": "t8r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m1s8m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "t8a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Relancer, c’est rendre service",
+     "texte": [
+      "Un devis sans réponse n’est pas un refus. Souvent, le client a été interrompu, ou il hésite sur un détail sans oser le dire. ==Une bonne relance rappelle le contexte, offre une aide et donne une date.==",
+      "- **Rappeler** : « Je vous ai envoyé un devis le 4 décembre. »\n- **Aider** : « Souhaitez-vous modifier la quantité ? »\n- **Dater** : « Ce prix est valable jusqu’au 20. »",
+      "## Les repères de temps",
+      "- **depuis** : l’action continue. « J’attends depuis lundi. »\n- **il y a** : l’action est finie. « J’ai écrit il y a trois jours. »\n- **d’ici** : au plus tard à ce moment. « D’ici vendredi. »\n- **jusqu’à** : la limite finale. « Valable jusqu’au 20. »",
+      "## Insister sans reprocher",
+      "« Je me permets de vous relancer au sujet de… » est la formule d’usage. « Sauf erreur de ma part, je n’ai pas reçu votre réponse » laisse une porte ouverte : c’est peut-être vous qui avez manqué l’e-mail.",
+      "> Avant : « Vous n’avez toujours pas répondu à mon devis. »\n> Après : « Avez-vous pu regarder notre devis du 4 décembre ? Je peux l’adapter si besoin. »"
+     ]
+    },
+    {
+     "id": "t8b",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Depuis, il y a, d’ici, jusqu’à",
+     "q": [
+      {
+       "q": "« Je travaille ici ___ deux semaines. » (et je continue)",
+       "o": [
+        "depuis",
+        "il y a",
+        "d’ici"
+       ],
+       "e": "L’action continue : « depuis » + présent. En français, on ne dit pas « je travaille ici il y a deux semaines »."
+      },
+      {
+       "q": "« J’ai envoyé le devis ___ cinq jours. »",
+       "o": [
+        "il y a",
+        "depuis",
+        "jusqu’à"
+       ],
+       "e": "L’envoi est terminé : passé composé + « il y a »."
+      },
+      {
+       "q": "« Le prix est valable ___ 20 janvier. »",
+       "o": [
+        "jusqu’au",
+        "depuis le",
+        "il y a le"
+       ],
+       "e": "« Jusqu’à » + « le » = « jusqu’au ». C’est la dernière date possible."
+      },
+      {
+       "q": "« Pourriez-vous me répondre ___ vendredi ? »",
+       "o": [
+        "d’ici",
+        "depuis",
+        "il y a"
+       ],
+       "e": "« D’ici vendredi » = entre maintenant et vendredi, au plus tard."
+      },
+      {
+       "q": "Complétez : « Je me ___ de vous relancer. »",
+       "r": [
+        "permets"
+       ],
+       "e": "« Je me permets de… » : vous reconnaissez que vous sollicitez la personne, sans vous excuser."
+      }
+     ]
+    },
+    {
+     "id": "t8c",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Rappeler l’hôtel Les Tilleuls",
+     "travail": "appel-4",
+     "nom": "Appel 4 : relance d’un devis",
+     "qui": "M. Vidal, hôtel Les Tilleuls",
+     "ton": 0.88,
+     "sortant": true,
+     "tours": [
+      {
+       "dit": "Hôtel Les Tilleuls, bonjour.",
+       "o": [
+        "Bonjour, ici l’assistante commerciale de Brumelle. M. Vidal est-il disponible ?",
+        "Bonjour, je voudrais parler à M. Vidal, s’il vous plaît. C’est assez important.",
+        "Bonjour, c’est au sujet d’un devis. Vous avez pris une décision, monsieur ?"
+       ],
+       "e": "Quand vous appelez, dites qui vous êtes avant de demander quelqu’un. Et rien ne prouve que la personne qui décroche soit M. Vidal."
+      },
+      {
+       "dit": "C’est moi.",
+       "o": [
+        "Je vous appelle au sujet du devis envoyé il y a une semaine. L’avez-vous bien reçu ?",
+        "Je vous appelle car vous n’avez pas encore répondu à mon e-mail de la semaine dernière.",
+        "Je vous appelle pour savoir si vous avez décidé de commander les 80 boîtes."
+       ],
+       "e": "Une question facile, sans reproche, qui ouvre la discussion. Demander une décision tout de suite pousse à répondre « non »."
+      },
+      {
+       "dit": "Ah oui, je l’ai vu. Mais quatre-vingts boîtes, c’est un peu trop pour commencer.",
+       "o": [
+        "Je comprends. Quelle quantité vous conviendrait ?",
+        "Je comprends. Rappelez-nous quand vous serez prêt.",
+        "C’est pourtant la quantité que vous aviez demandée."
+       ],
+       "e": "« Je comprends », puis une question ouverte : la vente continue. Lui laisser l’initiative, c’est souvent la perdre ; lui rappeler sa demande, c’est un reproche."
+      },
+      {
+       "dit": "Quarante, plutôt. Le prix reste le même ?",
+       "o": [
+        "Je vérifie avec Karim et je vous envoie un nouveau devis demain matin.",
+        "Oui, bien sûr, je garde le même prix et je vous renvoie le devis.",
+        "Non, pour une petite quantité, le prix sera forcément plus élevé."
+       ],
+       "e": "Vous ne connaissez pas la réponse : dans un sens comme dans l’autre, vous engageriez l’entreprise. Vous vérifiez et vous donnez un moment."
+      },
+      {
+       "dit": "Très bien. Je dois commander avant le quinze.",
+       "o": [
+        "C’est noté : 40 boîtes, commande avant le 15. Bonne journée, monsieur Vidal !",
+        "Très bien, cela nous laisse un peu de temps. Bonne journée, monsieur Vidal !",
+        "Très bien, je réserve vos 40 boîtes, elles partiront le 15. Bonne journée !"
+       ],
+       "e": "Vous résumez les deux informations utiles. Le 15 est la limite pour commander, pas la date d’envoi, et rien n’est encore commandé."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Nouvelle quantité",
+       "r": [
+        "40",
+        "quarante"
+       ]
+      },
+      {
+       "l": "Question à poser à Karim : le…",
+       "r": [
+        "prix",
+        "tarif"
+       ]
+      },
+      {
+       "l": "Le client commande avant le…",
+       "r": [
+        "15",
+        "quinze"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t8d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "E-mail type 3 : relancer",
+     "travail": "mail-relance",
+     "nom": "E-mail type 3 : relancer",
+     "consigne": "L’Herboristería Sol a reçu un devis il y a dix jours et n’a pas répondu. Carmen, la gérante, lit bien le français. Relancez-la. De 40 à 80 mots.",
+     "aide": "Devis de 400 € pour 100 boîtes de verveine-menthe. Prix valable jusqu’au 20.",
+     "amorces": [
+      "Je me permets de vous relancer au sujet de…",
+      "Sauf erreur de ma part, …",
+      "Avez-vous des questions sur…",
+      "Ce prix est valable jusqu’au…"
+     ],
+     "min": 40,
+     "max": 80,
+     "verifs": [
+      "Je rappelle le devis et sa date",
+      "Je propose mon aide",
+      "La date limite du prix",
+      "Aucun reproche"
+     ],
+     "depart": "Objet : \n\nBonjour Carmen,\n\n",
+     "modele": "Objet : Votre devis verveine-menthe, valable jusqu’au 20\n\nBonjour Carmen,\n\nJe me permets de vous relancer au sujet du devis envoyé il y a dix jours : 100 boîtes de verveine-menthe pour 400 €.\n\nAvez-vous des questions, ou souhaitez-vous modifier la quantité ? Je peux vous préparer une nouvelle proposition dès aujourd’hui.\n\nPour information, ce prix est valable jusqu’au 20.\n\nBonne journée,"
+    },
+    {
+     "id": "t8e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Une relance agréable ?",
+     "travail": "mail-relance",
+     "sujet": "relance d’un devis sans réponse depuis dix jours : 100 boîtes de verveine-menthe, 400 €, prix valable jusqu’au 20",
+     "criteres": {
+      "rappel": "Contexte rappelé",
+      "aide": "Aide proposée",
+      "ton": "Ton sans reproche",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "t8f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Depuis = ça continue. Il y a = c’est fini.",
+      "« Je me permets de vous relancer au sujet de… »",
+      "Une relance rappelle, aide et donne une date."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s9",
+   "jour": "Jeudi",
+   "titre": "Dire non avec tact",
+   "couleur": "jaune",
+   "gommette": "oiseau",
+   "resume": "Refuser clairement, garder le client et proposer autre chose.",
+   "etapes": [
+    {
+     "id": "t9r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "t9a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Écrivez deux phrases de relance : une avec « il y a », une avec « d’ici ».",
+     "reponse": "« Je vous ai envoyé un devis il y a une semaine. » « Pourriez-vous me répondre d’ici vendredi ? »"
+    },
+    {
+     "id": "t9b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le non utile",
+     "texte": [
+      "Beaucoup de Français adoucissent un refus : « ça va être compliqué » veut souvent dire non. Un client étranger, ou simplement optimiste, entendra peut-être oui. ==Refusez clairement, puis ouvrez une porte.==",
+      "- **Remercier** : « Merci pour votre demande. »\n- **Refuser** : « Malheureusement, nous ne pouvons pas… »\n- **Expliquer en une phrase** : « Nos prix sont fixés pour l’année. »\n- **Proposer** : « En revanche, je peux vous proposer… »",
+      "## Les mots du refus poli",
+      "- **Malheureusement** : annonce la mauvaise nouvelle.\n- **En revanche** : annonce ce qui reste possible.\n- **Je regrette, mais…** : un peu plus formel.",
+      "## Quand la décision n’est pas à vous",
+      "« Je ne peux pas décider seule. J’en parle à ma responsable et je vous réponds demain. » Connaître ses limites est professionnel ; promettre une remise que Claire refusera ne l’est pas.",
+      "> Trop flou : « Ça va être compliqué… »\n> Clair : « Malheureusement, ce n’est pas possible avant lundi. En revanche, je peux vous réserver la première livraison. »"
+     ]
+    },
+    {
+     "id": "t9c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Clair, flou ou trop dur ?",
+     "consigne": "Mettez-vous à la place du client : que retient-il de chaque phrase ?",
+     "cats": [
+      "Clair et poli",
+      "Trop flou",
+      "Trop dur"
+     ],
+     "items": [
+      {
+       "t": "« Malheureusement, nous ne livrons pas le samedi. En revanche, vendredi est possible. »",
+       "c": 0,
+       "e": "Un non net, puis une solution."
+      },
+      {
+       "t": "« Ça risque d’être un peu difficile, on verra. »",
+       "c": 1,
+       "e": "Le client ne sait pas si c’est oui ou non."
+      },
+      {
+       "t": "« Non, nous ne faisons jamais ça. »",
+       "c": 2,
+       "e": "C’est clair, mais la discussion s’arrête là : il manque une raison ou une alternative."
+      },
+      {
+       "t": "« Je ne peux pas décider seule, je vous réponds demain avant 10 h. »",
+       "c": 0,
+       "e": "Honnête, avec un moment précis."
+      },
+      {
+       "t": "« Je vais essayer de voir ce que je peux peut-être faire. »",
+       "c": 1,
+       "e": "« Essayer », « voir », « peut-être » : le client espère, sans rien de concret ni de date."
+      },
+      {
+       "t": "« Vous avez signé, c’est trop tard. »",
+       "c": 2,
+       "e": "Peut-être vrai, mais le client se sent attaqué."
+      }
+     ]
+    },
+    {
+     "id": "t9d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "E-mail type 4 : refuser",
+     "travail": "mail-refus",
+     "nom": "E-mail type 4 : refuser et proposer",
+     "consigne": "Répondez à M. Klein. Claire vous a dit : « Pas de remise de 20 %, nos tarifs sont fixés pour l’année. Mais dès 50 boîtes, la livraison est offerte. » De 45 à 90 mots.",
+     "document": {
+      "de": "M. Klein, Hôtel du Parc",
+      "objet": "Remise",
+      "texte": "Bonjour,\n\nNous commandons chez vous depuis deux ans. Je voudrais une [[remise|une réduction sur le prix]] de 20 % sur notre prochaine commande de 45 boîtes.\n\nMerci de me répondre rapidement, je prépare mon budget.\n\nM. Klein"
+     },
+     "amorces": [
+      "Je vous remercie pour votre fidélité.",
+      "Malheureusement, nous ne pouvons pas…",
+      "En revanche, …",
+      "Souhaitez-vous que je…"
+     ],
+     "min": 45,
+     "max": 90,
+     "verifs": [
+      "Je le remercie pour sa fidélité",
+      "Le refus est clair, avec une raison",
+      "La proposition : livraison offerte dès 50 boîtes",
+      "Une question pour avancer"
+     ],
+     "depart": "Objet : \n\nBonjour Monsieur Klein,\n\n",
+     "modele": "Objet : Votre demande de remise\n\nBonjour Monsieur Klein,\n\nJe vous remercie pour votre fidélité depuis deux ans.\n\nMalheureusement, nous ne pouvons pas vous accorder une remise de 20 %, car nos tarifs sont fixés pour l’année. En revanche, la livraison est offerte dès 50 boîtes : avec 5 boîtes de plus, vous pourriez en profiter.\n\nSouhaitez-vous que je vous prépare un devis pour 50 boîtes ?\n\nCordialement,"
+    },
+    {
+     "id": "t9e",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Le même refus, à voix haute",
+     "consigne": "M. Klein vous appelle avant d’avoir lu votre e-mail. Refusez, donnez la raison, puis proposez la livraison offerte. Marquez une pause après « malheureusement ».",
+     "modele": "Merci pour votre fidélité, monsieur Klein. Malheureusement, nous ne pouvons pas vous accorder une remise de vingt pour cent : nos tarifs sont fixés pour l’année. En revanche, dès cinquante boîtes, la livraison est offerte. Voulez-vous que je vous prépare un devis avec cinq boîtes de plus ?",
+     "grille": [
+      "Le « non » s’entend clairement",
+      "Ma voix reste calme",
+      "Je termine par une proposition"
+     ]
+    },
+    {
+     "id": "t9f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Un non qui garde le client",
+     "travail": "mail-refus",
+     "sujet": "refuser une remise de 20 % à un client fidèle depuis deux ans (45 boîtes prévues), car les tarifs sont fixés pour l’année, et proposer la livraison offerte dès 50 boîtes",
+     "criteres": {
+      "refus": "Refus clair",
+      "proposition": "Proposition utile",
+      "ton": "Tact",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "t9g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Remercier, refuser, expliquer, proposer.",
+      "Malheureusement… En revanche…",
+      "« Je ne peux pas décider seule, je vous réponds demain. »"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s10",
+   "jour": "Vendredi",
+   "titre": "Postuler par e-mail",
+   "couleur": "rose",
+   "gommette": "cible",
+   "resume": "Mélanger les e-mails types et écrire un vrai message de candidature.",
+   "etapes": [
+    {
+     "id": "t10r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "t10a",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Tout mélanger",
+     "q": [
+      {
+       "q": "« Votre colis partira jeudi ___ une panne. »",
+       "o": [
+        "en raison d’",
+        "c’est pourquoi",
+        "depuis"
+       ],
+       "e": "« En raison de » + nom donne la cause. « C’est pourquoi » annoncerait une conséquence."
+      },
+      {
+       "q": "Complétez : « ___, nous ne livrons pas le dimanche. »",
+       "r": [
+        "malheureusement"
+       ],
+       "e": "« Malheureusement » prépare le client à une mauvaise nouvelle, sans agressivité."
+      },
+      {
+       "q": "Un client demande Claire. Elle parle déjà au téléphone. Vous dites :",
+       "o": [
+        "« Elle est en ligne. »",
+        "« Elle est en déplacement. »",
+        "« Elle est en congé. »"
+       ],
+       "e": "« En ligne » = occupée au téléphone. « En déplacement » = elle travaille hors du bureau."
+      },
+      {
+       "q": "« J’attends votre réponse ___ lundi. » (et j’attends encore)",
+       "o": [
+        "depuis",
+        "il y a",
+        "jusqu’à"
+       ],
+       "e": "L’attente continue : « depuis » + présent."
+      },
+      {
+       "q": "Quel nombre entendez-vous ?",
+       "dit": "soixante-dix-neuf",
+       "r": [
+        "79"
+       ],
+       "e": "Soixante-dix-neuf = 60 + 19."
+      },
+      {
+       "q": "Dans une offre, « souhaité » veut dire :",
+       "o": [
+        "apprécié, sans être exigé",
+        "exigé dès le premier jour",
+        "réservé aux experts"
+       ],
+       "e": "« Souhaité » : cela compte dans le choix, mais son absence n’élimine pas votre candidature."
+      }
+     ]
+    },
+    {
+     "id": "t10b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un e-mail de candidature en trois paragraphes",
+     "texte": [
+      "Souvent, votre e-mail est lu avant le CV, parfois en quelques secondes. ==Il doit donner envie d’ouvrir la pièce jointe==, pas répéter son contenu.",
+      "- **Vous** : le poste, et ce qui vous intéresse dans cette entreprise. Une raison vraie et précise.\n- **Moi** : deux preuves qui répondent aux critères de l’offre.\n- **Nous** : ce que vous apporterez à l’équipe, et votre disponibilité.",
+      "## Une preuve, c’est un fait",
+      "« Je suis organisée » ne prouve rien. « J’ai publié des contenus chaque semaine pendant six mois » laisse le recruteur conclure lui-même que vous l’êtes. N’écrivez que ce que vous pourriez raconter en entretien.",
+      "## Parler de son français",
+      "Ne vous excusez pas, situez-vous : « L’espagnol est ma langue maternelle. J’ai un bon niveau B1 en français et je travaille chaque jour pour atteindre le B2. » Un e-mail bien écrit le montre déjà.",
+      "> Avant : « Je suis très motivée et dynamique. »\n> Après : « Votre offre demande de suivre des clients en Espagne : je peux leur répondre dans leur langue. »"
+     ]
+    },
+    {
+     "id": "t10c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Preuve ou promesse vide ?",
+     "consigne": "Un recruteur peut-il vérifier cette phrase, ou vous demander un exemple précis ?",
+     "cats": [
+      "Une preuve",
+      "Trop général"
+     ],
+     "items": [
+      {
+       "t": "« J’ai créé et publié des vidéos chaque semaine pendant six mois. »",
+       "c": 0,
+       "e": "Une action, un rythme, une durée."
+      },
+      {
+       "t": "« Je suis une personne dynamique et motivée. »",
+       "c": 1,
+       "e": "Impossible à vérifier, et présent dans la plupart des candidatures."
+      },
+      {
+       "t": "« L’espagnol est ma langue maternelle : je peux répondre à vos clients sans traducteur. »",
+       "c": 0,
+       "e": "Un fait, relié à un besoin concret du poste."
+      },
+      {
+       "t": "« J’ai un excellent relationnel. »",
+       "c": 1,
+       "e": "Racontez plutôt un échange réussi : avec qui, sur quoi, avec quel résultat."
+      },
+      {
+       "t": "« Je m’entraîne chaque jour au suivi de commandes sur des cas pratiques. »",
+       "c": 0,
+       "e": "Vrai et précis. Vous ne présentez pas la formation comme un emploi."
+      }
+     ]
+    },
+    {
+     "id": "t10d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Votre e-mail de candidature",
+     "travail": "mail-candidature",
+     "nom": "E-mail de candidature",
+     "consigne": "Écrivez à l’entreprise de l’offre choisie vendredi dernier. Si vous n’en avez pas, utilisez l’offre fictive de matériel de cuisine. N’écrivez que des choses vraies. De 70 à 130 mots.",
+     "amorces": [
+      "Votre offre a retenu mon attention car…",
+      "Pendant six mois, j’ai…",
+      "L’espagnol est ma langue maternelle, et…",
+      "Je suis disponible…"
+     ],
+     "min": 70,
+     "max": 130,
+     "verifs": [
+      "Le poste dans l’objet",
+      "Une raison précise de choisir cette entreprise",
+      "Deux preuves vraies",
+      "Ma disponibilité"
+     ],
+     "depart": "Objet : Candidature au poste d’assistante commerciale bilingue espagnol\n\nBonjour,\n\n",
+     "modele": "Objet : Candidature au poste d’assistante commerciale bilingue espagnol\n\nBonjour,\n\nVotre offre a retenu mon attention car vous vendez en France et en Espagne, et je souhaite travailler entre ces deux langues.\n\nL’espagnol est ma langue maternelle : je peux échanger directement avec vos clients. J’ai un bon niveau B1 en français, que je travaille chaque jour. Pendant six mois, j’ai créé et publié des contenus chaque semaine, ce qui m’a appris à respecter un calendrier. Je me forme aussi au suivi de commandes et à Excel, sur des cas pratiques.\n\nJe suis disponible dès maintenant et serais heureuse de vous rencontrer. Vous trouverez mon CV en pièce jointe.\n\nCordialement,"
+    },
+    {
+     "id": "t10e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Donne-t-il envie d’ouvrir le CV ?",
+     "travail": "mail-candidature",
+     "sujet": "e-mail de candidature pour un premier poste d’assistante commerciale bilingue espagnol. Ne jamais proposer d’inventer une expérience",
+     "criteres": {
+      "accroche": "Début personnalisé",
+      "preuves": "Preuves concrètes",
+      "lien": "Lien avec le poste",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "t10f",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Mettre à jour vos candidatures",
+     "consigne": "Ajoutez une deuxième offre, ou changez le statut de la première si vous avez envoyé votre e-mail."
+    },
+    {
+     "id": "t10g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan de la semaine",
+     "points": [
+      "Vous, moi, nous : trois paragraphes.",
+      "Une preuve = une action, un rythme, un résultat vrai.",
+      "On ne s’excuse pas de son niveau : on le situe."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s11",
+   "jour": "Lundi",
+   "titre": "Le client est en colère",
+   "couleur": "bleu",
+   "gommette": "soleil",
+   "resume": "Rester calme, écouter, et transformer une plainte en solution.",
+   "etapes": [
+    {
+     "id": "t11r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m1s11m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "t11a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "La colère n’est pas contre vous",
+     "texte": [
+      "Le client en veut à une situation, et vous êtes la personne qui décroche. Si vous vous défendez, vous devenez l’adversaire. ==Votre calme est votre meilleur outil.==",
+      "- **Laisser parler** : on ne coupe pas. Quelques « Oui… » ou « Je vois… » montrent que vous êtes là.\n- **Montrer qu’on a compris** : « Je comprends que ce soit gênant pour vous. »\n- **Chercher les faits** : « Pouvez-vous me donner le numéro de commande ? »\n- **Agir** : « Voici ce que je vous propose. »",
+      "Une [[réclamation|plainte d’un client qui n’est pas satisfait]] bien traitée peut renforcer la confiance. Votre responsable peut aussi décider d’un [[geste commercial|avantage offert au client pour garder sa confiance]].",
+      "## Trois phrases qui aggravent",
+      "- « Calmez-vous. » : vous jugez son émotion.\n- « Ce n’est pas ma faute. » : il cherche une solution, pas un coupable.\n- « Je ne peux rien faire. » : dites plutôt ce qui est possible.",
+      "## Et si le client insulte ?",
+      "« Je souhaite vous aider, mais je vous demande de rester poli. » Si cela continue, mettez fin à l’appel calmement et prévenez votre responsable. Comprendre la colère n’oblige pas à tout accepter.",
+      "> Avant : « Calmez-vous, ce n’est pas ma faute. »\n> Après : « Je comprends, c’est la deuxième fois. Voyons ensemble ce que je peux faire. »"
+     ]
+    },
+    {
+     "id": "t11b",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Remplacer la mauvaise phrase",
+     "q": [
+      {
+       "q": "Au lieu de « Calmez-vous », vous dites :",
+       "o": [
+        "« Je comprends que ce soit gênant. »",
+        "« Ne vous inquiétez pas, ce n’est rien. »",
+        "« Je vous demande de baisser le ton. »"
+       ],
+       "e": "Vous reconnaissez le problème sans le discuter. « Ce n’est rien » minimise, même avec une bonne intention."
+      },
+      {
+       "q": "Au lieu de « Je ne peux rien faire », vous dites :",
+       "o": [
+        "« Voici ce que je peux vous proposer. »",
+        "« Malheureusement, c’est notre règlement. »",
+        "« Vous pouvez rappeler demain, si vous voulez. »"
+       ],
+       "e": "On déplace la discussion vers ce qui est possible. Le règlement et le report ferment la porte."
+      },
+      {
+       "q": "Un client en colère parle depuis une minute, très vite. Vous :",
+       "o": [
+        "l’écoutez, puis vous reformulez",
+        "le coupez pour demander son nom",
+        "le mettez en attente un instant"
+       ],
+       "e": "Quand il a tout dit, la tension baisse déjà, et votre reformulation prouve que vous avez écouté."
+      },
+      {
+       "q": "« Un geste commercial », c’est :",
+       "o": [
+        "un avantage offert pour garder un client",
+        "une réduction réservée aux nouveaux clients",
+        "un remboursement obligatoire après une erreur"
+       ],
+       "e": "Il est volontaire : une boîte offerte, une livraison gratuite. Un remboursement dû au client n’est pas un geste commercial."
+      },
+      {
+       "q": "Un client vous insulte encore, alors que vous lui avez demandé de rester poli. Vous :",
+       "o": [
+        "mettez fin à l’appel et prévenez Claire",
+        "raccrochez aussitôt, sans explication",
+        "continuez, car le client est prioritaire"
+       ],
+       "e": "Vous avez prévenu, vous pouvez arrêter calmement. Votre responsable doit être informée avant que le client ne la contacte."
+      }
+     ]
+    },
+    {
+     "id": "t11c",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Trois boîtes cassées",
+     "travail": "appel-5",
+     "nom": "Appel 5 : réclamation",
+     "qui": "Lucia, Casa Verde",
+     "ton": 1.2,
+     "debit": 1.08,
+     "tours": [
+      {
+       "dit": "Bonjour ! Je suis très déçue. J’ai reçu ma commande ce matin et trois boîtes sont cassées. C’est la deuxième fois !",
+       "o": [
+        "Je comprends votre déception, surtout la deuxième fois. Je vais vous aider.",
+        "Je suis désolée, mais sur cinquante boîtes, trois boîtes cassées, cela arrive.",
+        "Je suis désolée. C’est sûrement le transporteur, il n’est pas très soigneux."
+       ],
+       "e": "Vous reprenez son émotion et le fait important : la deuxième fois. Minimiser ou accuser le transporteur n’aide pas Lucia."
+      },
+      {
+       "dit": "J’espère bien ! J’ai des clients qui attendent, moi.",
+       "o": [
+        "Bien sûr. Pouvez-vous me donner le numéro de commande, s’il vous plaît ?",
+        "Je comprends, mais nous avons beaucoup de demandes cette semaine.",
+        "Ne vous inquiétez pas, tout sera réglé demain, je vous le promets."
+       ],
+       "e": "Après l’émotion, les faits. Vos difficultés ne la concernent pas, et vous ne pouvez rien promettre avant d’avoir vérifié."
+      },
+      {
+       "dit": "C’est la mille quarante-six. Du Nuit calme.",
+       "o": [
+        "CMD-1046, trois boîtes de Nuit calme cassées. C’est bien ça ?",
+        "CMD-1406, trois boîtes de Nuit calme cassées. C’est bien ça ?",
+        "CMD-1046, d’accord. Et vous êtes sûre qu’elles étaient cassées ?"
+       ],
+       "e": "Mille quarante-six = 1046. On vérifie la référence, sans mettre en doute la parole de la cliente."
+      },
+      {
+       "dit": "Oui. Alors, qu’est-ce que vous proposez ?",
+       "o": [
+        "Je demande un renvoi de trois boîtes, sans frais. Pouvez-vous m’envoyer une photo ?",
+        "Je vous rembourse toute la commande dès aujourd’hui, avec toutes nos excuses.",
+        "Je dois d’abord en parler à ma responsable, je ne peux rien vous proposer."
+       ],
+       "e": "Une solution proportionnée, et une photo utile pour le transporteur. Tout rembourser dépasse le problème et votre rôle ; « rien » laisse Lucia sans solution."
+      },
+      {
+       "dit": "D’accord, je l’envoie tout de suite. Et vous me rappelez quand ?",
+       "o": [
+        "Aujourd’hui avant 17 h, avec la date de livraison.",
+        "Dès que possible, vous pouvez compter sur moi.",
+        "Dès que la logistique m’aura donné une réponse."
+       ],
+       "e": "Une heure précise rend la confiance, même si vous rappelez seulement pour dire où vous en êtes."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Numéro de commande",
+       "r": [
+        "1046",
+        "cmd 1046"
+       ]
+      },
+      {
+       "l": "Combien de boîtes cassées ?",
+       "r": [
+        "3",
+        "trois"
+       ]
+      },
+      {
+       "l": "Que doit envoyer Lucia ?",
+       "r": [
+        "photo",
+        "une photo"
+       ]
+      },
+      {
+       "l": "Vous la rappelez avant…",
+       "r": [
+        "17",
+        "17h",
+        "17 h"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t11d",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Garder une voix calme",
+     "consigne": "Lucia vient de se plaindre. Répondez-lui en 20 à 30 secondes : montrez que vous comprenez, résumez le problème, proposez, donnez une heure. Parlez plus bas et plus lentement que d’habitude.",
+     "modele": "Je comprends votre déception, Lucia. Trois boîtes sont arrivées cassées, et c’est la deuxième fois. Je demande un renvoi aujourd’hui, sans frais pour vous. Je vous rappelle avant dix-sept heures avec la date de livraison.",
+     "grille": [
+      "J’ai montré que je comprends",
+      "J’ai résumé le problème",
+      "J’ai donné une heure précise",
+      "Ma voix est restée basse et lente"
+     ]
+    },
+    {
+     "id": "t11e",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Un client fâché, en vrai dialogue",
+     "situation": "Tu es une cliente de Brumelle, gérante d’une boutique. Tu es fâchée car ta commande est arrivée avec deux jours de retard, et tes rayons étaient vides pour une fête locale. Au début, tu refuses la première solution si elle est vague. Tu te calmes si je montre que je comprends et si je propose quelque chose de précis, avec une date. Reste toujours polie."
+    },
+    {
+     "id": "t11f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Laisser parler, comprendre, chercher les faits, agir.",
+      "Jamais « calmez-vous ».",
+      "Une réclamation = une plainte. Un geste commercial = un avantage offert."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s12",
+   "jour": "Mardi",
+   "titre": "Votre force : deux langues",
+   "couleur": "rose",
+   "gommette": "feuille",
+   "resume": "Passer d’un message en espagnol à une note claire en français.",
+   "etapes": [
+    {
+     "id": "t12r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "t12a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Un client en colère vous appelle. Retrouvez les quatre étapes, puis écrivez la phrase que vous diriez à la deuxième.",
+     "reponse": "Laisser parler, montrer qu’on a compris, chercher les faits, agir. « Je comprends que ce soit gênant pour vous. »"
+    },
+    {
+     "id": "t12b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Résumer, pas traduire",
+     "texte": [
+      "Quand un client écrit en espagnol, votre équipe n’attend pas une traduction. Elle attend ==l’information utile, en français, et ce qu’il faut décider==.",
+      "- **Lisez tout** une première fois.\n- **Repérez** : qui, quoi, combien, quand, quelle demande.\n- **Fermez le message**, puis écrivez avec vos mots.\n- **Rouvrez-le** pour vérifier les chiffres et les dates.",
+      "Fermer le message est l’étape qui change tout : vous ne copiez plus la structure espagnole.",
+      "## Les faux amis du bureau",
+      "- **attendre** : patienter. Prendre en charge un client, c’est « **s’occuper de** ».\n- **demander** : dire qu’on veut quelque chose, sans idée de justice ni de conflit.\n- **quitter** : partir d’un lieu. Enlever une ligne d’un document, c’est « **retirer** ».\n- **contester** une facture : dire qu’elle est fausse. Écrire à un client en retour, c’est « **répondre** ».\n- **large** : le contraire d’étroit. Pour une durée ou une liste, on dit « **long** ».",
+      "> Avant : « Je vais attendre ce client et contester son e-mail. »\n> Après : « Je m’occupe de ce client et je réponds à son e-mail. »"
+     ]
+    },
+    {
+     "id": "t12c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Faux amis",
+     "q": [
+      {
+       "q": "« Je m’___ de votre dossier. » (je travaille dessus)",
+       "o": [
+        "occupe",
+        "attends",
+        "quitte"
+       ],
+       "e": "« S’occuper de » un dossier ou un client = le prendre en charge. « Attendre » veut dire patienter."
+      },
+      {
+       "q": "« Pouvez-vous ___ cette ligne de la facture ? » (enlever)",
+       "o": [
+        "retirer",
+        "quitter",
+        "laisser"
+       ],
+       "e": "On quitte un lieu, on retire une ligne. « Laisser » la ligne, ce serait la garder."
+      },
+      {
+       "q": "« Le client ___ un devis. » (il en veut un)",
+       "o": [
+        "demande",
+        "conteste",
+        "répond"
+       ],
+       "e": "« Demander » un devis est neutre en français. « Contester » un devis, ce serait dire qu’il est faux."
+      },
+      {
+       "q": "« La liste est très ___ : douze pages. »",
+       "o": [
+        "longue",
+        "large",
+        "étroite"
+       ],
+       "e": "« Longue » pour une durée ou un nombre de pages. « Large » décrit une dimension : une table large."
+      },
+      {
+       "q": "« Un client ancien » veut dire souvent :",
+       "o": [
+        "un client depuis longtemps",
+        "un client qui n’achète plus",
+        "un client d’un certain âge"
+       ],
+       "e": "La place de l’adjectif change le sens : « un ancien client » n’achète plus, « un client ancien » vous est fidèle depuis longtemps."
+      }
+     ]
+    },
+    {
+     "id": "t12d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "E-mail type 5 : résumer pour l’équipe",
+     "travail": "mail-resume",
+     "nom": "E-mail type 5 : résumer un message espagnol",
+     "consigne": "Lucia a écrit en espagnol. Claire ne parle pas espagnol et doit décider aujourd’hui. Résumez le message en français, avec votre proposition. De 50 à 100 mots.",
+     "document": {
+      "de": "Lucia, Casa Verde",
+      "objet": "Pedido de enero",
+      "texte": "Hola:\n\nGracias por reponer las tres cajas, llegaron perfectas. Queremos preparar la campaña de enero: necesitaríamos 120 cajas de Nuit calme antes del 10 de enero.\n\n¿Sería posible incluir folletos en español? Nuestros clientes preguntan mucho por los ingredientes.\n\nSi nos confirmáis antes del viernes, hacemos el pedido este mismo mes.\n\nUn saludo,\nLucia"
+     },
+     "amorces": [
+      "Lucia, de Casa Verde, souhaite…",
+      "Elle demande aussi…",
+      "Elle attend notre réponse avant…",
+      "Je propose de…"
+     ],
+     "min": 50,
+     "max": 100,
+     "verifs": [
+      "La quantité, le produit et la date",
+      "La demande sur les dépliants",
+      "L’échéance de réponse",
+      "Ma proposition",
+      "Aucun mot espagnol"
+     ],
+     "depart": "Objet : \n\nBonjour Claire,\n\n",
+     "modele": "Objet : Casa Verde : 120 boîtes pour janvier, réponse avant vendredi\n\nBonjour Claire,\n\nLucia, de Casa Verde, souhaite 120 boîtes de Nuit calme avant le 10 janvier, pour sa campagne de début d’année. Si nous confirmons avant vendredi, elle commande dès ce mois-ci.\n\nElle demande aussi des dépliants en espagnol, car ses clients posent beaucoup de questions sur les ingrédients.\n\nJe propose de rédiger ce texte moi-même et de vérifier le stock avec Inès aujourd’hui. Es-tu d’accord pour que je lui réponde demain ?\n\nBonne journée,"
+    },
+    {
+     "id": "t12e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Claire peut-elle décider ?",
+     "travail": "mail-resume",
+     "sujet": "résumer en français, pour une responsable, le message d’une cliente espagnole. Données exactes : 120 boîtes de Nuit calme avant le 10 janvier, dépliants en espagnol sur les ingrédients, réponse avant vendredi. Signale les mots calqués sur l’espagnol",
+     "criteres": {
+      "exactitude": "Informations exactes",
+      "synthese": "Résumé, pas traduction",
+      "proposition": "Proposition",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "t12f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Lire, souligner, fermer, écrire, vérifier.",
+      "S’occuper d’un client, retirer une ligne, quitter un lieu.",
+      "Un ancien client n’achète plus ; un client ancien achète depuis longtemps."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s13",
+   "jour": "Mercredi",
+   "titre": "Deux minutes pour vous présenter",
+   "couleur": "rouge",
+   "gommette": "etoile",
+   "resume": "Préparer et dire la présentation que tous les recruteurs demandent.",
+   "etapes": [
+    {
+     "id": "t13r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m1s13m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "t13a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "« Parlez-moi de vous »",
+     "texte": [
+      "La question ouvre presque tous les entretiens et déroute par sa simplicité. Le recruteur ne demande pas votre biographie : il veut comprendre ==pourquoi votre parcours vous amène à ce poste==. Il observe aussi comment vous organisez vos idées.",
+      "## Trois parties",
+      "- **Hier** : vos études et votre expérience, en deux phrases.\n- **Aujourd’hui** : ce que vous savez faire et ce que vous apprenez.\n- **Demain** : pourquoi ce poste, dans cette entreprise.",
+      "## Relier plutôt que lister",
+      "Une suite de dates s’oublie. Montrez le fil : « J’ai créé des contenus pendant six mois. **Ce qui m’a plu**, c’est de suivre les réactions du public. **C’est pourquoi** je me forme à la relation client. » Chaque partie prépare la suivante.",
+      "## Ne pas réciter",
+      "Un texte appris par cœur s’entend, et un seul mot oublié bloque tout. Retenez ==trois mots-clés par partie== et reformulez à chaque fois.",
+      "> Visez d’abord 45 secondes claires. Deux minutes sont un maximum, pas un objectif : le recruteur posera des questions sur ce qui l’intéresse."
+     ]
+    },
+    {
+     "id": "t13b",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Hier, aujourd’hui, demain",
+     "consigne": "Dans quelle partie de votre présentation placer chaque phrase ?",
+     "cats": [
+      "Hier",
+      "Aujourd’hui",
+      "Demain",
+      "À ne pas dire"
+     ],
+     "items": [
+      {
+       "t": "« Après des études de marketing, j’ai créé des contenus pendant six mois. »",
+       "c": 0,
+       "e": "Études et expérience réunies en une phrase, avec une durée."
+      },
+      {
+       "t": "« Je me forme chaque jour au suivi de commandes. »",
+       "c": 1,
+       "e": "Le présent : une compétence en construction, dite avec honnêteté."
+      },
+      {
+       "t": "« J’aimerais accompagner vos clients espagnols dans leur langue. »",
+       "c": 2,
+       "e": "Le lien entre ce que vous savez faire et ce que cherche l’entreprise."
+      },
+      {
+       "t": "« Désolée d’avance, mon français n’est pas parfait. »",
+       "c": 3,
+       "e": "Le recruteur vous entend parler : il peut juger seul. Cette excuse attire l’attention sur ce qui vous inquiète."
+      },
+      {
+       "t": "« Je regardais chaque semaine quelles vidéos fonctionnaient le mieux. »",
+       "c": 0,
+       "e": "L’imparfait décrit une habitude passée : un détail concret, qui invite à une question."
+      },
+      {
+       "t": "« Je suis mariée et j’habite tout près d’ici. »",
+       "c": 3,
+       "e": "Votre vie privée n’aide pas à juger vos compétences, et on n’a pas à vous interroger dessus."
+      }
+     ]
+    },
+    {
+     "id": "t13c",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Votre présentation, à l’écrit d’abord",
+     "travail": "pitch",
+     "nom": "Ma présentation en deux minutes",
+     "consigne": "Écrivez votre présentation comme vous la direz : phrases courtes, mots que vous employez vraiment. Ne racontez que des choses vraies et n’écrivez pas votre nom de famille. De 70 à 140 mots.",
+     "amorces": [
+      "J’ai étudié…",
+      "Ensuite, pendant six mois, j’ai…",
+      "Aujourd’hui, je…",
+      "J’aimerais travailler chez vous car…"
+     ],
+     "min": 70,
+     "max": 140,
+     "verifs": [
+      "Hier, aujourd’hui et demain",
+      "Un exemple concret",
+      "Un lien avec le poste",
+      "Des phrases naturelles à dire à voix haute"
+     ],
+     "depart": "Bonjour, et merci de me recevoir.\n\n",
+     "modele": "Bonjour, et merci de me recevoir.\n\nAprès des études de marketing, j’ai créé des contenus pour les réseaux sociaux pendant six mois. Je préparais un calendrier, je filmais, et je regardais chaque semaine ce qui fonctionnait. J’ai appris à être régulière et à tenir compte des résultats.\n\nCe qui me plaît le plus, c’est l’échange avec les clients. C’est pourquoi je me forme au métier d’assistante commerciale : je m’entraîne à répondre au téléphone, à suivre des commandes et à rédiger des e-mails.\n\nVous avez des clients en Espagne, et l’espagnol est ma langue maternelle. J’aimerais les accompagner directement, tout en progressant avec votre équipe."
+    },
+    {
+     "id": "t13d",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Corriger avant de parler",
+     "travail": "pitch",
+     "sujet": "présentation orale pour un entretien, poste d’assistante commerciale bilingue. Le texte doit être naturel à dire à voix haute pour une personne de bon niveau B1 et ne contenir rien d’inventé",
+     "criteres": {
+      "structure": "Hier, aujourd’hui, demain",
+      "concret": "Exemples concrets",
+      "oral": "Facile à dire",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "t13e",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Maintenant, à voix haute",
+     "consigne": "Écrivez neuf mots-clés sur un papier : trois par partie. Fermez le texte. Faites trois prises, puis gardez la meilleure.",
+     "modele": "Après des études de marketing, j’ai créé des contenus pour les réseaux sociaux pendant six mois : j’ai appris à tenir un calendrier. Aujourd’hui, je me forme au métier d’assistante commerciale, car j’aime le contact avec les clients. L’espagnol est ma langue maternelle, et j’aimerais accompagner vos clients en Espagne.",
+     "grille": [
+      "Je n’ai pas lu mon texte",
+      "J’ai fait une pause entre les trois parties",
+      "On comprend mon exemple",
+      "J’ai fini par une phrase claire, sans « voilà »"
+     ]
+    },
+    {
+     "id": "t13f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Hier, aujourd’hui, demain, avec un fil entre les trois.",
+      "Trois mots-clés par partie, pas de texte appris par cœur.",
+      "Ni vie privée, ni excuses sur son français."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s14",
+   "jour": "Jeudi",
+   "titre": "Une matinée complète",
+   "couleur": "vert",
+   "gommette": "colis",
+   "resume": "Téléphone, priorités et e-mails : tout arrive en même temps.",
+   "etapes": [
+    {
+     "id": "t14r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "t14a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Écrivez une phrase professionnelle pour chaque situation : relancer un devis, refuser une demande, s’excuser d’un retard.",
+     "reponse": "« Je me permets de vous relancer au sujet de votre devis. » « Malheureusement, ce n’est pas possible. En revanche… » « Nous vous prions de nous excuser pour ce retard. »"
+    },
+    {
+     "id": "t14b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Avant de commencer",
+     "texte": [
+      "Aujourd’hui, peu de théorie. Vous êtes seule au bureau de 9 h à 11 h : Claire est en déplacement et Karim enchaîne les rendez-vous.",
+      "## Votre méthode",
+      "- **Tout parcourir** avant de répondre à quoi que ce soit.\n- **Trier** : qui est bloqué sans moi ? Que se passe-t-il si j’attends deux heures ?\n- **Finir une chose à la fois**, et noter le reste pour ne pas y penser.",
+      "Le message le plus insistant n’est pas toujours le plus urgent. Une phrase calme d’Inès peut bloquer un camion.",
+      "## Faire patienter sans disparaître",
+      "Quand vous ne pouvez pas traiter une demande tout de suite, dites-le en une ligne, avec une heure. Le client patiente, et vous travaillez sans être relancée.",
+      "> « Bien reçu ! Je regarde votre dossier et je vous réponds avant 11 h. » ==On juge vos choix, pas votre vitesse.=="
+     ]
+    },
+    {
+     "id": "t14c",
+     "phase": "mission",
+     "type": "tri",
+     "titre": "9 h : cinq messages",
+     "consigne": "Regardez surtout la conséquence si vous attendez. Que faites-vous de chaque message ?",
+     "cats": [
+      "Je traite tout de suite",
+      "Je traite avant 11 h",
+      "Je note pour plus tard"
+     ],
+     "items": [
+      {
+       "t": "**Inès** : « Le camion pour l’Espagne part à 9 h 30. Il manque le numéro de téléphone de Casa Verde sur le document. »",
+       "c": 0,
+       "e": "Le camion part dans 30 minutes et Inès est bloquée."
+      },
+      {
+       "t": "**M. Vidal** : « J’attends toujours le nouveau devis promis pour ce matin. »",
+       "c": 1,
+       "e": "Une promesse à tenir ce matin, mais rien n’est bloqué à la minute : c’est la priorité après le camion."
+      },
+      {
+       "t": "**Un vendeur de fournitures** : « Dernier jour ! Nos stylos à -30 %. »",
+       "c": 2,
+       "e": "L’urgence est celle du vendeur, pas la vôtre. Attendre n’a aucune conséquence pour Brumelle."
+      },
+      {
+       "t": "**Claire** : « Pour lundi : liste des réclamations de décembre. »",
+       "c": 2,
+       "e": "Le message vient de votre responsable, mais l’échéance est lundi. Réservez un moment dans votre agenda."
+      },
+      {
+       "t": "**Bio Neudorf** : « Il manque une boîte. Ce n’est pas urgent, mais dites-moi. »",
+       "c": 1,
+       "e": "Une réponse courte dans la matinée suffit à rassurer."
+      }
+     ]
+    },
+    {
+     "id": "t14d",
+     "phase": "mission",
+     "type": "ecoute",
+     "titre": "9 h 20 : un message vocal de Karim",
+     "consigne": "Écoutez, prenez des notes, puis répondez.",
+     "texte": "Salut, c’est Karim. Bon, pour Vidal, c’est d’accord : quarante boîtes de tisane des Vosges, on garde le prix, quatre euros cinquante. Et Claire est d’accord pour offrir la livraison, même s’il prend moins de cinquante boîtes, mais seulement s’il commande avant le quinze. Tu peux lui envoyer ça par e-mail avant onze heures ? Merci, je te laisse, j’entre en rendez-vous.",
+     "q": [
+      {
+       "q": "Quel est le prix d’une boîte ?",
+       "o": [
+        "4,50 €",
+        "4,15 €",
+        "4,05 €"
+       ],
+       "e": "« Quatre euros cinquante. » Le prix ne change pas, même pour 40 boîtes au lieu de 80."
+      },
+      {
+       "q": "À quelle condition la livraison est-elle offerte ?",
+       "o": [
+        "S’il commande avant le 15",
+        "S’il prend au moins 50 boîtes",
+        "S’il confirme avant 11 h"
+       ],
+       "e": "« Seulement s’il commande avant le quinze. » Les 50 boîtes sont la règle habituelle, à laquelle Claire accepte une exception. 11 h est votre échéance, pas la sienne."
+      },
+      {
+       "q": "Calculez le total hors taxes pour 40 boîtes, en euros.",
+       "r": [
+        "180",
+        "180 €",
+        "180,00"
+       ],
+       "e": "40 × 4,50 = 180 €."
+      }
+     ]
+    },
+    {
+     "id": "t14x",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "9 h 30 : Inès dans le chat",
+     "qui": "Inès Roth, logistique",
+     "tours": [
+      {
+       "dit": "Merci pour le numéro, le camion est parti ! Dis, Bio Neudorf dit qu’il manque une boîte. Tu sais laquelle ?",
+       "o": [
+        "Pas encore. Je leur demande la référence et je te réponds avant 11 h.",
+        "Non, aucune idée. Tu peux regarder de ton côté dans le stock ?",
+        "Sûrement de la tisane des Vosges. Renvoie-leur une boîte aujourd’hui."
+       ],
+       "e": "Vous dites ce que vous ignorez, avec une action et une heure. Inès ne peut pas deviner à votre place, et une supposition ferait partir le mauvais produit."
+      },
+      {
+       "dit": "OK. Et au fait, je peux noter dans son dossier que la livraison est offerte à Vidal, quoi qu’il arrive ?",
+       "o": [
+        "Non, seulement s’il commande avant le 15.",
+        "Oui, Karim me l’a confirmé ce matin.",
+        "Non, il lui faudrait au moins 50 boîtes."
+       ],
+       "e": "La condition change tout : l’oublier coûterait de l’argent à l’entreprise. La règle des 50 boîtes existe, mais Claire a accepté une exception."
+      },
+      {
+       "dit": "Ah, heureusement que tu le dis. Autre chose ?",
+       "o": [
+        "Oui : peux-tu me garder 40 boîtes de tisane des Vosges jusqu’au 15 ?",
+        "Oui : peux-tu expédier les 40 boîtes à M. Vidal dès aujourd’hui ?",
+        "Non, rien. On verra bien quand M. Vidal passera sa commande."
+       ],
+       "e": "Vous anticipez sans aller trop vite : le stock sera prêt s’il confirme, mais rien ne part avant sa commande."
+      }
+     ]
+    },
+    {
+     "id": "t14e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "9 h 40 : répondre à M. Vidal",
+     "travail": "mail-vidal",
+     "nom": "Nouvelle proposition à l’hôtel Les Tilleuls",
+     "consigne": "M. Vidal attend le devis promis pour ce matin. Envoyez-lui la nouvelle proposition, avec la condition donnée par Karim. De 45 à 95 mots.",
+     "aide": "40 boîtes de tisane des Vosges à 4,50 € HT, soit 180 € HT. Livraison offerte pour une commande avant le 15.",
+     "amorces": [
+      "Comme convenu, …",
+      "Le total est de…",
+      "La livraison est offerte si…",
+      "Je reste à votre disposition."
+     ],
+     "min": 45,
+     "max": 95,
+     "verifs": [
+      "Quantité, prix et total",
+      "La condition pour la livraison offerte",
+      "Comment il peut confirmer",
+      "Un ton chaleureux"
+     ],
+     "depart": "Objet : \n\nBonjour Monsieur Vidal,\n\n",
+     "modele": "Objet : Votre nouveau devis : 40 boîtes, 180 € HT\n\nBonjour Monsieur Vidal,\n\nComme convenu, voici notre nouvelle proposition : 40 boîtes de tisane des Vosges à 4,50 € HT, soit un total de 180 € HT. Le prix par boîte reste donc le même.\n\nLa livraison vous est offerte si vous commandez avant le 15.\n\nPour confirmer, il vous suffit de répondre à cet e-mail. Je reste à votre disposition si vous avez des questions.\n\nBonne journée,"
+    },
+    {
+     "id": "t14f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Avant d’envoyer",
+     "travail": "mail-vidal",
+     "sujet": "e-mail de proposition commerciale. Données exactes : 40 boîtes de tisane des Vosges à 4,50 € HT, total 180 € HT, livraison offerte si commande avant le 15",
+     "criteres": {
+      "exactitude": "Chiffres exacts",
+      "condition": "Condition claire",
+      "ton": "Ton commercial",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "t14g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Tout parcourir, trier, puis finir une chose à la fois.",
+      "« Comme convenu » rappelle un accord précédent.",
+      "Un prix, un total, une condition, une façon de confirmer."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1s15",
+   "jour": "Vendredi",
+   "titre": "Votre premier entretien",
+   "couleur": "jaune",
+   "gommette": "tasse",
+   "resume": "S’entraîner aux questions classiques et faire le point sur trois semaines.",
+   "etapes": [
+    {
+     "id": "t15r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "t15a",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Trois semaines, tout mélangé",
+     "q": [
+      {
+       "q": "Écrivez le numéro.",
+       "dit": "zéro six, trente-neuf, quatre-vingt-dix-huit, quinze, soixante-quatorze",
+       "r": [
+        "06 39 98 15 74",
+        "0639981574"
+       ],
+       "e": "98, 15, 74 : « soixante-quatorze » = 60 + 14."
+      },
+      {
+       "q": "« Pouvez-vous m’aider ? » est correct. Pourquoi préférer « Pourriez-vous m’aider ? »",
+       "o": [
+        "Pour adoucir la demande",
+        "Pour parler du futur",
+        "Pour montrer un doute"
+       ],
+       "e": "Le conditionnel laisse à l’autre la possibilité de refuser : la demande semble moins directe, sans être moins claire."
+      },
+      {
+       "q": "Complétez : « Malheureusement, c’est impossible. En ___, je peux livrer lundi. »",
+       "r": [
+        "revanche"
+       ],
+       "e": "« En revanche » oppose le refus à ce qui reste possible."
+      },
+      {
+       "q": "Un client fâché parle vite. D’abord, vous :",
+       "o": [
+        "le laissez finir et vous notez",
+        "lui demandez de se calmer",
+        "lui donnez raison sur tout"
+       ],
+       "e": "Écouter, comprendre, puis chercher les faits. Lui donner raison sur tout avant de vérifier engage l’entreprise."
+      },
+      {
+       "q": "« J’ai écrit ___ trois jours. »",
+       "o": [
+        "il y a",
+        "depuis",
+        "d’ici"
+       ],
+       "e": "L’action est terminée : passé composé + « il y a »."
+      },
+      {
+       "q": "« C’est de la part de qui ? » demande :",
+       "o": [
+        "le nom de la personne qui appelle",
+        "la raison précise de son appel",
+        "la personne qu’elle veut joindre"
+       ],
+       "e": "Pour la raison, on demande « C’est à quel sujet ? »"
+      }
+     ]
+    },
+    {
+     "id": "t15b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Quatre questions que vous aurez",
+     "texte": [
+      "## « Votre expérience est courte… »",
+      "C’est un constat, pas une attaque. Acceptez-le, puis montrez ce que vous en avez tiré : ==« Oui, et voici ce que j’ai appris. »== Par exemple : « Oui, six mois. J’y ai appris à tenir un calendrier et à suivre des résultats. »",
+      "## « Et votre français ? »",
+      "« J’ai un bon niveau B1 et je vise le B2. Je m’entraîne beaucoup au téléphone, et je reformule toujours pour vérifier. » Vous donnez un niveau, un effort et une méthode.",
+      "## « Quel est votre principal défaut ? »",
+      "Évitez « Je suis trop perfectionniste », que les recruteurs entendent sans cesse. Choisissez un vrai défaut, sans gravité pour le poste, et ce que vous faites pour le corriger : « J’ai du mal à demander de l’aide. Maintenant, si je bloque plus de quinze minutes, je pose la question. »",
+      "## « Avez-vous des questions ? »",
+      "Répondre non donne l’impression d’un intérêt limité. Préparez-en deux : « Comment se passe la première semaine ? », « Avec qui travaillerais-je au quotidien ? »",
+      "> Un recruteur n’a pas à vous interroger sur votre religion, votre santé ou un projet d’enfant. Vous pouvez répondre : « Je préfère parler de mes compétences pour ce poste. »"
+     ]
+    },
+    {
+     "id": "t15c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "La meilleure réponse",
+     "q": [
+      {
+       "q": "En entretien : « Vous n’avez que six mois d’expérience ? » Vous répondez :",
+       "o": [
+        "« Oui, et j’y ai appris à tenir un calendrier. »",
+        "« Oui, mais je suis très motivée, vous savez. »",
+        "« Six mois, c’est déjà beaucoup dans ce métier. »"
+       ],
+       "e": "On accepte le fait, puis on donne une preuve. La motivation ne se vérifie pas, et contester le constat vous met sur la défensive."
+      },
+      {
+       "q": "En entretien : « Pourquoi notre entreprise ? » Vous répondez :",
+       "o": [
+        "« Vous vendez en Espagne, et je peux parler à vos clients. »",
+        "« Vous êtes leader, et votre entreprise me fait rêver. »",
+        "« Votre offre correspond à mon diplôme, et j’habite tout près. »"
+       ],
+       "e": "Une raison qui relie leur besoin à votre compétence. Le compliment général et la proximité conviendraient à n’importe quelle entreprise."
+      },
+      {
+       "q": "En entretien : « Avez-vous des questions ? » Vous répondez :",
+       "o": [
+        "« Oui, comment se passe la première semaine ? »",
+        "« Non merci, vous avez répondu à toutes mes questions. »",
+        "« Oui, combien de jours de congé aurai-je par an ? »"
+       ],
+       "e": "Vous vous projetez déjà dans le travail. Les congés se discutent plus tard, au moment de la proposition."
+      },
+      {
+       "q": "En entretien, vous ne comprenez pas une question. Vous dites :",
+       "o": [
+        "« Pardon, pourriez-vous la formuler autrement ? »",
+        "« C’est une bonne question, je vais y réfléchir. »",
+        "« Désolée, mon français n’est pas encore très bon. »"
+       ],
+       "e": "Comme au téléphone, faire préciser est une qualité. Esquiver laisse croire que vous n’avez pas de réponse ; s’excuser attire l’attention sur la langue."
+      }
+     ]
+    },
+    {
+     "id": "t15d",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Répondre à voix haute",
+     "consigne": "Enregistrez vos réponses à trois questions : « Parlez-moi de vous », « Votre expérience est courte », « Et votre français ? ». Moins d’une minute par réponse.",
+     "modele": "Oui, mon expérience est courte : six mois. J’y ai appris à tenir un calendrier et à suivre des résultats. Pour le français, j’ai un bon niveau B1 et je vise le B2. Je m’entraîne beaucoup au téléphone, et je reformule toujours pour vérifier que j’ai bien compris.",
+     "grille": [
+      "J’ai répondu aux trois questions",
+      "Je ne me suis pas excusée",
+      "J’ai donné au moins une preuve",
+      "J’ai parlé lentement"
+     ]
+    },
+    {
+     "id": "t15e",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Entretien blanc",
+     "situation": "Tu es la responsable d’une petite entreprise française qui vend en Espagne. Tu me fais passer un entretien pour un poste d’assistante commerciale. Pose 5 questions, une à la fois, dans un français naturel, et rebondis sur mes réponses quand elles sont vagues. Une question porte sur mon expérience courte et une autre sur mon niveau de français."
+    },
+    {
+     "id": "t15f",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Le point sur vos candidatures",
+     "consigne": "Mettez à jour chaque offre. Si une candidature envoyée est sans réponse depuis dix jours, relancez : vous savez le faire."
+    },
+    {
+     "id": "t15g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan du module",
+     "points": [
+      "J’ai cinq appels et cinq e-mails types dans mon portfolio.",
+      "Quand je ne comprends pas, je reformule.",
+      "Dans 30 jours, un examen de mémoire confirmera ce module."
+     ]
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "s": "m1s1",
+   "q": "Citez les quatre temps d’un appel.",
+   "a": "Accueillir, écouter, reformuler, conclure",
+   "id": "d01"
+  },
+  {
+   "s": "m1s1",
+   "t": "reformuler",
+   "def": "Répéter une idée avec ses propres mots, pour vérifier.",
+   "ex": "Je reformule : vous voulez deux catalogues.",
+   "id": "d02"
+  },
+  {
+   "s": "m1s1",
+   "q": "Complétez : « Si j’ai bien ___, vous souhaitez deux catalogues. »",
+   "a": "compris",
+   "id": "d03"
+  },
+  {
+   "s": "m1s1",
+   "t": "décrocher",
+   "def": "Répondre au téléphone quand il sonne.",
+   "ex": "Je décroche avant la troisième sonnerie.",
+   "id": "d04"
+  },
+  {
+   "s": "m1s2",
+   "t": "l’arobase",
+   "def": "Le nom du signe @ dans une adresse e-mail.",
+   "ex": "contact, arobase, brumelle.",
+   "id": "d05"
+  },
+  {
+   "s": "m1s2",
+   "q": "Écrivez en chiffres : soixante-seize, quatre-vingt-quatorze.",
+   "a": "76 et 94",
+   "id": "d06"
+  },
+  {
+   "s": "m1s2",
+   "t": "épeler",
+   "def": "Dire un mot lettre par lettre.",
+   "ex": "Pouvez-vous épeler votre nom ?",
+   "id": "d07"
+  },
+  {
+   "s": "m1s2",
+   "t": "le répondeur",
+   "def": "Le système qui enregistre un message quand personne ne répond.",
+   "ex": "J’ai laissé un message sur le répondeur.",
+   "id": "d08"
+  },
+  {
+   "s": "m1s3",
+   "q": "Que dites-vous avant de répéter une information pour la vérifier ?",
+   "a": "« Je répète pour être sûre : … »",
+   "id": "d09"
+  },
+  {
+   "s": "m1s3",
+   "q": "Vous hésitez entre 15 et 50. Quelle question posez-vous ?",
+   "a": "« Vous avez dit quinze ou cinquante ? »",
+   "id": "d10"
+  },
+  {
+   "s": "m1s3",
+   "q": "Au téléphone, comment dire poliment que vous n’entendez pas bien ?",
+   "a": "« La ligne est mauvaise, je vous entends mal. »",
+   "id": "d11"
+  },
+  {
+   "s": "m1s4",
+   "t": "mettre en relation",
+   "def": "Expression : transférer un appel à la bonne personne.",
+   "ex": "Ne quittez pas, je vous mets en relation.",
+   "id": "d12"
+  },
+  {
+   "s": "m1s4",
+   "t": "en déplacement",
+   "def": "Expression : qui travaille en dehors du bureau, chez un client par exemple.",
+   "ex": "Karim est en déplacement jusqu’à jeudi.",
+   "id": "d13"
+  },
+  {
+   "s": "m1s4",
+   "q": "Quelle phrase demande la raison d’un appel ?",
+   "a": "« C’est à quel sujet ? »",
+   "id": "d14"
+  },
+  {
+   "s": "m1s4",
+   "q": "Quelle phrase demande le nom de la personne qui appelle ?",
+   "a": "« C’est de la part de qui ? »",
+   "id": "d15"
+  },
+  {
+   "s": "m1s5",
+   "t": "indispensable",
+   "def": "Dans une offre d’emploi : totalement obligatoire.",
+   "ex": "Espagnol courant indispensable.",
+   "id": "d16"
+  },
+  {
+   "s": "m1s5",
+   "t": "saisir",
+   "def": "Entrer des informations dans un ordinateur.",
+   "ex": "Je saisis la commande dans le logiciel.",
+   "id": "d17"
+  },
+  {
+   "s": "m1s5",
+   "q": "Que signifient CDI et CDD ?",
+   "a": "Contrat à durée indéterminée, contrat à durée déterminée",
+   "id": "d18"
+  },
+  {
+   "s": "m1s6",
+   "q": "Rendez plus poli : « Je veux un devis. »",
+   "a": "« Je voudrais un devis, s’il vous plaît. »",
+   "id": "d19"
+  },
+  {
+   "s": "m1s6",
+   "q": "Une demande efficace contient une question, une raison et… ?",
+   "a": "une date",
+   "id": "d20"
+  },
+  {
+   "s": "m1s6",
+   "t": "un délai",
+   "def": "Le temps nécessaire, ou accordé, pour faire quelque chose.",
+   "ex": "Le délai de livraison est de trois jours.",
+   "id": "d21"
+  },
+  {
+   "s": "m1s7",
+   "t": "une rupture de stock",
+   "def": "La situation quand il n’y a plus de produit disponible.",
+   "ex": "La verveine est en rupture de stock.",
+   "id": "d22"
+  },
+  {
+   "s": "m1s7",
+   "q": "« En raison de » ou « car » : lequel est suivi d’un nom ?",
+   "a": "En raison de",
+   "id": "d23"
+  },
+  {
+   "s": "m1s7",
+   "q": "À l’écrit, quelle formule professionnelle pour s’excuser d’un retard ?",
+   "a": "« Nous vous prions de nous excuser pour ce retard. »",
+   "id": "d24"
+  },
+  {
+   "s": "m1s7",
+   "q": "Citez les quatre éléments pour annoncer un problème.",
+   "a": "Excuse, fait, solution, suite",
+   "id": "d25"
+  },
+  {
+   "s": "m1s8",
+   "q": "« Depuis » ou « il y a » : « J’ai écrit ___ trois jours. »",
+   "a": "il y a",
+   "id": "d26"
+  },
+  {
+   "s": "m1s8",
+   "q": "Complétez : « Je me ___ de vous relancer au sujet de votre devis. »",
+   "a": "permets",
+   "id": "d27"
+  },
+  {
+   "s": "m1s8",
+   "t": "valable",
+   "def": "Qui peut être utilisé jusqu’à une certaine date.",
+   "ex": "Ce prix est valable jusqu’au 20.",
+   "id": "d28"
+  },
+  {
+   "s": "m1s8",
+   "t": "sauf erreur de ma part",
+   "def": "Expression polie : je peux me tromper, mais je crois que…",
+   "ex": "Sauf erreur de ma part, je n’ai pas reçu votre réponse.",
+   "id": "d29"
+  },
+  {
+   "s": "m1s9",
+   "t": "en revanche",
+   "def": "Expression pour proposer autre chose après un refus.",
+   "ex": "Pas samedi. En revanche, vendredi est possible.",
+   "id": "d30"
+  },
+  {
+   "s": "m1s9",
+   "t": "une remise",
+   "def": "Une réduction sur le prix.",
+   "ex": "M. Klein demande une remise de 20 %.",
+   "id": "d31"
+  },
+  {
+   "s": "m1s9",
+   "q": "Un client demande quelque chose que vous ne pouvez pas décider. Que dites-vous ?",
+   "a": "« J’en parle à ma responsable et je vous réponds demain. »",
+   "id": "d32"
+  },
+  {
+   "s": "m1s10",
+   "t": "une pièce jointe",
+   "def": "Un document envoyé avec un e-mail.",
+   "ex": "Mon CV est en pièce jointe.",
+   "id": "d33"
+  },
+  {
+   "s": "m1s10",
+   "q": "Dans un e-mail de candidature, que contient chacun des trois paragraphes : vous, moi, nous ?",
+   "a": "Ce qui m’intéresse chez vous, mes preuves, ce que j’apporterai à l’équipe",
+   "id": "d34"
+  },
+  {
+   "s": "m1s11",
+   "t": "une réclamation",
+   "def": "La plainte d’un client qui n’est pas satisfait.",
+   "ex": "Je traite une réclamation de Casa Verde.",
+   "id": "d35"
+  },
+  {
+   "s": "m1s11",
+   "t": "un geste commercial",
+   "def": "Un avantage offert à un client pour garder sa confiance.",
+   "ex": "Nous offrons une boîte : c’est un geste commercial.",
+   "id": "d36"
+  },
+  {
+   "s": "m1s11",
+   "q": "Un client est en colère. Quelle phrase remplace « Calmez-vous » ?",
+   "a": "« Je comprends que ce soit gênant pour vous. »",
+   "id": "d37"
+  },
+  {
+   "s": "m1s12",
+   "t": "s’occuper de",
+   "def": "Prendre en charge un client, un dossier ou une tâche.",
+   "ex": "Je m’occupe de votre commande.",
+   "id": "d38"
+  },
+  {
+   "s": "m1s12",
+   "q": "Quelle différence : « un ancien client » et « un client ancien » ?",
+   "a": "Un ancien client n’achète plus. Un client ancien achète depuis longtemps.",
+   "id": "d39"
+  },
+  {
+   "s": "m1s12",
+   "t": "un dépliant",
+   "def": "Un petit document en papier plié qui présente un produit.",
+   "ex": "Lucia voudrait des dépliants en espagnol.",
+   "id": "d40"
+  },
+  {
+   "s": "m1s13",
+   "q": "« Parlez-moi de vous » : quelles sont les trois parties de la réponse ?",
+   "a": "Hier, aujourd’hui, demain",
+   "id": "d41"
+  },
+  {
+   "s": "m1s13",
+   "t": "se former",
+   "def": "Acquérir un métier ou une compétence.",
+   "ex": "Je me forme au suivi de commandes.",
+   "id": "d42"
+  },
+  {
+   "s": "m1s14",
+   "t": "comme convenu",
+   "def": "Expression pour rappeler un accord déjà décidé ensemble.",
+   "ex": "Comme convenu, voici votre devis.",
+   "id": "d43"
+  },
+  {
+   "s": "m1s14",
+   "q": "Beaucoup de messages arrivent. Que faites-vous avant de répondre au premier ?",
+   "a": "Je regarde tout, puis je trie.",
+   "id": "d44"
+  },
+  {
+   "s": "m1s15",
+   "q": "En entretien : « Votre expérience est courte. » Comment commencer la réponse ?",
+   "a": "« Oui, et j’ai appris à… » : accepter, puis donner une preuve.",
+   "id": "d45"
+  },
+  {
+   "s": "m1s15",
+   "q": "À la fin d’un entretien, donnez une bonne question à poser.",
+   "a": "« Comment se passe la première semaine ? »",
+   "id": "d46"
+  }
+ ],
+ "examen": [
+  {
+   "c": "d02",
+   "q": "Quel verbe veut dire « répéter une idée avec ses mots pour vérifier » ?",
+   "r": [
+    "reformuler"
+   ],
+   "e": "Reformuler permet au client de corriger avant qu’une erreur ne parte."
+  },
+  {
+   "c": "d06",
+   "q": "Quel nombre entendez-vous ?",
+   "dit": "quatre-vingt-treize",
+   "r": [
+    "93"
+   ],
+   "e": "Quatre-vingt-treize = 80 + 13. Attendez la fin du nombre avant d’écrire."
+  },
+  {
+   "c": "d05",
+   "q": "Comment s’appelle le signe @ ?",
+   "r": [
+    "arobase",
+    "l’arobase",
+    "une arobase"
+   ],
+   "e": "« Contact, arobase, brumelle… » : c’est ainsi qu’on dicte une adresse e-mail."
+  },
+  {
+   "c": "d10",
+   "q": "Vous hésitez entre 15 et 50. Que dites-vous au client ?",
+   "o": [
+    "« Vous avez dit quinze ou cinquante ? »",
+    "« D’accord, je le note, merci beaucoup. »",
+    "« Pourriez-vous tout reprendre au début ? »"
+   ],
+   "e": "Une question ciblée : le client répond en un mot. Noter sans vérifier est risqué, tout faire répéter fait perdre du temps."
+  },
+  {
+   "c": "d13",
+   "q": "Karim est chez un client toute la journée. Il est :",
+   "r": [
+    "en déplacement"
+   ],
+   "e": "« En déplacement » = au travail, mais hors du bureau."
+  },
+  {
+   "c": "d15",
+   "q": "« C’est de la part de qui ? » Que cherchez-vous à savoir ?",
+   "o": [
+    "Le nom de l’appelant",
+    "Le sujet de l’appel",
+    "Le nom du destinataire"
+   ],
+   "e": "La raison de l’appel se demande avec « C’est à quel sujet ? »"
+  },
+  {
+   "c": "d16",
+   "q": "« Anglais apprécié, espagnol indispensable. » Qu’est-ce qui est obligatoire ?",
+   "r": [
+    "espagnol",
+    "l’espagnol"
+   ],
+   "e": "« Indispensable » = exigé ; « apprécié » = un atout."
+  },
+  {
+   "c": "d19",
+   "q": "Quelle demande est la plus polie ?",
+   "o": [
+    "« Pourriez-vous m’envoyer le tarif ? »",
+    "« Merci de m’envoyer le tarif. »",
+    "« Vous m’envoyez le tarif ? »"
+   ],
+   "e": "Le conditionnel laisse le choix à l’autre. « Merci de » se lit souvent comme une consigne."
+  },
+  {
+   "c": "d23",
+   "q": "« Retard ___ une panne. »",
+   "o": [
+    "en raison d’",
+    "car",
+    "c’est pourquoi"
+   ],
+   "e": "« En raison de » + nom. « Car » serait suivi d’une phrase complète."
+  },
+  {
+   "c": "d26",
+   "q": "« Je suis au téléphone ___ dix minutes. » (et je continue)",
+   "r": [
+    "depuis"
+   ],
+   "e": "L’action continue : « depuis » + présent."
+  },
+  {
+   "c": "d30",
+   "q": "« Pas de remise. En ___, la livraison est offerte. »",
+   "r": [
+    "revanche"
+   ],
+   "e": "« En revanche » annonce ce qui reste possible après un refus."
+  },
+  {
+   "c": "d35",
+   "q": "La plainte d’un client s’appelle :",
+   "r": [
+    "une réclamation",
+    "réclamation",
+    "la réclamation"
+   ],
+   "e": "On traite une réclamation en écoutant, en cherchant les faits, puis en proposant une solution."
+  },
+  {
+   "c": "d37",
+   "q": "Une cliente crie. Première réponse ?",
+   "o": [
+    "« Je comprends que ce soit gênant. »",
+    "« Je comprends, mais calmez-vous. »",
+    "« Je n’y suis pour rien, madame. »"
+   ],
+   "e": "On reconnaît le problème avant de chercher les faits. Le « mais » annule la compréhension."
+  },
+  {
+   "c": "d38",
+   "q": "« Je m’___ de votre dossier. »",
+   "r": [
+    "occupe"
+   ],
+   "e": "S’occuper d’un dossier = le prendre en charge."
+  },
+  {
+   "c": "d41",
+   "q": "« Parlez-moi de vous » : par quoi commencez-vous ?",
+   "o": [
+    "Mes études et mon expérience, en bref",
+    "Mes qualités et mes principaux défauts",
+    "Mon projet et mes attentes de salaire"
+   ],
+   "e": "Hier d’abord, puis aujourd’hui et demain : le recruteur comprend votre parcours avant votre projet."
+  }
+ ]
+}

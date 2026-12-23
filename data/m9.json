@@ -1,0 +1,2871 @@
+{
+ "id": "m9",
+ "seances": [
+  {
+   "id": "m9s1",
+   "jour": "Lundi",
+   "titre": "Les chiffres avant les idées",
+   "couleur": "orange",
+   "gommette": "barres",
+   "resume": "Claire vous confie le lancement de Soleil d’hiver en Espagne. Premier travail : comprendre qui achète, et quand.",
+   "etapes": [
+    {
+     "id": "m9s1r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m9s1a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire : avant de communiquer",
+     "consigne": "Un collègue vous dit : « On lance une infusion en Espagne, on vise tout le monde ! » Quelles sont les trois décisions à prendre avant d’écrire la moindre publicité ? Pour chacune, citez une information qui vous aiderait à décider.",
+     "reponse": "Segmenter : découper le marché en groupes qui se ressemblent (type de point de vente, fréquence d’achat). Cibler : choisir le ou les groupes prioritaires (potentiel, saison, coût pour les atteindre). Positionner : décider quelle place le produit doit occuper dans leur esprit (besoin, concurrents, preuve)."
+    },
+    {
+     "id": "m9s1b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Votre projet pour deux semaines",
+     "texte": [
+      "Nous sommes début septembre. Brumelle lance **Soleil d’hiver**, une infusion aux agrumes et à la camomille, vendue 5,60 € HT la boîte de 20 sachets aux professionnels. Rien n’est prévu pour les particuliers cette année. Claire vous confie le marché espagnol. ==Vous analysez, vous décidez, vous justifiez.== Elle valide.",
+      "## Le cadre, qui ne changera pas",
+      "- **Clients visés** : des professionnels en Espagne. Lesquels ? À vous de le démontrer.\n- **Budget** : 2 400 €, tout compris.\n- **Lancement** : le 6 octobre. **Bilan** : le 17 novembre, avec les commandes reçues jusqu’au 14.\n- **Règles maison** : livraison offerte dès 50 boîtes, produits mélangés acceptés ; pas de remise sans l’accord de Claire.",
+      "## Ce qu’on attend d’une analyse",
+      "Pas un tableau commenté ligne par ligne. Une analyse répond à une question : « À qui parler en premier ? » Trois réflexes suffisent :",
+      "- **Nettoyer** avant de calculer : un doublon peut changer votre conclusion.\n- **Comparer** plutôt que constater : un chiffre seul ne dit rien.\n- **Séparer** ce que vous savez de ce que vous supposez.",
+      "Attention à vos souvenirs de Nuit calme : les hôtels français commandaient quatre fois par an. En Espagne, vérifiez.",
+      "> Constat seul : « Les hôtels achètent 720 boîtes. »\n> Analyse : « Les hôtels achètent beaucoup, mais presque rien en automne. Pour un produit d’hiver, ils ne sont pas prioritaires. »"
+     ]
+    },
+    {
+     "id": "m9s1c",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Douze mois de ventes en Espagne",
+     "consigne": "Voici les principaux clients espagnols sur douze mois, de septembre à août. La dernière colonne isole les boîtes achetées entre octobre et décembre. L’export vient de deux fichiers fusionnés trop vite : vérifiez-le avant de calculer.",
+     "fichier": "clients-espagne.csv",
+     "colonnes": [
+      "Client",
+      "Ville",
+      "Type",
+      "Commandes",
+      "Boîtes",
+      "CA HT (€)",
+      "Boîtes oct.-déc."
+     ],
+     "lignes": [
+      [
+       "Casa Verde",
+       "Barcelone",
+       "Épicerie fine",
+       "6",
+       "360",
+       "1604",
+       "150"
+      ],
+      [
+       "Herboristería Sol",
+       "Séville",
+       "Herboristerie",
+       "4",
+       "300",
+       "1268",
+       "55"
+      ],
+      [
+       "Hotel Brisa",
+       "Malaga",
+       "Hôtel",
+       "2",
+       "300",
+       "1380",
+       "40"
+      ],
+      [
+       "Mercado de Nuria",
+       "Madrid",
+       "Épicerie fine",
+       "5",
+       "250",
+       "1127",
+       "120"
+      ],
+      [
+       "Té y Más",
+       "Valence",
+       "Salon de thé",
+       "6",
+       "300",
+       "1383",
+       "125"
+      ],
+      [
+       "La Alacena de Marta",
+       "Bilbao",
+       "Épicerie fine",
+       "4",
+       "180",
+       "815",
+       "85"
+      ],
+      [
+       "Hotel Tres Olivos",
+       "Tolède",
+       "Hôtel",
+       "1",
+       "200",
+       "906",
+       "0"
+      ],
+      [
+       "Tetería Azahar",
+       "Grenade",
+       "Salon de thé",
+       "4",
+       "180",
+       "798",
+       "80"
+      ],
+      [
+       "Herbolario Tomillo",
+       "Cordoue",
+       "Herboristerie",
+       "3",
+       "120",
+       "509",
+       "25"
+      ],
+      [
+       "MERCADO DE NURIA",
+       "Madrid",
+       "Épicerie fine",
+       "5",
+       "250",
+       "1127",
+       "120"
+      ],
+      [
+       "Salón Malva",
+       "Madrid",
+       "Salon de thé",
+       "3",
+       "120",
+       "548",
+       "50"
+      ],
+      [
+       "El Rincón de Elena",
+       "Saragosse",
+       "Épicerie fine",
+       "3",
+       "120",
+       "536",
+       "60"
+      ],
+      [
+       "Hotel Almendro",
+       "Majorque",
+       "Hôtel",
+       "1",
+       "220",
+       "1000",
+       "0"
+      ],
+      [
+       "Herbolario La Senda",
+       "Murcie",
+       "Herboristerie",
+       "2",
+       "60",
+       "252",
+       "15"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Combien de clients différents y a-t-il ?",
+       "r": 13,
+       "tol": 0,
+       "pieges": [
+        {
+         "v": 14,
+         "m": "Un même client apparaît deux fois. Regardez les majuscules : le tableur ne voit pas toujours ce que l’œil voit."
+        }
+       ],
+       "e": "Quatorze lignes, mais Mercado de Nuria et MERCADO DE NURIA sont le même client, à Madrid, avec les mêmes chiffres."
+      },
+      {
+       "l": "Chiffre d’affaires HT total, une fois le fichier nettoyé",
+       "r": 12126,
+       "tol": 0.5,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 13253,
+         "m": "Le doublon de Madrid est encore dans votre total."
+        }
+       ],
+       "e": "13 253 € avec le doublon, moins 1 127 €, soit 12 126 €."
+      },
+      {
+       "l": "Hôtels : nombre moyen de boîtes par commande",
+       "r": 180,
+       "tol": 0.5,
+       "u": "boîtes",
+       "pieges": [
+        {
+         "v": 240,
+         "m": "Vous avez divisé par le nombre d’hôtels. La question porte sur le nombre de commandes."
+        }
+       ],
+       "e": "720 boîtes ÷ 4 commandes = 180. Chaque commande est grosse, mais il n’y en a que quatre dans l’année."
+      },
+      {
+       "l": "Épiceries fines : part des boîtes achetée d’octobre à décembre",
+       "r": 45.6,
+       "tol": 0.3,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 46.1,
+         "m": "Vous avez gardé le doublon de Madrid. L’écart est petit ici, mais le total est faux."
+        },
+        {
+         "v": 0.46,
+         "m": "Le rapport est juste. Multipliez par 100 pour l’exprimer en pourcentage."
+        }
+       ],
+       "e": "415 ÷ 910 × 100 = 45,6 %. Près de la moitié des achats se joue en trois mois."
+      },
+      {
+       "l": "Hôtels : la même part, d’octobre à décembre",
+       "r": 5.6,
+       "tol": 0.3,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 13.3,
+         "m": "Vous avez divisé par les achats du seul Hotel Brisa. Prenez les trois hôtels."
+        }
+       ],
+       "e": "40 ÷ 720 × 100 = 5,6 %. Les hôtels remplissent leurs réserves à un autre moment de l’année."
+      }
+     ]
+    },
+    {
+     "id": "m9s1d",
+     "phase": "mission",
+     "type": "ecoute",
+     "titre": "Karim rentre d’Espagne",
+     "consigne": "Le fichier dit combien. Karim peut dire pourquoi. Écoutez son message vocal et notez, pour chaque client, ce qu’il a vraiment dit et ce que Karim en pense.",
+     "texte": "Salut ! Je rentre de quatre jours en Espagne avec les premiers sachets de Soleil d’hiver. Lucia, à Barcelone, m’a dit qu’il lui manque chaque année un petit cadeau à moins de dix euros pour décembre. Andrés, à Valence, a goûté et il veut être prévenu en premier. À l’Hotel Brisa, le directeur est intéressé, mais il choisit sa carte en janvier, pour toute l’année. Et Carmen, à Séville, trouve la boîte jolie, mais ses clients lui demandent surtout des plantes simples, une à la fois. À mon avis, il faut foncer sur les hôtels : ce sont de grosses commandes. Voilà, à toi de jouer !",
+     "q": [
+      {
+       "q": "Que manque-t-il à Lucia, chaque année en décembre ?",
+       "o": [
+        "Un cadeau à moins de dix euros",
+        "Une infusion à dix euros la boîte",
+        "Une remise de dix pour cent"
+       ],
+       "e": "C’est un besoin précis, avec une occasion et un plafond de prix. Il vaut plus qu’un « ça me plaît »."
+      },
+      {
+       "q": "Pourquoi l’Hotel Brisa est-il une mauvaise priorité en octobre ?",
+       "o": [
+        "Il choisit sa carte en janvier",
+        "Il n’a pas aimé l’infusion",
+        "Il trouve le prix trop élevé"
+       ],
+       "e": "L’intérêt est réel, le calendrier est mauvais. On le note dans le CRM et on y revient en décembre."
+      },
+      {
+       "q": "Que demandent surtout les clients de Carmen ?",
+       "o": [
+        "Des plantes simples",
+        "Des mélanges d’agrumes",
+        "Des boîtes à offrir"
+       ],
+       "e": "« Une à la fois » : un mélange aux agrumes ne correspond pas à cette habitude."
+      },
+      {
+       "q": "Quelle phrase de Karim est une opinion, pas une information recueillie ?",
+       "o": [
+        "« Il faut foncer sur les hôtels »",
+        "« Il choisit sa carte en janvier »",
+        "« Il veut être prévenu en premier »"
+       ],
+       "e": "« À mon avis » l’annonce. Une opinion d’expert mérite d’être écoutée, puis comparée aux données."
+      }
+     ]
+    },
+    {
+     "id": "m9s1e",
+     "phase": "mission",
+     "type": "tri",
+     "titre": "Que savez-vous vraiment ?",
+     "consigne": "Avant d’écrire à Claire, classez ces phrases. Une bonne note ne mélange jamais les trois.",
+     "cats": [
+      "Fait vérifié",
+      "Hypothèse à tester",
+      "Opinion"
+     ],
+     "items": [
+      {
+       "t": "Les épiceries fines achètent 45,6 % de leurs boîtes entre octobre et décembre.",
+       "c": 0,
+       "e": "Le chiffre sort du fichier nettoyé : quelqu’un d’autre peut refaire le calcul."
+      },
+      {
+       "t": "Les salons de thé commanderont Soleil d’hiver, car ils achètent déjà beaucoup en automne.",
+       "c": 1,
+       "e": "Le raisonnement est solide, mais il porte sur l’avenir. Seule la campagne le confirmera."
+      },
+      {
+       "t": "La boîte est magnifique, elle se vendra toute seule.",
+       "c": 2,
+       "e": "Un jugement personnel, sans rien à mesurer. Reformulée, l’idée pourrait devenir une hypothèse."
+      },
+      {
+       "t": "Une boutique qui a goûté un échantillon commandera plus souvent.",
+       "c": 1,
+       "e": "C’est plausible et mesurable : on comparera ceux qui ont reçu un échantillon et les autres."
+      },
+      {
+       "t": "Les hôtels du fichier ont passé quatre commandes en douze mois.",
+       "c": 0,
+       "e": "Deux, une et une : on peut le recompter."
+      },
+      {
+       "t": "Les herboristeries sont un public difficile.",
+       "c": 2,
+       "e": "« Difficile » ne veut rien dire ici. Le fait, c’est qu’elles achètent 19,8 % de leurs boîtes en automne."
+      },
+      {
+       "t": "Un prix de vente inférieur à dix euros est décisif pour un cadeau de fin d’année.",
+       "c": 1,
+       "e": "Une seule cliente l’a dit. C’est une piste sérieuse, pas une règle pour toute l’Espagne."
+      }
+     ]
+    },
+    {
+     "id": "m9s1f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Recommander une cible à Claire",
+     "travail": "m9-diagnostic",
+     "nom": "Projet final : diagnostic du marché espagnol",
+     "consigne": "Claire doit pouvoir dire oui ou non en une minute. Recommandez-lui un ou deux types de clients prioritaires et dites ce que vous mettez de côté. De 110 à 190 mots.",
+     "aide": "Part des achats d’octobre à décembre : épiceries fines 45,6 %, salons de thé 42,5 %, herboristeries 19,8 %, hôtels 5,6 %. Boîtes par commande : hôtels 180, épiceries fines 50,6. CA total nettoyé : 12 126 €.",
+     "amorces": [
+      "Je recommande de cibler en priorité…",
+      "Deux éléments vont dans ce sens :",
+      "Karim propose les hôtels. Je les garderais pour…",
+      "Ce que nous ne savons pas encore :"
+     ],
+     "min": 110,
+     "max": 190,
+     "verifs": [
+      "Ma recommandation est dans les deux premières phrases",
+      "Chaque argument s’appuie sur un chiffre ou un propos de client",
+      "Je réponds à l’idée de Karim avec respect",
+      "Je signale le doublon et une limite de mes données"
+     ],
+     "depart": "Objet : \n\nBonjour Claire,\n\n",
+     "modele": "Objet : Soleil d’hiver : viser d’abord les épiceries fines et les salons de thé\n\nBonjour Claire,\n\nJe recommande de cibler les épiceries fines et les salons de thé. Ils achètent respectivement 45,6 % et 42,5 % de leurs boîtes entre octobre et décembre, au moment où nous lançons un produit d’hiver.\n\nLe terrain confirme cette piste : Lucia cherche chaque année un cadeau à moins de dix euros, et Andrés veut être prévenu en premier.\n\nKarim propose les hôtels, dont les commandes sont plus de trois fois plus grosses. Mais ils n’achètent que 5,6 % de leurs boîtes en automne, et l’Hotel Brisa choisit sa carte en janvier. Je les recontacterais en décembre, avec une offre adaptée.\n\nPour les herboristeries, je propose un simple test : leurs clients préfèrent les plantes seules.\n\nDeux précautions : j’ai retiré un doublon, Mercado de Nuria, et le fichier ne contient que treize clients. C’est une tendance, pas une preuve.\n\nEs-tu d’accord pour que je prépare le ciblage sur cette base ?"
+    },
+    {
+     "id": "m9s1g",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Votre recommandation tient-elle ?",
+     "travail": "m9-diagnostic",
+     "sujet": "note à une responsable pour recommander une cible de lancement en Espagne (infusion d’hiver Soleil d’hiver, clients professionnels). Données exactes : 13 clients après retrait d’un doublon, Mercado de Nuria ; CA 12 126 € HT ; part des achats d’octobre à décembre : épiceries fines 45,6 %, salons de thé 42,5 %, herboristeries 19,8 %, hôtels 5,6 % ; hôtels 180 boîtes par commande, mais l’un d’eux décide en janvier. Une autre cible est acceptable si elle est bien justifiée",
+     "criteres": {
+      "decision": "Recommandation claire",
+      "preuves": "Chiffres exacts et utiles",
+      "nuance": "Limites et réponse à Karim",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m9s1h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Un gros client n’est pas forcément un bon client pour un produit de saison.",
+      "Fait, hypothèse, opinion : on les sépare avant d’écrire.",
+      "Une recommandation dit aussi ce qu’on met de côté, et pourquoi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m9s2",
+   "jour": "Mardi",
+   "titre": "À qui parler, et pour dire quoi",
+   "couleur": "bleu",
+   "gommette": "cible",
+   "resume": "À qui avez-vous le droit d’écrire, et quelle place donner à Soleil d’hiver dans leur boutique ?",
+   "etapes": [
+    {
+     "id": "m9s2r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m9s2a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Écrire à une boutique espagnole : la règle change",
+     "texte": [
+      "Claire valide votre cible : **épiceries fines et salons de thé** en priorité, avec un **test** auprès des herboristeries. Avant de préparer la liste, une question : à qui peut-on envoyer un e-mail commercial ?",
+      "## En France",
+      "On peut écrire à un professionnel sans accord préalable, si le message concerne son métier, s’il a été informé et s’il peut refuser facilement.",
+      "## En Espagne",
+      "La loi espagnole sur les services numériques, la [[LSSI|Ley de servicios de la sociedad de la información, loi de 2002]], est plus stricte. Son article 21 interdit les e-mails publicitaires non demandés, ==y compris quand le destinataire est une entreprise==. L’exception utile : un client existant, pour des produits semblables à ceux qu’il a déjà achetés, avec un moyen simple et gratuit de dire non.",
+      "- **Oui** : un client qui a déjà acheté nos infusions et qui n’est pas désabonné.\n- **Oui** : un contact qui a demandé à recevoir nos nouveautés.\n- **Non** : une adresse achetée, ou trouvée sur le site d’une boutique.",
+      "> Pour un prospect sans accord, on change de moyen : une rencontre sur un salon, une visite de Karim, un formulaire sur notre page. On ne « tente » pas l’e-mail.",
+      "Vous n’êtes pas juriste, et on ne vous demande pas de l’être. En cas de doute, ==vous bloquez l’envoi et vous posez la question==. Ce réflexe est très apprécié dans une équipe CRM."
+     ]
+    },
+    {
+     "id": "m9s2b",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Peut-on écrire à ce contact ?",
+     "q": [
+      {
+       "q": "Une épicerie de Madrid a acheté nos infusions en mars. Peut-on lui annoncer une nouvelle infusion par e-mail ?",
+       "o": [
+        "Oui, avec un lien pour se désabonner",
+        "Non, il faut un accord signé",
+        "Oui, sans autre précaution, elle est cliente"
+       ],
+       "e": "Client existant, produit semblable, refus simple et gratuit : l’exception espagnole s’applique."
+      },
+      {
+       "q": "Karim a acheté une liste de 300 boutiques espagnoles. Que faites-vous des adresses ?",
+       "o": [
+        "Je ne les utilise pas pour l’envoi",
+        "J’écris, car ce sont des entreprises",
+        "J’envoie un seul message pour tester"
+       ],
+       "e": "En Espagne, la protection vaut aussi pour les entreprises. Un seul envoi non demandé est déjà un envoi non demandé."
+      },
+      {
+       "q": "Quelle différence y a-t-il entre la France et l’Espagne pour l’e-mail commercial entre professionnels ?",
+       "o": [
+        "L’Espagne exige en principe un accord",
+        "La France exige toujours un accord signé",
+        "Aucune, le RGPD a tout unifié"
+       ],
+       "e": "Le RGPD est commun, mais chaque pays a aussi ses règles sur la prospection électronique. On vérifie le pays du destinataire."
+      },
+      {
+       "q": "Un contact a demandé notre catalogue par téléphone. Que faut-il vérifier avant de l’ajouter à la campagne ?",
+       "o": [
+        "Qu’il a accepté nos e-mails commerciaux",
+        "Qu’il a bien reçu le catalogue",
+        "Qu’il a au moins deux boutiques"
+       ],
+       "e": "Demander un catalogue n’est pas accepter toutes nos nouveautés. On note dans le CRM la date et la forme de l’accord."
+      }
+     ]
+    },
+    {
+     "id": "m9s2c",
+     "phase": "mission",
+     "type": "segment",
+     "titre": "La première liste d’échantillons",
+     "consigne": "Vous préparez le premier envoi d’échantillons, suivi de l’e-mail de lancement. Combinez les filtres.",
+     "objectif": "Tous les **clients en Espagne**, **sauf les hôtels**, dont la dernière commande date de **douze mois au plus** et qui ne sont **pas désabonnés**. Les prospects seront traités à part.",
+     "colonnes": [
+      {
+       "n": "Établissement"
+      },
+      {
+       "n": "Pays"
+      },
+      {
+       "n": "Type"
+      },
+      {
+       "n": "Relation"
+      },
+      {
+       "n": "Mois depuis la commande",
+       "num": true
+      },
+      {
+       "n": "Désabonné"
+      }
+     ],
+     "lignes": [
+      [
+       "Casa Verde",
+       "Espagne",
+       "Épicerie fine",
+       "Client",
+       "2",
+       "Non"
+      ],
+      [
+       "Épicerie Lutz",
+       "France",
+       "Épicerie fine",
+       "Client",
+       "1",
+       "Non"
+      ],
+      [
+       "Té y Más",
+       "Espagne",
+       "Salon de thé",
+       "Client",
+       "3",
+       "Non"
+      ],
+      [
+       "Hotel Brisa",
+       "Espagne",
+       "Hôtel",
+       "Client",
+       "5",
+       "Non"
+      ],
+      [
+       "Mercado de Nuria",
+       "Espagne",
+       "Épicerie fine",
+       "Client",
+       "4",
+       "Non"
+      ],
+      [
+       "Dulce Canela",
+       "Espagne",
+       "Épicerie fine",
+       "Fichier acheté",
+       "99",
+       "Non"
+      ],
+      [
+       "Tetería Azahar",
+       "Espagne",
+       "Salon de thé",
+       "Client",
+       "6",
+       "Non"
+      ],
+      [
+       "La Alacena de Marta",
+       "Espagne",
+       "Épicerie fine",
+       "Client",
+       "5",
+       "Non"
+      ],
+      [
+       "Bio Neudorf",
+       "France",
+       "Épicerie fine",
+       "Client",
+       "2",
+       "Non"
+      ],
+      [
+       "Café Lavanda",
+       "Espagne",
+       "Salon de thé",
+       "Client",
+       "8",
+       "Oui"
+      ],
+      [
+       "El Rincón de Elena",
+       "Espagne",
+       "Épicerie fine",
+       "Client",
+       "3",
+       "Non"
+      ],
+      [
+       "Hotel Tres Olivos",
+       "Espagne",
+       "Hôtel",
+       "Client",
+       "9",
+       "Non"
+      ],
+      [
+       "Herboristería Sol",
+       "Espagne",
+       "Herboristerie",
+       "Client",
+       "6",
+       "Non"
+      ],
+      [
+       "Ultramarinos Pilar",
+       "Espagne",
+       "Épicerie fine",
+       "Client",
+       "19",
+       "Non"
+      ],
+      [
+       "Salón Malva",
+       "Espagne",
+       "Salon de thé",
+       "Client",
+       "7",
+       "Non"
+      ],
+      [
+       "Hôtel du Parc",
+       "France",
+       "Hôtel",
+       "Client",
+       "1",
+       "Non"
+      ],
+      [
+       "Casa Romero",
+       "Espagne",
+       "Épicerie fine",
+       "Demande d’infos",
+       "99",
+       "Non"
+      ],
+      [
+       "Tetería Nube",
+       "Espagne",
+       "Salon de thé",
+       "Client",
+       "26",
+       "Non"
+      ],
+      [
+       "La Tienda de Olga",
+       "Espagne",
+       "Épicerie fine",
+       "Client",
+       "10",
+       "Oui"
+      ],
+      [
+       "Gourmet Ribera",
+       "Espagne",
+       "Épicerie fine",
+       "Fichier acheté",
+       "99",
+       "Non"
+      ],
+      [
+       "Sabores del Puerto",
+       "Espagne",
+       "Épicerie fine",
+       "Client",
+       "11",
+       "Non"
+      ],
+      [
+       "Hotel Almendro",
+       "Espagne",
+       "Hôtel",
+       "Client",
+       "8",
+       "Non"
+      ],
+      [
+       "Salon Tilleul",
+       "France",
+       "Salon de thé",
+       "Client",
+       "4",
+       "Non"
+      ]
+     ],
+     "solution": [
+      {
+       "c": 1,
+       "op": "=",
+       "v": "Espagne"
+      },
+      {
+       "c": 2,
+       "op": "!=",
+       "v": "Hôtel"
+      },
+      {
+       "c": 4,
+       "op": "<=",
+       "v": 12
+      },
+      {
+       "c": 5,
+       "op": "=",
+       "v": "Non"
+      }
+     ],
+     "e": "Neuf établissements, dont une herboristerie pour le test. Le filtre sur l’ancienneté écarte aussi les prospects : le CRM leur donne la valeur 99, une convention qu’il faut connaître avant de calculer une moyenne. Pour plus de sûreté, on peut ajouter « Relation est Client » : la liste ne change pas."
+    },
+    {
+     "id": "m9s2d",
+     "phase": "mission",
+     "type": "tri",
+     "titre": "Que peut-on promettre ?",
+     "consigne": "Sofia prépare l’étiquette et vous propose des formules. La fiche produit dit : écorces d’orange et de citron, fleurs de camomille, verveine ; sans caféine ; mélangée près de Strasbourg ; pas de certification bio. Prix public conseillé : 8,50 €, TVA espagnole incluse.",
+     "cats": [
+      "On garde",
+      "On supprime",
+      "À prouver d’abord"
+     ],
+     "items": [
+      {
+       "t": "« Des écorces d’orange et de citron, des fleurs de camomille. »",
+       "c": 0,
+       "e": "C’est la recette. Un fait précis fait souvent mieux vendre qu’un adjectif."
+      },
+      {
+       "t": "« Aide à bien dormir. »",
+       "c": 1,
+       "e": "C’est une allégation de santé : le droit européen l’encadre strictement. Et nous vendons un goût et un moment, pas un effet."
+      },
+      {
+       "t": "« L’infusion préférée des Espagnols. »",
+       "c": 1,
+       "e": "Le produit n’est pas encore lancé : personne ne peut le préférer. C’est trompeur."
+      },
+      {
+       "t": "« Sans caféine. »",
+       "c": 0,
+       "e": "La fiche produit le confirme. Pour une boisson du soir, c’est une information utile, sans promettre un effet."
+      },
+      {
+       "t": "« Infusion biologique. »",
+       "c": 1,
+       "e": "Sans certification, « bio » est interdit. « Ecológico » en espagnol pose exactement le même problème."
+      },
+      {
+       "t": "« Neuf boutiques sur dix ont aimé l’échantillon. »",
+       "c": 2,
+       "e": "Possible un jour, si l’on interroge assez de boutiques, avec une question neutre et une trace des réponses."
+      },
+      {
+       "t": "« Un cadeau à moins de dix euros. »",
+       "c": 2,
+       "e": "Notre prix conseillé est de 8,50 €, mais chaque boutique fixe librement le sien. On vérifie ce que nos clients pratiquent avant de l’affirmer partout."
+      }
+     ]
+    },
+    {
+     "id": "m9s2e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Le positionnement en une page",
+     "travail": "m9-positionnement",
+     "nom": "Projet final : cible et positionnement",
+     "consigne": "Rédigez le positionnement de Soleil d’hiver pour les épiceries fines et les salons de thé espagnols. Il servira de référence à toute l’équipe. Complétez les cinq parties, puis justifiez votre choix principal. De 110 à 190 mots.",
+     "aide": "Alternatives chez nos clients : les infusions de grande marque, souvent moins chères ; les coffrets de Noël, plus chers ; les plantes simples en vrac. Ce que dit Lucia : il lui manque un petit cadeau pour décembre.",
+     "min": 110,
+     "max": 190,
+     "verifs": [
+      "La cible est un type de professionnel, dans une situation précise",
+      "Le bénéfice parle de la boutique, pas seulement du goût",
+      "Une vraie différence avec les alternatives",
+      "Aucune promesse de santé",
+      "Je dis à qui le produit ne s’adresse pas"
+     ],
+     "depart": "Cible : \n\nBesoin : \n\nPromesse : \n\nPreuves : \n\nCe que nous ne dirons pas : \n\nPourquoi ce choix : ",
+     "modele": "Cible : les épiceries fines et les salons de thé indépendants d’Espagne, qui renouvellent leur offre entre octobre et décembre.\n\nBesoin : proposer une nouveauté de saison, facile à conseiller et facile à offrir, sans immobiliser un gros stock.\n\nPromesse : Soleil d’hiver, l’infusion d’agrumes et de camomille qui apporte de la lumière au rayon d’hiver.\n\nPreuves : une recette courte et lisible, sans caféine ; un prix conseillé de 8,50 €, donc sous les dix euros du petit cadeau ; une commande possible dès 12 boîtes ; un échantillon pour goûter avant de décider.\n\nCe que nous ne dirons pas : aucun effet sur le sommeil ou la santé, et pas de mention « bio », car le produit n’est pas certifié.\n\nPourquoi ce choix : face aux grandes marques, nous perdons sur le prix ; face aux coffrets, nous sommes plus accessibles. La place libre est celle du petit cadeau de saison. Elle correspond au besoin exprimé par Lucia. Nous renonçons aux hôtels jusqu’en décembre, car ils décident à un autre moment."
+    },
+    {
+     "id": "m9s2f",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Karim n’est pas convaincu",
+     "situation": "Tu es Karim, commercial de Brumelle, sympathique et sûr de lui. Tu veux lancer l’infusion Soleil d’hiver dans les hôtels espagnols, parce que leurs commandes sont grosses : 180 boîtes en moyenne. Je suis ta collègue du marketing et je défends les épiceries fines et les salons de thé. Mes données : ils font plus de 40 % de leurs achats entre octobre et décembre, contre moins de 6 % pour les hôtels. Rappelle-moi aussi que, sur Nuit calme, les ventes aux épiceries avaient reculé de 6 %. Interromps-moi une fois, demande un exemple concret, puis accepte seulement si je te propose quelque chose d’utile pour tes hôtels."
+    },
+    {
+     "id": "m9s2g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "En Espagne, un e-mail publicitaire non demandé est interdit même envers une entreprise ; exception : le client existant, pour un produit semblable.",
+      "Un positionnement : cible, besoin, promesse, preuves, et ce qu’on ne dira pas.",
+      "Goût, recette, moment : oui. Effet sur la santé ou « bio » sans certificat : non."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m9s3",
+   "jour": "Mercredi",
+   "titre": "2 400 euros, pas un de plus",
+   "couleur": "jaune",
+   "gommette": "theiere",
+   "resume": "Répartir un petit budget, puis le défendre devant un comptable qui n’aime pas les adjectifs.",
+   "etapes": [
+    {
+     "id": "m9s3r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m9s3m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 6
+    },
+    {
+     "id": "m9s3a",
+     "phase": "mission",
+     "type": "budget",
+     "titre": "Où mettre l’argent ?",
+     "consigne": "Claire vise 60 commandes de Soleil d’hiver pour la première campagne. Répartissez 2 400 €. Les estimations viennent d’anciennes actions de Brumelle : ==ce sont des hypothèses, pas des promesses==. Rien ne vous oblige à utiliser tous les leviers.",
+     "total": 2400,
+     "pas": 100,
+     "resultat": "commandes",
+     "objectif": 60,
+     "leviers": [
+      {
+       "n": "Échantillons postés aux clients",
+       "note": "Environ 10 € par envoi, avec un mot signé. Efficace auprès de ceux qui nous connaissent.",
+       "k": 1
+      },
+      {
+       "n": "Kit de comptoir",
+       "note": "Environ 20 € l’unité : petit présentoir, fiche conseil en espagnol.",
+       "k": 0.7
+      },
+      {
+       "n": "Visites de Karim",
+       "note": "Train et hôtel. Peu de boutiques vues, mais de vraies conversations.",
+       "k": 0.5
+      },
+      {
+       "n": "Publicité en ligne",
+       "note": "Audience large, difficile de ne toucher que des professionnels.",
+       "k": 0.3
+      },
+      {
+       "n": "Encart dans un magazine professionnel",
+       "note": "Bonne image, mais effet lent et mal mesurable.",
+       "k": 0.2
+      }
+     ],
+     "e": "Avec une répartition égale, on reste juste sous 60. Avec un seul levier, on n’atteint même pas 50. Il faut concentrer l’argent sur ce qui fonctionne, puis s’arrêter quand chaque euro de plus rapporte moins qu’ailleurs. Mettre un levier à zéro est aussi une décision."
+    },
+    {
+     "id": "m9s3b",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "La fiche projet, version chiffrée",
+     "consigne": "Claire a tranché entre vos propositions. Complétez la fiche projet avec la version retenue : ce sont ==les chiffres officiels du projet==, vous les garderez jusqu’au bilan.",
+     "documents": [
+      {
+       "de": "Claire Muller",
+       "objet": "Budget Soleil d’hiver : version retenue",
+       "texte": "Bon travail. J’ai arrêté cette répartition : 1 300 € d’échantillons, 700 € de kits de comptoir, 400 € de visites. Rien en publicité ni en magazine cette fois : trop dispersé pour un petit budget.\n\nObjectif : 60 commandes entre le 6 octobre et le 14 novembre, avec 24 boîtes par commande en moyenne."
+      },
+      {
+       "de": "Paul Weiss",
+       "objet": "RE : coûts Soleil d’hiver",
+       "texte": "Prix de vente : 5,60 € HT la boîte. Coût de revient : 2,60 €, étiquette espagnole comprise.\n\nCe calcul n’inclut ni le transport ni votre temps de travail. Merci de l’écrire quand vous présenterez un résultat."
+      }
+     ],
+     "ecran": "Fiche projet : Soleil d’hiver, Espagne",
+     "champs": [
+      {
+       "l": "Nombre de boîtes visé",
+       "n": 1440,
+       "tol": 0,
+       "u": "boîtes",
+       "e": "60 commandes × 24 boîtes."
+      },
+      {
+       "l": "Chiffre d’affaires HT visé",
+       "n": 8064,
+       "tol": 1,
+       "u": "€",
+       "e": "1 440 × 5,60 €."
+      },
+      {
+       "l": "Marge par boîte",
+       "n": 3,
+       "tol": 0.001,
+       "u": "€",
+       "e": "5,60 − 2,60. C’est elle qui paie la campagne, pas le chiffre d’affaires."
+      },
+      {
+       "l": "Boîtes à vendre pour rembourser les 2 400 €",
+       "n": 800,
+       "tol": 0,
+       "u": "boîtes",
+       "e": "2 400 ÷ 3 = 800. C’est le seuil de rentabilité de la campagne."
+      },
+      {
+       "l": "Budget par commande, si l’objectif est atteint",
+       "n": 40,
+       "tol": 0,
+       "u": "€",
+       "e": "2 400 ÷ 60. On compare ensuite ce montant à la marge d’une commande : 24 × 3 = 72 €."
+      },
+      {
+       "l": "Ce que ce calcul ne compte pas",
+       "o": [
+        "Le transport et le temps de travail",
+        "Les étiquettes et les ingrédients des boîtes",
+        "Les échantillons et les kits"
+       ],
+       "e": "Paul l’a écrit. L’étiquette est dans le coût de revient, les échantillons et les kits sont dans le budget."
+      }
+     ]
+    },
+    {
+     "id": "m9s3c",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "Paul demande des comptes",
+     "qui": "Paul Weiss, comptable",
+     "intro": "Paul doit débloquer l’argent aujourd’hui. Répondez avec des chiffres, sans vous justifier trop longuement.",
+     "tours": [
+      {
+       "dit": "Bonjour. 1 300 € pour distribuer des sachets gratuits. Pourquoi ?",
+       "o": [
+        "130 bons clients goûteront avant de commander. C’est le levier qui a le mieux fonctionné jusqu’ici.",
+        "Parce que les échantillons font toujours plaisir et que cela donnera une belle image de la marque en Espagne.",
+        "Claire a validé la somme, je ne fais que transmettre sa décision au service comptable."
+       ],
+       "e": "Une raison, un volume, une source. Se cacher derrière Claire vous retire toute crédibilité."
+      },
+      {
+       "dit": "À partir de combien de boîtes la campagne est-elle remboursée ?",
+       "o": [
+        "800 boîtes, soit 34 commandes de 24 boîtes. Nous en visons 60.",
+        "429 boîtes : 2 400 € divisés par 5,60 €, soit 18 commandes de 24 boîtes.",
+        "1 440 boîtes, puisque c’est l’objectif fixé par Claire."
+       ],
+       "e": "800 ÷ 24 = 33,3 : il faut donc 34 commandes. Diviser par le prix de vente oublie que chaque boîte nous coûte 2,60 €."
+      },
+      {
+       "dit": "Et si vous n’atteignez pas 60 ?",
+       "o": [
+        "Nous restons positifs dès 34 commandes. Je vous préviens si la troisième semaine est faible.",
+        "Je suis sûre que nous y arriverons, les premiers retours de Karim sont excellents.",
+        "Dans ce cas, nous demanderons un petit budget complémentaire en novembre pour atteindre l’objectif."
+       ],
+       "e": "On ne promet pas le résultat. On montre qu’on connaît le seuil et qu’on surveille."
+      },
+      {
+       "dit": "Votre calcul comprend-il le transport ?",
+       "o": [
+        "Non, ni le transport ni notre temps. Je le préciserai dans le bilan.",
+        "Je pense que oui, puisque la livraison est offerte à partir de 50 boîtes.",
+        "Ce n’est pas important, les frais de transport sont assez faibles."
+       ],
+       "e": "Reconnaître une limite avant qu’on vous la reproche : c’est exactement ce que Paul attend."
+      },
+      {
+       "dit": "Bien. Envoyez-moi une note d’ici ce soir.",
+       "o": [
+        "D’accord, vous l’aurez avant 17 h, avec le seuil et les limites du calcul.",
+        "Pas de souci, je vous fais ça dès que j’ai un petit moment.",
+        "Encore une note ? Tout est déjà dans la fiche projet."
+       ],
+       "e": "Une heure précise et le contenu annoncé. « Dès que j’ai un moment » n’est pas une réponse à « d’ici ce soir »."
+      }
+     ]
+    },
+    {
+     "id": "m9s3d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "La note pour Paul",
+     "travail": "m9-budget",
+     "nom": "Projet final : note de budget",
+     "consigne": "Écrivez la note demandée par Paul. Il la lira une seule fois, avec une calculatrice. Justifiez la répartition, y compris ce que vous n’avez pas financé. De 100 à 170 mots.",
+     "aide": "1 300 + 700 + 400 = 2 400 €. Objectif : 60 commandes, 1 440 boîtes, 8 064 € HT. Marge : 3 € la boîte, soit 4 320 €. Seuil : 800 boîtes, 34 commandes. Transport et temps de travail non compris.",
+     "min": 100,
+     "max": 170,
+     "verifs": [
+      "La demande et le montant dès la première phrase",
+      "Une raison pour chaque dépense",
+      "Le seuil de rentabilité",
+      "La limite signalée par Paul",
+      "Aucun adjectif inutile"
+     ],
+     "depart": "Objet : \n\nBonjour Paul,\n\n",
+     "modele": "Objet : Soleil d’hiver, Espagne : budget de 2 400 € à débloquer\n\nBonjour Paul,\n\nMerci de débloquer 2 400 € pour la campagne du 6 octobre au 14 novembre.\n\nRépartition : 1 300 € pour 130 envois d’échantillons, le levier qui a le mieux fonctionné par le passé ; 700 € pour 35 kits de comptoir ; 400 € pour les visites de Karim. Nous n’achetons ni publicité en ligne ni encart : avec ce budget, l’effet serait trop dispersé et difficile à mesurer.\n\nObjectif : 60 commandes, soit 1 440 boîtes et 8 064 € HT. Avec une marge de 3 € par boîte, cela représente 4 320 €. La campagne est remboursée à partir de 800 boîtes, soit 34 commandes.\n\nCe calcul ne comprend ni le transport ni notre temps de travail. Le nombre de commandes reste une hypothèse : je ferai un point intermédiaire après la troisième semaine.\n\nBonne journée,"
+    },
+    {
+     "id": "m9s3e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Paul signerait-il ?",
+     "travail": "m9-budget",
+     "sujet": "note de budget à un comptable rigoureux pour le lancement d’une infusion en Espagne. Données exactes : 2 400 € = 1 300 € d’échantillons (130 envois) + 700 € de kits (35) + 400 € de visites ; objectif 60 commandes, 1 440 boîtes, 8 064 € HT ; marge 3 € par boîte, soit 4 320 € ; seuil 800 boîtes, 34 commandes ; transport et temps de travail non compris",
+     "criteres": {
+      "exactitude": "Chiffres exacts",
+      "justification": "Choix justifiés",
+      "limites": "Limites signalées",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m9s3f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une campagne se rembourse avec la marge, pas avec le chiffre d’affaires.",
+      "Seuil de rentabilité = budget ÷ marge par unité : 2 400 ÷ 3 = 800 boîtes.",
+      "Un budget se défend aussi par ce qu’on a choisi de ne pas financer."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m9s4",
+   "jour": "Jeudi",
+   "titre": "Le plan tient sur une page",
+   "couleur": "vert",
+   "gommette": "colis",
+   "resume": "Quatre semaines pour tout préparer, un imprimeur en retard, et un plan que chacun doit pouvoir suivre.",
+   "etapes": [
+    {
+     "id": "m9s4r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m9s4a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire : l’objectif",
+     "consigne": "Sans regarder la fiche projet, écrivez l’objectif du lancement en une phrase : quel résultat, auprès de qui, où, avec quel budget et jusqu’à quand ?",
+     "reponse": "Obtenir 60 commandes de Soleil d’hiver, soit 1 440 boîtes, auprès d’épiceries fines, de salons de thé et, en test, d’herboristeries en Espagne, entre le 6 octobre et le 14 novembre, avec un budget de 2 400 €."
+    },
+    {
+     "id": "m9s4b",
+     "phase": "mission",
+     "type": "planning",
+     "titre": "Le rétroplanning",
+     "consigne": "Un [[rétroplanning|un planning construit à l’envers, à partir de la date finale]] part du 6 octobre et remonte le temps. Vous avez 12 heures par semaine pour ce projet. Lisez d’abord les messages : ils contiennent les contraintes.",
+     "documents": [
+      {
+       "de": "Inès Roth",
+       "objet": "Délais à respecter",
+       "texte": "L’imprimeur demande trois semaines pour les étiquettes en espagnol : la commande part la première semaine, sinon rien n’est prêt.\n\nLes échantillons doivent partir deux semaines avant le lancement. Je n’aurai personne pour t’aider les autres semaines."
+      },
+      {
+       "de": "Sofia Lang",
+       "objet": "Visuel",
+       "texte": "Il me faut ton brief dès la première semaine. Je te livre le visuel dix jours plus tard."
+      }
+     ],
+     "cases": [
+      {
+       "n": "Semaine 4 avant",
+       "cap": 12
+      },
+      {
+       "n": "Semaine 3 avant",
+       "cap": 12
+      },
+      {
+       "n": "Semaine 2 avant",
+       "cap": 12
+      },
+      {
+       "n": "Dernière semaine",
+       "cap": 12
+      }
+     ],
+     "taches": [
+      {
+       "t": "Commander les étiquettes en espagnol",
+       "d": 2,
+       "ok": [
+        0
+       ],
+       "e": "Trois semaines de délai : c’est la tâche qui commande toutes les autres."
+      },
+      {
+       "t": "Faire valider le positionnement et les mentions par Claire",
+       "d": 2,
+       "ok": [
+        0
+       ],
+       "e": "Tout le reste reprend ces mots. Une correction tardive obligerait à tout refaire."
+      },
+      {
+       "t": "Briefer Sofia pour le visuel",
+       "d": 2,
+       "ok": [
+        0
+       ],
+       "e": "Dix jours de travail pour elle : son brief ne peut pas attendre."
+      },
+      {
+       "t": "Écrire la page produit en espagnol",
+       "d": 6,
+       "ok": [
+        0,
+        1
+       ],
+       "e": "Les e-mails renverront vers cette page : elle vient avant eux."
+      },
+      {
+       "t": "Nettoyer le fichier et vérifier les désabonnés",
+       "d": 5,
+       "ok": [
+        1,
+        2
+       ],
+       "e": "Assez tôt pour préparer les adresses, assez tard pour que la liste soit à jour."
+      },
+      {
+       "t": "Écrire la campagne dans les deux langues",
+       "d": 6,
+       "ok": [
+        1,
+        2
+       ],
+       "e": "Une fois la page écrite, avant les tests."
+      },
+      {
+       "t": "Caler les visites de Karim",
+       "d": 1,
+       "ok": [
+        0,
+        1
+       ],
+       "e": "Son agenda se remplit vite."
+      },
+      {
+       "t": "Préparer et envoyer 130 échantillons",
+       "d": 8,
+       "ok": [
+        2
+       ],
+       "e": "Inès l’impose : deux semaines avant le lancement."
+      },
+      {
+       "t": "Tester les liens et le scénario automatique",
+       "d": 3,
+       "ok": [
+        2,
+        3
+       ],
+       "e": "On teste quand la page et les e-mails existent, avec le temps de corriger."
+      },
+      {
+       "t": "Appeler dix boutiques : l’échantillon est-il arrivé ?",
+       "d": 4,
+       "ok": [
+        3
+       ],
+       "e": "Après l’envoi, avant l’e-mail. C’est aussi une première prise de température."
+      },
+      {
+       "t": "Réunion de décision : on lance ou on reporte ?",
+       "d": 2,
+       "ok": [
+        3
+       ],
+       "e": "La dernière vérification, quand il est encore possible de dire non."
+      }
+     ]
+    },
+    {
+     "id": "m9s4c",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Inès appelle : l’imprimeur est en retard",
+     "travail": "m9-imprevu",
+     "nom": "Projet final : gérer un imprévu avec la logistique",
+     "qui": "Inès Roth, logistique",
+     "ton": 1.05,
+     "debit": 1,
+     "tours": [
+      {
+       "dit": "Salut, c’est Inès. Mauvaise nouvelle : les étiquettes en espagnol n’arriveront pas le vingt-cinq septembre, mais le deux octobre.",
+       "o": [
+        "Le 2 octobre au lieu du 25 septembre. Combien de temps te faut-il ensuite pour étiqueter ?",
+        "Ce n’est pas possible, le lancement est le 6. Il faut absolument que l’imprimeur se débrouille.",
+        "D’accord, merci de m’avoir prévenue. Tiens-moi au courant s’il y a du nouveau."
+       ],
+       "e": "Vous répétez les dates, puis vous cherchez l’information qui permet de décider."
+      },
+      {
+       "dit": "Quatre jours de travail. Donc on rate le camion du premier. Le suivant part le huit et arrive en Espagne le treize.",
+       "o": [
+        "Donc première livraison le 13. Et les échantillons, ils sont touchés ?",
+        "Donc on annonce le 8 aux clients, puisque c’est la date du camion. Ça ira ?",
+        "On peut envoyer les boîtes avec l’étiquette française en attendant, non ?"
+       ],
+       "e": "Le client veut savoir quand il reçoit, pas quand le camion part. Et en Espagne, les mentions obligatoires doivent figurer au moins en espagnol : l’étiquette française seule ne convient pas."
+      },
+      {
+       "dit": "Non, les échantillons sont étiquetés à part, ils sont prêts.",
+       "o": [
+        "Alors on annonce le 6, et la page indique les livraisons à partir du 13.",
+        "Alors on ne change rien, et on verra bien comment les premiers clients réagissent.",
+        "Alors on repousse tout le projet d’une semaine, ce sera plus simple."
+       ],
+       "e": "L’annonce peut partir, si la date de livraison est claire. Repousser coûterait une semaine de saison pour rien."
+      },
+      {
+       "dit": "Ça me va. Tu préviens Karim ? Il promet toujours trop vite.",
+       "o": [
+        "Oui, je lui écris tout de suite : aucune livraison promise avant le 13.",
+        "Oui, je lui en parlerai quand il reviendra au bureau la semaine prochaine.",
+        "Je pense qu’il l’a déjà compris, mais tu peux lui en toucher un mot."
+       ],
+       "e": "Une personne, une consigne, tout de suite. L’imprévu est géré quand tout le monde a la même date."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Nouvelle date d’arrivée des étiquettes",
+       "r": [
+        "2 octobre",
+        "2",
+        "02 10",
+        "deux octobre"
+       ],
+       "e": "Le 2 octobre au lieu du 25 septembre."
+      },
+      {
+       "l": "Date de l’annonce",
+       "r": [
+        "6 octobre",
+        "6",
+        "06 10",
+        "six octobre"
+       ],
+       "e": "Elle ne change pas."
+      },
+      {
+       "l": "Premières livraisons à partir du",
+       "r": [
+        "13 octobre",
+        "13",
+        "13 10",
+        "treize octobre"
+       ],
+       "e": "Le camion part le 8 et arrive le 13 : on annonce l’arrivée."
+      },
+      {
+       "l": "Qui faut-il prévenir ?",
+       "r": [
+        "karim"
+       ],
+       "e": "Karim, qui parle aux clients tous les jours."
+      }
+     ]
+    },
+    {
+     "id": "m9s4d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Écrire le plan de lancement",
+     "travail": "m9-lancement",
+     "nom": "Projet final : plan de lancement de Soleil d’hiver en Espagne",
+     "consigne": "C’est la pièce centrale de votre projet. Claire, Karim, Inès et Paul doivent y trouver leur rôle sans vous appeler. Reprenez vos décisions de la semaine et intégrez le retard des étiquettes. De 190 à 310 mots.",
+     "aide": "Dates : échantillons deux semaines avant ; annonce le 6 octobre ; livraisons à partir du 13 ; point après la troisième semaine ; commandes jusqu’au 14 novembre ; bilan le 17. Budget : 1 300 + 700 + 400 €. Seuil : 34 commandes. Stock prévu pour l’Espagne : 1 600 boîtes.",
+     "amorces": [
+      "Si, au 27 octobre, nous avons moins de…",
+      "Le principal risque est…",
+      "Karim se charge de…"
+     ],
+     "min": 190,
+     "max": 310,
+     "verifs": [
+      "Un objectif mesurable et daté",
+      "La cible et ce que nous laissons de côté",
+      "Pour chaque action : qui, quoi, quand",
+      "Un risque et ma réponse",
+      "Un signal d’alerte chiffré"
+     ],
+     "depart": "PLAN DE LANCEMENT : SOLEIL D’HIVER, ESPAGNE\n\nObjectif : \n\nCible : \n\nMessage : \n\nActions et responsables : \n\nBudget : \n\nSuivi : \n\nRisques : ",
+     "modele": "PLAN DE LANCEMENT : SOLEIL D’HIVER, ESPAGNE\n\nObjectif : obtenir 60 commandes, soit 1 440 boîtes, entre le 6 octobre et le 14 novembre.\n\nCible : les épiceries fines et les salons de thé, qui concentrent leurs achats en automne. Nous testons les herboristeries. Les hôtels attendent décembre, car ils choisissent leur carte en janvier.\n\nMessage : une nouveauté de saison, simple à conseiller et à offrir. Aucune promesse de santé.\n\nActions et responsables : deux semaines avant l’annonce, Inès expédie 130 échantillons avec un mot que je rédige. La dernière semaine, j’appelle dix boutiques pour vérifier la réception. Le 6 octobre, j’envoie l’e-mail de lancement aux contacts autorisés. Les premières livraisons arrivent le 13 octobre, sous la responsabilité d’Inès ; le même jour, une relance automatique part vers les clients qui n’ont pas commandé. Karim visite Barcelone et Valence en octobre et installe les kits de comptoir.\n\nBudget : 2 400 €, dont 1 300 € d’échantillons, 700 € de kits et 400 € de visites. La campagne est remboursée à partir de 34 commandes, hors transport et temps de travail.\n\nSuivi : chaque lundi, je partage les commandes par type de client. Si nous avons moins de 25 commandes au 27 octobre, je propose à Claire de concentrer les appels sur les contacts qui ont cliqué. Bilan le 17 novembre.\n\nRisques : les étiquettes arrivent le 2 octobre. Personne ne promet donc de livraison avant le 13. Si elles prennent encore du retard, nous prévenons les clients avant qu’ils appellent."
+    },
+    {
+     "id": "m9s4e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Le plan est-il exécutable ?",
+     "travail": "m9-lancement",
+     "sujet": "plan de lancement d’une page pour toute l’équipe. Données exactes : 60 commandes, 1 440 boîtes, du 6 octobre au 14 novembre, bilan le 17 ; épiceries fines et salons de thé, herboristeries en test, hôtels plus tard ; budget 2 400 € (échantillons 1 300, kits 700, visites 400) ; seuil 34 commandes ; livraisons à partir du 13 octobre à cause du retard des étiquettes ; stock 1 600 boîtes. Vérifie que chaque action a un responsable et une date",
+     "criteres": {
+      "coherence": "Cohérence des décisions",
+      "execution": "Qui fait quoi, quand",
+      "risques": "Risques et signaux d’alerte",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m9s4f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Un rétroplanning part de la date finale et place d’abord la tâche au délai le plus long.",
+      "Annonce le 6 octobre, livraisons à partir du 13 : une seule date pour tout le monde.",
+      "Un plan utile prévoit le signal qui fera changer d’avis."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m9s5",
+   "jour": "Vendredi",
+   "titre": "Una página que vende",
+   "couleur": "rose",
+   "gommette": "citron",
+   "resume": "Corriger une page écrite trop vite par une IA, puis écrire la vôtre, en espagnol.",
+   "etapes": [
+    {
+     "id": "m9s5r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m9s5m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 6
+    },
+    {
+     "id": "m9s5a",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "L’IA a écrit la page. Et alors ?",
+     "consigne": "Sofia a demandé une page produit en espagnol à une IA, sans lui donner la fiche technique. C’est votre langue : vous êtes la seule à pouvoir l’arrêter. Touchez les six passages à corriger.",
+     "document": {
+      "de": "Fiche produit validée",
+      "objet": "Soleil d’hiver, vente aux professionnels",
+      "texte": "Infusion : écorces d’orange et de citron, fleurs de camomille, verveine. Sans caféine. Boîte de 20 sachets. Mélangée près de Strasbourg ; les plantes ne viennent pas toutes d’Alsace. Pas de certification bio.\n\nPrix : 5,60 € HT la boîte. Prix public conseillé en Espagne : 8,50 €, TVA incluse ; la boutique reste libre. Commande minimum : 12 boîtes. Livraison offerte dès 50 boîtes, tous produits confondus. Premières livraisons : 13 octobre."
+     },
+     "texte": "Soleil d’hiver es una infusión {{ecológica|de cítricos y manzanilla|Le produit n’est pas certifié bio. « Ecológica » est une mention réglementée en Espagne comme « bio » en France.}} mezclada en Alsacia con cáscara de naranja y de limón, flores de manzanilla y hierbaluisa.\n\nEs una bebida sin cafeína que {{le ayuda a dormir mejor|acompaña las tardes de invierno|C’est une allégation de santé. On vend un moment, pas un effet.}} y que sus clientes querrán regalar.\n\n{{A la ocasión de|Con motivo de|Calque de « à l’occasion de ». Un lecteur espagnol comprend, mais il sent la traduction.}} la Navidad, ofrezca una novedad fácil de recomendar.\n\nPrecio para profesionales: 5,60 € por caja, {{IVA incluido|sin IVA|Entre professionnels, notre prix est hors taxes : HT se dit « sin IVA ».}}. Pedido mínimo: {{50 cajas|12 cajas|L’IA a confondu le minimum de commande et le seuil de livraison offerte. Une petite boutique partirait.}}. Portes gratuitos a partir de 50 cajas.\n\nPrimeras entregas: a partir del {{6 de octubre|13 de octubre|Le 6 est la date de l’annonce. Les étiquettes n’arrivent que le 2 octobre.}}."
+    },
+    {
+     "id": "m9s5b",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Quatre décisions, un calcul",
+     "intro": "Il n’y a pas toujours une seule réponse possible, mais une réponse se défend mieux que les autres.",
+     "q": [
+      {
+       "q": "Un produit français arrive en Espagne avec un nom que beaucoup d’acheteurs ne comprendront pas. Que faites-vous ?",
+       "o": [
+        "Je garde le nom et j’ajoute un descriptif en espagnol",
+        "Je traduis le nom, car il doit être compris de tous",
+        "Je garde le nom seul, car le français donne une image chic"
+       ],
+       "e": "« Soleil d’hiver, infusión de cítricos y manzanilla » : le nom donne l’origine, le descriptif dit ce que c’est. Deux noms différents compliqueraient aussi le stock et la facturation."
+      },
+      {
+       "q": "Votre page s’adresse à des boutiques, pas aux consommateurs. Quelle information doit être visible très vite ?",
+       "o": [
+        "Le prix HT et la commande minimum",
+        "L’histoire complète de la marque",
+        "La température et le temps d’infusion"
+       ],
+       "e": "Un commerçant se demande d’abord : combien ça coûte, combien je dois en prendre, quand je le reçois."
+      },
+      {
+       "q": "Quel bouton convient le mieux sur une page destinée à une boutique qui n’a pas encore goûté le produit ?",
+       "o": [
+        "« Pedir una muestra »",
+        "« Haga clic aquí »",
+        "« Saber más sobre nosotros »"
+       ],
+       "e": "Le bouton dit ce qui va se passer et demande un petit engagement : recevoir un échantillon."
+      },
+      {
+       "q": "Une épicerie espagnole achète une infusion 5,60 € HT et la vend 8,50 € TTC. Avec une TVA de 10 %, combien lui reste-t-il par boîte, hors taxes ?",
+       "o": [
+        "Environ 2,13 €",
+        "Environ 2,90 €",
+        "Environ 2,05 €"
+       ],
+       "e": "8,50 ÷ 1,10 = 7,73 € HT, moins 5,60 €. Avec 2,90 €, on oublie la TVA ; avec 2,05 €, on l’a retirée du prix TTC au lieu de diviser."
+      },
+      {
+       "q": "Une page doit contenir 30 % de texte en plus pour « plaire à Google ». Que répondez-vous ?",
+       "o": [
+        "On ajoute seulement ce qui répond à une question du client",
+        "On répète le mot « infusión » dans chaque phrase du texte",
+        "On écrit long, puis on cache le texte en bas de la page"
+       ],
+       "e": "Le moteur cherche la meilleure réponse à une intention. Un texte gonflé fatigue le lecteur et n’aide personne."
+      }
+     ]
+    },
+    {
+     "id": "m9s5c",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Votre page, en espagnol d’Espagne",
+     "travail": "m9-page-es",
+     "nom": "Projet final : page produit en espagnol",
+     "consigne": "Écrivez la page destinée aux boutiques et aux salons de thé. Vous partez du positionnement, pas du texte de l’IA. Employez **usted**, plus sûr avec une boutique que vous ne connaissez pas encore. De 100 à 180 mots, en espagnol.",
+     "aide": "Structure possible : un titre avec le produit et son intérêt ; deux phrases sur le besoin de la boutique ; trois informations pratiques ; un bouton. Vocabulaire d’Espagne : **pedido** (commande), **portes** (frais de port), **muestra** (échantillon), **tetería** (salon de thé).",
+     "min": 100,
+     "max": 180,
+     "verifs": [
+      "Le titre contient le nom et ce que c’est",
+      "Je parle à la boutique, pas au buveur d’infusion",
+      "Prix sans TVA, minimum, livraison et date exacts",
+      "Aucune promesse de santé, pas de « ecológico »",
+      "Un seul bouton, avec un verbe précis"
+     ],
+     "depart": "Título: \n\n",
+     "modele": "Título: Soleil d’hiver, la infusión de cítricos y manzanilla para su escaparate de invierno\n\nCada otoño, sus clientes buscan una novedad que apetezca probar y sea fácil de regalar. Soleil d’hiver combina cáscara de naranja y de limón, flores de manzanilla y hierbaluisa. Una receta corta, sin cafeína, mezclada cerca de Estrasburgo.\n\nPor qué funciona en una tienda: el aroma se explica en una frase, la caja se regala sin envolver y puede empezar con una cantidad pequeña.\n\nInformación práctica\n\nPrecio para profesionales: 5,60 € por caja de 20 bolsitas, sin IVA. Precio de venta recomendado: 8,50 €, IVA incluido.\n\nPedido mínimo: 12 cajas. Portes gratuitos a partir de 50 cajas; puede combinar todas nuestras infusiones.\n\nPrimeras entregas: a partir del 13 de octubre.\n\n¿Prefiere probarla antes? Le enviamos una muestra sin compromiso.\n\nBotón: Pedir una muestra"
+    },
+    {
+     "id": "m9s5d",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Una segunda opinión",
+     "travail": "m9-page-es",
+     "sujet": "page produit en ESPAGNOL D’ESPAGNE pour des épiceries fines et des salons de thé ; le texte est volontairement en espagnol, mais tes commentaires restent en français. L’apprenante est hispanophone : signale les calques du français et les mots inhabituels en Espagne. Données exactes : écorces d’orange et de citron, camomille, verveine, sans caféine, non bio, 5,60 € sans TVA la boîte de 20 sachets, prix public conseillé 8,50 € TVA incluse, minimum 12 boîtes, port offert dès 50 boîtes tous produits confondus, livraisons à partir du 13 octobre ; aucune allégation de santé autorisée",
+     "criteres": {
+      "exactitude": "Informations exactes",
+      "client": "Utile pour une boutique",
+      "espagnol": "Espagnol naturel",
+      "action": "Appel à l’action"
+     }
+    },
+    {
+     "id": "m9s5e",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Expliquer vos choix à Claire",
+     "consigne": "Claire lit mal l’espagnol. En 45 à 60 secondes, expliquez-lui en français ce que dit votre page, un choix que vous avez fait et une erreur de l’IA que vous avez évitée.",
+     "modele": "La page s’adresse aux boutiques, pas aux consommateurs. Elle commence donc par leur besoin : une nouveauté d’hiver facile à offrir. Ensuite viennent les informations pratiques : le prix hors taxes, le minimum de douze boîtes et la première livraison, le treize octobre. J’ai gardé le nom français, avec une description en espagnol juste après. Enfin, j’ai supprimé deux phrases de l’IA : elle annonçait un produit bio, ce qui est faux, et elle promettait un meilleur sommeil, ce que nous n’avons pas le droit d’affirmer comme cela.",
+     "grille": [
+      "J’ai commencé par le lecteur visé",
+      "J’ai justifié un choix, sans tout raconter",
+      "J’ai expliqué l’erreur évitée et son risque",
+      "J’ai parlé moins d’une minute"
+     ]
+    },
+    {
+     "id": "m9s5f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une IA sans fiche produit invente : bio, effets, prix, dates.",
+      "Une page pour professionnels donne vite le prix HT, le minimum et la date de livraison.",
+      "HT = « sin IVA » ; frais de port = « portes » ; échantillon = « muestra »."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m9s6",
+   "jour": "Lundi",
+   "titre": "Deux langues, une seule campagne",
+   "couleur": "rouge",
+   "gommette": "enveloppe",
+   "resume": "L’e-mail de lancement en espagnol, et sa version française pour que Claire puisse valider.",
+   "etapes": [
+    {
+     "id": "m9s6r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m9s6a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire : ce que la page doit dire",
+     "consigne": "Sans rouvrir votre page : citez les quatre informations pratiques qu’une boutique cherche tout de suite, et les deux affirmations que nous nous interdisons.",
+     "reponse": "Prix : 5,60 € HT la boîte. Minimum : 12 boîtes. Port offert dès 50 boîtes, tous produits confondus. Livraisons à partir du 13 octobre. Interdits : un effet sur la santé ou le sommeil, et la mention « bio »."
+    },
+    {
+     "id": "m9s6b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Adapter, puis rendre des comptes",
+     "texte": [
+      "L’e-mail part vers des boutiques espagnoles, mais c’est Claire qui le valide, et elle lit mal l’espagnol. Vous écrivez donc deux textes, avec ==le même message et le même niveau d’exactitude==, pas les mêmes phrases.",
+      "## Ce qui ne change pas",
+      "Le prix, les dates, le minimum de commande, la promesse, l’action demandée.",
+      "## Ce qui s’adapte",
+      "- **La salutation** : « Bonjour Lucia, » devient « Hola, Lucia: », avec deux points.\n- **Le rythme** : une formule polie française, traduite mot à mot, paraît vite cérémonieuse.\n- **La référence** : en Espagne, les cadeaux continuent souvent jusqu’au 6 janvier, jour des Rois. Pour une boutique, la saison est plus longue.",
+      "## Un e-mail court, un seul but",
+      "Objet : une information et un intérêt pour le lecteur. Pré-en-tête : il complète l’objet, il ne le répète pas. Corps : besoin, produit, preuve, informations utiles. Un bouton. Puis l’identité de l’expéditeur et un lien de désabonnement.",
+      "> Faible : « Nuestra nueva infusión ya está disponible »\n> Plus fort : « Cítricos y manzanilla: su novedad para el escaparate de invierno »",
+      "Le second parle de la vitrine du client. Le premier parle de nous."
+     ]
+    },
+    {
+     "id": "m9s6c",
+     "phase": "mission",
+     "type": "tri",
+     "titre": "Le tri des objets",
+     "consigne": "Claire a reçu sept propositions d’objet. Le lecteur est une boutique espagnole déjà cliente. Lesquelles méritent un test ?",
+     "cats": [
+      "À tester",
+      "À écarter"
+     ],
+     "items": [
+      {
+       "t": "« Cítricos y manzanilla para su escaparate de invierno »",
+       "c": 0,
+       "e": "Le produit, le lieu, la saison : la boutique comprend l’intérêt en deux secondes."
+      },
+      {
+       "t": "« ¡¡¡OFERTA ÚNICA!!! No se la pierda »",
+       "c": 1,
+       "e": "Il n’y a pas d’offre. Les majuscules et les points d’exclamation donnent en plus l’allure d’un spam."
+      },
+      {
+       "t": "« Soleil d’hiver llega a España »",
+       "c": 0,
+       "e": "Simple et factuel. C’est un bon objet de référence face à une version centrée sur le client."
+      },
+      {
+       "t": "« RE: Su pedido »",
+       "c": 1,
+       "e": "Faire croire à une réponse trompe le lecteur. On gagne une ouverture, on perd une relation."
+      },
+      {
+       "t": "« La infusión que ayuda a sus clientes a descansar »",
+       "c": 1,
+       "e": "Toujours une promesse de santé, même dans un objet et même à propos des clients de la boutique."
+      },
+      {
+       "t": "« Newsletter n.º 14 de Brumelle »",
+       "c": 1,
+       "e": "Exact, mais personne n’attend le numéro quatorze. Aucune raison d’ouvrir."
+      },
+      {
+       "t": "« ¿Qué novedad ofrecerá a sus clientes este invierno? »",
+       "c": 0,
+       "e": "La question correspond à une vraie préoccupation d’octobre. À vérifier par un test, comme toute intuition."
+      }
+     ]
+    },
+    {
+     "id": "m9s6d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "La campagne bilingue",
+     "travail": "m9-campagne",
+     "nom": "Projet final : e-mail de lancement en français et en espagnol",
+     "consigne": "Écrivez l’e-mail du 6 octobre. D’abord la version française pour Claire, puis la version espagnole qui partira. Chaque version contient un objet, un pré-en-tête, un corps court, un bouton et la fin obligatoire. De 200 à 330 mots au total.",
+     "aide": "Les lecteurs ont reçu un échantillon ou connaissent déjà nos infusions. Page de commande : bouton. Relisez vos deux textes côte à côte : mêmes chiffres, mêmes dates.",
+     "amorces": [
+      "Avez-vous déjà choisi…",
+      "¿Ya ha elegido…",
+      "Primeras entregas a partir del…"
+     ],
+     "min": 200,
+     "max": 330,
+     "verifs": [
+      "Les deux objets donnent une raison d’ouvrir",
+      "Prix, minimum, port et dates identiques dans les deux langues",
+      "La version espagnole ne ressemble pas à une traduction",
+      "Un seul bouton par version",
+      "Expéditeur et désabonnement présents",
+      "Aucune promesse de santé"
+     ],
+     "depart": "VERSION FRANÇAISE\n\nObjet : \n\nPré-en-tête : \n\nBonjour [prénom],\n\n\n\nVERSIÓN ESPAÑOLA\n\nAsunto: \n\nPreencabezado: \n\nHola, [nombre]:\n\n",
+     "modele": "VERSION FRANÇAISE\n\nObjet : Agrumes et camomille pour votre vitrine d’hiver\n\nPré-en-tête : À partir de 12 boîtes, premières livraisons le 13 octobre\n\nBonjour [prénom],\n\nAvez-vous déjà choisi votre nouveauté pour cet hiver ?\n\nSoleil d’hiver réunit des écorces d’orange et de citron, de la camomille et de la verveine. L’infusion est sans caféine, son parfum se reconnaît dès l’ouverture, et la boîte s’offre telle quelle.\n\nPrix professionnel : 5,60 € HT la boîte. Commande dès 12 boîtes. Livraison offerte dès 50 boîtes, en mélangeant toutes nos infusions.\n\nBouton : Commander Soleil d’hiver\n\nBrumelle, infusions, près de Strasbourg. Vous recevez ce message car vous êtes client. Se désabonner\n\nVERSIÓN ESPAÑOLA\n\nAsunto: Cítricos y manzanilla para su escaparate de invierno\n\nPreencabezado: Desde 12 cajas, primeras entregas el 13 de octubre\n\nHola, [nombre]:\n\n¿Ya ha elegido su novedad para este invierno?\n\nSoleil d’hiver es nuestra nueva infusión de cáscara de naranja y de limón, manzanilla y hierbaluisa. No lleva cafeína, su aroma se nota nada más abrir la caja y está lista para regalar, desde ahora hasta Reyes.\n\nPrecio para profesionales: 5,60 € por caja, sin IVA. Pedido mínimo: 12 cajas. Portes gratuitos a partir de 50 cajas, combinando todas nuestras infusiones.\n\nBotón: Pedir Soleil d’hiver\n\nBrumelle, infusiones, cerca de Estrasburgo (Francia). Recibe este mensaje porque es cliente nuestro. Darse de baja"
+    },
+    {
+     "id": "m9s6e",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Préparer l’envoi",
+     "consigne": "Dernière étape avant de programmer. Réglez la campagne d’après le message de Claire et ce que vous savez du projet.",
+     "document": {
+      "de": "Claire Muller",
+      "objet": "Bon pour envoi, avec un test",
+      "texte": "Validé. Je voudrais savoir quel objet marche le mieux : « Soleil d’hiver llega a España » (A) ou « Cítricos y manzanilla para su escaparate de invierno » (B).\n\nNous avons 360 contacts autorisés : 150 épiceries fines, 90 salons de thé et 120 herboristeries. Coupe la liste en deux au hasard. Et ne change rien d’autre, sinon nous ne saurons pas ce qui a fait la différence."
+     },
+     "ecran": "Campagne : lancement Soleil d’hiver",
+     "bouton": "Programmer l’envoi",
+     "champs": [
+      {
+       "l": "Destinataires",
+       "o": [
+        "Contacts autorisés, hors désabonnés",
+        "Tous les contacts espagnols du CRM",
+        "Contacts autorisés et fichier acheté"
+       ],
+       "e": "360 contacts, et pas un de plus. C’est la règle vue mardi dernier."
+      },
+      {
+       "l": "Ce qui change entre A et B",
+       "o": [
+        "L’objet seulement",
+        "L’objet et le bouton",
+        "L’objet et l’heure d’envoi"
+       ],
+       "e": "Un test A/B ne modifie qu’un élément à la fois."
+      },
+      {
+       "l": "Nombre de contacts dans le groupe A",
+       "n": 180,
+       "tol": 0,
+       "e": "360 ÷ 2, répartis au hasard. Mettre les meilleurs clients d’un côté fausserait tout."
+      },
+      {
+       "l": "Date d’envoi",
+       "r": [
+        "6 octobre",
+        "06 10",
+        "six octobre",
+        "6 10"
+       ],
+       "e": "La date d’annonce fixée avec Inès."
+      },
+      {
+       "l": "Page du bouton",
+       "o": [
+        "Page produit en espagnol",
+        "Page d’accueil du site",
+        "Page produit en français"
+       ],
+       "e": "Le lecteur doit arriver exactement là où l’e-mail le lui a promis."
+      },
+      {
+       "l": "Indicateur pour choisir la meilleure version",
+       "o": [
+        "Le taux de clic, puis les commandes",
+        "Le taux d’ouverture seul",
+        "Le nombre d’e-mails délivrés"
+       ],
+       "e": "Certaines messageries chargent les images toutes seules et gonflent les ouvertures. Le clic est plus fiable, la commande plus encore."
+      }
+     ]
+    },
+    {
+     "id": "m9s6f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Relire les deux versions",
+     "travail": "m9-campagne",
+     "sujet": "e-mail de lancement en deux versions, française (pour validation) et espagnole d’Espagne (pour l’envoi) ; les deux langues sont normales, tes commentaires sont en français. Données exactes : écorces d’orange et de citron, camomille, verveine, sans caféine, non bio ; 5,60 € HT la boîte, minimum 12, port offert dès 50 boîtes tous produits confondus, livraisons à partir du 13 octobre. Compare les deux versions : chiffres identiques, adaptation naturelle, aucune allégation de santé, lien de désabonnement présent",
+     "criteres": {
+      "coherence": "Même message, mêmes chiffres",
+      "lecteur": "Intérêt pour la boutique",
+      "espagnol": "Espagnol naturel",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m9s6g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Adapter : mêmes faits, même action, autre façon de parler.",
+      "Test A/B : un seul élément change, les groupes sont tirés au hasard.",
+      "Un objet utile parle du client avant de parler de nous."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m9s7",
+   "jour": "Mardi",
+   "titre": "Et si personne ne répond ?",
+   "couleur": "bleu",
+   "gommette": "telephone",
+   "resume": "Construire la relance automatique, et garder une vraie conversation pour les cas qui le méritent.",
+   "etapes": [
+    {
+     "id": "m9s7r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m9s7m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 6
+    },
+    {
+     "id": "m9s7a",
+     "phase": "mission",
+     "type": "ordre",
+     "titre": "Le scénario, du premier e-mail à l’appel de Karim",
+     "consigne": "Remettez les étapes dans l’ordre. Demandez-vous à chaque fois : que sait-on du client à ce moment-là ?",
+     "items": [
+      "6 octobre : l’e-mail de lancement part, le contact entre dans le scénario",
+      "Attendre sept jours",
+      "Premier contrôle : ceux qui ont commandé ou se sont désabonnés sortent",
+      "Envoyer la relance à ceux qui restent",
+      "Attendre encore sept jours et refaire le même contrôle",
+      "Créer une tâche pour Karim : appeler ceux qui ont cliqué sans commander"
+     ],
+     "e": "Un contrôle a lieu avant chaque nouveau contact. Relancer un client qui a commandé hier abîme la confiance pour rien. Et l’appel, qui coûte du temps, est réservé à ceux qui ont montré un intérêt."
+    },
+    {
+     "id": "m9s7b",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Testez avant que le client ne le fasse",
+     "intro": "Un scénario se casse toujours sur les cas particuliers. Que doit-il se passer ?",
+     "q": [
+      {
+       "q": "Une boutique commande par téléphone, sans passer par le lien de l’e-mail. Quel est le risque dans le scénario de relance ?",
+       "o": [
+        "Elle peut recevoir une relance inutile",
+        "Elle ne reçoit plus aucun e-mail de Brumelle",
+        "Sa commande est comptée deux fois dans le CRM"
+       ],
+       "e": "Le scénario ne sait que ce que le CRM contient. Karim et l’ADV doivent enregistrer la commande le jour même."
+      },
+      {
+       "q": "Un contact clique sur « Darse de baja » trois jours après l’envoi. Que doit faire le scénario ?",
+       "o": [
+        "S’arrêter tout de suite pour ce contact",
+        "Lui envoyer la relance, déjà programmée",
+        "Lui demander sa raison dans un dernier e-mail"
+       ],
+       "e": "Un refus s’applique immédiatement, et à toutes nos campagnes, pas seulement à la prochaine."
+      },
+      {
+       "q": "Quand vous testez un scénario de sept jours, que faites-vous d’abord ?",
+       "o": [
+        "Je réduis le délai et j’utilise mes adresses de test",
+        "Je lance avec dix vrais clients et j’observe pendant sept jours",
+        "Je relis le schéma avec un collègue, puis je l’active pour tous"
+       ],
+       "e": "On vérifie chaque branche avec des adresses internes, puis on remet le vrai délai. Ce dernier point s’oublie facilement : notez-le."
+      },
+      {
+       "q": "Une relance automatique annonce une livraison cette semaine. La veille de l’envoi, la logistique signale un retard. Que faites-vous en premier ?",
+       "o": [
+        "Je mets la relance en pause",
+        "Je prépare un e-mail d’excuses",
+        "Je laisse partir, puis je corrige"
+       ],
+       "e": "Un scénario automatique continue même quand la réalité change. Savoir l’arrêter est aussi important que savoir le créer."
+      }
+     ]
+    },
+    {
+     "id": "m9s7c",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "La relance qui apporte quelque chose",
+     "travail": "m9-relance",
+     "nom": "Projet final : e-mail de relance en espagnol",
+     "consigne": "Écrivez en espagnol l’e-mail du 13 octobre, pour les boutiques qui n’ont pas commandé. Interdiction d’écrire « le recordamos que… » : la relance doit ajouter une information ou lever un frein. De 60 à 110 mots.",
+     "aide": "Freins entendus par Karim : « je n’ai pas eu le temps de goûter », « je ne sais pas où la placer », « le port coûte cher si je prends peu de boîtes ». Choisissez-en un seul.",
+     "min": 60,
+     "max": 110,
+     "verifs": [
+      "Un seul frein, une seule réponse",
+      "Un ton qui ne reproche rien",
+      "Une information exacte et utile",
+      "Un bouton ou une question simple",
+      "Le lien de désabonnement"
+     ],
+     "depart": "Asunto: \n\nHola, [nombre]:\n\n",
+     "modele": "Asunto: ¿Solo 12 cajas de Soleil d’hiver? Combínelas y ahórrese los portes\n\nHola, [nombre]:\n\nEs razonable empezar con pocas cajas cuando se prueba una novedad. El inconveniente suelen ser los portes.\n\nUna idea sencilla: añada Soleil d’hiver a su próximo pedido habitual. A partir de 50 cajas, sumando todas nuestras infusiones, el envío es gratuito. Las primeras entregas llegan esta semana.\n\n¿Le preparamos una propuesta con sus productos de siempre? Responda a este correo con las cantidades y la recibirá en un día laborable.\n\nUn saludo,\n\nBrumelle, infusiones, cerca de Estrasburgo (Francia). Darse de baja"
+    },
+    {
+     "id": "m9s7d",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Carmen appelle de Séville",
+     "travail": "m9-appel-carmen",
+     "nom": "Projet final : appel d’une cliente hésitante",
+     "qui": "Carmen, Herboristería Sol",
+     "ton": 1.12,
+     "debit": 0.95,
+     "intro": "Carmen parle bien français. Elle a cliqué, mais elle n’a pas commandé. Votre bloc-notes vous servira pour le CRM.",
+     "tours": [
+      {
+       "dit": "Bonjour, c’est Carmen, de Séville. J’ai reçu votre infusion. Elle est bonne, mais je peux dire à mes clients qu’elle aide à dormir ?",
+       "o": [
+        "Je vous le déconseille : nous n’annonçons aucun effet. Parlez plutôt du goût et du moment.",
+        "Oui, la camomille est connue pour cela, vos clients le savent déjà très bien, je pense.",
+        "Sur l’étiquette, non, mais de vive voix, en boutique, vous pouvez le dire sans problème."
+       ],
+       "e": "Une réponse nette et une solution. Une allégation reste une allégation, même à l’oral dans une boutique."
+      },
+      {
+       "dit": "Je comprends. Le problème, c’est que mes clients préfèrent les plantes seules.",
+       "o": [
+        "Merci, c’est utile. Vous pensez que quelques clients chercheraient un petit cadeau ?",
+        "C’est dommage, cette infusion a pourtant beaucoup de succès dans les autres boutiques.",
+        "Dans ce cas, je vous propose de doubler les échantillons pour les convaincre."
+       ],
+       "e": "On accepte l’objection, puis on vérifie une autre utilité. Inventer un succès ailleurs serait malhonnête, et facile à vérifier."
+      },
+      {
+       "dit": "Pour Noël, peut-être. J’en prendrais dix boîtes, pour essayer.",
+       "o": [
+        "Le minimum est de 12 boîtes. Je peux les ajouter à votre commande de verveine ?",
+        "Dix boîtes, c’est noté. Je m’arrange avec la logistique pour le minimum.",
+        "Le minimum est de 12 boîtes, malheureusement je ne peux rien faire d’autre pour vous."
+       ],
+       "e": "La règle, puis un chemin. En regroupant avec sa commande habituelle, elle peut aussi atteindre les 50 boîtes et la livraison offerte."
+      },
+      {
+       "dit": "D’accord : douze, avec quarante boîtes de verveine. Et vous me faites dix pour cent ?",
+       "o": [
+        "Avec 52 boîtes, la livraison est offerte. Pour une remise, je dois demander à Claire.",
+        "Pour une première commande, je peux vous faire 5 %, mais n’en parlez à personne.",
+        "Non, désolée, nous ne faisons jamais aucune remise, même à nos clients les plus anciens."
+       ],
+       "e": "12 + 40 = 52. Vous donnez l’avantage réel, et vous respectez la règle : aucune remise sans Claire."
+      },
+      {
+       "dit": "La livraison offerte, ça me suffit. Merci !",
+       "o": [
+        "Parfait. Je vous confirme les 52 boîtes par e-mail cet après-midi. Bonne journée, Carmen !",
+        "Parfait. Vous recevrez tout cela très bientôt, je pense. Bonne journée, Carmen !",
+        "Parfait. Pensez à refaire la commande sur notre page, c’est plus simple. Bonne journée, Carmen !"
+       ],
+       "e": "Vous confirmez la quantité, le canal et le moment. Une commande prise au téléphone ne se renvoie pas au client."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Boîtes de Soleil d’hiver",
+       "r": [
+        "12",
+        "douze"
+       ],
+       "e": "Le minimum de commande."
+      },
+      {
+       "l": "Boîtes au total",
+       "r": [
+        "52",
+        "cinquante deux"
+       ],
+       "e": "12 + 40 boîtes de verveine-menthe."
+      },
+      {
+       "l": "Livraison",
+       "o": [
+        "Offerte",
+        "À la charge de la cliente",
+        "À négocier"
+       ],
+       "e": "Offerte dès 50 boîtes."
+      },
+      {
+       "l": "À noter dans le CRM",
+       "o": [
+        "Ses clients préfèrent les plantes seules",
+        "Ses clients demandent plus d’échantillons",
+        "Ses clients trouvent le prix trop élevé"
+       ],
+       "e": "Cette remarque vous aidera à comprendre les résultats de demain."
+      }
+     ]
+    },
+    {
+     "id": "m9s7e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "La relance est-elle utile ?",
+     "travail": "m9-relance",
+     "sujet": "court e-mail de relance en ESPAGNOL D’ESPAGNE à des boutiques clientes qui n’ont pas commandé l’infusion Soleil d’hiver ; commentaires en français. Il doit lever un seul frein (dégustation, emplacement en boutique ou frais de port). Données exactes : minimum 12 boîtes, port offert dès 50 boîtes tous produits confondus, premières livraisons le 13 octobre, aucune remise annoncée",
+     "criteres": {
+      "utilite": "Une vraie information",
+      "ton": "Ton sans reproche",
+      "exactitude": "Exactitude",
+      "espagnol": "Espagnol naturel"
+     }
+    },
+    {
+     "id": "m9s7f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Avant chaque nouvel envoi automatique, le scénario vérifie : a-t-il commandé, s’est-il désabonné ?",
+      "Une bonne relance lève un frein ; elle ne répète pas le premier message.",
+      "Un scénario ne connaît que ce qui est saisi dans le CRM."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m9s8",
+   "jour": "Mercredi",
+   "titre": "48 sur 60 : échec ou réussite ?",
+   "couleur": "orange",
+   "gommette": "etoile",
+   "resume": "Nous sommes le 17 novembre. Les résultats sont là, et ils ne sont ni bons ni mauvais.",
+   "etapes": [
+    {
+     "id": "m9s8r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m9s8a",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Le tableau de bord du 17 novembre",
+     "consigne": "Six semaines ont passé. Voici les résultats de la campagne, par type de client et par version de l’e-mail. Les commandes comprennent celles prises sur la page et par téléphone. Dépenses réelles : 2 310 €, car Karim a économisé sur ses trajets. Marge : 3 € par boîte.",
+     "fichier": "resultats-soleil-hiver.csv",
+     "colonnes": [
+      "Type de client",
+      "Version",
+      "Envoyés",
+      "Délivrés",
+      "Ouvertures",
+      "Clics",
+      "Commandes",
+      "Boîtes",
+      "Désabonnements"
+     ],
+     "lignes": [
+      [
+       "Épicerie fine",
+       "A",
+       "75",
+       "72",
+       "31",
+       "11",
+       "11",
+       "286",
+       "1"
+      ],
+      [
+       "Épicerie fine",
+       "B",
+       "75",
+       "72",
+       "41",
+       "15",
+       "12",
+       "312",
+       "1"
+      ],
+      [
+       "Salon de thé",
+       "A",
+       "45",
+       "43",
+       "19",
+       "7",
+       "8",
+       "160",
+       "0"
+      ],
+      [
+       "Salon de thé",
+       "B",
+       "45",
+       "44",
+       "24",
+       "10",
+       "10",
+       "200",
+       "1"
+      ],
+      [
+       "Herboristerie",
+       "A",
+       "60",
+       "59",
+       "21",
+       "4",
+       "3",
+       "42",
+       "3"
+      ],
+      [
+       "Herboristerie",
+       "B",
+       "60",
+       "58",
+       "26",
+       "5",
+       "4",
+       "56",
+       "2"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Taux de délivrabilité",
+       "r": 96.7,
+       "tol": 0.2,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 103.4,
+         "m": "Le rapport est inversé. Un taux de délivrabilité ne peut pas dépasser 100 %."
+        }
+       ],
+       "e": "348 e-mails délivrés ÷ 360 envoyés. Les 12 adresses en erreur sont à vérifier dans le CRM."
+      },
+      {
+       "l": "Taux de clic, sur les e-mails délivrés",
+       "r": 14.9,
+       "tol": 0.2,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 32.1,
+         "m": "Vous avez divisé par les ouvertures : c’est le taux de réactivité. Ici, la base est le nombre d’e-mails délivrés."
+        },
+        {
+         "v": 14.4,
+         "m": "Vous avez divisé par les envois. Un e-mail jamais arrivé ne peut pas être cliqué."
+        }
+       ],
+       "e": "52 ÷ 348 × 100 = 14,9 %."
+      },
+      {
+       "l": "Part de l’objectif de 60 commandes atteinte",
+       "r": 80,
+       "tol": 0.2,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 125,
+         "m": "Vous avez divisé l’objectif par le résultat. C’est l’inverse."
+        }
+       ],
+       "e": "48 ÷ 60. Il manque 12 commandes."
+      },
+      {
+       "l": "Salons de thé : commandes pour 100 contacts",
+       "r": 20,
+       "tol": 0.2,
+       "pieges": [
+        {
+         "v": 20.7,
+         "m": "Vous avez divisé par les e-mails délivrés. La question porte sur tous les contacts du segment."
+        }
+       ],
+       "e": "18 commandes pour 90 contacts. Épiceries fines : 23 pour 150, soit 15,3. Herboristeries : 7 pour 120, soit 5,8."
+      },
+      {
+       "l": "Chiffre d’affaires HT",
+       "r": 5913.6,
+       "tol": 1,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 3168,
+         "m": "C’est la marge. Pour le chiffre d’affaires, utilisez le prix de vente : 5,60 €."
+        }
+       ],
+       "e": "1 056 boîtes × 5,60 €."
+      },
+      {
+       "l": "Marge restante, une fois les dépenses déduites",
+       "r": 858,
+       "tol": 1,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 768,
+         "m": "Vous avez utilisé le budget prévu, 2 400 €. Les dépenses réelles sont de 2 310 €."
+        },
+        {
+         "v": 3603.6,
+         "m": "Vous êtes partie du chiffre d’affaires. Il faut d’abord retirer le coût des boîtes : prenez la marge."
+        }
+       ],
+       "e": "1 056 × 3 − 2 310 = 858 €, avant transport et temps de travail. La campagne est remboursée, sans plus."
+      }
+     ]
+    },
+    {
+     "id": "m9s8c",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Que peut-on conclure ?",
+     "document": {
+      "de": "Tableau de bord",
+      "objet": "Soleil d’hiver, résultats au 17 novembre",
+      "texte": "Objet A : 174 e-mails délivrés, 71 ouvertures (40,8 %), 22 clics.\nObjet B : 174 e-mails délivrés, 91 ouvertures (52,3 %), 30 clics.\n\nCommandes par semaine : 14, 11, 9, 8, 4, 2.\n\nDésabonnements : 8, dont 5 herboristeries.\n\nStock : 1 600 boîtes préparées, 1 056 vendues."
+     },
+     "q": [
+      {
+       "q": "L’objet B a obtenu plus de clics que l’objet A. Que dites-vous à Claire ?",
+       "o": [
+        "B semble meilleur ; à confirmer au prochain envoi",
+        "B est meilleur, ses 30 clics suffisent à le prouver",
+        "On ne peut rien dire, les groupes sont trop petits"
+       ],
+       "e": "Huit clics d’écart, avec 174 contacts par groupe : c’est un indice, pas une preuve. On garde B comme point de départ et on refait un test."
+      },
+      {
+       "q": "Les commandes passent de 14 la première semaine à 2 la dernière. Quelle est la lecture la plus prudente ?",
+       "o": [
+        "L’effet du lancement s’épuise, comme souvent",
+        "Le produit a déjà cessé de plaire aux boutiques",
+        "La relance du 13 octobre a fait fuir les clients"
+       ],
+       "e": "Les plus intéressés répondent d’abord. Pour savoir si le produit plaît, il faut regarder les réassorts, pas les premières commandes."
+      },
+      {
+       "q": "Cinq désabonnements sur huit viennent des herboristeries. Que recommandez-vous ?",
+       "o": [
+        "Leur écrire moins souvent, sur les plantes seules",
+        "Les supprimer définitivement de notre CRM",
+        "Leur envoyer une remise pour les faire revenir vite"
+       ],
+       "e": "Le segment n’est pas mauvais : ce message ne lui convenait pas. Carmen vous l’avait dit au téléphone."
+      },
+      {
+       "q": "Il reste 544 boîtes. Que proposez-vous en premier à Claire ?",
+       "o": [
+        "Un réassort chez les boutiques qui ont déjà commandé",
+        "Une remise de 30 % pour vider le stock avant Noël",
+        "Une nouvelle production, pour ne pas manquer en janvier"
+       ],
+       "e": "La saison des cadeaux dure jusqu’au 6 janvier. On commence par ceux pour qui le produit marche, sans casser le prix."
+      }
+     ]
+    },
+    {
+     "id": "m9s8b",
+     "phase": "mission",
+     "type": "info",
+     "titre": "Écrire un bilan qui n’accuse ni ne maquille",
+     "texte": [
+      "Quarante-huit commandes sur soixante. Un débutant choisit entre deux textes : celui qui s’excuse et celui qui se félicite. ==Un bon bilan aide à décider la suite.==",
+      "## Quatre temps",
+      "- **Le résultat face à l’objectif**, dès la première ligne, sans adjectif.\n- **Ce qui explique l’écart** : comparez les segments avant de chercher un coupable.\n- **Ce que nous ne pouvons pas conclure.**\n- **La décision proposée**, avec un responsable et une date.",
+      "## Le piège des échantillons",
+      "Parmi les 130 contacts qui ont reçu un échantillon, 34 ont commandé, soit 26,2 %. Parmi les 230 autres, 14 seulement, soit 6,1 %. L’échantillon multiplie-t-il les commandes par quatre ? Peut-être. Mais souvenez-vous : ==nous l’avons envoyé à nos clients les plus récents==, ceux qui commandent déjà le plus. Une partie de l’écart vient sûrement d’eux, pas du sachet.",
+      "Cela s’appelle un [[biais de sélection|les deux groupes étaient déjà différents avant l’action]]. Pour trancher, il faudrait tirer au sort qui reçoit un échantillon.",
+      "> À éviter : « Les échantillons ont multiplié les ventes par quatre. »\n> Mieux : « Les clients qui ont reçu un échantillon ont commandé quatre fois plus souvent. Comme ils étaient déjà les plus actifs, je propose un test au hasard. »"
+     ]
+    },
+    {
+     "id": "m9s8d",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Le bilan pour Claire",
+     "travail": "m9-analyse",
+     "nom": "Projet final : bilan de campagne et recommandations",
+     "consigne": "Claire doit décider aujourd’hui de la suite. Écrivez le bilan : résultat, explication, limite, décision. De 160 à 260 mots.",
+     "aide": "48 commandes sur 60 (80 %). 1 056 boîtes sur 1 440, soit 22 par commande au lieu de 24. CA : 5 913,60 € HT. Dépenses : 2 310 €. Marge restante : 858 €, hors transport et temps. Commandes pour 100 contacts : salons de thé 20, épiceries fines 15,3, herboristeries 5,8. Stock : 544 boîtes.",
+     "amorces": [
+      "L’écart s’explique surtout par…",
+      "Nous ne pouvons pas conclure que…",
+      "Je propose trois décisions :"
+     ],
+     "min": 160,
+     "max": 260,
+     "verifs": [
+      "Résultat et objectif dans la première phrase",
+      "Une comparaison entre segments",
+      "La marge, pas seulement le chiffre d’affaires",
+      "Une limite clairement écrite",
+      "Des décisions avec un responsable ou une date"
+     ],
+     "depart": "Objet : \n\nBonjour Claire,\n\n",
+     "modele": "Objet : Soleil d’hiver en Espagne : 48 commandes sur 60, campagne remboursée\n\nBonjour Claire,\n\nLa campagne a généré 48 commandes, soit 80 % de l’objectif, et 1 056 boîtes pour 5 913,60 € HT. Après 2 310 € de dépenses, il reste 858 € de marge, sans compter le transport ni notre temps.\n\nLe point faible, ce sont les herboristeries : 5,8 commandes pour 100 contacts, contre 20 pour les salons de thé et 15,3 pour les épiceries fines. Leurs clients cherchent des plantes seules, Carmen me l’a confirmé. Les commandes sont aussi un peu plus petites que prévu : 22 boîtes au lieu de 24.\n\nLes clients qui ont reçu un échantillon ont commandé quatre fois plus souvent. Attention : c’étaient déjà nos clients les plus actifs. Nous ne pouvons donc pas attribuer tout l’écart aux échantillons.\n\nJe propose trois décisions :\n\nD’abord, contacter avant le 28 novembre les boutiques qui ont commandé, pour proposer un réassort jusqu’aux Rois. Il reste 544 boîtes. Karim appelle les dix plus grosses, j’écris aux autres.\n\nEnsuite, arrêter Soleil d’hiver auprès des herboristeries et leur présenter plutôt des plantes seules quand nous en aurons.\n\nEnfin, l’an prochain, tirer au sort qui reçoit un échantillon, pour mesurer son véritable effet.\n\nEs-tu d’accord pour que je lance le réassort dès demain ?"
+    },
+    {
+     "id": "m9s8e",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Le bilan permet-il de décider ?",
+     "travail": "m9-analyse",
+     "sujet": "bilan de campagne pour une responsable. Données exactes : objectif 60 commandes et 1 440 boîtes ; résultat 48 commandes (80 %), 1 056 boîtes, 22 par commande, 5 913,60 € HT ; dépenses 2 310 € ; marge restante 858 €, hors transport et temps ; commandes pour 100 contacts : salons de thé 20, épiceries fines 15,3, herboristeries 5,8 ; échantillons : 26,2 % contre 6,1 %, mais envoyés aux clients déjà les plus actifs ; objet B 30 clics, objet A 22 ; stock restant 544 boîtes. Signale toute conclusion trop forte",
+     "criteres": {
+      "exactitude": "Chiffres exacts",
+      "analyse": "Explication de l’écart",
+      "prudence": "Limites reconnues",
+      "decision": "Décisions concrètes"
+     }
+    },
+    {
+     "id": "m9s8f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Un bilan : résultat face à l’objectif, explication, limite, décision.",
+      "Comparer deux groupes déjà différents au départ ne prouve rien : c’est le biais de sélection.",
+      "Une moyenne cache souvent un segment qui réussit et un autre qui échoue."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m9s9",
+   "jour": "Jeudi",
+   "titre": "Dix minutes face à Claire",
+   "couleur": "rose",
+   "gommette": "bulle",
+   "resume": "Présenter votre projet à l’oral, tenir face aux questions, puis le raconter honnêtement dans votre portfolio.",
+   "etapes": [
+    {
+     "id": "m9s9r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m9s9b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Trois minutes pour faire décider",
+     "texte": [
+      "Claire vous donne dix minutes : ==trois pour présenter, sept pour les questions==. En France, les questions sont souvent directes, parfois dès la deuxième phrase. Ce n’est pas forcément un désaccord : on teste votre raisonnement.",
+      "## Un fil simple",
+      "- **La décision attendue** : « Je vous demande de valider le réassort. »\n- **Le résultat** : un chiffre, face à l’objectif.\n- **L’explication** : une comparaison, une limite.\n- **La suite** : qui, quoi, quand.",
+      "## Répondre à une question difficile",
+      "- **Vous savez** : répondez d’abord, expliquez ensuite. « Oui, il reste 858 €. Voici le calcul. »\n- **Vous ne savez pas** : « Je n’ai pas ce chiffre. Je vous l’envoie avant 16 h. »\n- **On vous attaque** : reprenez le fait, pas le ton. « C’est vrai, il manque douze commandes. »",
+      "> Pour gagner du temps sans réciter : « Bonne question. Il y a deux choses : le résultat, et ce qu’il nous apprend. »",
+      "Préparez cinq mots-clés, pas un texte. Votre accent ne gêne personne ; un texte lu fatigue tout le monde."
+     ]
+    },
+    {
+     "id": "m9s9a",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "Les diapositives de dernière minute",
+     "consigne": "Un collègue a préparé vos diapositives à partir d’un résumé fait par une IA. La réunion commence dans dix minutes. Touchez les six passages faux ou trop affirmatifs.",
+     "document": {
+      "de": "Votre bilan",
+      "objet": "Chiffres vérifiés",
+      "texte": "48 commandes sur un objectif de 60. 1 056 boîtes, 5 913,60 € HT. Dépenses : 2 310 €, marge restante : 858 €.\n\nSalons de thé : 20 commandes pour 100 contacts. Épiceries fines : 15,3. Herboristeries : 5,8.\n\nObjet B : 30 clics. Objet A : 22 clics. Échantillons envoyés aux clients les plus récents. Réassort proposé aux boutiques qui ont commandé."
+     },
+     "texte": "Diapositive 1. Résultat : 48 commandes, soit {{125 %|80 %|48 ÷ 60. Le résumé a divisé l’objectif par le résultat.}} de l’objectif.\n\nDiapositive 2. La campagne a rapporté {{5 913,60 € de bénéfice|5 913,60 € de chiffre d’affaires HT|Le chiffre d’affaires n’est pas un bénéfice. Après le coût des boîtes et les dépenses, il reste 858 €.}} pour 2 310 € de dépenses.\n\nDiapositive 3. Les salons de thé sont les plus réactifs, avec 20 commandes pour 100 contacts. Les herboristeries {{n’aiment pas nos infusions|ont peu commandé ce produit|Elles achètent d’autres infusions chez nous. Les données portent sur un seul produit.}}.\n\nDiapositive 4. Les échantillons {{ont multiplié les ventes par quatre|sont associés à plus de commandes|Ils ont été envoyés aux clients déjà les plus actifs. On constate un lien, on ne prouve pas une cause.}}.\n\nDiapositive 5. Le test d’objet {{prouve que B est meilleur|donne un avantage provisoire à B|Huit clics d’écart entre deux petits groupes : un indice à confirmer.}}.\n\nDiapositive 6. Prochaine étape : {{relancer tous les contacts|proposer un réassort aux clients livrés|La recommandation vise ceux qui ont commandé. Tout relancer ajouterait surtout des désabonnements.}} avant le 28 novembre."
+    },
+    {
+     "id": "m9s9c",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Votre présentation, en trois minutes",
+     "consigne": "Préparez une carte avec cinq mots-clés, puis présentez votre projet à Claire et à Paul en deux à trois minutes. Faites une première prise, écoutez-la, choisissez un seul point à améliorer et recommencez.",
+     "modele": "Bonjour à tous les deux. Je vous demande aujourd’hui de valider un réassort de Soleil d’hiver en Espagne. Notre objectif était de soixante commandes. Nous en avons obtenu quarante-huit, soit quatre-vingts pour cent. La campagne est remboursée : il reste huit cent cinquante-huit euros de marge, sans compter le transport ni notre temps. Pourquoi cet écart ? Les herboristeries ont très peu commandé, alors que les salons de thé et les épiceries fines ont bien mieux répondu. C’était un test, et il nous apprend quelque chose : ce produit intéresse surtout les boutiques qui cherchent un petit cadeau de saison. Une limite : nous avons envoyé les échantillons à nos meilleurs clients. Je ne peux donc pas affirmer qu’ils expliquent tout. Je propose trois choses. Un réassort avant le vingt-huit novembre pour les boutiques qui ont déjà commandé. Un autre message pour les herboristeries. Et un vrai test des échantillons l’an prochain. Karim appellerait dix clients, j’écrirais aux autres. Êtes-vous d’accord pour commencer demain ?",
+     "grille": [
+      "J’ai annoncé la décision attendue dès le début",
+      "J’ai donné le résultat face à l’objectif",
+      "J’ai reconnu une limite sans m’excuser",
+      "J’ai terminé par une question précise",
+      "J’ai parlé avec des mots-clés, sans lire"
+     ]
+    },
+    {
+     "id": "m9s9d",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Les questions",
+     "travail": "m9-questions",
+     "nom": "Projet final : répondre aux questions de la direction",
+     "qui": "Claire Muller et Paul Weiss",
+     "ton": 0.98,
+     "debit": 1,
+     "intro": "La réunion se fait à distance. Répondez à voix haute avant de regarder les options.",
+     "tours": [
+      {
+       "dit": "Merci. Soyons directs : tu as raté ton objectif, non ?",
+       "o": [
+        "Oui, il manque douze commandes. Mais la campagne est remboursée, et je sais où se trouve l’écart.",
+        "Pas vraiment. L’objectif était très ambitieux pour un tout premier lancement en Espagne, je trouve.",
+        "Oui, je suis désolée. J’aurais dû mieux préparer la campagne avec Karim et surveiller les résultats."
+       ],
+       "e": "Vous reconnaissez le fait, puis vous apportez l’information utile. Ni excuse ni défense."
+      },
+      {
+       "dit": "Ici Paul. Votre marge de 858 euros, elle comprend les livraisons ?",
+       "o": [
+        "Non, ni les livraisons ni notre temps. Pouvez-vous me donner le coût réel du transport ?",
+        "Je crois que oui, puisque presque toutes les commandes dépassent le minimum demandé.",
+        "Non, mais même avec le transport, nous restons bénéficiaires, c’est absolument certain."
+       ],
+       "e": "Vous êtes exacte et vous demandez la donnée qui manque. Rien, dans vos chiffres, ne permet d’affirmer le contraire."
+      },
+      {
+       "dit": "C’est Claire. Pourquoi ne pas envoyer des échantillons à tout le monde, si cela marche si bien ?",
+       "o": [
+        "Parce que nous les avons envoyés à nos meilleurs clients. Je propose d’abord un test au hasard.",
+        "Parce que le budget est épuisé, mais ce serait effectivement la meilleure idée pour la suite.",
+        "Bonne idée. Avec 360 envois, nous aurions sûrement dépassé les 60 commandes dès octobre."
+       ],
+       "e": "Le biais de sélection, expliqué sans le nommer. C’est souvent plus convaincant que le terme technique."
+      },
+      {
+       "dit": "Et les hôtels ? Karim m’en parle tous les jours.",
+       "o": [
+        "Je propose de les contacter début décembre : l’Hotel Brisa choisit sa carte en janvier.",
+        "Je préfère les oublier pour ce produit : ils n’achètent presque rien chez nous pendant l’automne.",
+        "Karim a raison, nous aurions dû commencer par eux dès le mois de septembre."
+       ],
+       "e": "Vous restez cohérente avec votre analyse du premier jour, et vous donnez une place à l’idée de Karim."
+      },
+      {
+       "dit": "Bon. Validé pour le réassort. Qu’est-ce que tu ferais autrement ?",
+       "o": [
+        "Je testerais trente herboristeries avant d’en contacter cent vingt.",
+        "Rien d’important : le plan était bon, c’est surtout le marché qui a surpris.",
+        "Je demanderais un budget plus élevé et une équipe plus nombreuse dès le début."
+       ],
+       "e": "Une leçon précise, tirée des données, et sous votre contrôle. La même question revient souvent en entretien d’embauche."
+      }
+     ]
+    },
+    {
+     "id": "m9s9e",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Une directrice plus coriace",
+     "situation": "Tu es la directrice générale de Brumelle, exigeante et pressée. Je te présente le bilan du lancement de l’infusion Soleil d’hiver en Espagne : 48 commandes sur 60, 1 056 boîtes, 5 913,60 € HT, 2 310 € de dépenses, 858 € de marge restante hors transport et temps. Je demande ton accord pour un réassort auprès des boutiques déjà clientes. Laisse-moi présenter, puis pose cinq questions courtes, une par une, dont une sur un chiffre que je n’ai pas. Vérifie que je ne l’invente pas."
+    },
+    {
+     "id": "m9s9f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "La présentation du projet dans votre portfolio",
+     "travail": "m9-portfolio",
+     "nom": "Projet final : présentation pour le portfolio",
+     "consigne": "Un recruteur passera peut-être quarante secondes sur votre portfolio. Présentez le projet et ==dites clairement qu’il s’agit d’une simulation de formation==. Parlez de vos décisions, pas de tous vos documents. De 100 à 170 mots.",
+     "aide": "Brumelle, ses clients et les résultats sont fictifs. En revanche, vos analyses, vos textes et vos choix sont bien votre travail. Si une IA vous a aidée à corriger, dites-le simplement.",
+     "min": 100,
+     "max": 170,
+     "verifs": [
+      "La simulation est annoncée dans les deux premières phrases",
+      "Mes décisions sont visibles",
+      "Aucun résultat présenté comme réel",
+      "Le rôle de l’IA est honnête",
+      "Une phrase dit ce que je sais faire maintenant"
+     ],
+     "depart": "Projet : \n\nContexte : \n\nMon travail : \n\nCe que j’en retiens : ",
+     "modele": "Projet : lancement d’une infusion de saison en Espagne, plan et campagne bilingue (simulation de formation)\n\nContexte : l’entreprise Brumelle, ses clients et tous les résultats chiffrés sont fictifs. Aucune campagne n’a été envoyée.\n\nMon travail : j’ai nettoyé et analysé un fichier de ventes, choisi deux cibles, justifié un budget, puis rédigé la page produit et les e-mails en espagnol et en français. J’ai ensuite interprété des résultats inférieurs à l’objectif et recommandé une suite. Les données m’ont été fournies par le parcours. Une IA a commenté mes premières versions ; les choix et les textes finaux sont les miens.\n\nCe que j’en retiens : un gros client n’est pas toujours la bonne cible, et un bon chiffre peut cacher un biais. Je sais expliquer un choix avec des données simples, dans les deux langues. Il me reste à le faire avec de vrais clients."
+    },
+    {
+     "id": "m9s9g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "On commence par la décision attendue, puis le résultat, l’explication et la suite.",
+      "Quand on ne sait pas : on le dit, et on donne l’heure de la réponse.",
+      "Dans le portfolio, la simulation s’annonce dès le début."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m9s10",
+   "jour": "Vendredi",
+   "titre": "Et maintenant, dix-huit mois",
+   "couleur": "jaune",
+   "gommette": "maison",
+   "resume": "Un chemin réaliste, du premier poste commercial au marketing CRM, avec un plan B.",
+   "etapes": [
+    {
+     "id": "m9s10r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m9s10m",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Le grand mélange",
+     "n": 8
+    },
+    {
+     "id": "m9s10a",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "De l’ADV au CRM : ce qui est vrai",
+     "texte": [
+      "Commençons par le moins agréable. La plupart des annonces de chargée de CRM demandent ==au moins un an d’expérience, souvent deux ou trois==, un bac + 3 à bac + 5 et la pratique d’un outil. Des postes ouverts aux débutants existent, mais beaucoup sont des stages ou des alternances. L’anglais est parfois exigé, parfois absent de l’annonce.",
+      "La bonne nouvelle : une assistante commerciale travaille chaque jour avec les données clients. ==C’est une vraie porte d’entrée, pas une promotion automatique.==",
+      "## Trois étapes",
+      "- **Mois 1 à 6** : décrocher un poste d’assistante commerciale ou ADV bilingue, puis devenir fiable.\n- **Mois 7 à 12** : proposer une petite mission utile, comme nettoyer un fichier, préparer un segment ou relire une campagne espagnole.\n- **Mois 13 à 18** : candidater, en interne ou ailleurs, avec deux exemples réels.",
+      "## Trois appuis en France",
+      "- **L’entretien de parcours professionnel** : prévu dans l’année qui suit l’embauche, il porte sur votre évolution. Ce n’est pas une évaluation de votre travail.\n- **Le conseil en évolution professionnelle** : gratuit, utile pour vérifier un projet ou une formation.\n- **L’alternance** : elle ouvre des postes juniors, mais suppose une formation, souvent un salaire plus bas et une limite d’âge selon le contrat. Avec un titre de séjour, vérifiez d’abord les conditions.",
+      "> « Je veux faire du CRM » n’est pas un plan. « D’ici juin, je propose à ma responsable de nettoyer les fiches de cent clients espagnols » en est un.",
+      "Si la première recherche prend quatre mois au lieu de deux, le plan se décale. Il n’échoue pas."
+     ]
+    },
+    {
+     "id": "m9s10b",
+     "phase": "mission",
+     "type": "tri",
+     "titre": "Plan solide ou beau discours ?",
+     "consigne": "Ces phrases viennent de plans rédigés par des candidates. Lesquelles tiennent la route ?",
+     "cats": [
+      "Vérifiable et réaliste",
+      "À reformuler",
+      "Malhonnête"
+     ],
+     "items": [
+      {
+       "t": "« D’ici fin mars, j’envoie quatre candidatures ciblées par semaine et je relance après dix jours. »",
+       "c": 0,
+       "e": "Une action, un rythme, une date. Même sans réponse, vous saurez si vous l’avez fait."
+      },
+      {
+       "t": "« Je deviens experte CRM en six mois. »",
+       "c": 1,
+       "e": "Rien ne permet de le mesurer, et le délai n’est pas crédible. Quelle tâche saurez-vous faire seule ?"
+      },
+      {
+       "t": "« J’indique sur mon CV six mois d’expérience chez Brumelle. »",
+       "c": 2,
+       "e": "Brumelle est fictive. La ligne juste : « Projet de formation, simulation ». Une simple vérification suffirait à fermer la porte."
+      },
+      {
+       "t": "« Au neuvième mois, je propose un nettoyage de fichier que je peux mener en deux heures par semaine. »",
+       "c": 0,
+       "e": "La mission est petite, utile, et elle ne gêne pas le travail principal."
+      },
+      {
+       "t": "« Je vais améliorer mon anglais. »",
+       "c": 1,
+       "e": "Bonne intention, aucun repère. Mieux : « lire une annonce et me présenter en deux minutes d’ici juin »."
+      },
+      {
+       "t": "« Je dis en entretien que ma campagne a rapporté 5 900 €. »",
+       "c": 2,
+       "e": "Ces résultats sont inventés pour l’exercice. Vous pouvez en revanche montrer comment vous les avez analysés."
+      },
+      {
+       "t": "« Au quinzième mois, sans piste interne, je candidate à dix postes d’assistante marketing ou CRM. »",
+       "c": 0,
+       "e": "Un délai, un nombre, et une solution qui ne dépend pas de votre employeur."
+      }
+     ]
+    },
+    {
+     "id": "m9s10c",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Votre plan sur dix-huit mois",
+     "travail": "m9-plan-18-mois",
+     "nom": "Mon projet professionnel sur 18 mois",
+     "consigne": "Cette fois, il s’agit de vous, pas de Brumelle. Écrivez un plan que vous pourrez relire dans six mois. Restez honnête sur ce qui vous manque, et n’indiquez aucune information que vous ne voudriez pas copier dans une IA. De 220 à 350 mots.",
+     "aide": "Votre base : une formation en marketing, l’espagnol, une expérience courte en création de contenu, vingt-quatre semaines d’entraînement. Prévoyez un repère vérifiable par étape et un plan B.",
+     "amorces": [
+      "Je saurai que cette étape est réussie quand…",
+      "Ce qui me manque aujourd’hui :",
+      "Si je n’ai pas trouvé au bout de quatre mois,…"
+     ],
+     "min": 220,
+     "max": 350,
+     "verifs": [
+      "Une première étape réaliste",
+      "Au moins un repère mesurable par étape",
+      "Mes lacunes, avec une action pour chacune",
+      "Un plan B daté",
+      "Une action à faire cette semaine"
+     ],
+     "depart": "MON PLAN SUR 18 MOIS\n\nMon point de départ : \n\nMois 1 à 6 : \n\nMois 7 à 12 : \n\nMois 13 à 18 : \n\nCe qui me manque : \n\nMon plan B : \n\nCette semaine : ",
+     "modele": "MON PLAN SUR 18 MOIS\n\nMon point de départ : j’ai étudié le marketing, je parle espagnol et j’ai créé des contenus pendant six mois. Je n’ai pas encore d’expérience commerciale en France. Mes projets d’entraînement montrent ma méthode, pas une expérience professionnelle.\n\nMois 1 à 6 : je cherche un poste d’assistante commerciale ou ADV bilingue. J’envoie quatre candidatures ciblées par semaine et je relance après dix jours. Une fois en poste, mon but est simple : des commandes sans erreur et des clients prévenus à temps. Je saurai que cette étape est réussie quand ma période d’essai sera validée et que je suivrai mes clients sans aide quotidienne.\n\nMois 7 à 12 : j’observe comment l’entreprise utilise son fichier clients. Je propose une petite mission, deux heures par semaine au plus : nettoyer les fiches espagnoles ou relire une campagne. J’en parle pendant mon entretien de parcours professionnel. Mon repère : une mission terminée, avec un résultat que je peux expliquer.\n\nMois 13 à 18 : je demande à participer à une campagne complète, puis je candidate à des postes d’assistante marketing ou de chargée de CRM junior, d’abord en interne. Mon repère : deux exemples réels et dix candidatures.\n\nCe qui me manque : une première expérience, la pratique quotidienne d’un CRM et un meilleur anglais. Je m’entraîne sur un outil gratuit avec des données fictives, et j’étudie l’anglais deux fois par semaine pour me présenter en deux minutes d’ici six mois.\n\nMon plan B : si je n’ai pas trouvé au bout de quatre mois, j’élargis à l’intérim, au service client et aux entreprises qui exportent. Si le CRM reste fermé au dix-huitième mois, je consulte un conseiller en évolution professionnelle pour étudier une formation ou une alternance.\n\nCette semaine : je choisis cinq offres, j’adapte mon CV pour deux d’entre elles et je demande quinze minutes de conversation à une professionnelle du CRM."
+    },
+    {
+     "id": "m9s10d",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Un regard franc sur votre plan",
+     "travail": "m9-plan-18-mois",
+     "sujet": "projet professionnel personnel sur 18 mois : d’abord un poste d’assistante commerciale ou ADV bilingue français-espagnol en France, puis une évolution vers le marketing CRM. Le texte parle de la vraie situation de l’apprenante, pas de Brumelle. Sois franche sur le réalisme : beaucoup de postes CRM juniors demandent un à trois ans d’expérience. Ne promets rien, n’invente aucune expérience et vérifie que chaque étape a un repère mesurable",
+     "criteres": {
+      "realisme": "Réalisme",
+      "mesure": "Repères mesurables",
+      "honnetete": "Honnêteté sur les manques",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m9s10e",
+     "phase": "mission",
+     "type": "candidature",
+     "titre": "Le marché réel, compté par vous",
+     "consigne": "Ouvrez un site d’emploi et lisez dix annonces de chargée de CRM ou d’assistante marketing. Comptez combien acceptent une débutante, demandent l’anglais, citent un outil précis. Si ces chiffres contredisent votre plan, corrigez-le. Ajoutez ensuite ici **une offre d’assistante commerciale ou ADV bilingue** à laquelle vous répondrez cette semaine."
+    },
+    {
+     "id": "m9s10f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "L’ADV peut mener au CRM, à condition d’accumuler des exemples réels.",
+      "Chaque étape du plan a un repère vérifiable, et le plan B a une date.",
+      "Une simulation se présente comme une simulation."
+     ]
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "id": "m9c01",
+   "s": "m9s1",
+   "q": "Un gros client commande 180 boîtes, mais jamais en automne. Pourquoi l’écarter du lancement d’un produit d’hiver ?",
+   "a": "Parce que sa période d’achat ne correspond pas à la saison du produit. On le recontacte au bon moment."
+  },
+  {
+   "id": "m9c02",
+   "s": "m9s1",
+   "t": "une hypothèse",
+   "def": "Une idée plausible, pas encore démontrée, que l’on peut confirmer ou rejeter grâce à des données",
+   "ex": "« Une boutique qui a goûté commandera plus souvent » : à vérifier pendant la campagne."
+  },
+  {
+   "id": "m9c03",
+   "s": "m9s1",
+   "q": "Deux lignes, « Casa Nuria » et « CASA NURIA », ont la même ville et les mêmes chiffres. Que faites-vous avant de calculer ?",
+   "a": "Je vérifie que c’est le même client, je retire le doublon et je le signale."
+  },
+  {
+   "id": "m9c04",
+   "s": "m9s2",
+   "q": "En Espagne, dans quel cas peut-on envoyer un e-mail publicitaire à une entreprise qui ne l’a pas demandé ?",
+   "a": "Si elle est déjà cliente et que le produit est semblable à ses achats, avec un moyen simple de refuser."
+  },
+  {
+   "id": "m9c05",
+   "s": "m9s2",
+   "t": "une allégation de santé",
+   "def": "Une phrase qui affirme ou suggère un lien entre un aliment et le bien-être du corps ; le droit européen l’encadre",
+   "ex": "« Aide à dormir » en est une. « Une infusion d’agrumes et de camomille » n’en est pas une."
+  },
+  {
+   "id": "m9c06",
+   "s": "m9s2",
+   "q": "Dans la fiche de positionnement partagée avec l’équipe, quelle rubrique évite les promesses interdites ?",
+   "a": "« Ce que nous ne dirons pas » : par exemple, aucun effet sur la santé et pas de mention « bio » sans certificat."
+  },
+  {
+   "id": "m9c07",
+   "s": "m9s2",
+   "q": "On vous propose une liste d’adresses achetée. Que répondez-vous à votre collègue ?",
+   "a": "Nous n’avons pas l’accord de ces contacts. Je bloque l’envoi et je propose une visite, un salon ou un formulaire."
+  },
+  {
+   "id": "m9c08",
+   "s": "m9s3",
+   "t": "le seuil de rentabilité",
+   "def": "La quantité à vendre pour que la marge couvre exactement les dépenses",
+   "ex": "2 400 € de budget ÷ 3 € de marge par boîte = 800 boîtes."
+  },
+  {
+   "id": "m9c09",
+   "s": "m9s3",
+   "q": "Pourquoi ne divise-t-on pas le budget d’une campagne par le prix de vente pour savoir quand elle est remboursée ?",
+   "a": "Parce que chaque produit vendu a un coût. Seule la marge rembourse la campagne."
+  },
+  {
+   "id": "m9c10",
+   "s": "m9s3",
+   "q": "Un comptable demande : « Et si vous n’atteignez pas l’objectif ? » Sur quoi appuyer votre réponse ?",
+   "a": "Sur le seuil à partir duquel on ne perd pas d’argent, et sur la date du point intermédiaire."
+  },
+  {
+   "id": "m9c11",
+   "s": "m9s4",
+   "t": "un rétroplanning",
+   "def": "Un calendrier construit à l’envers, à partir de l’échéance finale",
+   "ex": "Lancement le 6 octobre, étiquettes à trois semaines de délai : je les commande quatre semaines avant."
+  },
+  {
+   "id": "m9c12",
+   "s": "m9s4",
+   "q": "Le camion part le 8 et arrive le 13. Quelle date annoncez-vous au client, et pourquoi ?",
+   "a": "Le 13 : le client veut savoir quand il reçoit sa commande, pas quand elle quitte l’entrepôt."
+  },
+  {
+   "id": "m9c13",
+   "s": "m9s4",
+   "t": "un signal d’alerte",
+   "def": "Un chiffre fixé à l’avance, avec une date, qui déclenche une correction du plan",
+   "ex": "Moins de 25 commandes au 27 octobre : on concentre les appels sur les contacts qui ont cliqué."
+  },
+  {
+   "id": "m9c14",
+   "s": "m9s5",
+   "q": "Comment dit-on « prix HT » et « livraison offerte » dans un texte commercial en Espagne ?",
+   "a": "« Precio sin IVA » et « portes gratuitos » (ou « envío gratuito »)."
+  },
+  {
+   "id": "m9c15",
+   "s": "m9s5",
+   "q": "Que faut-il donner à une IA avant de lui demander une page produit ?",
+   "a": "La fiche produit validée, le lecteur visé, le ton, et la liste de ce qu’elle ne doit pas affirmer."
+  },
+  {
+   "id": "m9c16",
+   "s": "m9s6",
+   "q": "Vous adaptez un e-mail du français vers l’espagnol. Qu’est-ce qui ne doit jamais changer ?",
+   "a": "Les prix, les dates, les conditions, la promesse et l’action demandée."
+  },
+  {
+   "id": "m9c17",
+   "s": "m9s6",
+   "q": "« Bonjour Lucia, » : comment ouvre-t-on le même e-mail en espagnol, avec la bonne ponctuation ?",
+   "a": "« Hola, Lucia: », avec deux points à la fin."
+  },
+  {
+   "id": "m9c18",
+   "s": "m9s6",
+   "q": "Pourquoi le taux d’ouverture ne suffit-il pas pour départager deux objets ?",
+   "a": "Certaines messageries chargent les images automatiquement et créent de fausses ouvertures. On regarde les clics et les commandes."
+  },
+  {
+   "id": "m9c19",
+   "s": "m9s7",
+   "q": "Que doit vérifier un scénario automatique juste avant chaque nouvel e-mail ?",
+   "a": "Si le contact a déjà commandé et s’il s’est désabonné. Dans les deux cas, il sort."
+  },
+  {
+   "id": "m9c20",
+   "s": "m9s7",
+   "q": "Comment écrire une relance sans dire « je vous rappelle que » ?",
+   "a": "En levant un seul frein : le port, la quantité, la dégustation, la place en boutique."
+  },
+  {
+   "id": "m9c21",
+   "s": "m9s7",
+   "q": "Une cliente demande une remise que vous ne pouvez pas accorder seule. Quelle réponse donner ?",
+   "a": "J’indique l’avantage réel auquel elle a droit, et je dis que la remise dépend de ma responsable."
+  },
+  {
+   "id": "m9c22",
+   "s": "m9s8",
+   "t": "un biais de sélection",
+   "def": "Une erreur d’interprétation : les deux groupes comparés étaient déjà différents avant l’action",
+   "ex": "Les échantillons sont partis chez les clients les plus actifs, qui auraient peut-être commandé de toute façon."
+  },
+  {
+   "id": "m9c23",
+   "s": "m9s8",
+   "q": "Quels sont les quatre temps d’un bilan de campagne ?",
+   "a": "Le résultat face à l’objectif, l’explication de l’écart, ce qu’on ne peut pas conclure, la décision proposée."
+  },
+  {
+   "id": "m9c24",
+   "s": "m9s8",
+   "t": "un réassort",
+   "def": "Une nouvelle commande d’un produit que la boutique a déjà vendu",
+   "ex": "C’est le meilleur signe que Soleil d’hiver plaît : la boutique en reprend."
+  },
+  {
+   "id": "m9c25",
+   "s": "m9s9",
+   "q": "On vous demande en réunion un chiffre que vous n’avez pas. Que dites-vous ?",
+   "a": "« Je n’ai pas ce chiffre. Je vous l’envoie avant 16 h. »"
+  },
+  {
+   "id": "m9c26",
+   "s": "m9s9",
+   "q": "Comment présenter dans un portfolio un projet réalisé pour une entreprise fictive ?",
+   "a": "Je précise dès le début que c’est une simulation, puis je montre mes décisions. Aucun résultat n’est présenté comme réel."
+  },
+  {
+   "id": "m9c27",
+   "s": "m9s9",
+   "q": "Par quoi commence une présentation destinée à faire décider quelqu’un ?",
+   "a": "Par la décision attendue, puis le résultat face à l’objectif."
+  },
+  {
+   "id": "m9c28",
+   "s": "m9s10",
+   "t": "l’entretien de parcours professionnel",
+   "def": "Le rendez-vous avec l’employeur consacré à l’évolution et à la formation du salarié, distinct de l’évaluation",
+   "ex": "Prévu dans l’année qui suit l’embauche : un bon moment pour parler d’une mission CRM."
+  },
+  {
+   "id": "m9c29",
+   "s": "m9s10",
+   "q": "Pour une assistante commerciale, quelle première mission peut rapprocher du CRM sans gêner le travail quotidien ?",
+   "a": "Nettoyer une partie du fichier clients, préparer un segment ou relire une campagne, en deux heures par semaine."
+  }
+ ],
+ "examen": [
+  {
+   "c": "m9c01",
+   "q": "Un restaurant achète beaucoup, mais seulement en mars. Vous lancez un coffret de Noël. Que faites-vous ?",
+   "o": [
+    "Je le garde pour une offre de fin d’hiver",
+    "Je le mets en tête de liste, vu ses volumes",
+    "Je lui fais une remise pour l’avancer"
+   ],
+   "e": "Le volume ne compense pas un mauvais calendrier. On adapte le moment et l’offre."
+  },
+  {
+   "c": "m9c02",
+   "q": "Comment appelle-t-on une idée plausible que la campagne doit encore confirmer ?",
+   "r": [
+    "une hypothèse",
+    "hypothèse",
+    "l’hypothèse"
+   ],
+   "e": "Une hypothèse se teste ; un fait se vérifie ; une opinion se discute."
+  },
+  {
+   "c": "m9c04",
+   "q": "Une épicerie de Valence n’a jamais commandé. Son adresse e-mail figure sur son site. Que faites-vous pour lui présenter une nouveauté ?",
+   "o": [
+    "Je demande à Karim de lui rendre visite",
+    "Je lui écris, son adresse est publique",
+    "Je lui écris une fois, avec un lien de refus"
+   ],
+   "e": "Une adresse publique ne vaut pas accord. En Espagne, la règle protège aussi les entreprises."
+  },
+  {
+   "c": "m9c05",
+   "q": "Quelle phrase peut figurer sur l’étiquette d’une infusion sans poser de problème d’allégation de santé ?",
+   "o": [
+    "« Agrumes et camomille, sans caféine »",
+    "« Pour des nuits enfin paisibles, sans effort »",
+    "« Renforce vos défenses tout l’hiver »"
+   ],
+   "e": "La première décrit la recette. Les deux autres suggèrent un effet sur le corps."
+  },
+  {
+   "c": "m9c08",
+   "q": "Budget : 1 500 €. Marge : 2,50 € par produit. Combien de produits faut-il vendre pour rembourser la campagne ? Écrivez le nombre.",
+   "r": [
+    "600",
+    "600 produits",
+    "six cents"
+   ],
+   "e": "1 500 ÷ 2,50 = 600. C’est le seuil de rentabilité."
+  },
+  {
+   "c": "m9c09",
+   "q": "Un collègue dit : « 2 000 € de ventes pour 1 800 € de publicité, on a gagné 200 €. » Que manque-t-il ?",
+   "o": [
+    "Le coût des produits vendus",
+    "Le nombre de clients touchés",
+    "Le montant de la TVA collectée"
+   ],
+   "e": "Le chiffre d’affaires n’est pas la marge. Il faut retirer ce que les produits ont coûté."
+  },
+  {
+   "c": "m9c11",
+   "q": "Vous préparez un rétroplanning. Quelle tâche placez-vous en premier ?",
+   "o": [
+    "Celle qui a le délai le plus long",
+    "Celle que vous pouvez finir aujourd’hui",
+    "Celle qui intéresse le plus la direction"
+   ],
+   "e": "On part de la date finale et on remonte : le délai incompressible fixe tout le reste."
+  },
+  {
+   "c": "m9c13",
+   "q": "Laquelle de ces phrases est un véritable signal d’alerte dans un plan ?",
+   "o": [
+    "« Moins de 20 commandes le 15 : on appelle »",
+    "« Si les ventes sont décevantes, on réagira »",
+    "« Nous suivrons les résultats de très près »"
+   ],
+   "e": "Un chiffre, une date, une action décidée à l’avance."
+  },
+  {
+   "c": "m9c14",
+   "q": "Dans une offre destinée à une boutique d’Espagne, que signifie « portes gratuitos » ?",
+   "o": [
+    "La livraison est offerte",
+    "Les échantillons sont gratuits",
+    "L’ouverture du compte est gratuite"
+   ],
+   "e": "« Portes » : les frais de port. Le mot français et le mot espagnol ont la même origine."
+  },
+  {
+   "c": "m9c16",
+   "q": "La version française d’un e-mail annonce 12 boîtes minimum, l’espagnole 10. Que faites-vous ?",
+   "o": [
+    "Je vérifie la condition et j’aligne les deux",
+    "Je laisse : l’adaptation autorise des écarts",
+    "Je garde 10, plus attractif pour l’Espagne"
+   ],
+   "e": "On adapte le ton et les références, jamais les conditions de vente."
+  },
+  {
+   "c": "m9c18",
+   "q": "L’objet A gagne en ouvertures, l’objet B en clics et en commandes. Lequel gardez-vous ?",
+   "o": [
+    "B, car il mène à plus d’actions",
+    "A, car il est vu par plus de monde",
+    "Aucun, les résultats se contredisent"
+   ],
+   "e": "Les ouvertures sont un indicateur fragile. On choisit d’après ce que les clients font."
+  },
+  {
+   "c": "m9c19",
+   "q": "Une boutique commande le lundi. Le mardi, elle reçoit « Vous n’avez pas encore commandé ». Quelle est la cause probable ?",
+   "o": [
+    "Le scénario n’a pas vu la commande",
+    "La boutique n’a pas ouvert le premier e-mail",
+    "Le délai entre les e-mails était trop long"
+   ],
+   "e": "Il manque un contrôle avant l’envoi, ou la commande n’a pas été saisie à temps."
+  },
+  {
+   "c": "m9c22",
+   "q": "On offre un service aux clients les plus fidèles, puis on constate qu’ils achètent plus que les autres. Comment s’appelle ce piège d’interprétation ?",
+   "r": [
+    "un biais de sélection",
+    "biais de sélection",
+    "le biais de sélection"
+   ],
+   "e": "Ils achetaient déjà plus avant. Seul un tirage au sort permettrait de comparer."
+  },
+  {
+   "c": "m9c23",
+   "q": "Quelle est la meilleure première phrase pour un bilan de campagne ?",
+   "o": [
+    "« 48 commandes, soit 80 % de l’objectif »",
+    "« Une campagne très riche en enseignements »",
+    "« Malgré un contexte difficile en Espagne »"
+   ],
+   "e": "Le résultat face à l’objectif, sans adjectif ni excuse."
+  },
+  {
+   "c": "m9c26",
+   "q": "En entretien, on vous interroge sur votre projet Brumelle. Que dites-vous d’abord ?",
+   "o": [
+    "« C’est une simulation de formation »",
+    "« J’ai travaillé six mois pour cette PME »",
+    "« Je préfère ne pas citer mes clients »"
+   ],
+   "e": "La transparence d’abord, puis vos décisions et votre méthode."
+  },
+  {
+   "c": "m9c28",
+   "q": "Dans l’année qui suit votre embauche, quel rendez-vous est prévu pour parler de votre évolution et de vos besoins de formation ?",
+   "o": [
+    "L’entretien de parcours professionnel",
+    "L’entretien annuel d’évaluation",
+    "La visite d’information et de prévention"
+   ],
+   "e": "Il ne sert pas à évaluer votre travail. Préparez une demande précise."
+  }
+ ]
+}
