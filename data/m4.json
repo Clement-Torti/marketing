@@ -2720,6 +2720,401 @@
    ]
   },
   {
+   "id": "m4-marge-1",
+   "titre": "Ce que coûte vraiment 10 %",
+   "couleur": "orange",
+   "gommette": "barres",
+   "resume": "Calculer une marge, distinguer taux de marge et taux de marque, et mesurer l’effet d’une remise.",
+   "etapes": [
+    {
+     "id": "m4-marge-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4-marge-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Un prix de 4,50 € baisse de 10 %. Quel est le nouveau prix, et quelle multiplication y mène directement ? Puis : dans « 10 % », sur quel montant calcule-t-on ici ?",
+     "reponse": "4,50 × 0,90 = 4,05 €. Les 10 % se calculent sur le prix de vente de départ. Gardez cette question en tête : « 10 % de quoi ? ». Elle va servir toute la séance."
+    },
+    {
+     "id": "m4-marge-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Ce qui reste quand on a payé la boîte",
+     "texte": [
+      "Début avril. Karim est en tournée et voudrait accorder 10 % à six clients d’un coup. Claire vous demande votre avis avant de répondre. Il vous manque une information que le tarif ne montre pas : ce que chaque boîte coûte à Brumelle.",
+      "## Trois mots",
+      "- **Prix de revient** (ou coût de revient) : ce que coûte la boîte ==prête à partir==, avec les plantes, les sachets, l’étui et la fabrication. Paul le calcule, sans le transport.\n- **Marge** : prix de vente HT − prix de revient. Toujours hors taxes : la TVA n’est pas à nous.\n- **Chiffre d’affaires** : le total des ventes. Il peut monter pendant que la marge baisse.",
+      "## Une marge, deux pourcentages",
+      "La tisane des Vosges se vend 4,50 € et revient à 2,70 €. La marge est de 1,80 €.",
+      "- **Taux de marge** = marge ÷ ==prix de revient== : 1,80 ÷ 2,70 = 66,7 %.\n- **Taux de marque** = marge ÷ ==prix de vente HT== : 1,80 ÷ 4,50 = 40 %.",
+      "Même boîte, même argent, deux nombres. Pour retenir : la **marque** se voit en rayon, à côté du prix de vente.",
+      "En réunion, beaucoup de gens disent « marge » pour les deux. Votre question utile : « En pourcentage du prix de vente, ou du coût ? »",
+      "> Vague : « On fait 40 % sur la Vosges. »\n> Clair : « Sur la Vosges, il nous reste 1,80 € par boîte, soit 40 % du prix de vente. »"
+     ]
+    },
+    {
+     "id": "m4-marge-1d",
+     "phase": "lecon",
+     "type": "fiche",
+     "titre": "Lire une fiche de coût",
+     "consigne": "Paul vous a transmis les prix de revient. Complétez la fiche de **Nuit calme**, puis tranchez entre Karim et lui.",
+     "documents": [
+      {
+       "de": "Paul Weiss",
+       "objet": "Prix de revient, usage interne",
+       "texte": "Bonjour,\n\nPar boîte de 20 sachets, hors taxes et hors transport :\n\nTisane des Vosges : 2,70 €\nVerveine-menthe : 3,00 €\nNuit calme : 3,25 €\n\nCes chiffres ne sortent pas de l’entreprise.\n\nP. Weiss"
+      },
+      {
+       "de": "Karim",
+       "objet": "Re: Prix de revient",
+       "texte": "Paul me dit qu’on fait 40 % sur la Vosges. Moi je trouve 66,7 % !! Il s’est trompé non ?"
+      }
+     ],
+     "ecran": "ERP Brumelle · Fiche article · Nuit calme",
+     "bouton": "Enregistrer la fiche",
+     "champs": [
+      {
+       "l": "Marge par boîte",
+       "n": 1.95,
+       "tol": 0.001,
+       "u": "€",
+       "e": "5,20 − 3,25 = 1,95 €. Le prix de vente HT professionnel, moins le prix de revient."
+      },
+      {
+       "l": "Taux de marge",
+       "n": 60,
+       "tol": 0.1,
+       "u": "%",
+       "e": "1,95 ÷ 3,25 = 60 %. On divise par ce que la boîte nous coûte."
+      },
+      {
+       "l": "Taux de marque",
+       "n": 37.5,
+       "tol": 0.1,
+       "u": "%",
+       "e": "1,95 ÷ 5,20 = 37,5 %. On divise par le prix de vente."
+      },
+      {
+       "l": "Que répondre à Karim ?",
+       "o": [
+        "Tous les deux ont raison",
+        "Paul s’est trompé",
+        "Karim s’est trompé"
+       ],
+       "e": "40 % est le taux de marque, 66,7 % le taux de marge. Même marge : 1,80 €. Ils n’ont simplement pas divisé par le même nombre."
+      },
+      {
+       "l": "Lequel des deux taux peut dépasser 100 % ?",
+       "o": [
+        "Le taux de marge",
+        "Le taux de marque",
+        "Aucun des deux"
+       ],
+       "e": "Une boîte achetée 2 € et vendue 5 € a un taux de marge de 150 %. La marge ne peut pas dépasser le prix de vente : le taux de marque reste sous 100 %."
+      }
+     ]
+    },
+    {
+     "id": "m4-marge-1e",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Qui paie la remise ?",
+     "texte": [
+      "Quand on baisse un prix de 10 %, les plantes ne coûtent pas 10 % de moins. ==La remise est prise en entier sur la marge.==",
+      "## Avec la tisane des Vosges",
+      "- Sans remise : 4,50 − 2,70 = **1,80 €** de marge.\n- Avec 10 % : 4,05 − 2,70 = **1,35 €** de marge.\n- Le prix a baissé de 10 %, la marge de **25 %**.",
+      "## Combien vendre pour compenser ?",
+      "On divise la marge que l’on veut garder par la nouvelle marge d’une boîte. Pour 100 boîtes : 180 ÷ 1,35 = 133,3. Il faut donc en vendre **134**, un tiers de plus.",
+      "On arrondit toujours vers le haut : avec 133 boîtes, il manque quelques centimes.",
+      "## À garder en tête",
+      "- Plus la marge de départ est petite, plus la remise fait mal.\n- Le transport offert n’est pas compté ici : la vraie marge est encore plus basse.\n- Une remise peut être un bon choix : gros volume, fin de stock, client à regagner. Mais on la décide ==en connaissant son prix==.",
+      "> « 10 % de remise, c’est un quart de notre marge sur la Vosges. »"
+     ]
+    },
+    {
+     "id": "m4-marge-1f",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Six remises d’un coup",
+     "consigne": "Karim propose 10 % sur ces six devis. Ouvrez le fichier dans Excel et ajoutez vos colonnes : marge sans remise (en G), prix remisé (en H), marge avec remise (en I). Pour une ligne, la marge vaut **quantité × (prix de vente − prix de revient)**. Écrivez chaque formule une fois, recopiez-la, puis additionnez.",
+     "fichier": "remises-demandees.csv",
+     "colonnes": [
+      "Devis",
+      "Client",
+      "Produit",
+      "Boîtes",
+      "Prix de vente HT (€)",
+      "Prix de revient (€)"
+     ],
+     "lignes": [
+      [
+       "DEV-401",
+       "Hôtel Les Tilleuls",
+       "Verveine-menthe",
+       "100",
+       "4,00",
+       "3,00"
+      ],
+      [
+       "DEV-402",
+       "Épicerie Lutz",
+       "Tisane des Vosges",
+       "40",
+       "4,50",
+       "2,70"
+      ],
+      [
+       "DEV-403",
+       "Hôtel du Parc",
+       "Nuit calme",
+       "50",
+       "5,20",
+       "3,25"
+      ],
+      [
+       "DEV-404",
+       "Casa Verde",
+       "Nuit calme",
+       "80",
+       "5,20",
+       "3,25"
+      ],
+      [
+       "DEV-405",
+       "Té y Más",
+       "Tisane des Vosges",
+       "60",
+       "4,50",
+       "2,70"
+      ],
+      [
+       "DEV-406",
+       "Bio Neudorf",
+       "Verveine-menthe",
+       "50",
+       "4,00",
+       "3,00"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Taux de marque de la verveine-menthe, sans remise",
+       "r": 25,
+       "tol": 0.1,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 33.33,
+         "m": "C’est le taux de marge : vous avez divisé par le prix de revient. Pour le taux de marque, divisez par le prix de vente."
+        }
+       ],
+       "e": "(4,00 − 3,00) ÷ 4,00 = 25 %. C’est le produit le plus fragile des trois."
+      },
+      {
+       "l": "Marge totale des six devis, sans remise",
+       "r": 583.5,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 1726,
+         "m": "C’est le chiffre d’affaires. Retirez le prix de revient des boîtes."
+        },
+        {
+         "v": 9.5,
+         "m": "Vous avez additionné les marges d’une seule boîte. Multipliez chaque marge par le nombre de boîtes."
+        }
+       ],
+       "e": "En G2 : =D2*(E2-F2), puis la somme : 583,50 € pour 1 726 € de ventes."
+      },
+      {
+       "l": "Marge totale avec 10 % de remise",
+       "r": 410.9,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 525.15,
+         "m": "Vous avez retiré 10 % de la marge. La remise porte sur le prix de vente ; le prix de revient, lui, ne bouge pas."
+        },
+        {
+         "v": 1553.4,
+         "m": "C’est le chiffre d’affaires après remise. Il reste à retirer le prix de revient."
+        }
+       ],
+       "e": "En H2 : =E2*(1-10%). En I2 : =D2*(H2-F2). Total : 410,90 €."
+      },
+      {
+       "l": "Part de la marge perdue",
+       "r": 29.58,
+       "tol": 0.1,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 10,
+         "m": "C’est la baisse du prix. On cherche la baisse de la marge."
+        },
+        {
+         "v": 42.01,
+         "m": "Vous avez divisé par la marge d’arrivée. Une évolution se calcule sur le départ."
+        }
+       ],
+       "e": "(583,50 − 410,90) ÷ 583,50 = 29,6 %. La remise de 10 % emporte 172,60 €, presque un tiers de la marge."
+      },
+      {
+       "l": "Quel devis perd le plus d’euros ?",
+       "r": 404,
+       "tol": 0,
+       "prefixe": "DEV-",
+       "pieges": [
+        {
+         "v": 401,
+         "m": "Il perd 40 €, soit 40 % de sa marge : la plus forte baisse en pourcentage. En euros, un autre perd un peu plus."
+        }
+       ],
+       "e": "Casa Verde : 156,00 − 114,40 = 41,60 €. Les Tilleuls perdent 40 €, mais sur une marge de 100 € seulement."
+      },
+      {
+       "l": "Avec la remise, combien de boîtes faudrait-il vendre aux Tilleuls (DEV-401) pour garder 100 € de marge ?",
+       "r": 167,
+       "tol": 0.4,
+       "u": "boîtes",
+       "pieges": [
+        {
+         "v": 110,
+         "m": "10 % de boîtes en plus ne suffisent pas : chaque boîte ne rapporte plus que 0,60 €."
+        },
+        {
+         "v": 140,
+         "m": "La marge baisse de 40 %, mais il faut 67 % de ventes en plus. Divisez 100 € par la nouvelle marge d’une boîte."
+        },
+        {
+         "v": 166,
+         "m": "166 × 0,60 = 99,60 €. Il manque quelques centimes : on arrondit vers le haut."
+        }
+       ],
+       "e": "100 ÷ 0,60 = 166,7, donc 167 boîtes. L’hôtel en commande 100 : deux tiers de plus, juste pour revenir au point de départ."
+      }
+     ]
+    },
+    {
+     "id": "m4-marge-1g",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Répondre à Karim",
+     "travail": "m4-remise-karim",
+     "nom": "Réponse à un commercial sur une remise",
+     "consigne": "Karim vous écrit entre deux rendez-vous. Claire est d’accord avec votre analyse et vous laisse lui répondre. Dites ce que coûtent ses 10 % et donnez-lui quelque chose à proposer au client. Il lira sur son téléphone, en trente secondes. De 50 à 90 mots.",
+     "document": {
+      "de": "Karim",
+      "objet": "Les Tilleuls",
+      "texte": "Slt ! M. Vidal veut 10 % sur ses 100 verveine-menthe. Il achète moins qu’avant, j’ai peur de le perdre. 10 % c’est rien, il sera content. Je lui dis oui ?"
+     },
+     "aide": "100 boîtes à 4,00 €, prix de revient 3,00 € : 100 € de marge. Avec 10 % : 60 €. Accord possible, validé par Claire : 5 % à partir de 125 boîtes. À 3,80 €, il reste 0,80 € par boîte, donc 100 € de marge. Total pour le client : 475 € HT. Karim ne sait pas encore pourquoi M. Vidal achète moins.",
+     "amorces": [
+      "Pas 10 % : …",
+      "Sur la verveine-menthe, …",
+      "Tu peux lui proposer…",
+      "Demande-lui aussi…"
+     ],
+     "min": 50,
+     "max": 90,
+     "verifs": [
+      "La réponse est dans la première phrase",
+      "La perte est en euros, pas seulement en pourcentage",
+      "Il a une offre précise à proposer, avec sa condition",
+      "Le ton reste celui d’une collègue"
+     ],
+     "depart": "Salut Karim,\n\n",
+     "modele": "Salut Karim,\n\nNe dis pas oui à 10 %. Sur 100 verveine-menthe, il nous reste 100 € de marge : on tomberait à 60 €.\n\nTu peux lui proposer 5 % à partir de 125 boîtes. Pour lui, c’est 475 € HT, et nous gardons nos 100 €. Claire est d’accord.\n\nDemande-lui aussi pourquoi il commande moins. Si le prix n’est pas la raison, une remise ne le fera pas revenir.\n\nNe lui parle pas de notre marge, bien sûr."
+    },
+    {
+     "id": "m4-marge-1h",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Karim sait-il quoi dire à M. Vidal ?",
+     "travail": "m4-remise-karim",
+     "sujet": "message court à un commercial pressé qui veut accorder 10 % de remise. Données exactes : 100 boîtes de verveine-menthe à 4,00 € HT, prix de revient 3,00 €, marge de 100 € ; avec 10 %, marge de 60 €, soit 40 % de moins ; contre-proposition validée par Claire : 5 % à partir de 125 boîtes, soit 475 € HT pour le client et 100 € de marge pour Brumelle ; la raison de la baisse des achats de M. Vidal est inconnue. Signale toute confusion entre marge, prix et chiffre d’affaires, ou entre taux de marge et taux de marque",
+     "criteres": {
+      "reponse": "Réponse claire dès le début",
+      "chiffres": "Chiffres exacts et bien nommés",
+      "solution": "Offre utilisable avec sa condition",
+      "ton": "Ton de collègue",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m4-marge-1i",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant de dire oui",
+     "q": [
+      {
+       "q": "Un produit coûte 6 € et se vend 8 € HT. Un collègue annonce « 25 % ». De quoi parle-t-il ?",
+       "o": [
+        "Du taux de marque",
+        "Du taux de marge",
+        "De la marge en euros"
+       ],
+       "e": "2 ÷ 8 = 25 % : c’est le taux de marque. Le taux de marge serait 2 ÷ 6 = 33,3 %."
+      },
+      {
+       "q": "Deux produits se vendent 10 € HT. A coûte 8 €, B coûte 5 €. Sur lequel 10 % de remise font-ils le plus mal ?",
+       "o": [
+        "Sur A : la marge est divisée par deux",
+        "Sur B : sa marge de départ est plus grande",
+        "Sur les deux : 1 € de perte à chaque fois"
+       ],
+       "e": "La perte est de 1 € dans les deux cas, mais A passe de 2 à 1 €, B de 5 à 4 €. Il faudrait vendre deux fois plus de A pour compenser."
+      },
+      {
+       "q": "Prix de vente 10 € HT, coût 6 €, 90 boîtes vendues. Avec 10 % de remise, combien de boîtes faut-il vendre pour garder la même marge ?",
+       "r": [
+        "120",
+        "120 boîtes",
+        "cent vingt"
+       ],
+       "e": "Marge de départ : 90 × 4 = 360 €. Nouvelle marge par boîte : 9 − 6 = 3 €. 360 ÷ 3 = 120 boîtes, un tiers de plus."
+      },
+      {
+       "q": "Après une promotion, les ventes montent de 15 % et la marge totale baisse de 12 %. Que dites-vous à Claire ?",
+       "o": [
+        "« Nous avons vendu plus et gagné moins. »",
+        "« La promotion a bien marché : + 15 %. »",
+        "« Il y a une erreur, c’est contradictoire. »"
+       ],
+       "e": "Les deux chiffres sont compatibles : chaque vente rapporte moins. Annoncer seulement les + 15 % cacherait l’essentiel."
+      },
+      {
+       "q": "Un client insiste : « Mais vous gagnez combien, sur une boîte ? » Que répondez-vous ?",
+       "o": [
+        "« C’est une information interne. Parlons de votre commande. »",
+        "« Environ un euro : vous voyez, ce n’est pas énorme. »",
+        "« Je ne sais pas du tout, il faut demander au comptable. »"
+       ],
+       "e": "Paul l’a écrit : ces chiffres ne sortent pas. Le dire simplement vaut mieux que de prétendre ne pas savoir."
+      }
+     ]
+    },
+    {
+     "id": "m4-marge-1j",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Taux de marge : on divise par le coût. Taux de marque : par le prix de vente HT.",
+      "Une remise se prend en entier sur la marge : 10 % de prix peuvent en coûter 25 à 40 %.",
+      "Avant d’accorder : combien d’euros perdus, et combien de boîtes pour les retrouver ?"
+     ]
+    }
+   ]
+  },
+  {
    "id": "m4s5",
    "titre": "Le désaccord avec Paul",
    "couleur": "jaune",
@@ -6241,6 +6636,31 @@
    "s": "m4-excel-8",
    "q": "Dans une règle de couleur, que fait ET($D2=\"À payer\";$E2<$I$1) ?",
    "a": "La ligne se colore seulement si les deux conditions sont vraies : à payer, et échéance avant la date en I1."
+  },
+  {
+   "id": "m4-marge-1-c1",
+   "s": "m4-marge-1",
+   "t": "le prix de revient",
+   "def": "Ce que coûte un produit à l’entreprise, une fois prêt à être vendu.",
+   "ex": "Le prix de revient de la tisane des Vosges est de 2,70 €."
+  },
+  {
+   "id": "m4-marge-1-c2",
+   "s": "m4-marge-1",
+   "q": "Taux de marge, taux de marque : par quoi divise-t-on la marge dans chaque cas ?",
+   "a": "Taux de marge : par le prix de revient. Taux de marque : par le prix de vente HT."
+  },
+  {
+   "id": "m4-marge-1-c3",
+   "s": "m4-marge-1",
+   "q": "Un produit coûte 6 € et se vend 10 € HT. On accorde 10 % de remise. Que devient la marge ?",
+   "a": "Elle passe de 4 € à 3 € : elle baisse de 25 %."
+  },
+  {
+   "id": "m4-marge-1-c4",
+   "s": "m4-marge-1",
+   "q": "Comment calculer le nombre de boîtes à vendre pour compenser une remise ?",
+   "a": "Marge totale à garder ÷ nouvelle marge par boîte, arrondi vers le haut"
   }
  ],
  "examen": [

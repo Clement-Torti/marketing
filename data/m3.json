@@ -3978,6 +3978,621 @@
    ]
   },
   {
+   "id": "m3-nego-1",
+   "titre": "« C’est trop cher ! »",
+   "couleur": "orange",
+   "gommette": "theiere",
+   "resume": "Comprendre ce qui se cache derrière une objection de prix, et refuser une remise sans perdre la vente.",
+   "etapes": [
+    {
+     "id": "m3-nego-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3-nego-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Au téléphone, un hôtel qui commande 60 boîtes vous demande 5 % de remise. Claire est en réunion. Qu’est-ce qui lui est déjà acquis ? Que lui répondez-vous sur la remise ? Écrivez vos phrases.",
+     "reponse": "La livraison est offerte, puisqu’il commande plus de 50 boîtes. Pour la remise : « Je transmets votre demande à Mme Muller et je vous réponds cet après-midi. » Une personne, un moment, aucune promesse."
+    },
+    {
+     "id": "m3-nego-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le prix n’est pas toujours le problème",
+     "texte": [
+      "Mi-février, plusieurs boutiques préparent la fête des grands-mères, le dimanche 7 mars. Karim est en Espagne : les appels arrivent chez vous. Et une phrase revient souvent : « C’est trop cher. »",
+      "Vous savez déjà transmettre une demande. Il vous manque l’étape d’avant : ==comprendre ce que le client veut vraiment==.",
+      "## Ce que « trop cher » peut vouloir dire",
+      "- **Je compare** avec un autre produit, pas toujours équivalent.\n- **J’ai peur** de ne pas tout vendre.\n- **Je n’ai pas le budget** ce mois-ci.\n- **J’essaie**, par habitude, parce que cela marche parfois.",
+      "À chaque cas sa solution. Une remise ne vide pas un rayon trop plein.",
+      "## Trois temps",
+      "- **Accueillir** sans vous excuser du prix : « Je vous écoute. »\n- **Questionner** : « Vous comparez avec quel produit ? », « C’est pour quelle occasion ? »\n- **Répondre** au vrai besoin, avec un fait ou une autre solution.",
+      "## Un non qui laisse la porte ouverte",
+      "Dites le non clairement, une seule fois, puis ce qui reste possible. « Ça va être compliqué » est un non poli en France, mais le client peut entendre [[un peut-être|une réponse ni positive ni négative]].",
+      "> Porte fermée : « Non, c’est le tarif. »\n> Porte ouverte : « Dix pour cent, non. En revanche, on peut regarder les quantités ensemble. »"
+     ]
+    },
+    {
+     "id": "m3-nego-1d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Jusqu’où pouvez-vous aller ?",
+     "consigne": "Claire vous a écrit : « Tarifs, port offert dès 50 boîtes : tu gères seule. Les dates, tu les vérifies avec Inès. Tout ce qui nous coûte de l’argent en plus passe par moi. » Classez ces demandes de clients.",
+     "cats": [
+      "Je réponds seule",
+      "Je vérifie avec Inès",
+      "Je demande à Claire"
+     ],
+     "items": [
+      {
+       "t": "« Pour 55 boîtes, vous me faites payer la livraison ? »",
+       "c": 0,
+       "e": "La règle est claire et publique : port offert dès 50 boîtes. Inutile de déranger quelqu’un."
+      },
+      {
+       "t": "« Je prends 45 boîtes. Vous m’offrez le port quand même ? »",
+       "c": 2,
+       "e": "Le seuil est à 50. Cinq boîtes de différence, c’est peu, mais une exception reste une exception."
+      },
+      {
+       "t": "« Je peux recevoir la moitié jeudi et l’autre moitié le 4 mars ? Je paierai les deux transports. »",
+       "c": 1,
+       "e": "Cela ne coûte rien de plus à Brumelle, puisque le client paie. Reste à savoir si les deux dates sont possibles."
+      },
+      {
+       "t": "« Je peux vous régler à soixante jours au lieu de trente ? »",
+       "c": 2,
+       "e": "Un délai plus long ressemble à un détail, mais c’est l’argent de Brumelle qui attend. Claire décide, avec Paul."
+      },
+      {
+       "t": "« Quelle différence entre vos prix et ceux de votre boutique en ligne ? »",
+       "c": 0,
+       "e": "Vous expliquez : prix professionnel hors taxes d’un côté, prix public TTC de l’autre."
+      },
+      {
+       "t": "« Ajoutez-moi deux boîtes gratuites et je signe. »",
+       "c": 2,
+       "e": "Deux boîtes offertes sont une remise, avec un autre nom."
+      },
+      {
+       "t": "« Si je signe aujourd’hui, vous pouvez livrer mardi ? »",
+       "c": 1,
+       "e": "Le stock et le transport d’abord. Une date promise trop vite se paie en réclamation."
+      }
+     ]
+    },
+    {
+     "id": "m3-nego-1e",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Une boutique de Metz hésite",
+     "travail": "m3-appel-prix",
+     "nom": "Appel : répondre à « c’est trop cher »",
+     "intro": "Mme Baumann tient **Au Fil du Thé**, à Metz, une cliente fidèle. Elle a demandé un prix pour **40 boîtes de Nuit calme**, à 5,20 € HT. Consigne de Claire : « Pas de remise en dessous de 100 boîtes. Si elle bloque, trouve ce qui la gêne vraiment et reviens vers moi avec une idée. »",
+     "qui": "Mme Baumann, Au Fil du Thé",
+     "ton": 1.05,
+     "debit": 0.98,
+     "tours": [
+      {
+       "dit": "Bonjour, madame Baumann, d’Au Fil du Thé. J’ai votre tarif sous les yeux. Cinq euros vingt la boîte… franchement, c’est trop cher.",
+       "o": [
+        "Bonjour madame Baumann. Je vous écoute : vous comparez avec quel produit ?",
+        "Bonjour madame Baumann. Je comprends, je demande tout de suite une remise à ma responsable.",
+        "Bonjour madame Baumann. C’est le prix de la qualité, vous savez, nos plantes sont excellentes."
+       ],
+       "e": "Vous ne savez pas encore pourquoi elle dit cela. Demander une remise ou défendre la qualité, c’est répondre à une question qu’elle n’a pas posée."
+      },
+      {
+       "dit": "On me propose une infusion du soir à trois euros quatre-vingt-dix.",
+       "o": [
+        "D’accord. Et il y a combien de sachets dans cette boîte ?",
+        "Je peux demander si on descend à quatre euros cinquante, pour se rapprocher.",
+        "À ce prix-là, ce n’est certainement pas la même qualité que chez nous."
+       ],
+       "e": "Avant de comparer deux prix, on vérifie que l’on compare la même quantité. Critiquer un produit que vous n’avez pas vu vous rend moins crédible."
+      },
+      {
+       "dit": "Attendez, je regarde… Quinze.",
+       "o": [
+        "Les nôtres en contiennent vingt. Cela fait vingt-six centimes le sachet, chez eux comme chez nous.",
+        "Les nôtres en contiennent vingt. Finalement, nous sommes donc nettement moins chers qu’eux.",
+        "Quinze, seulement ? Vos clientes vont avoir l’impression de se faire avoir, vous ne pensez pas ?"
+       ],
+       "e": "3,90 ÷ 15 = 0,26 € et 5,20 ÷ 20 = 0,26 €. Le prix est le même : ne dites pas « moins cher », elle vérifiera. Un fait exact suffit."
+      },
+      {
+       "dit": "Ah oui, je n’avais pas fait le calcul. Mais quarante boîtes, si je ne les vends pas, elles me restent sur les bras.",
+       "o": [
+        "C’est pour une occasion précise, ou pour votre rayon toute l’année ?",
+        "Ne vous inquiétez pas, elles se vendent très bien. Vous n’aurez aucun mal.",
+        "Alors prenez-en vingt, c’est plus prudent. Je vous prépare le devis ?"
+       ],
+       "e": "« Rester sur les bras » : elle a peur des invendus. Voilà le vrai problème. Une question de plus, avant de la rassurer sans preuve ou de diviser la vente par deux."
+      },
+      {
+       "dit": "Pour la fête des grands-mères, le sept mars. Je prépare une table de cadeaux. Bon, faites-moi dix pour cent et on n’en parle plus.",
+       "o": [
+        "Dix pour cent, non, pas pour quarante boîtes. Mais si vous commandiez en deux fois, selon vos ventes ?",
+        "D’accord pour dix pour cent, mais c’est exceptionnel, et seulement pour cette commande.",
+        "Non, désolée. Les tarifs sont les tarifs, je ne peux rien faire de plus pour vous."
+       ],
+       "e": "Le non est net, et la suite répond à sa peur. Dix pour cent ne l’aideraient pas à vendre les boîtes qui restent."
+      },
+      {
+       "dit": "En deux fois, ça m’irait. Vingt maintenant, et vingt si ça part bien. Mais je ne vais pas payer deux fois la livraison !",
+       "o": [
+        "Je vois ce point avec ma responsable et je vous rappelle avant dix-sept heures.",
+        "C’est entendu, le deuxième envoi sera gratuit. Je m’en occupe personnellement.",
+        "En dessous de cinquante boîtes, la livraison est payante. Vous le savez bien."
+       ],
+       "e": "Un port offert sous 50 boîtes coûte 12 € à Brumelle : cela passe par Claire. Vous annoncez quand vous rappelez, pas ce qu’elle va répondre."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Ce qui bloque vraiment Mme Baumann",
+       "o": [
+        "La peur des boîtes invendues",
+        "Un concurrent moins cher au sachet",
+        "Un budget dépassé ce mois-ci"
+       ],
+       "e": "Le prix était la première phrase, pas la vraie raison. Au sachet, le concurrent est au même prix."
+      },
+      {
+       "l": "Nombre de sachets dans la boîte concurrente",
+       "r": [
+        "15",
+        "quinze"
+       ],
+       "e": "3,90 € pour 15 sachets."
+      },
+      {
+       "l": "Date qui compte pour elle",
+       "r": [
+        "7 mars",
+        "7/03",
+        "07/03",
+        "sept mars",
+        "fete des grands meres"
+       ],
+       "e": "Le dimanche 7 mars, fête des grands-mères."
+      },
+      {
+       "l": "À faire valider par Claire",
+       "o": [
+        "Un seul port pour deux envois",
+        "La remise de 10 % demandée",
+        "Le prix de 5,20 € la boîte"
+       ],
+       "e": "Les 10 % sont déjà refusés. Le port du deuxième envoi est la seule question ouverte."
+      }
+     ]
+    },
+    {
+     "id": "m3-nego-1f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Demander l’accord de Claire",
+     "travail": "m3-demande-accord",
+     "nom": "Demande d’accord à une responsable",
+     "consigne": "Claire sort de réunion dans dix minutes et lira votre message sur son téléphone. Elle doit pouvoir répondre « OK » ou « non » sans vous poser de question. De 60 à 100 mots.",
+     "aide": "Au Fil du Thé, 40 boîtes de Nuit calme, soit 208 € HT. Proposition : 20 boîtes livrées le jeudi 25 février, et 20 réservées pour elle jusqu’au lundi 1er mars, à livrer le jeudi 4 mars si elle confirme. Un seul port facturé : coût pour Brumelle, 12 €. Les 10 % demandés auraient coûté 20,80 €. Inès confirme les deux dates, mais d’habitude, elle ne réserve qu’après signature : c’est une deuxième exception à demander. Mme Baumann attend votre appel avant 17 h.",
+     "amorces": [
+      "Mme Baumann demandait 10 %. En fait, …",
+      "Je propose : …",
+      "Cela nous coûte…",
+      "Est-ce que tu es d’accord pour… ?"
+     ],
+     "min": 60,
+     "max": 100,
+     "verifs": [
+      "Le vrai besoin de la cliente, en une phrase",
+      "Ma proposition, avec quantités et dates",
+      "Les deux exceptions à valider, et leur coût",
+      "Une question fermée et une heure limite"
+     ],
+     "depart": "Bonjour Claire,\n\n",
+     "modele": "Bonjour Claire,\n\nMme Baumann (Au Fil du Thé) demandait 10 % sur 40 Nuit calme. J’ai dit non. En fait, elle a peur des invendus après la fête des grands-mères.\n\nJe propose deux envois : 20 boîtes le 25 février, puis 20 le 4 mars si elle confirme. Inès peut tenir les dates.\n\nDeux exceptions à valider : réserver ces 20 boîtes sans signature jusqu’au 1er mars, et facturer un seul port. Coût : 12 €, contre 20,80 € pour la remise.\n\nEs-tu d’accord ? Je dois la rappeler avant 17 h."
+    },
+    {
+     "id": "m3-nego-1g",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Claire peut-elle répondre « OK » ?",
+     "travail": "m3-demande-accord",
+     "sujet": "message court d’une assistante à sa responsable, lu sur téléphone, pour obtenir un accord. Données exactes : cliente Mme Baumann (Au Fil du Thé), 40 boîtes de Nuit calme, 208 € HT, 10 % demandés et refusés (ils auraient coûté 20,80 €), vraie raison : la peur des invendus après le 7 mars ; proposition : 20 boîtes le 25 février, 20 autres réservées jusqu’au 1er mars et livrées le 4 mars si elle confirme, un seul port facturé, coût 12 € ; deux exceptions à demander : la réservation sans signature et le port unique ; la cliente attend un appel avant 17 h. Le message ne doit pas présenter l’accord comme déjà donné à la cliente",
+     "criteres": {
+      "besoin": "Vrai besoin expliqué",
+      "proposition": "Proposition précise et chiffrée",
+      "decision": "Décision facile à prendre",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m3-nego-1h",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Rappeler avant 17 h",
+     "consigne": "Claire a répondu : « OK pour un seul port. Mais la réservation s’arrête le 1er mars, pas après. » Rappelez Mme Baumann, en 30 à 40 secondes : la bonne nouvelle, les deux envois, la limite, ce que vous attendez d’elle. Le premier envoi fait 116 € HT, port compris.",
+     "modele": "Madame Baumann, bonjour, c’est Brumelle. Je vous avais promis une réponse avant dix-sept heures : c’est d’accord pour deux envois, avec un seul port. Vous recevez vingt boîtes le jeudi vingt-cinq février, pour cent seize euros hors taxes, livraison comprise. Je vous en garde vingt autres jusqu’au lundi premier mars. Si vos ventes démarrent bien, un simple message ce jour-là, et elles partent pour le quatre. Passé cette date, je ne peux plus vous les réserver. Est-ce que je vous envoie le devis ?",
+     "grille": [
+      "J’ai rappelé ma promesse et commencé par la réponse",
+      "J’ai donné les deux dates lentement",
+      "J’ai dit la limite du 1er mars sans m’excuser",
+      "J’ai fini par une question à laquelle elle peut répondre oui"
+     ]
+    },
+    {
+     "id": "m3-nego-1i",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Que faites-vous ?",
+     "q": [
+      {
+       "q": "Un client dit seulement : « C’est cher. » Quelle est votre première réponse ?",
+       "o": [
+        "« Vous comparez avec quel produit ? »",
+        "« Quelle remise vous conviendrait ? »",
+        "« C’est le prix pour cette qualité-là. »"
+       ],
+       "e": "Demander « quelle remise ? », c’est annoncer que le prix peut baisser. Vous négociez avant même de savoir s’il y a un problème."
+      },
+      {
+       "q": "Concurrent : 4,20 € la boîte de 14 sachets. Votre boîte : 4,50 €, 20 sachets. Que dites-vous ?",
+       "o": [
+        "« Au sachet, nous sommes à 23 centimes environ, eux à 30. »",
+        "« Ils sont moins chers, mais nos plantes sont meilleures. »",
+        "« Je peux m’aligner à 4,20 € si vous signez aujourd’hui. »"
+       ],
+       "e": "4,50 ÷ 20 = 0,225 € et 4,20 ÷ 14 = 0,30 €. La boîte la moins chère n’est pas toujours la moins chère à l’usage."
+      },
+      {
+       "q": "Un client demande 15 %. Vous savez que c’est non. Quelle phrase évite le malentendu ?",
+       "o": [
+        "« 15 %, non. Voici ce que je peux vous proposer. »",
+        "« 15 %, ça va être compliqué, mais je vais voir. »",
+        "« 15 %, à mon niveau, je ne suis pas sûre du tout. »"
+       ],
+       "e": "Les deux autres laissent espérer. Le client rappellera demain, et votre non sera plus difficile à dire."
+      },
+      {
+       "q": "Claire a refusé la remise. Le client insiste : « C’est vous ou votre responsable qui bloque ? »",
+       "o": [
+        "« C’est la position de Brumelle, et je peux vous l’expliquer. »",
+        "« C’est ma responsable. Moi, je vous l’aurais accordée. »",
+        "« C’est moi, mais je peux encore changer d’avis. »"
+       ],
+       "e": "Se désolidariser de Claire fait plaisir trente secondes. Ensuite, le client demandera toujours à lui parler directement."
+      },
+      {
+       "q": "Une boutique veut 30 boîtes et demande 10 %, « parce que le budget est serré ce mois-ci ». Quelle question l’aide le mieux ?",
+       "o": [
+        "« De combien de boîtes avez-vous besoin ce mois-ci ? »",
+        "« Vous pourriez monter à 50, pour avoir le port offert ? »",
+        "« Et avec 5 %, est-ce que cela passerait mieux ? »"
+       ],
+       "e": "Si le budget est vraiment limité, commander plus aggrave le problème. Une plus petite commande, et une suite prévue, le règlent sans remise."
+      }
+     ]
+    },
+    {
+     "id": "m3-nego-1j",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "« Trop cher » : par rapport à quoi, et pour quoi faire ?",
+      "Un non clair, puis ce qui reste possible.",
+      "Ce qui coûte de l’argent à Brumelle passe par Claire, avec une proposition chiffrée.",
+      "La prochaine étape : obtenir quelque chose en échange de ce que l’on accorde."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3-nego-2",
+   "titre": "Rien sans rien",
+   "couleur": "vert",
+   "gommette": "crayon",
+   "resume": "Échanger au lieu de céder, proposer un second produit avec tact, et transformer un oui en accord écrit.",
+   "etapes": [
+    {
+     "id": "m3-nego-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3-nego-2b",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 5
+    },
+    {
+     "id": "m3-nego-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Si vous… alors nous…",
+     "texte": [
+      "Le **Spa des Trois Lacs**, à Annecy, n’a encore jamais commandé chez Brumelle. Sa directrice, Mme Fournier, veut 80 boîtes et demande 10 %. Cette fois, Claire accepte de négocier, mais pas gratuitement.",
+      "Une remise donnée sans condition enseigne une chose au client : il suffit de demander. ==Chaque avantage s’échange donc contre quelque chose qui nous aide aussi.==",
+      "## Ce que l’on peut demander en échange",
+      "- **Du volume** : 100 boîtes au lieu de 80, en une seule livraison.\n- **Du temps** : une signature avant une date, ou un délai de livraison plus souple.\n- **De la sécurité** : un [[acompte|une partie du prix, payée à la commande]], un paiement plus court.",
+      "## L’ordre des mots compte",
+      "La condition d’abord, l’avantage ensuite. Si vous commencez par « 5 % », le client n’écoute plus la fin.",
+      "> Fragile : « Je vous fais 5 %, et si vous pouviez prendre 100 boîtes… »\n> Solide : « Si vous passez à 100 boîtes, alors nous vous faisons 5 %. »",
+      "## Proposer sans forcer",
+      "Un second produit se propose après une question, avec ==une seule raison liée à son activité==. S’il dit non, on passe à la suite.",
+      "## Conclure",
+      "Quand le client parle de livraison ou de facture, il a presque décidé. Arrêtez d’argumenter : récapitulez, faites-lui dire oui, puis écrivez le jour même."
+     ]
+    },
+    {
+     "id": "m3-nego-2d",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "Du presque oui au vrai oui",
+     "consigne": "La cliente vient de dire : « Et la facture, vous l’envoyez à quelle adresse ? » Remettez la suite dans l’ordre.",
+     "items": [
+      "Répondre à sa question, puis cesser d’argumenter",
+      "Récapituler à voix haute les quantités, le prix et la date",
+      "Demander un accord clair sur ce résumé",
+      "Envoyer le devis et le résumé écrit, le jour même",
+      "Recevoir le devis signé",
+      "Demander à Inès de réserver le stock"
+     ],
+     "e": "Le résumé vient avant le oui, sinon on ne sait pas à quoi elle dit oui. L’écrit suit l’appel. Et Inès ne réserve qu’avec une signature : un oui au téléphone ne bloque aucune boîte."
+    },
+    {
+     "id": "m3-nego-2e",
+     "phase": "mission",
+     "type": "appel",
+     "sortant": true,
+     "titre": "Mme Fournier veut 10 %",
+     "travail": "m3-appel-echange",
+     "nom": "Appel : négocier avec une contrepartie",
+     "intro": "Vous appelez Mme Fournier pour son devis : **80 boîtes de Nuit calme**. Feu vert de Claire : « **5 % à partir de 100 boîtes**, une seule livraison. Première commande : 30 % à la commande, le reste à 30 jours. Rien de plus. » Inès : « Annecy possible **mardi 9 mars**, si le devis est signé avant le **vendredi 26 février**. »",
+     "qui": "Mme Fournier, Spa des Trois Lacs",
+     "ton": 1.1,
+     "debit": 1,
+     "tours": [
+      {
+       "dit": "",
+       "o": [
+        "Bonjour madame Fournier, Brumelle à l’appareil. Je vous appelle pour votre devis. Vous avez cinq minutes ?",
+        "Bonjour madame Fournier, Brumelle à l’appareil. Bonne nouvelle : nous pouvons vous faire cinq pour cent !",
+        "Bonjour madame Fournier, Brumelle à l’appareil. Je voulais savoir si vous aviez enfin pris votre décision."
+       ],
+       "e": "Annoncer les 5 % dès l’ouverture, c’est donner votre seule carte sans rien obtenir. Et « enfin » sonne comme un reproche."
+      },
+      {
+       "dit": "Oui, allez-y. Le produit me plaît. Mais c’est une première commande : faites-moi dix pour cent.",
+       "o": [
+        "Si vous passez à cent boîtes, en une seule livraison, alors je peux vous proposer cinq pour cent.",
+        "Je peux vous faire cinq pour cent. Et si vous pouviez aller jusqu’à cent boîtes, ce serait parfait.",
+        "Dix, c’est beaucoup pour nous. On coupe la poire en deux : sept et demi, et vous signez ?"
+       ],
+       "e": "La condition d’abord. Dans la deuxième phrase, les 5 % sont déjà donnés. « Couper la poire en deux » dépasse l’accord de Claire."
+      },
+      {
+       "dit": "Cent boîtes de Nuit calme ? Je n’en ai pas l’usage.",
+       "o": [
+        "Je comprends. Et l’après-midi, que servez-vous à vos clients après un soin ?",
+        "Elles se gardent longtemps, vous savez. Vous finirez bien par toutes les utiliser.",
+        "Alors ajoutez vingt boîtes de tisane des Vosges, tout le monde adore ce goût-là."
+       ],
+       "e": "Vous cherchez d’abord un besoin. « Tout le monde adore » ne lui dit rien sur son spa, et pousser du stock prépare une cliente déçue."
+      },
+      {
+       "dit": "Du thé, en général. Mais certains me disent que ça les énerve.",
+       "o": [
+        "La tisane des Vosges est sans théine. Vingt boîtes pour la journée, est-ce que cela aurait du sens chez vous ?",
+        "C’est normal, le thé contient de la théine. Il faut l’arrêter et passer entièrement aux infusions.",
+        "J’ai ce qu’il faut : tisane des Vosges, verveine-menthe, et aussi du vrac. Je vous mets les trois ?"
+       ],
+       "e": "Une raison, tirée de sa phrase, et une question à laquelle elle peut dire non. Trois produits d’un coup, ce n’est plus un conseil."
+      },
+      {
+       "dit": "Vingt, pour essayer, d’accord. Et je règle à soixante jours, comme avec mes autres fournisseurs.",
+       "o": [
+        "Pour une première commande, c’est trente pour cent à la commande et le solde à trente jours.",
+        "Soixante jours, d’accord, puisque vous avez accepté de passer à cent boîtes pour nous.",
+        "Soixante jours, je ne crois pas que ce soit légal. Il faut payer à la commande."
+       ],
+       "e": "Elle a déjà reçu 5 % contre son volume. Un nouvel avantage sans échange, non. Et n’inventez pas une loi : dites simplement vos conditions."
+      },
+      {
+       "dit": "Bon, si c’est pour tout le monde pareil… Et je serai livrée avant mes portes ouvertes, le treize mars ?",
+       "o": [
+        "Livraison le mardi neuf mars, si je reçois le devis signé avant le vendredi vingt-six février.",
+        "Oui, bien sûr, sans problème. Nous ferons tout notre possible pour que ce soit prêt.",
+        "En principe, oui. Je me renseigne et je vous redis cela dans le courant de la semaine."
+       ],
+       "e": "Inès vous a déjà donné la réponse, avec sa condition. La date de signature devient naturelle : elle protège les portes ouvertes de la cliente."
+      },
+      {
+       "dit": "Très bien. Envoyez-moi tout ça, alors.",
+       "o": [
+        "Je récapitule : 80 Nuit calme, 20 tisane des Vosges, 5 %, livraison le 9 mars. Nous sommes d’accord ?",
+        "Avec plaisir, je vous envoie le devis dans l’heure. Merci pour votre confiance et très bonne journée !",
+        "Parfait. Vous êtes sûre, pour les vingt tisanes ? Vous pouvez encore changer d’avis, sinon."
+       ],
+       "e": "Trente secondes de résumé évitent trois e-mails. Remercier sans récapituler laisse un doute ; demander « vous êtes sûre ? » en crée un."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Boîtes de Nuit calme",
+       "r": [
+        "80",
+        "quatre vingts",
+        "quatre vingt"
+       ],
+       "e": "La demande de départ n’a pas changé."
+      },
+      {
+       "l": "Boîtes de tisane des Vosges",
+       "r": [
+        "20",
+        "vingt"
+       ],
+       "e": "Pour la journée. Avec elles, on arrive à 100 boîtes."
+      },
+      {
+       "l": "Total HT après remise, livraison offerte",
+       "n": 480.7,
+       "tol": 0.01,
+       "u": "€",
+       "e": "80 × 5,20 = 416 € ; 20 × 4,50 = 90 € ; total 506 €. Moins 5 % (25,30 €) : 480,70 €."
+      },
+      {
+       "l": "Ce que Mme Fournier a donné en échange des 5 %",
+       "o": [
+        "20 boîtes de plus, en un seul envoi",
+        "Un paiement à soixante jours",
+        "Une signature le jour de l’appel"
+       ],
+       "e": "Sans les 20 boîtes, pas de remise. Si elle revient à 80, les 5 % disparaissent aussi."
+      },
+      {
+       "l": "Date limite pour le devis signé",
+       "r": [
+        "26 fevrier",
+        "26/02",
+        "26",
+        "vendredi 26"
+       ],
+       "e": "Avant le vendredi 26 février, pour livrer le 9 mars."
+      }
+     ]
+    },
+    {
+     "id": "m3-nego-2f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Écrire l’accord",
+     "travail": "m3-accord-ecrit",
+     "nom": "Confirmation écrite d’un accord",
+     "consigne": "Écrivez à Mme Fournier tout de suite après l’appel. Si quelqu’un ouvre ce message dans deux mois, il doit retrouver exactement ce qui a été décidé, et à quelle condition. De 100 à 160 mots.",
+     "aide": "Devis DEV-312, en pièce jointe. 80 Nuit calme : 416 €. 20 tisane des Vosges : 90 €. Remise 5 % : − 25,30 €. Total : 480,70 € HT, livraison offerte, soit 507,14 € TTC. Acompte de 30 % à la commande : 152,14 €. Solde à 30 jours, date de facture : 355,00 €. Livraison mardi 9 mars, si le devis signé arrive avant le vendredi 26 février.",
+     "amorces": [
+      "Suite à notre échange de ce jour, …",
+      "La remise de 5 % s’applique à…",
+      "Pour être livrée le mardi 9 mars, …",
+      "Il vous suffit de…"
+     ],
+     "min": 100,
+     "max": 160,
+     "verifs": [
+      "Produits, quantités et total, avec HT et TTC",
+      "La remise reliée à sa condition",
+      "L’acompte et le solde, avec leurs dates",
+      "Ce qu’elle doit faire, et avant quand"
+     ],
+     "depart": "Objet : \n\nBonjour Madame Fournier,\n\n",
+     "modele": "Objet : Devis DEV-312 : 100 boîtes, livraison le 9 mars\n\nBonjour Madame Fournier,\n\nSuite à notre échange de ce jour, vous trouverez ci-joint le devis DEV-312 :\n\n- 80 boîtes de Nuit calme : 416,00 € HT\n- 20 boîtes de tisane des Vosges : 90,00 € HT\n- Remise de 5 % : − 25,30 €\n- Total : 480,70 € HT, soit 507,14 € TTC, livraison offerte\n\nLa remise s’applique à une commande de 100 boîtes, livrée en une seule fois.\n\nComme convenu, vous réglez 152,14 € à la commande, puis 355,00 € à 30 jours, date de facture.\n\nPour être livrée le mardi 9 mars, avant vos portes ouvertes, il vous suffit de me renvoyer le devis signé avant le vendredi 26 février. Nous réservons le stock dès réception.\n\nSi un point ne correspond pas à notre échange, dites-le-moi aujourd’hui.\n\nCordialement,"
+    },
+    {
+     "id": "m3-nego-2g",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "L’accord tient-il debout ?",
+     "travail": "m3-accord-ecrit",
+     "sujet": "e-mail qui confirme un accord commercial après un appel. Données exactes : devis DEV-312, 80 boîtes de Nuit calme (416 €) et 20 de tisane des Vosges (90 €), remise de 5 % soit 25,30 €, accordée pour 100 boîtes en une seule livraison, total 480,70 € HT et 507,14 € TTC, livraison offerte, acompte de 30 % soit 152,14 € à la commande, solde de 355,00 € à 30 jours date de facture, livraison le mardi 9 mars si le devis signé arrive avant le vendredi 26 février. Vérifie que la remise est bien liée à sa condition et que rien n’est promis en plus",
+     "criteres": {
+      "exactitude": "Chiffres et dates exacts",
+      "condition": "Remise liée à sa condition",
+      "suite": "Prochaine action claire",
+      "francais": "Français professionnel"
+     }
+    },
+    {
+     "id": "m3-nego-2h",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Elle revient à 80 boîtes",
+     "consigne": "Mme Fournier rappelle : « Finalement, juste les 80 Nuit calme. Mais vous me gardez les cinq pour cent ? » Répondez en 25 à 35 secondes. À 80 boîtes, le prix est de 416 € HT, livraison toujours offerte. Dites non à la remise, rappelez pourquoi, puis laissez-lui le choix.",
+     "modele": "C’est tout à fait possible de revenir à quatre-vingts boîtes, madame Fournier. Dans ce cas, je ne peux pas garder les cinq pour cent : ils étaient liés aux cent boîtes. Vous seriez à quatre cent seize euros hors taxes, et la livraison reste offerte. Avec les vingt tisanes, vous êtes à quatre cent quatre-vingts euros soixante-dix. Les deux me vont très bien. Qu’est-ce qui vous arrange le plus ?",
+     "grille": [
+      "J’ai accepté le changement de quantité sans la juger",
+      "J’ai rappelé la condition en une phrase",
+      "J’ai donné les deux totaux, sans pousser le plus cher",
+      "Mon ton est resté le même pendant le non"
+     ]
+    },
+    {
+     "id": "m3-nego-2i",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Donner, échanger, ou s’arrêter ?",
+     "q": [
+      {
+       "q": "Quelle phrase protège le mieux Brumelle ?",
+       "o": [
+        "« Si vous signez avant vendredi, alors je maintiens ce prix. »",
+        "« Je maintiens ce prix, et essayez de signer avant vendredi. »",
+        "« Je maintiens ce prix, vous signerez quand vous pourrez. »"
+       ],
+       "e": "La condition vient en premier et l’avantage en dépend. Dans la deuxième phrase, « essayez » n’engage personne."
+      },
+      {
+       "q": "Un client a obtenu 5 % contre 100 boîtes. En signant, il demande en plus deux boîtes gratuites. Vous répondez :",
+       "o": [
+        "« Que pourriez-vous faire de votre côté en échange ? »",
+        "« Deux boîtes, ce n’est rien, je vous les ajoute. »",
+        "« Dans ce cas, j’annule aussi la remise de 5 %. »"
+       ],
+       "e": "Céder montre qu’il reste toujours quelque chose à prendre. Menacer casse un accord presque signé. Et des boîtes gratuites demanderaient de toute façon l’accord de Claire."
+      },
+      {
+       "q": "Vous proposez un second produit. La cliente dit : « Non merci, pas pour l’instant. » Que faites-vous ?",
+       "o": [
+        "Je note l’idée et je termine sa commande",
+        "Je lui propose un autre produit de la gamme",
+        "Je lui demande pourquoi elle n’en veut pas"
+       ],
+       "e": "Elle a répondu. Insister met en danger la vente principale. Une note dans son dossier servira une autre fois."
+      },
+      {
+       "q": "Quelle contrepartie aide vraiment Brumelle ?",
+       "o": [
+        "Une seule livraison au lieu de trois",
+        "Un avis positif promis sur Internet",
+        "Une commande « sûrement plus grosse » l’an prochain"
+       ],
+       "e": "Une livraison au lieu de trois, cela se compte en euros. Une promesse vague ne se vérifie pas, et un avis obtenu contre un avantage peut tromper ceux qui le lisent."
+      },
+      {
+       "q": "Mme Fournier a dit oui au téléphone, mais n’a rien signé. Un autre client demande les mêmes boîtes. Quelle est la situation ?",
+       "o": [
+        "Les boîtes ne sont pas encore réservées",
+        "Les boîtes sont réservées depuis l’appel",
+        "Les boîtes sont réservées pour un mois"
+       ],
+       "e": "Chez Brumelle, Inès réserve à la signature du devis. D’où l’intérêt d’écrire le jour même et de donner une date limite."
+      }
+     ]
+    },
+    {
+     "id": "m3-nego-2j",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "« Si vous… alors nous… » : la condition d’abord.",
+      "Un second produit : une question, une raison, et le droit de dire non.",
+      "Un accord existe vraiment quand il est récapitulé, écrit et signé.",
+      "Bientôt, vous négocierez avec un client de Valence : même méthode, mais en espagnol."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m3s11",
    "titre": "Bien parler espagnol ne suffit pas",
    "couleur": "rose",
@@ -4212,7 +4827,7 @@
       "- **Reconnaître** : « Entiendo que compares ofertas. »\n- **Fixer** : « El 8 % es nuestro máximo para este volumen. »\n- **Élargir** : « Pero incluye el transporte hasta Valencia. »",
       "Ensuite, taisez-vous et laissez-le répondre. Celui qui remplit le silence accorde souvent deux points de plus.",
       "## Une remise a une contrepartie",
-      "On n’offre pas 8 % « parce que vous insistez ». On les lie à une condition : « un 8 % **a partir de** 300 estuches ». S’il réduit la quantité, la remise se rediscute.",
+      "Vous connaissez la règle « si vous… alors nous… ». En espagnol, même réflexe : on n’offre pas 8 % « parce que vous insistez ». On les lie à une condition : « un 8 % **a partir de** 300 estuches ». S’il réduit la quantité, la remise se rediscute.",
       "## Au téléphone, d’un pays à l’autre",
       "- **Espagne** : « ¿Dígame? » en décrochant, « Vale » pour dire d’accord, « Te lo mando ahora mismo ».\n- **Mexique** : « ¿Bueno? » en décrochant. « Ahorita » peut vouloir dire plus tard.\n- « **Coger** el teléfono » est banal en Espagne, mais vulgaire en Argentine ou au Mexique. « Contestar » ou « atender » passent partout.",
       "> « Lo consulto con mi responsable y te digo algo hoy, antes de las cinco. » Cette phrase vaut mieux qu’un « Creo que no habrá problema » : la seconde s’entend comme un oui."
@@ -5568,6 +6183,57 @@
    "s": "m3-sap-7",
    "q": "Que notez-vous toujours avec un blocage de relance ?",
    "a": "La raison, et la date à laquelle on revérifie"
+  },
+  {
+   "id": "m3-nego-1-c1",
+   "s": "m3-nego-1",
+   "q": "Un client dit : « C’est trop cher. » Quelle question posez-vous d’abord ?",
+   "a": "« Vous comparez avec quel produit ? »"
+  },
+  {
+   "id": "m3-nego-1-c2",
+   "s": "m3-nego-1",
+   "t": "un invendu",
+   "def": "Un produit qui reste en magasin parce que personne ne l’a acheté.",
+   "ex": "Après les fêtes, la boutique a peur des invendus."
+  },
+  {
+   "id": "m3-nego-1-c3",
+   "s": "m3-nego-1",
+   "q": "Refusez une remise de 10 % en laissant la porte ouverte. Une ou deux phrases.",
+   "a": "« Dix pour cent, non. En revanche, je peux vous proposer… »"
+  },
+  {
+   "id": "m3-nego-1-c4",
+   "s": "m3-nego-1",
+   "q": "Deux boîtes n’ont pas le même nombre de sachets. Comment comparer leurs prix ?",
+   "a": "Au sachet : prix de la boîte ÷ nombre de sachets"
+  },
+  {
+   "id": "m3-nego-2-c1",
+   "s": "m3-nego-2",
+   "q": "Vous acceptez 5 % en échange de 100 boîtes. Formulez la phrase dans le bon ordre.",
+   "a": "« Si vous passez à 100 boîtes, alors nous vous faisons 5 %. »"
+  },
+  {
+   "id": "m3-nego-2-c2",
+   "s": "m3-nego-2",
+   "t": "un acompte",
+   "def": "Une partie du prix, payée au moment de la commande.",
+   "ex": "Pour une première commande, nous demandons un acompte de 30 %."
+  },
+  {
+   "id": "m3-nego-2-c3",
+   "s": "m3-nego-2",
+   "t": "un produit complémentaire",
+   "def": "Un article qui s’ajoute utilement à ce que le client achète déjà.",
+   "ex": "Pour la journée, la tisane des Vosges est un bon produit complémentaire."
+  },
+  {
+   "id": "m3-nego-2-c4",
+   "s": "m3-nego-2",
+   "q": "Le client vient de dire oui au téléphone. Quelles sont vos deux actions suivantes ?",
+   "a": "Récapituler à voix haute, puis confirmer par écrit le jour même"
   }
  ],
  "examen": [

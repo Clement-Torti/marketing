@@ -402,6 +402,298 @@
    ]
   },
   {
+   "id": "m9-plan-1",
+   "titre": "Du constat au cap",
+   "couleur": "vert",
+   "gommette": "crayon",
+   "resume": "Transformer une analyse en cadre de projet : SWOT, objectif, stratégie, actions, indicateurs.",
+   "etapes": [
+    {
+     "id": "m9-plan-1r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m9-plan-1a",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Questions surprises",
+     "n": 6
+    },
+    {
+     "id": "m9-plan-1b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un SWOT n’est pas une décoration",
+     "texte": [
+      "Claire a lu votre recommandation. Avant de valider quoi que ce soit, elle veut une page : « Où en sommes-nous, où allons-nous, et que reste-t-il à décider ? » C’est le début d’un **plan marketing**. Il commence par un diagnostic.",
+      "## Quatre cases, une question chacune",
+      "Le **SWOT** (on dit aussi « matrice FFOM ») sépare ce qui dépend de nous et ce qui n’en dépend pas.",
+      "- **Forces** : qu’avons-nous déjà, qui nous aide ?\n- **Faiblesses** : que nous manque-t-il ?\n- **Opportunités** : que se passe-t-il dehors, en notre faveur ?\n- **Menaces** : que se passe-t-il dehors, contre nous ?",
+      "Le test : ==si Brumelle n’existait pas, ce fait serait-il encore vrai ?== Oui : il est externe. Non : il est interne.",
+      "## Trois règles",
+      "- **Un fait par ligne**, avec sa source. « Équipe dynamique » n’en est pas un.\n- **Peu de lignes** : deux ou trois par case. Vingt lignes, c’est une liste de courses.\n- **Aucune action.** « Faire une campagne » est une réponse ; à ce stade, on décrit.",
+      "## Puis on croise",
+      "La valeur vient des liens. Une force qui permet de saisir une opportunité donne une direction. Une faiblesse exposée à une menace donne une priorité.",
+      "> Décoratif : « Force : des produits de qualité. »\n> Utile : « Force : treize clients espagnols nous achètent déjà des infusions. Opportunité : les épiceries fines y font 45,6 % de leurs achats d’octobre à décembre. Donc : commençons par nos clients, à l’automne. »"
+     ]
+    },
+    {
+     "id": "m9-plan-1c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Interne, externe, ou hors sujet ?",
+     "consigne": "Voici des éléments de votre dossier espagnol. Placez-les dans la bonne case. Deux d’entre eux n’ont rien à faire dans un diagnostic.",
+     "cats": [
+      "Force",
+      "Faiblesse",
+      "Opportunité",
+      "Menace",
+      "Pas un constat"
+     ],
+     "items": [
+      {
+       "t": "Treize établissements espagnols nous ont acheté des infusions depuis un an.",
+       "c": 0,
+       "e": "Une base de clients nous appartient, et elle est difficile à copier. Source : le fichier nettoyé."
+      },
+      {
+       "t": "Trois clients font 36 % de notre chiffre d’affaires espagnol.",
+       "c": 1,
+       "e": "C’est notre situation à nous : une dépendance. Si l’un des trois part, le total chute."
+      },
+      {
+       "t": "Les épiceries fines espagnoles de notre fichier achètent surtout en fin d’année.",
+       "c": 2,
+       "e": "Leur calendrier ne dépend pas de nous, et il convient à un produit d’hiver."
+      },
+      {
+       "t": "Des infusions de grande marque, moins chères, sont vendues dans les mêmes boutiques.",
+       "c": 3,
+       "e": "Le fait existerait même sans Brumelle. Il pèse sur notre prix."
+      },
+      {
+       "t": "Soleil d’hiver n’a pas de certification bio.",
+       "c": 1,
+       "e": "Une caractéristique de notre produit. Elle devient gênante si la boutique cherche surtout du bio."
+      },
+      {
+       "t": "Les clients de Carmen demandent des plantes simples, une à la fois.",
+       "c": 3,
+       "e": "Une habitude du marché, défavorable à un mélange. Une seule cliente l’a dit : à confirmer."
+      },
+      {
+       "t": "Lucia cherche chaque année un petit cadeau à moins de dix euros.",
+       "c": 2,
+       "e": "Un besoin extérieur, avec un moment et un prix. C’est aussi le témoignage d’une seule boutique."
+      },
+      {
+       "t": "La livraison est offerte dès 50 boîtes, produits mélangés.",
+       "c": 0,
+       "e": "Une règle que nous avons choisie : une boutique peut ajouter une nouveauté à sa commande habituelle."
+      },
+      {
+       "t": "Envoyer un e-mail à toutes les boutiques d’Espagne.",
+       "c": 4,
+       "e": "Une action, et une action qu’il faudra vérifier : on ne peut pas écrire à tout le monde."
+      },
+      {
+       "t": "Le lancement va très bien se passer.",
+       "c": 4,
+       "e": "Un souhait. Aucun fait ne permet de le vérifier aujourd’hui."
+      }
+     ]
+    },
+    {
+     "id": "m9-plan-1d",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Quatre mots que tout le monde mélange",
+     "texte": [
+      "Dans une réunion, on entend « notre stratégie, c’est de faire des vidéos ». Non : une vidéo est une action. Voici l’échelle, du but jusqu’à la mesure.",
+      "- **Objectif** : le résultat voulu, avec un nombre et une date.\n- **Stratégie** : le chemin choisi, donc aussi ceux que l’on refuse.\n- **Actions** : ce que des personnes font, à des dates précises.\n- **Indicateurs** : ce que l’on regarde pour savoir si l’on avance.",
+      "> Nuit calme, avril. Objectif : 36 nouveaux clients avec 600 €. Stratégie : aller vers des personnes qui cherchent déjà une infusion du soir, plutôt que vers un large public. Action : un partenariat avec un blog. Indicateur : le coût d’acquisition, 16,67 € au maximum.",
+      "## Deux familles d’indicateurs",
+      "« Dix boutiques appelées » mesure notre **activité**. « Trois commandes reçues » mesure un **résultat**. Il faut les deux : le premier s’observe tôt, le second dit si cela a servi.",
+      "## Votre projet, pièce par pièce",
+      "Vous n’avez pas à tout décider aujourd’hui. ==Un bon cadre montre ce qui est décidé et ce qui ne l’est pas encore.== Le vôtre se remplira au fil du module :",
+      "- **le diagnostic** : vous l’avez commencé ;\n- **la cible et le positionnement**, puis **le budget et l’objectif chiffré** ;\n- **le plan de lancement** : qui, quoi, quand ;\n- **les messages** : la page, l’e-mail, la relance ;\n- **la mesure** : le bilan et la suite.",
+      "Relisez ce cadre avant chaque pièce : c’est lui qui évite de changer d’avis sans s’en apercevoir."
+     ]
+    },
+    {
+     "id": "m9-plan-1e",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Le cap de Soleil d’hiver",
+     "consigne": "Claire a commencé la fiche de cadrage. Complétez-la avec les chiffres de votre analyse, puis choisissez les formulations qui tiennent leur rôle.",
+     "documents": [
+      {
+       "de": "Votre analyse",
+       "objet": "Espagne, douze mois, fichier nettoyé",
+       "texte": "Chiffre d’affaires HT : 12 126 €.\n\nÉpiceries fines : 4 082 €. Salons de thé : 2 729 €. Hôtels : 3 286 €. Herboristeries : 2 029 €.\n\nTrois premiers clients : Casa Verde 1 604 €, Té y Más 1 383 €, Hotel Brisa 1 380 €."
+      },
+      {
+       "de": "Claire Muller",
+       "objet": "Ce qui est déjà fixé",
+       "texte": "Clients professionnels en Espagne. 2 400 € tout compris. Lancement le 6 octobre, bilan le 17 novembre.\n\nJe n’ai pas encore fixé le nombre de commandes : je veux d’abord voir comment on répartit le budget. Ne l’invente pas."
+      }
+     ],
+     "ecran": "Cadre du projet : Soleil d’hiver, Espagne",
+     "champs": [
+      {
+       "l": "Poids des épiceries fines et des salons de thé dans le chiffre d’affaires",
+       "n": 56.2,
+       "tol": 0.15,
+       "u": "%",
+       "e": "(4 082 + 2 729) ÷ 12 126 = 56,2 %. La cible proposée n’est pas marginale."
+      },
+      {
+       "l": "Poids des trois premiers clients",
+       "n": 36,
+       "tol": 0.15,
+       "u": "%",
+       "e": "4 367 ÷ 12 126 = 36 %. Sur treize clients, trois font plus d’un tiers des ventes."
+      },
+      {
+       "l": "Objectif chiffré du lancement",
+       "o": [
+        "À fixer avec le budget",
+        "100 commandes au 17 novembre",
+        "Vendre le plus possible"
+       ],
+       "e": "Claire l’a écrit. Un nombre inventé deviendrait vite « l’objectif du projet », et personne ne saurait d’où il vient."
+      },
+      {
+       "l": "Stratégie",
+       "o": [
+        "Partir des clients actuels qui achètent en automne",
+        "Envoyer des e-mails et appeler des boutiques",
+        "Devenir la marque préférée des Espagnols"
+       ],
+       "e": "La première formule choisit un chemin et en écarte d’autres. La deuxième liste des actions, la troisième exprime un rêve."
+      },
+      {
+       "l": "Un indicateur de résultat",
+       "o": [
+        "Le nombre de commandes reçues",
+        "Le nombre d’appels passés",
+        "Le nombre d’e-mails envoyés"
+       ],
+       "e": "Appels et envois mesurent notre activité. Ils peuvent augmenter sans une seule vente."
+      },
+      {
+       "l": "Croisement le plus dangereux à surveiller",
+       "o": [
+        "Une dépendance à trois clients, et des marques moins chères",
+        "Une livraison offerte, et des achats concentrés en automne",
+        "Treize clients fidèles, et une demande de petits cadeaux"
+       ],
+       "e": "Une faiblesse exposée à une menace : si une grande marque remplace la nôtre chez un seul de ces clients, les ventes le sentent tout de suite."
+      }
+     ],
+     "bouton": "Enregistrer le cadre"
+    },
+    {
+     "id": "m9-plan-1f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "La page de cadrage",
+     "travail": "m9-cadre",
+     "nom": "Projet final : diagnostic et cadre du plan",
+     "consigne": "Rédigez la page demandée par Claire. Choisissez deux faits par case du SWOT, pas davantage. Le cœur du texte est la ligne « Ce que nous en déduisons ». De 140 à 230 mots, sans compter les titres.",
+     "aide": "Faits disponibles : 13 clients, 12 126 € HT ; trois clients font 36 % ; épiceries fines et salons de thé : 56,2 % du CA et plus de 42 % de leurs boîtes d’octobre à décembre ; livraison offerte dès 50 boîtes ; pas de certification bio ; grandes marques moins chères ; Lucia et son petit cadeau à moins de dix euros ; Carmen et ses plantes simples. Budget : 2 400 €. Lancement le 6 octobre, bilan le 17 novembre.",
+     "amorces": [
+      "Nous partons de…",
+      "Nous en déduisons que…",
+      "Nous renonçons, pour l’instant, à…",
+      "Il reste à décider…"
+     ],
+     "min": 140,
+     "max": 230,
+     "verifs": [
+      "Chaque ligne du SWOT est un fait",
+      "Ma déduction relie au moins deux cases",
+      "La stratégie dit aussi ce que nous ne ferons pas",
+      "Un indicateur d’activité et un de résultat",
+      "Ce qui n’est pas décidé est écrit clairement"
+     ],
+     "depart": "CADRE DU PROJET : SOLEIL D’HIVER, ESPAGNE\n\nForces : \n\nFaiblesses : \n\nOpportunités : \n\nMenaces : \n\nCe que nous en déduisons : \n\nStratégie : \n\nIndicateurs : \n\nÀ décider : ",
+     "modele": "CADRE DU PROJET : SOLEIL D’HIVER, ESPAGNE\n\nForces : treize clients espagnols achètent déjà nos infusions. La livraison offerte dès 50 boîtes, produits mélangés, facilite l’essai d’une nouveauté.\n\nFaiblesses : trois clients font 36 % des ventes. Notre budget est de 2 400 €, tout compris.\n\nOpportunités : les épiceries fines et les salons de thé font plus de 42 % de leurs achats entre octobre et décembre. Une cliente cherche chaque année un petit cadeau à moins de dix euros.\n\nMenaces : des marques moins chères occupent les mêmes rayons. Certains clients d’herboristerie préfèrent les plantes simples.\n\nCe que nous en déduisons : avec peu d’argent et un calendrier court, mieux vaut convaincre des boutiques qui nous connaissent que chercher des inconnues. Nous ne gagnerons pas sur le prix ; la saison est notre meilleur argument.\n\nStratégie : partir de nos clients actuels, épiceries fines et salons de thé d’abord, au moment où ils préparent l’hiver. Nous renonçons, pour l’instant, aux hôtels et à la publicité large.\n\nIndicateurs : le nombre de boutiques contactées chaque semaine ; le nombre de commandes reçues.\n\nÀ décider : la cible définitive et le positionnement, puis la répartition du budget. L’objectif chiffré viendra avec elle : je n’avance pas de nombre avant."
+    },
+    {
+     "id": "m9-plan-1g",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Le fil se voit-il ?",
+     "travail": "m9-cadre",
+     "sujet": "page de cadrage d’un plan marketing : SWOT, déduction, stratégie, indicateurs, points à décider, pour lancer l’infusion Soleil d’hiver auprès de professionnels en Espagne. Données exactes : 13 clients, 12 126 € HT ; trois clients font 36 % ; épiceries fines et salons de thé 56,2 % du CA ; part des achats d’octobre à décembre 45,6 % et 42,5 % ; hôtels 5,6 % ; livraison offerte dès 50 boîtes ; pas de certification bio ; budget 2 400 € ; lancement le 6 octobre, bilan le 17 novembre. Aucun objectif chiffré n’est encore fixé : signaler tout nombre de commandes inventé. Vérifier que force et faiblesse sont internes, opportunité et menace externes, et que la stratégie découle du diagnostic",
+     "criteres": {
+      "faits": "Des faits bien classés",
+      "lien": "Déduction logique",
+      "cap": "Stratégie et renoncement",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m9-plan-1h",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Le bon mot au bon étage",
+     "q": [
+      {
+       "q": "Un collègue écrit dans la case « Opportunités » d’un SWOT : « Notre nouveau site est très rapide. » Où faut-il placer cette phrase ?",
+       "o": [
+        "Dans les forces",
+        "Dans les menaces",
+        "Dans les actions"
+       ],
+       "e": "Le site appartient à l’entreprise : c’est interne. Il manque encore une mesure, par exemple un temps de chargement."
+      },
+      {
+       "q": "« Publier deux vidéos par semaine jusqu’en juin. » Dans un plan marketing, c’est :",
+       "o": [
+        "une action",
+        "un objectif",
+        "une stratégie"
+       ],
+       "e": "Il y a un nombre et une date, mais aucun résultat attendu. On peut publier toutes les vidéos et ne rien vendre."
+      },
+      {
+       "q": "Laquelle de ces phrases est une stratégie ?",
+       "o": [
+        "« Servir d’abord les clients actuels, sans en chercher de nouveaux »",
+        "« Augmenter les ventes de 15 % avant la fin du mois de juin »",
+        "« Imprimer 500 fiches conseil et les poser sur les comptoirs »"
+       ],
+       "e": "Elle choisit un chemin et en ferme un autre. La deuxième est un objectif, la troisième une action."
+      },
+      {
+       "q": "Deux entreprises concurrentes présentent exactement le même SWOT. Quel est le problème le plus probable ?",
+       "o": [
+        "Les phrases sont trop générales",
+        "Le marché est trop petit pour deux",
+        "Les deux équipes se sont copiées"
+       ],
+       "e": "« Bonne qualité », « marché en croissance » : ces mots vont à tout le monde. Un fait daté et chiffré n’appartient qu’à vous."
+      }
+     ]
+    },
+    {
+     "id": "m9-plan-1z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Interne : forces et faiblesses. Externe : opportunités et menaces. Toujours des faits.",
+      "Objectif, stratégie, actions, indicateurs : le résultat, le chemin, le travail, la mesure.",
+      "Un cadre honnête montre aussi ce qui reste à décider."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m9s2",
    "titre": "À qui parler, et pour dire quoi",
    "couleur": "bleu",
@@ -2374,6 +2666,267 @@
    ]
   },
   {
+   "id": "m9-hispano-1",
+   "titre": "Une langue, vingt marchés",
+   "couleur": "bleu",
+   "gommette": "soleil",
+   "resume": "Une boutique de Bogotá veut Soleil d’hiver. Adapter l’offre, compter le vrai coût et vérifier avant de promettre.",
+   "etapes": [
+    {
+     "id": "m9-hispano-1r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m9-hispano-1a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire : tú, usted, vosotros",
+     "consigne": "Vous écrivez à deux gérantes d’une boutique, à Madrid puis à Bogotá. Quel pronom choisissez-vous pour vous adresser aux deux ensemble ? Et si l’une d’elles vous a déjà écrit de « usted » ?",
+     "reponse": "À Madrid : « ustedes » si l’on reste formel, « vosotras » si l’on se tutoie. À Bogotá : « ustedes » dans tous les cas, car « vosotros » n’est pas employé en Amérique. Et l’on garde « usted » avec une personne qui l’utilise."
+    },
+    {
+     "id": "m9-hispano-1b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Votre espagnol ouvre la porte, il ne passe pas la douane",
+     "texte": [
+      "Fin novembre, le bilan est validé. Un message arrive alors sur notre site : Valentina Ríos tient une boutique de thés à Bogotá et demande 60 boîtes. Karim est ravi : « C’est la même langue, on refait la campagne ! » ==La langue se ressemble ; l’offre, elle, change.==",
+      "## Ce que l’on adapte",
+      "- **La saison** : en décembre, c’est l’été à Buenos Aires. Bogotá, près de l’équateur, n’a pas nos quatre saisons. « Vitrine d’hiver » n’y dit rien.\n- **L’adresse** : « ustedes » est le seul pluriel partout en Amérique. Au singulier, « vos » est général en Argentine, « tú » domine au Mexique, et la Colombie mélange les usages selon les régions. Pour un premier message professionnel : « usted », puis on suit le client.\n- **Les mots** : « móvil » ou « celular », « presupuesto » ou « cotización ». Reprenez le mot du client.\n- **Le prix** : écrivez la devise, EUR, COP ou MXN. Le signe « $ » désigne plusieurs monnaies.",
+      "## Ce qui change de nature",
+      "L’Espagne est dans l’Union européenne. Vers la Colombie ou le Mexique, il s’agit d’une **exportation** : déclaration en douane, droits éventuels, et règles sanitaires et d’étiquetage du pays d’arrivée. En Colombie, l’autorité pour les aliments est l’INVIMA. Au Mexique, l’étiquette en espagnol suit une norme propre, et l’importateur s’en charge le plus souvent. ==Une étiquette valable à Madrid ne l’est donc pas forcément ailleurs.==",
+      "## Où vérifier ?",
+      "Access2Markets, le portail de la Commission européenne ; la douane française ; Team France Export ; l’autorité du pays. Puis un professionnel de l’import confirme.",
+      "> Cliché : « Les Latinos adorent les couleurs vives. »\n> Question utile : « Qu’est-ce que vos clients offrent en décembre, et à quel prix ? »"
+     ]
+    },
+    {
+     "id": "m9-hispano-1c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Peut-on s’appuyer dessus ?",
+     "consigne": "L’équipe a réuni des informations en une heure. Avant de les utiliser, dites ce que valent ces phrases.",
+     "cats": [
+      "Source solide",
+      "Piste à vérifier",
+      "Cliché à écarter"
+     ],
+     "items": [
+      {
+       "t": "Le portail Access2Markets indique les formalités pour notre code produit et le pays choisi.",
+       "c": 0,
+       "e": "Une source officielle, à consulter à la date du projet : les règles changent."
+      },
+      {
+       "t": "Une IA affirme que « les infusions entrent librement en Colombie ».",
+       "c": 1,
+       "e": "Une réponse sans source ni date. Elle peut être fausse ou ancienne : on cherche le texte de l’autorité."
+      },
+      {
+       "t": "« En Amérique latine, tout se négocie, et on répond toujours en retard. »",
+       "c": 2,
+       "e": "Une vingtaine de pays dans une seule phrase. Aucune décision sérieuse ne peut en sortir."
+      },
+      {
+       "t": "Le dictionnaire des doutes de la RAE décrit l’emploi de « vos » selon les pays.",
+       "c": 0,
+       "e": "Le « Diccionario panhispánico de dudas » distingue les régions. C’est une bonne base, que l’on complète avec l’usage du client."
+      },
+      {
+       "t": "Valentina écrit : « Mes clientes offrent surtout de petits coffrets. »",
+       "c": 1,
+       "e": "Une vraie information de terrain, mais une seule boutique. On demande un exemple, un prix, puis un autre avis."
+      },
+      {
+       "t": "« Mettons un cactus sur la boîte pour le Mexique. »",
+       "c": 2,
+       "e": "On décore avec une image de carte postale. Une boutique mexicaine y verrait surtout que nous ne la connaissons pas."
+      },
+      {
+       "t": "Un ami de Karim a vendu du vin au Mexique « sans aucun papier ».",
+       "c": 1,
+       "e": "Autre produit, autre date, récit indirect. Au mieux, cela donne une question à poser à l’importateur."
+      }
+     ]
+    },
+    {
+     "id": "m9-hispano-1d",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Combien coûte vraiment une boîte à Bogotá ?",
+     "consigne": "Pour l’Espagne, la boîte à 5,60 € HT arrive sans frais de port dès 50 boîtes. Calculez ce qu’elle coûterait, rendue dans la boutique de Valentina. Arrondissez à deux décimales.",
+     "documents": [
+      {
+       "de": "Valentina Ríos, La Hora del Té, Bogotá",
+       "objet": "Cotización Soleil d’hiver",
+       "texte": "Buenos días:\n\nConocí su infusión por una clienta que viajó a Barcelona. ¿Me puede enviar una cotización para 60 cajas? Quisiera saber si el precio incluye el envío hasta Bogotá y cuánto demora.\n\nSería para regalos de fin de año. Quedo atenta."
+      },
+      {
+       "de": "Inès Roth",
+       "objet": "Estimations pour Bogotá",
+       "texte": "Pour 60 boîtes : transport et assurance, 174 €. Pour 300 boîtes : 420 €.\n\nUn agent sur place demande 240 € pour le dossier d’importation, quelle que soit la quantité.\n\nDroits de douane : j’ai pris 15 % de la marchandise et du transport. C’est un taux inventé pour comparer, il faut chercher le vrai. Les taxes locales ne sont pas comptées."
+      }
+     ],
+     "ecran": "Simulation export",
+     "champs": [
+      {
+       "l": "Valeur de 60 boîtes",
+       "n": 336,
+       "tol": 0,
+       "u": "€",
+       "e": "60 × 5,60 €."
+      },
+      {
+       "l": "Droits de douane simulés, pour 60 boîtes",
+       "n": 76.5,
+       "tol": 0.05,
+       "u": "€",
+       "e": "(336 + 174) × 15 % = 76,50 €. Le transport entre dans la base de ce calcul."
+      },
+      {
+       "l": "Coût par boîte rendue à Bogotá, pour 60 boîtes",
+       "n": 13.78,
+       "tol": 0.015,
+       "u": "€",
+       "e": "336 + 174 + 76,50 + 240 = 826,50 €. Divisé par 60 : 13,78 €, soit près de deux fois et demie notre prix."
+      },
+      {
+       "l": "Coût par boîte rendue à Bogotá, pour 300 boîtes",
+       "n": 8.85,
+       "tol": 0.01,
+       "u": "€",
+       "e": "1 680 + 420 + 315 + 240 = 2 655 €. Divisé par 300 : 8,85 €."
+      },
+      {
+       "l": "Pourquoi le coût par boîte baisse-t-il autant ?",
+       "o": [
+        "Les frais fixes se partagent",
+        "Le prix de vente diminue",
+        "Le taux de douane baisse"
+       ],
+       "e": "Le dossier coûte 240 € pour 60 comme pour 300 boîtes. Le transport augmente, mais moins vite que la quantité."
+      },
+      {
+       "l": "Que peut-on répondre à Valentina aujourd’hui ?",
+       "o": [
+        "Le prix départ, et les points à vérifier",
+        "Le prix rendu : 13,78 € par boîte",
+        "Un refus : la commande est trop petite"
+       ],
+       "e": "Nos 13,78 € reposent sur un taux inventé : c’est un outil interne. Et c’est à elle de juger si la quantité lui convient, une fois informée."
+      }
+     ],
+     "bouton": "Enregistrer la simulation"
+    },
+    {
+     "id": "m9-hispano-1e",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "L’IA a déjà répondu",
+     "consigne": "Karim a demandé à une IA de répondre à Valentina, à partir de l’e-mail espagnol. Le texte est poli, mais il n’est pas écrit pour elle, et il promet trop. Touchez les six passages à reprendre.",
+     "texte": "Buenos días, señora Ríos:\n\nGracias por su interés. Con gusto {{os enviamos|le enviamos|Elle écrit seule, et de « usted ». « Os » renvoie à « vosotros », qui n’est pas employé en Amérique.}} la cotización.\n\nSoleil d’hiver es una infusión de cítricos, manzanilla y {{hierbaluisa|verbena olorosa (Aloysia citrodora)|Le nom courant de cette plante varie d’un pays à l’autre : hierbaluisa, cedrón, cidrón… Le nom botanique supprime le doute.}}, sin cafeína, perfecta para {{su escaparate de invierno|sus regalos de fin de año|Bogotá n’a pas d’hiver en décembre, et Valentina a parlé de cadeaux. On reprend son besoin, pas celui de Barcelone.}}.\n\nPrecio: 5,60 EUR por caja, {{envío incluido hasta Bogotá|sin envío ni gastos de importación|La livraison offerte dès 50 boîtes vaut pour nos clients d’Espagne et de France. Ici, elle coûterait 174 € pour 336 € de marchandise.}}.\n\nNuestra etiqueta en español ya {{cumple las normas de Colombia|existe, pero debemos comprobar las normas de Colombia|Elle a été faite pour l’Espagne. L’autorité colombienne a ses propres règles, et nous ne les avons pas encore vérifiées.}}.\n\nRecibirá su pedido {{antes de Navidad, sin falta|en una fecha que le confirmaremos tras las verificaciones|Aucune formalité n’est commencée. Une date promise trop vite, c’est une boutique vide en décembre.}}.\n\nCordialmente,\nBrumelle"
+    },
+    {
+     "id": "m9-hispano-1f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Répondre à Valentina, éclairer Claire",
+     "travail": "m9-hispano",
+     "nom": "Adapter une offre : note et réponse à une cliente de Bogotá",
+     "consigne": "Écrivez d’abord une note en français pour Claire : que recommandez-vous, avec quel chiffre, et que faut-il vérifier auprès de qui ? Écrivez ensuite, en espagnol, une courte réponse à Valentina : utile, exacte, sans date promise. De 150 à 240 mots au total.",
+     "aide": "Prix départ : 5,60 € HT la boîte. Stock restant après la campagne espagnole : 544 boîtes, dont une partie servira au réassort en Espagne. Simulation interne : 13,78 € par boîte rendue pour 60 boîtes, 8,85 € pour 300, avec un taux de douane inventé.",
+     "amorces": [
+      "Je recommande de ne pas…",
+      "Avant de nous engager, il faut…",
+      "Gracias por escribirnos…",
+      "¿Trabaja ya con un importador…?"
+     ],
+     "min": 150,
+     "max": 240,
+     "verifs": [
+      "Claire sait quoi décider dès la première phrase",
+      "La simulation est présentée comme une estimation",
+      "Chaque point à vérifier a une source",
+      "La réponse garde « usted » et le mot « cotización »",
+      "Aucune promesse de date, de prix rendu ou de conformité"
+     ],
+     "depart": "Note pour Claire :\n\n",
+     "modele": "Note pour Claire :\n\nJe recommande de ne pas accepter tout de suite les 60 boîtes de Bogotá, mais de garder le contact et de vérifier. D’après une simulation d’Inès, une boîte à 5,60 € reviendrait à près de 14 € rendue sur place, contre 9 € environ pour 300 boîtes. Le taux de douane est provisoire : ces montants restent entre nous.\n\nTrois points à vérifier : les droits et les formalités sur Access2Markets ; le dossier sanitaire et l’étiquette auprès de l’INVIMA ; l’existence d’un importateur, avec Valentina. Je peux te faire un point vendredi. Le réassort en Espagne reste prioritaire.\n\nRéponse à Valentina :\n\nBuenos días, señora Ríos:\n\nGracias por escribirnos y por pensar en Soleil d’hiver para sus regalos de fin de año.\n\nEl precio para profesionales es de 5,60 EUR por caja de 20 bolsitas. No incluye el envío ni los gastos de importación, que pesan mucho en un pedido pequeño. Todavía no vendemos en Colombia: debemos comprobar los requisitos sanitarios y de etiquetado antes de confirmarle una cotización completa y un plazo.\n\n¿Trabaja ya con un importador? ¿Qué precio aceptan sus clientes para un regalo como este?\n\nLe escribo el viernes con lo que hayamos averiguado.\n\nUn saludo cordial,"
+    },
+    {
+     "id": "m9-hispano-1g",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Adaptée, ou seulement traduite ?",
+     "travail": "m9-hispano",
+     "sujet": "deux textes : une note en français à une responsable, puis une courte réponse en espagnol à Valentina Ríos, gérante d’une boutique de thés à Bogotá (Colombie), qui a écrit de « usted » et demande une « cotización » pour 60 boîtes. Les deux langues sont normales ; tes commentaires restent en français. Données exactes : 5,60 € HT la boîte, prix départ ; simulation interne 13,78 € par boîte rendue pour 60 boîtes et 8,85 € pour 300, avec un taux de douane inventé, donc à ne pas donner à la cliente ; aucune formalité vérifiée ; stock 544 boîtes. Signaler toute promesse de date ou de conformité, tout « vosotros », toute référence à l’hiver et tout cliché",
+     "criteres": {
+      "decision": "Recommandation à Claire",
+      "prudence": "Rien de promis sans vérification",
+      "adaptation": "Réponse adaptée à la cliente",
+      "langues": "Français et espagnol"
+     }
+    },
+    {
+     "id": "m9-hispano-1h",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "D’un pays à l’autre",
+     "q": [
+      {
+       "q": "Une marque d’infusions a une étiquette en espagnol conforme en Espagne. Peut-elle l’utiliser telle quelle au Mexique ?",
+       "o": [
+        "Pas sans vérifier la norme mexicaine",
+        "Oui, puisque la langue est la même",
+        "Oui, si le produit est déjà vendu en Europe"
+       ],
+       "e": "Chaque pays fixe ses mentions obligatoires. Le Mexique a sa propre norme, avec des avertissements sur certains aliments préemballés."
+      },
+      {
+       "q": "Vous écrivez pour la première fois à une cliente professionnelle de Buenos Aires. Quel choix est le plus sûr ?",
+       "o": [
+        "Commencer avec « usted », puis suivre son usage",
+        "Employer « vos » tout de suite pour paraître locale",
+        "Employer « vosotras », car c’est plus respectueux"
+       ],
+       "e": "« Vos » y est général entre proches, mais rien n’oblige à commencer ainsi. « Vosotras » n’est pas employé en Amérique."
+      },
+      {
+       "q": "Une affiche de décembre dit « Para sus tardes de frío ». Dans quelle ville pose-t-elle un problème évident ?",
+       "o": [
+        "Buenos Aires",
+        "Madrid",
+        "Saragosse"
+       ],
+       "e": "En décembre, l’Argentine entre dans l’été. Le même produit peut y vivre avec une autre promesse, ou à un autre moment."
+      },
+      {
+       "q": "Un client de Mexico écrit « $ 900 ». Que faites-vous avant d’enregistrer ce montant ?",
+       "o": [
+        "Je fais préciser la devise",
+        "Je note 900 dollars américains",
+        "Je convertis au cours du jour"
+       ],
+       "e": "Le signe « $ » sert aussi pour le peso. Entre 900 pesos et 900 dollars, l’écart est énorme."
+      }
+     ]
+    },
+    {
+     "id": "m9-hispano-1z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Même langue ne veut dire ni même saison, ni mêmes mots, ni mêmes règles.",
+      "Hors de l’Union européenne : prix, transport, douane et étiquette se vérifient avant toute promesse.",
+      "Une question au client vaut mieux qu’une idée sur « les Latino-Américains »."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m9s10",
    "titre": "Et maintenant, dix-huit mois",
    "couleur": "jaune",
@@ -2701,6 +3254,56 @@
    "s": "m9s10",
    "q": "Pour une assistante commerciale, quelle première mission peut rapprocher du CRM sans gêner le travail quotidien ?",
    "a": "Nettoyer une partie du fichier clients, préparer un segment ou relire une campagne, en deux heures par semaine."
+  },
+  {
+   "id": "m9-plan-1-k1",
+   "s": "m9-plan-1",
+   "q": "Force ou opportunité : quelle question permet de trancher ?",
+   "a": "Ce fait serait-il encore vrai si notre entreprise n’existait pas ? Oui : il est externe, donc une opportunité."
+  },
+  {
+   "id": "m9-plan-1-k2",
+   "s": "m9-plan-1",
+   "t": "une stratégie",
+   "def": "Le chemin choisi pour atteindre un résultat, avec ce à quoi l’on renonce.",
+   "ex": "Partir de nos clients actuels, et laisser les hôtels de côté pour l’instant."
+  },
+  {
+   "id": "m9-plan-1-k3",
+   "s": "m9-plan-1",
+   "q": "« Dix boutiques appelées » et « trois commandes reçues » : quelle différence ?",
+   "a": "Le premier mesure notre activité, le second un résultat. On suit les deux."
+  },
+  {
+   "id": "m9-plan-1-k4",
+   "s": "m9-plan-1",
+   "q": "À quoi sert de croiser les cases d’un SWOT ?",
+   "a": "À trouver une direction (force et opportunité) et une priorité (faiblesse et menace)."
+  },
+  {
+   "id": "m9-hispano-1-k1",
+   "s": "m9-hispano-1",
+   "q": "À plusieurs clients de Mexico, écrit-on « vosotros » ou « ustedes » ?",
+   "a": "« Ustedes » : c’est le seul pluriel employé en Amérique, formel ou non."
+  },
+  {
+   "id": "m9-hispano-1-k2",
+   "s": "m9-hispano-1",
+   "t": "le coût rendu",
+   "def": "Ce que coûte une marchandise une fois arrivée : produit, transport, droits de douane et formalités.",
+   "ex": "Une boîte à 5,60 € peut en coûter plus du double à Bogotá."
+  },
+  {
+   "id": "m9-hispano-1-k3",
+   "s": "m9-hispano-1",
+   "q": "Pourquoi une petite commande hors d’Europe coûte-t-elle si cher par boîte ?",
+   "a": "Une partie des frais, comme le dossier d’importation, ne dépend pas de la quantité."
+  },
+  {
+   "id": "m9-hispano-1-k4",
+   "s": "m9-hispano-1",
+   "q": "Où vérifier les formalités pour exporter vers un pays hors de l’Union ?",
+   "a": "Sur Access2Markets et auprès de la douane, puis auprès de l’autorité du pays d’arrivée."
   }
  ],
  "examen": [

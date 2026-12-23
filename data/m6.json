@@ -688,6 +688,275 @@
    ]
   },
   {
+   "id": "m6-conso-1",
+   "titre": "Pourquoi elle a failli ne pas acheter",
+   "couleur": "orange",
+   "gommette": "soleil",
+   "resume": "Comprendre ce qui pousse un client, ce qui le retient, et où s’arrête l’aide au choix.",
+   "etapes": [
+    {
+     "id": "m6-conso-1r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6-conso-1a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire : Mme Perrin",
+     "consigne": "Reprenez l’entretien avec Mme Perrin. Qu’est-ce qui l’a poussée à commander ? Qu’est-ce qui a failli l’arrêter ? Qui l’a influencée au départ ?",
+     "reponse": "Ce qui pousse : sa tasse du soir est « le signal » que le travail est fini, et sa boîte était presque vide. Ce qui retient : 4,90 € de livraison découverts à la fin, sur son téléphone. L’influence : une collègue lui avait offert une boîte."
+    },
+    {
+     "id": "m6-conso-1b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un achat à 7,90 € se discute aussi dans la tête",
+     "texte": [
+      "Claire veut améliorer la page de Nuit calme, et elle vous demande par où commencer. Karim a déjà sa réponse : « Il faut les presser un peu. » Avant de presser qui que ce soit, regardons comment un client se décide.",
+      "## Trois forces en présence",
+      "- **Les motivations** : ce que la personne veut obtenir. Couper avec sa journée, se faire plaisir, faire un cadeau sans se tromper.\n- **Les freins** : ce qui la retient. Le prix, l’effort, une habitude, un doute.\n- **Les autres** : un proche, un commerçant, un hôtel, des avis lus en ligne.",
+      "## Le frein que l’on ne voit pas",
+      "Le [[risque perçu|la crainte de se tromper, même si le danger réel est faible]] explique beaucoup d’abandons. Il change avec l’occasion :",
+      "- **pour soi** : « Et si je n’aime pas le goût ? »\n- **pour offrir** : « Et si cela fait petit cadeau ? »\n- **en ligne** : « Et si le colis arrive en retard, ou abîmé ? »",
+      "==On réduit un risque avec une information, pas avec un adjectif.== « Livraison soignée » ne rassure personne. « Votre colis part sous 48 heures ouvrées » répond à une question.",
+      "> Trop court : « Elle n’achète pas parce que c’est cher. »\n> Utile : « Elle ne connaît pas le goût, et le port lui fait perdre 4,90 € de plus si elle n’aime pas. »"
+     ]
+    },
+    {
+     "id": "m6-conso-1c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Qu’est-ce qui agit sur eux ?",
+     "consigne": "Voici des phrases notées par l’équipe pendant des appels et des entretiens. Quelle force y voyez-vous surtout ?",
+     "cats": [
+      "Ce qui pousse",
+      "Ce qui retient",
+      "L’influence des autres"
+     ],
+     "items": [
+      {
+       "t": "« Quand je fais chauffer l’eau, le travail est vraiment fini. »",
+       "c": 0,
+       "e": "La motivation est la coupure, pas l’infusion elle-même. C’est ce moment qu’il faut montrer."
+      },
+      {
+       "t": "« C’est pour ma directrice. Je ne voudrais pas avoir l’air radine. »",
+       "c": 1,
+       "e": "Un risque social : le regard de l’autre. Une photo de la boîte ouverte aide plus qu’une remise."
+      },
+      {
+       "t": "« L’hôtelier en parlait si bien que j’ai noté le nom. »",
+       "c": 2,
+       "e": "Une personne qui connaît le produit et n’a rien à gagner paraît très crédible."
+      },
+      {
+       "t": "« Je prends toujours la même marque, je ne réfléchis plus. »",
+       "c": 1,
+       "e": "L’habitude fait gagner du temps. Pour nous, c’est un frein ; pour nos clients fidèles, c’est une force."
+      },
+      {
+       "t": "« Il ne me reste que deux sachets. »",
+       "c": 0,
+       "e": "Un déclencheur simple, très concret. Un rappel utile au bon moment peut suffire."
+      },
+      {
+       "t": "« Au bureau, tout le monde boit la même. »",
+       "c": 2,
+       "e": "On suit volontiers un groupe qui nous ressemble. Ce n’est pas une question de qualité."
+      },
+      {
+       "t": "« Je ne sais pas si 20 sachets, c’est peu ou beaucoup. »",
+       "c": 1,
+       "e": "Le client ne peut pas comparer, donc il attend. « 0,40 € la tasse » lui donne un repère."
+      }
+     ]
+    },
+    {
+     "id": "m6-conso-1d",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Nos raccourcis, et la ligne à ne pas franchir",
+     "texte": [
+      "Personne ne compare tout. Nous utilisons des raccourcis, que l’on appelle des **biais** quand ils nous font mal juger. Quatre reviennent sans cesse en marketing :",
+      "- **L’ancrage** : le premier prix lu sert de repère. Un coffret à 14,50 € fait paraître 7,90 € raisonnable.\n- **La preuve sociale** : dans le doute, on regarde ce que font les autres.\n- **La rareté** : ce qui va disparaître semble plus désirable.\n- **Le choix par défaut** : beaucoup gardent l’option déjà cochée.",
+      "## Aider ou forcer ?",
+      "Une même technique peut servir le client ou le piéger. Posez trois questions :",
+      "- **Est-ce vrai ?** Le stock, la date, l’avis existent-ils ?\n- **Est-ce visible à temps ?** Le client voit-il le coût total avant de s’engager ?\n- **Oserions-nous le lui expliquer ?** « Nous avons coché cette case pour vous » se dit mal.",
+      "## Un cas tranché par la loi",
+      "Faire croire faussement qu’une offre ne dure que très peu de temps, pour obtenir une décision immédiate, figure parmi les pratiques ==trompeuses en toutes circonstances== du Code de la consommation (article L. 121-4). Un compte à rebours qui recommence à chaque visite n’est donc pas « un petit effet ». Une vraie date de fin, elle, est une information utile.",
+      "> Interdit : « Plus que 10 minutes ! », alors que le prix ne change pas.\n> Honnête : « Offre valable jusqu’au dimanche 23 inclus », si elle s’arrête vraiment."
+     ]
+    },
+    {
+     "id": "m6-conso-1e",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Aider à choisir, ou forcer la main ?",
+     "q": [
+      {
+       "q": "Un site affiche « Plus que 2 en stock ! » en permanence, alors que l’entrepôt est plein. Que conseillez-vous ?",
+       "o": [
+        "Retirer la phrase",
+        "Écrire « stock limité »",
+        "Afficher « plus que 5 »"
+       ],
+       "e": "Les trois versions créent une urgence qui n’existe pas. Une formule plus vague ou un autre chiffre reste faux."
+      },
+      {
+       "q": "Une page montre d’abord un coffret à 14,50 €, puis une boîte à 7,90 €. Les deux prix sont réels. Quel mécanisme joue ici ?",
+       "o": [
+        "L’ancrage",
+        "La rareté",
+        "Le choix par défaut"
+       ],
+       "e": "Le premier prix lu devient le repère. Comme les deux produits existent vraiment, le client reste libre et bien informé."
+      },
+      {
+       "q": "Une cliente vous a dit une très belle phrase pendant un entretien. Vous voulez la publier avec son prénom. Que faites-vous d’abord ?",
+       "o": [
+        "Je lui demande son accord",
+        "Je change seulement son prénom",
+        "Je publie, car la phrase est positive"
+       ],
+       "e": "Elle a accepté une étude, pas une publicité. Changer le prénom créerait en plus un témoignage que personne n’a signé."
+      },
+      {
+       "q": "Dans le panier, une option payante « emballage cadeau » est déjà cochée. Quel est le problème ?",
+       "o": [
+        "Le client peut payer sans avoir choisi",
+        "Le client ne voit pas la couleur du papier",
+        "Le client préfère toujours emballer lui-même"
+       ],
+       "e": "On profite du choix par défaut. Une option payante se propose décochée : c’est au client de dire oui."
+      },
+      {
+       "q": "Un acheteur hésite parce qu’il ne connaît pas le goût d’une infusion. Quelle réponse réduit le mieux son risque ?",
+       "o": [
+        "Décrire les saveurs et proposer un petit format",
+        "Écrire que la recette est exceptionnelle et unique",
+        "Baisser le prix de la boîte pendant deux semaines"
+       ],
+       "e": "Le doute porte sur le goût. Une remise rend l’erreur moins chère, mais n’apprend rien. Un adjectif n’apprend rien non plus."
+      }
+     ]
+    },
+    {
+     "id": "m6-conso-1f",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "Karim veut un compte à rebours",
+     "qui": "Karim Haddad",
+     "ton": 0.95,
+     "intro": "Karim a vu un concurrent afficher un compte à rebours. Il vous écrit entre deux rendez-vous.",
+     "tours": [
+      {
+       "dit": "Salut ! Mets « Plus que 3 boîtes » sur la page Nuit calme. Ça marche à tous les coups.",
+       "o": [
+        "On en a plus de 3 en stock. Si c’est faux, je ne l’affiche pas.",
+        "Bonne idée, mais je mettrais plutôt 10, c’est plus crédible.",
+        "Je ne suis pas à l’aise avec ce genre de méthode, désolée."
+       ],
+       "e": "Vous partez du fait. « Pas à l’aise » parle de vous ; Karim a besoin de la raison."
+      },
+      {
+       "dit": "Allez, tout le monde le fait. C’est du marketing, non ?",
+       "o": [
+        "C’est surtout une pratique trompeuse. Et un client qui le découvre ne revient pas.",
+        "Oui, mais les autres ont de meilleurs avocats que nous.",
+        "Pas tout le monde : seulement les grands sites, en période de soldes."
+       ],
+       "e": "Deux conséquences : le risque légal et la confiance. L’habitude des autres n’est pas une autorisation."
+      },
+      {
+       "dit": "OK. Mais les gens arrivent au panier et ils partent. On fait quoi ?",
+       "o": [
+        "On affiche les 4,90 € de port dès la page. Mme Perrin les a découverts à la fin.",
+        "On leur envoie un message tous les jours jusqu’à ce qu’ils finissent leur commande.",
+        "On ajoute des couleurs plus vives sur le bouton, pour que le panier se voie mieux."
+       ],
+       "e": "Vous remplacez une pression par une information, et vous vous appuyez sur un cas réel. Un seul entretien reste une piste."
+      },
+      {
+       "dit": "Mouais. Donc on leur montre une mauvaise nouvelle plus tôt ?",
+       "o": [
+        "Oui. Le montant est le même, mais la surprise disparaît.",
+        "Non, on l’écrira en petit pour ne pas les décourager.",
+        "Oui, et ceux que cela gêne iront acheter ailleurs, tant pis."
+       ],
+       "e": "Le frein n’est pas seulement le montant, c’est la découverte tardive. L’écrire en petit la recréerait."
+      },
+      {
+       "dit": "Et si je veux une vraie urgence, j’ai le droit ?",
+       "o": [
+        "Oui, si l’offre a une vraie fin et que Claire la valide.",
+        "Oui, à condition d’ajouter une petite étoile en bas de page.",
+        "Non, il est interdit d’annoncer une date de fin aux clients."
+       ],
+       "e": "Une date réelle aide le client à s’organiser. C’est la fausse date qui est interdite. Et une remise passe toujours par Claire."
+      }
+     ]
+    },
+    {
+     "id": "m6-conso-1g",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Rassurer sans presser",
+     "travail": "m6-conso-page",
+     "nom": "Page Nuit calme : lever deux freins",
+     "document": {
+      "de": "Claire Muller",
+      "objet": "Bloc « Avant de commander »",
+      "texte": "Il me faut un petit bloc à placer sous le prix de Nuit calme. Choisis deux freins, réponds-y avec des faits.\n\nCe que tu peux utiliser : 7,90 € TTC les 20 sachets, soit 0,40 € la tasse ; tilleul, camomille, fleur d’oranger ; sans caféine ; vente sans abonnement ; livraison 4,90 €, quel que soit le nombre de boîtes ; envoi sous 48 heures ouvrées.\n\nPas de promesse sur le sommeil, pas de faux avis, pas de fausse urgence."
+     },
+     "consigne": "Écrivez d’abord le bloc destiné aux clients (deux freins, deux réponses). Expliquez ensuite à Claire, en quelques lignes, quels freins vous avez choisis et ce que vous avez refusé d’écrire. De 100 à 170 mots.",
+     "amorces": [
+      "Vous hésitez sur…",
+      "Les frais de livraison…",
+      "J’ai choisi ces deux freins parce que…",
+      "Je n’ai pas écrit…"
+     ],
+     "min": 100,
+     "max": 170,
+     "verifs": [
+      "Chaque réponse contient un fait, pas un compliment",
+      "Le coût total est visible",
+      "Une personne pressée comprend le bloc en dix secondes",
+      "J’explique un refus à Claire"
+     ],
+     "depart": "Avant de commander\n\n",
+     "modele": "Avant de commander\n\nVous ne connaissez pas encore le goût ? Nuit calme est une infusion douce : le tilleul d’abord, puis une note de fleur d’oranger. Elle ne contient pas de caféine. Commandez une seule boîte pour commencer : il n’y a pas d’abonnement.\n\nCombien allez-vous payer ? 7,90 € la boîte, soit 0,40 € la tasse. La livraison coûte 4,90 €, pour une boîte ou pour cinq. Votre colis part sous 48 heures ouvrées.\n\nPour Claire :\n\nJ’ai choisi le doute sur le goût et la surprise des frais de port, car une cliente a failli abandonner à cause de ces 4,90 €. C’est une piste, pas encore une preuve.\n\nJe n’ai pas écrit « Plus que quelques boîtes » : notre stock n’est pas limité. Je n’ai pas non plus cité cette cliente, parce qu’elle n’a pas donné son accord pour cela."
+    },
+    {
+     "id": "m6-conso-1h",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Informer ou séduire ?",
+     "travail": "m6-conso-page",
+     "sujet": "bloc court pour la page de vente de l’infusion Nuit calme, suivi d’une explication à la responsable. Il doit lever deux freins avec des faits. Données exactes : 7,90 € TTC les 20 sachets, 0,40 € la tasse ; tilleul, camomille, fleur d’oranger ; sans caféine ; sans abonnement ; livraison 4,90 € quel que soit le nombre de boîtes ; envoi sous 48 heures ouvrées. Signaler toute fausse urgence, tout avis inventé, toute promesse sur le sommeil et toute réponse qui ne contient qu’un adjectif",
+     "criteres": {
+      "freins": "Deux vrais freins",
+      "faits": "Des faits exacts",
+      "honnetete": "Aucune pression",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m6-conso-1z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Motivations, freins, influence des autres : on cherche les trois avant de changer une page.",
+      "Un risque perçu se réduit avec une information précise.",
+      "Est-ce vrai, visible à temps, facile à expliquer ? Sinon, on ne l’écrit pas."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m6s4",
    "titre": "Ce que disent les autres",
    "couleur": "rose",
@@ -908,6 +1177,178 @@
       "Concurrent indirect : autre produit, même besoin.",
       "On compare les prix sur la même unité, ici la tasse.",
       "Un benchmark se termine par « donc, nous pouvons… »."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6-enquete-1",
+   "titre": "Six questions, pas une de plus",
+   "couleur": "jaune",
+   "gommette": "crayon",
+   "resume": "Réparer un questionnaire mal construit, puis écrire celui de Nuit calme.",
+   "etapes": [
+    {
+     "id": "m6-enquete-1r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6-enquete-1a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Qu’avez-vous besoin de compter ?",
+     "consigne": "Mme Perrin dit que sa tasse est « le signal » de la fin de journée. Trois avis en ligne parlent aussi du soir. Écrivez une question qui permettrait de vérifier si beaucoup de clients pensent comme eux, avec les réponses proposées.",
+     "reponse": "Exemple : « À quel moment avez-vous bu votre dernière tasse ? » Après 20 h, entre 17 h et 20 h, plus tôt dans la journée. On demande un fait récent, et chacun trouve une seule réponse. « Aimez-vous boire Nuit calme le soir ? » soufflerait la réponse."
+    },
+    {
+     "id": "m6-enquete-1b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Commencer par la décision, finir par les questions",
+     "texte": [
+      "Claire a lu votre synthèse et accepte l’idée d’un questionnaire. Elle ajoute : « Court, et je veux savoir à quoi il servira. » Vous savez déjà éviter une question orientée ou double. Il reste à construire l’ensemble.",
+      "## Une question, une décision",
+      "Écrivez d’abord ce que vous déciderez avec chaque réponse. « Quel âge avez-vous ? » aide à construire un persona ; « Êtes-vous marié ? » n’aide à rien. ==Si aucune réponse ne change votre décision, supprimez la question.==",
+      "## Des réponses faciles à donner",
+      "- **Choix proposés** : ils viennent des entretiens, ne se chevauchent pas et laissent une sortie, « autre » ou « je ne sais pas ».\n- **Échelle** : autant de réponses positives que négatives, avec le sens écrit à chaque bout.\n- **Question ouverte** : une seule suffit souvent. Vous devrez lire chaque réponse.\n- **Filtre** : on ne demande pas un avis sur le service client à qui ne l’a jamais appelé.",
+      "## À qui l’envoyer ?",
+      "Aux personnes concernées par la décision, [[tirées au sort|choisies au hasard dans la liste]]. Interroger seulement les clients fidèles donne un joli résultat, et une idée fausse.",
+      "## Les données personnelles",
+      "Dites qui interroge, dans quel but, que c’est facultatif, combien de temps vous gardez les réponses et à qui écrire pour exercer ses droits. N’écrivez ==« anonyme »== que si personne ne peut relier une réponse à un client. Et n’ajoutez pas de promotion : l’enquête deviendrait un message commercial.",
+      "> Bancal : « Notre service est : excellent, très bon, bon. »\n> Équilibré : « Très bon, bon, moyen, mauvais, très mauvais. »"
+     ]
+    },
+    {
+     "id": "m6-enquete-1c",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "Dans quel ordre poser les questions ?",
+     "consigne": "Voici les parties du futur questionnaire de Nuit calme. Remettez-les dans l’ordre où le client doit les lire.",
+     "items": [
+      "Qui nous sommes, le but, la durée, et le fait que rien n’est obligatoire",
+      "Un filtre : « Avez-vous bu Nuit calme ces trois derniers mois ? »",
+      "Un fait récent, facile : « À quel moment avez-vous bu votre dernière tasse ? »",
+      "La raison principale, qui demande un peu de réflexion",
+      "Une question ouverte et facultative : « Que changeriez-vous ? »",
+      "L’âge, par tranches, une fois la confiance installée",
+      "Un merci, après la dernière réponse"
+     ],
+     "e": "Le cadre d’abord, puis le filtre, car les autres questions n’ont pas de sens sans lui. Ensuite, on va du fait facile vers la réflexion. Les questions sur la personne viennent à la fin : placées au début, elles font fuir."
+    },
+    {
+     "id": "m6-enquete-1d",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "Le questionnaire d’Inès",
+     "consigne": "Inès veut interroger les particuliers après chaque livraison. Son idée est bonne, son brouillon beaucoup moins. Comparez-le à sa note et touchez les six passages à réparer.",
+     "document": {
+      "de": "Inès Roth",
+      "objet": "Enquête après livraison",
+      "texte": "Voilà mon brouillon. J’ai fait le test avec deux collègues : il faut six minutes.\n\nChaque lien contient le numéro du client. Comme ça, je peux rappeler les gens qui ont reçu un colis abîmé.\n\nJe veux savoir si le délai et l’emballage conviennent. C’est tout."
+     },
+     "texte": "Bonjour,\n\nVous venez de recevoir un colis de Brumelle. Ce questionnaire facultatif prend {{une minute|six minutes|La durée annoncée est fausse. Une personne trompée dès la première ligne abandonne au milieu, et vous perdez ses réponses. Mieux encore : raccourcir.}}.\n\n1. Notez le délai de livraison de 1 à 5, {{1 étant la meilleure note|5 étant la meilleure note|L’échelle est à l’envers de l’usage. Beaucoup de clients contents mettront 5, et vous lirez l’inverse.}}.\n\n2. Comment était l’emballage ? {{Parfait, très bon, bon|Très bon, bon, moyen, mauvais, très mauvais|Aucune réponse négative n’est possible. Le client au colis écrasé ne peut pas répondre.}}.\n\n3. {{Notre service client a-t-il bien répondu à votre appel|Si vous nous avez contactés, avez-vous obtenu une réponse|La plupart des clients n’ont jamais appelé. Sans filtre, ils répondent au hasard ou s’arrêtent.}} ?\n\n4. Sur une échelle de 0 (pas du tout probable) à 10 (très probable), recommanderiez-vous Brumelle à un proche ?\n\n5. {{Votre date de naissance complète, s’il vous plaît|Que devrions-nous améliorer en premier|Inès veut parler de délai et d’emballage. Cette donnée personnelle ne sert pas à son étude ; une question ouverte lui apprendra davantage.}} ?\n\nVos réponses sont {{anonymes|lues par notre équipe, qui pourra vous recontacter|Chaque lien contient le numéro du client : on peut savoir qui a répondu. Écrire « anonymes » serait faux.}}.\n\nMerci,\nInès Roth, Brumelle"
+    },
+    {
+     "id": "m6-enquete-1e",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Le questionnaire de Nuit calme",
+     "travail": "m6-questionnaire",
+     "nom": "Questionnaire Nuit calme",
+     "document": {
+      "de": "Claire Muller",
+      "objet": "Questionnaire : feu vert",
+      "texte": "On y va. Envoi à 240 personnes tirées au sort parmi les 420 particuliers qui achètent pour eux-mêmes.\n\nJe veux savoir : quand ils boivent Nuit calme ; pourquoi ; comment ils ont découvert la marque ; avec quel appareil ils visitent le site ; leur âge, pour notre persona.\n\nDeux minutes au maximum. Nous supprimons les réponses individuelles après six mois. Contact pour toute question sur les données : donnees@brumelle.exemple."
+     },
+     "consigne": "Écrivez le message d’introduction, puis les questions avec leurs réponses proposées. Pensez aux personnes qui ne trouveront pas leur cas dans la liste. De 150 à 240 mots.",
+     "aide": "Vos entretiens donnent les réponses à proposer : couper avec la journée, le goût, éviter la caféine ; une collègue, un hôtel, une épicerie, les réseaux sociaux.",
+     "amorces": [
+      "Nous aimerions comprendre…",
+      "Vos réponses serviront à…",
+      "La dernière fois que vous…",
+      "Une seule réponse possible :…"
+     ],
+     "min": 150,
+     "max": 240,
+     "verifs": [
+      "Le but, la durée et le caractère facultatif sont au début",
+      "Aucune question ne souffle la réponse",
+      "Les tranches ne se chevauchent pas",
+      "Chaque question sert une demande de Claire",
+      "Le sort des données est expliqué"
+     ],
+     "depart": "Bonjour,\n\n",
+     "modele": "Bonjour,\n\nVous avez acheté des infusions chez Brumelle. Nous aimerions comprendre quand et pourquoi vous buvez Nuit calme, afin d’améliorer notre site. Ce questionnaire est facultatif et prend deux minutes. Les réponses individuelles sont supprimées après six mois. Une question sur vos données ? donnees@brumelle.exemple.\n\n1. Avez-vous bu Nuit calme ces trois derniers mois ? Oui / Non (dans ce cas, passez à la question 4).\n\n2. À quel moment avez-vous bu votre dernière tasse ? Après 20 h / Entre 17 h et 20 h / Plus tôt dans la journée.\n\n3. Quelle était la raison principale ? Couper avec la journée / Le goût / Éviter la caféine / Autre, précisez.\n\n4. Comment avez-vous découvert la marque ? Un proche ou un collègue / Un hôtel ou une épicerie / Les réseaux sociaux / Un moteur de recherche / Autre / Je ne sais plus.\n\n5. Avec quel appareil visitez-vous le plus souvent notre site ? Téléphone / Ordinateur ou tablette.\n\n6. Quel âge avez-vous ? Moins de 35 ans / 35 à 49 ans / 50 à 64 ans / 65 ans et plus / Je préfère ne pas répondre.\n\nMerci pour votre temps.\n\nL’équipe Brumelle"
+    },
+    {
+     "id": "m6-enquete-1f",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Testé par une cliente pressée",
+     "travail": "m6-questionnaire",
+     "sujet": "questionnaire court pour 240 particuliers qui achètent l’infusion Nuit calme. Il doit mesurer : moment de consommation, raison principale, découverte de la marque, appareil utilisé, âge par tranches. Contraintes : deux minutes, facultatif, but expliqué, réponses individuelles supprimées après six mois, contact donnees@brumelle.exemple. Répondre comme une cliente pressée : signaler toute question orientée, double, inutile ou sans réponse possible, toute tranche qui se chevauche et toute promesse d’anonymat non prouvée",
+     "criteres": {
+      "cadre": "Introduction honnête",
+      "questions": "Questions neutres et utiles",
+      "reponses": "Réponses complètes et équilibrées",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m6-enquete-1g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant d’appuyer sur « Envoyer »",
+     "q": [
+      {
+       "q": "Karim propose d’envoyer un questionnaire seulement aux cinquante meilleurs clients, « parce qu’ils répondent toujours ». Quel est le risque ?",
+       "o": [
+        "Des réponses plus flatteuses que la réalité",
+        "Des réponses trop longues à lire et à classer",
+        "Un nombre de réponses trop élevé pour l’équipe"
+       ],
+       "e": "Les clients fidèles ont déjà choisi Brumelle. Ceux qui hésitent, ou qui sont partis, n’auront pas la parole."
+      },
+      {
+       "q": "Dans un questionnaire, quelle échelle est équilibrée ?",
+       "o": [
+        "Très satisfait, satisfait, ni l’un ni l’autre, insatisfait, très insatisfait",
+        "Extrêmement satisfait, très satisfait, satisfait, assez satisfait, peu satisfait",
+        "Oui, tout à fait satisfait ; oui, plutôt satisfait ; non, pas vraiment satisfait"
+       ],
+       "e": "Il y a autant de réponses positives que négatives. Dans les deux autres, le côté positif est plus fourni : le résultat est gonflé avant la première réponse."
+      },
+      {
+       "q": "Vous ajoutez « – 10 % avec le code MERCI » à la fin d’une invitation à répondre à une enquête. Qu’est-ce qui change ?",
+       "o": [
+        "Le message devient commercial",
+        "Le taux de réponse devient fiable",
+        "Rien, c’est un simple remerciement"
+       ],
+       "e": "Il faut alors respecter les règles des messages commerciaux. Et chez Brumelle, aucune remise ne part sans l’accord de Claire."
+      },
+      {
+       "q": "Vous testez votre questionnaire avec trois collègues. Deux vous demandent ce que veut dire « usage récurrent ». Que faites-vous ?",
+       "o": [
+        "Je remplace le mot par « souvent » ou par un nombre",
+        "Je garde le mot et j’ajoute une note en bas de page",
+        "Je supprime la question, elle est trop difficile"
+       ],
+       "e": "Un mot flou donne des réponses impossibles à comparer. Le mieux est souvent un nombre : « combien de fois la semaine dernière ? »."
+      }
+     ]
+    },
+    {
+     "id": "m6-enquete-1z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une question sans décision derrière elle disparaît.",
+      "Fait récent, choix qui ne se chevauchent pas, échelle équilibrée, une sortie possible.",
+      "On dit le but, la durée et le sort des données ; « anonyme » doit être vrai."
      ]
     }
    ]
@@ -1344,6 +1785,335 @@
    ]
   },
   {
+   "id": "m6-enquete-2",
+   "titre": "« + 28 », et maintenant ?",
+   "couleur": "rouge",
+   "gommette": "bulle",
+   "resume": "Calculer un NPS, lire des commentaires et ne pas faire dire trop de choses à cinquante réponses.",
+   "etapes": [
+    {
+     "id": "m6-enquete-2r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6-enquete-2a",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Tout mélanger",
+     "n": 6
+    },
+    {
+     "id": "m6-enquete-2b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un score ne parle pas tout seul",
+     "texte": [
+      "Le questionnaire d’Inès, une fois réparé, est parti chez 250 particuliers livrés en février. Les réponses sont arrivées et Karim veut déjà un chiffre pour les réseaux sociaux. Votre travail : calculer juste, puis dire ce que l’on peut affirmer.",
+      "## Deux mesures différentes",
+      "- **La satisfaction** porte sur une expérience précise. On compte souvent la part des notes 4 et 5 sur 5.\n- **Le NPS**, pour « Net Promoter Score », part d’une seule question : « Recommanderiez-vous… ? », de 0 à 10.",
+      "## Calculer un NPS",
+      "- 9 et 10 : les **promoteurs**.\n- 7 et 8 : les **passifs**.\n- 0 à 6 : les **détracteurs**.",
+      "> NPS = % de promoteurs − % de détracteurs.\n> Sur 200 réponses : 90 promoteurs (45 %), 50 détracteurs (25 %). NPS = + 20.",
+      "Les passifs n’apparaissent pas dans la soustraction, mais ==ils comptent dans le total==. Le résultat va de − 100 à + 100 : c’est un score, pas un pourcentage.",
+      "## Avant de conclure",
+      "- **Combien ont répondu ?** Les silencieux pensent peut-être autrement.\n- **Quelle taille ?** Sur 50 réponses, une personne pèse deux points. Un petit écart entre deux enquêtes ne prouve donc rien.\n- **Qui se cache dans la moyenne ?** Séparez nouveaux et anciens clients, tout en signalant que chaque groupe devient plus petit.\n- **Pourquoi ?** Le score ne le dit pas. Les commentaires donnent des pistes, puis on rappelle quelques personnes."
+     ]
+    },
+    {
+     "id": "m6-enquete-2c",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Cinquante notes",
+     "consigne": "Voici les réponses à la question « Recommanderiez-vous Brumelle à un proche ? », envoyée à 250 personnes. « Nouveaux » : première commande. « Fidèles » : au moins deux commandes. Ajoutez les colonnes dont vous avez besoin.",
+     "fichier": "enquete-livraison.csv",
+     "colonnes": [
+      "Note",
+      "Réponses nouveaux",
+      "Réponses fidèles"
+     ],
+     "lignes": [
+      [
+       "10",
+       "4",
+       "10"
+      ],
+      [
+       "9",
+       "3",
+       "7"
+      ],
+      [
+       "8",
+       "5",
+       "5"
+      ],
+      [
+       "7",
+       "4",
+       "2"
+      ],
+      [
+       "6",
+       "3",
+       "1"
+      ],
+      [
+       "5",
+       "2",
+       "1"
+      ],
+      [
+       "4",
+       "1",
+       "0"
+      ],
+      [
+       "3",
+       "1",
+       "0"
+      ],
+      [
+       "2",
+       "0",
+       "0"
+      ],
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Taux de réponse",
+       "r": 20,
+       "tol": 0.1,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 500,
+         "m": "La division est inversée : réponses reçues ÷ questionnaires envoyés."
+        },
+        {
+         "v": 9.6,
+         "m": "Vous n’avez compté que les nouveaux clients. Additionnez les deux colonnes."
+        },
+        {
+         "v": 10.4,
+         "m": "Vous n’avez compté que les clients fidèles. Additionnez les deux colonnes."
+        }
+       ],
+       "e": "50 ÷ 250 = 20 %. Quatre personnes sur cinq n’ont rien dit : on le rappelle à côté de chaque résultat."
+      },
+      {
+       "l": "Part des promoteurs, tous clients",
+       "r": 48,
+       "tol": 0.2,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 80,
+         "m": "Vous avez compté les 7 et les 8. Les promoteurs commencent à 9."
+        },
+        {
+         "v": 28,
+         "m": "28, c’est la part des notes 10. Ajoutez les 9."
+        }
+       ],
+       "e": "14 notes « 10 » et 10 notes « 9 » : 24 ÷ 50 = 48 %."
+      },
+      {
+       "l": "NPS, tous clients",
+       "r": 28,
+       "tol": 0.2,
+       "pieges": [
+        {
+         "v": 41.2,
+         "m": "Vous avez retiré les passifs du total. Ils comptent parmi les 50 réponses."
+        },
+        {
+         "v": 14,
+         "m": "Vous avez soustrait des personnes : 24 − 10. Passez d’abord en pourcentage."
+        }
+       ],
+       "e": "24 promoteurs (48 %) − 10 détracteurs (20 %) = + 28. Les 16 passifs font les 32 % restants."
+      },
+      {
+       "l": "NPS des nouveaux clients (avec le signe)",
+       "r": -4.2,
+       "tol": 0.25,
+       "pieges": [
+        {
+         "v": 4.2,
+         "m": "Le calcul est bon, le signe manque : il y a plus de détracteurs que de promoteurs."
+        },
+        {
+         "v": -2,
+         "m": "Vous avez divisé par 50. Ici, le total est celui des nouveaux clients : 24."
+        }
+       ],
+       "e": "7 promoteurs et 8 détracteurs sur 24 : 29,2 − 33,3 = − 4,2. Chez les fidèles, 17 et 2 sur 26 donnent + 57,7. La moyenne cachait deux histoires."
+      },
+      {
+       "l": "Note moyenne, tous clients (deux décimales)",
+       "r": 7.96,
+       "tol": 0.015,
+       "pieges": [
+        {
+         "v": 5,
+         "m": "Vous avez fait la moyenne des notes de 0 à 10. Multipliez chaque note par son nombre de réponses, puis divisez par 50."
+        }
+       ],
+       "e": "398 ÷ 50 = 7,96. Une « bonne » moyenne de presque 8 : elle ne montre ni les dix détracteurs, ni l’écart entre nouveaux et fidèles."
+      }
+     ]
+    },
+    {
+     "id": "m6-enquete-2d",
+     "phase": "mission",
+     "type": "tri",
+     "titre": "Un commentaire, et ensuite ?",
+     "consigne": "Les clients savaient que l’équipe pourrait les recontacter. Pour chaque commentaire, choisissez la première chose à faire.",
+     "cats": [
+      "Répondre à cette personne",
+      "Compter dans un thème",
+      "Rien à en conclure"
+     ],
+     "items": [
+      {
+       "t": "Note 3 : « Boîte écrasée. J’ai écrit il y a dix jours, toujours pas de réponse. »",
+       "c": 0,
+       "e": "Un problème ouvert avec un client réel. On le règle d’abord, on le compte ensuite."
+      },
+      {
+       "t": "Note 6 : « Le port coûte plus de la moitié du prix d’une boîte. »",
+       "c": 1,
+       "e": "Le calcul est exact : 4,90 € pour 7,90 €. Combien d’autres le disent ? C’est la question utile."
+      },
+      {
+       "t": "Note 8 : « RAS »",
+       "c": 2,
+       "e": "« Rien à signaler » : très courant en France. Ce n’est ni un compliment ni une critique."
+      },
+      {
+       "t": "Note 0 : « Je n’ai jamais rien commandé chez vous, qui vous a donné mon adresse ? »",
+       "c": 0,
+       "e": "Il faut vérifier l’origine de l’adresse et lui répondre. Sa note, elle, ne dit rien de la livraison."
+      },
+      {
+       "t": "Note 7 : « Bon goût, mais 4,90 € de livraison pour une seule boîte… »",
+       "c": 1,
+       "e": "Le même thème revient chez une cliente plutôt contente. On compte aussi les remarques des passifs."
+      },
+      {
+       "t": "Note 10 : « Ma voisine adore les chats, elle va aimer votre logo ! »",
+       "c": 2,
+       "e": "Sympathique, mais aucune décision n’en dépend. On évite de chercher un sens à tout prix."
+      }
+     ]
+    },
+    {
+     "id": "m6-enquete-2e",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "Le message trop rapide de Karim",
+     "consigne": "Karim a préparé un message pour toute l’équipe. Comparez-le aux résultats et touchez les cinq passages qui affirment trop, ou mal.",
+     "document": {
+      "de": "Enquête après livraison",
+      "objet": "Résultats à utiliser",
+      "texte": "50 réponses pour 250 envois. Délai de livraison : 41 personnes sur 50 ont donné 4 ou 5 sur 5.\n\nNPS : + 28. Enquête d’automne : + 32, avec 50 réponses aussi.\n\nNouveaux clients : − 4 (24 réponses). Clients fidèles : + 58 (26 réponses).\n\nOnze nouveaux clients ont laissé un commentaire : cinq parlent des frais de livraison, trois du goût, trois d’autre chose."
+     },
+     "texte": "Salut à tous ! Résultats de l’enquête : 82 % {{de nos clients|des personnes qui ont répondu|41 ÷ 50 = 82 %, mais 200 clients interrogés n’ont pas répondu. On nomme toujours le groupe que l’on a vraiment mesuré.}} sont contents du délai.\n\nNotre NPS est de {{28 %|+ 28|Une différence entre deux parts donne un score, de − 100 à + 100. Avec « % », on croirait que 28 clients sur 100 nous recommandent.}}. Par rapport à l’automne, il {{s’effondre|reste proche|De + 32 à + 28 : avec 50 réponses, deux personnes de plus ou de moins suffisent à créer cet écart.}}.\n\nLes clients fidèles sont enthousiastes. Les nouveaux {{détestent nos infusions|sont beaucoup plus partagés|7 promoteurs, 9 passifs, 8 détracteurs : les avis sont divisés. Et la question portait sur la recommandation, pas sur le goût.}}.\n\nLa raison : {{ce sont les frais de port, c’est prouvé|les frais de port sont une piste à vérifier|Cinq commentaires sur onze : c’est le thème le plus cité, pas une preuve. On rappelle quelques personnes avant de décider.}}."
+    },
+    {
+     "id": "m6-enquete-2f",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Une minute, trois chiffres",
+     "consigne": "Claire vous croise avant une réunion : « Alors, cette enquête, on est bons ? » Répondez en une minute : le résultat, ce que la moyenne cache, ce que l’on ne sait pas, et la suite.",
+     "modele": "Plutôt bons, mais pas pour tout le monde. Notre score de recommandation est de plus vingt-huit, sur cinquante réponses. Chez les clients fidèles, il monte à cinquante-huit. Chez les nouveaux, il est légèrement négatif : huit personnes sur vingt-quatre nous mettent six ou moins. Le thème qui revient le plus dans leurs commentaires, ce sont les frais de livraison. Attention, cela fait cinq personnes, et quatre clients sur cinq n’ont pas répondu. Je ne dirais donc pas encore que nous connaissons la cause. Je te propose d’appeler cinq nouveaux clients d’ici vendredi, en commençant par celui dont le colis est arrivé écrasé. Ensuite, on décide si l’on change la page.",
+     "grille": [
+      "Je réponds à la question dès la première phrase",
+      "Je sépare nouveaux et fidèles",
+      "Je donne une limite sans annuler le résultat",
+      "Je termine par une action et une date"
+     ]
+    },
+    {
+     "id": "m6-enquete-2g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Quelle conclusion tient debout ?",
+     "q": [
+      {
+       "q": "Une enquête donne 12 promoteurs, 5 passifs et 3 détracteurs. Quel est le NPS ?",
+       "r": [
+        "45",
+        "+45",
+        "+ 45",
+        "plus 45"
+       ],
+       "e": "20 réponses : 60 % de promoteurs, 15 % de détracteurs, donc + 45. Les 5 passifs comptent dans le total."
+      },
+      {
+       "q": "Un hôtelier reçoit huit réponses à son enquête et annonce « 100 % de clients satisfaits ». Quelle phrase est honnête ?",
+       "o": [
+        "« Les huit personnes interrogées sont satisfaites »",
+        "« Huit clients sur dix sont satisfaits de l’hôtel »",
+        "« Nos clients sont presque tous satisfaits »"
+       ],
+       "e": "Avec si peu de réponses, on donne le nombre de personnes, pas un pourcentage qui semble parler de tous."
+      },
+      {
+       "q": "Votre NPS passe de + 30 à + 33, avec 60 réponses à chaque fois. Que dites-vous ?",
+       "o": [
+        "Il est stable",
+        "Il progresse nettement",
+        "Il augmente de 10 %"
+       ],
+       "e": "Sur 60 réponses, une seule personne pèse environ 1,7 point. Un écart de trois points peut venir du hasard."
+      },
+      {
+       "q": "Un vendeur dit à ses clients : « Mettez-moi un 10, sinon je perds ma prime. » Que vaut le score obtenu ?",
+       "o": [
+        "Peu de chose, la note est influencée",
+        "Beaucoup, car plus de clients répondent",
+        "Autant qu’avant, un 10 reste un 10"
+       ],
+       "e": "On ne mesure plus l’avis du client, mais sa gentillesse. Un indicateur dont dépend une prime se manipule vite."
+      },
+      {
+       "q": "Un client mécontent laisse une note de 2 et décrit un colis perdu. Quelle est la priorité ?",
+       "o": [
+        "Résoudre son problème",
+        "Exclure sa note du calcul",
+        "Attendre la fin de l’enquête"
+       ],
+       "e": "Une enquête ouvre une conversation. Et l’on ne retire jamais une note parce qu’elle dérange."
+      }
+     ]
+    },
+    {
+     "id": "m6-enquete-2z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "NPS = % de promoteurs − % de détracteurs ; les passifs restent dans le total.",
+      "On dit combien de personnes ont répondu avant de dire ce qu’elles pensent.",
+      "Un commentaire donne une piste ; un client en difficulté reçoit d’abord une réponse."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m6s7",
    "titre": "Même boîte, autre marketing",
    "couleur": "vert",
@@ -1624,6 +2394,323 @@
       "Produit, prix, distribution, communication : un P bouge, les autres réagissent.",
       "Un acheteur professionnel : qui décide, qui influence, quel risque ?",
       "« Une promo » concerne le prix, pas la communication."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6-distrib-1",
+   "titre": "Qui garde quoi sur 7,90 € ?",
+   "couleur": "orange",
+   "gommette": "colis",
+   "resume": "Comparer les canaux de vente, voir qui prend quelle marge et éviter que Brumelle se fasse concurrence à elle-même.",
+   "etapes": [
+    {
+     "id": "m6-distrib-1r",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m6-distrib-1a",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire : la marge de l’épicerie",
+     "consigne": "Une épicerie achète Nuit calme 5,20 € HT et la vend 7,90 € TTC (TVA 5,5 %). Combien lui reste-t-il par boîte, hors taxes ? Et pourquoi ne peut-on pas simplement soustraire 5,20 de 7,90 ?",
+     "reponse": "7,90 ÷ 1,055 = 7,49 € HT. 7,49 − 5,20 = 2,29 €. On ne soustrait pas directement, car 7,90 € contient la TVA, que l’épicerie reverse à l’État."
+    },
+    {
+     "id": "m6-distrib-1b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Plus on ajoute de monde, plus on partage",
+     "texte": [
+      "Quatre propositions attendent sur le bureau de Claire : un grossiste, une enseigne de supermarchés, une place de marché en ligne et une idée de Mme Lutz. Toutes promettent « plus de ventes ». Avant de répondre, il faut savoir ==qui garde quoi, et qui décide de quoi==.",
+      "## Cinq canaux",
+      "- **Vente directe** : notre boutique en ligne. Toute la marge, mais aussi toute la publicité, la préparation et le service client.\n- **Détaillant** : une épicerie achète, puis revend. Elle conseille et fait goûter.\n- **Grossiste** : il achète beaucoup, stocke et livre de petits clients que Karim ne peut pas visiter.\n- **Grande distribution** : de gros volumes, après un [[référencement|accord par lequel une enseigne accepte un produit dans ses rayons]], et une forte pression sur le prix.\n- **Place de marché** : un site qui accueille plusieurs vendeurs. Brumelle reste le vendeur et paie une commission.",
+      "## Le conflit de canaux",
+      "Si la même boîte coûte 7,90 € chez Mme Lutz et 5,90 € au supermarché, elle cessera de la proposer. Mais attention : ==un revendeur fixe librement son prix==. En France, lui imposer un prix minimum est interdit. Nous pouvons **conseiller** un prix, choisir nos canaux, ou proposer des formats différents. Et sur notre propre site, c’est nous qui décidons.",
+      "## Multicanal ou omnicanal ?",
+      "- **Multicanal** : plusieurs lieux de vente, chacun de son côté.\n- **Omnicanal** : les canaux partagent les informations. Le client commande en ligne, retire en boutique, et chacun voit où en est son colis.",
+      "> Naïf : « Allons partout, nous vendrons plus. »\n> Utile : « Quel client ce canal nous apporte-t-il, que nous ne touchons pas déjà ? »"
+     ]
+    },
+    {
+     "id": "m6-distrib-1c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Le bon canal pour la bonne raison",
+     "q": [
+      {
+       "q": "Une petite marque veut livrer 300 cafés de village, avec de très petites commandes. Quel canal paraît le plus logique ?",
+       "o": [
+        "Un grossiste",
+        "Une place de marché",
+        "Un commercial de plus"
+       ],
+       "e": "Le grossiste livre déjà ces cafés et regroupe les commandes. Un commercial coûterait plus cher que la marge obtenue."
+      },
+      {
+       "q": "Sur une place de marché, une marque vend sous son propre nom. Qui doit répondre au client si le produit est abîmé ?",
+       "o": [
+        "La marque, car c’est elle qui vend",
+        "Le site, car c’est lui qui encaisse",
+        "Le transporteur, car il a livré"
+       ],
+       "e": "La plateforme met en relation ; le contrat de vente lie le client et le vendeur. La marque se retournera ensuite vers le transporteur."
+      },
+      {
+       "q": "Un fournisseur écrit à ses revendeurs : « Interdiction de vendre à moins de 7,90 €. » Que lui dites-vous ?",
+       "o": [
+        "Il peut conseiller ce prix, pas l’imposer",
+        "Il peut l’imposer si le contrat est signé",
+        "Il peut l’imposer aux petites boutiques"
+       ],
+       "e": "En France, imposer un prix de revente minimum est interdit, même par contrat. Un prix conseillé doit rester un vrai conseil, sans menace."
+      },
+      {
+       "q": "Une cliente achète en ligne et veut échanger son produit en boutique. Le vendeur répond : « Ce n’est pas nous, voyez avec le site. » Que manque-t-il ?",
+       "o": [
+        "Des canaux qui partagent leurs informations",
+        "Un site plus rapide et plus facile à utiliser",
+        "Un plus grand nombre de points de vente"
+       ],
+       "e": "L’entreprise est multicanale, pas omnicanale. Pour la cliente, il n’y a qu’une seule marque."
+      }
+     ]
+    },
+    {
+     "id": "m6-distrib-1d",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "La boîte passe de main en main",
+     "consigne": "Claire veut comparer les propositions sur une base commune : ce qui revient à Brumelle, hors taxes, avant le coût de fabrication. Arrondissez à deux décimales. Les partenaires sont fictifs.",
+     "documents": [
+      {
+       "de": "Karim Haddad",
+       "objet": "Trois offres",
+       "texte": "Grossiste Alsadis : il nous achète la boîte 20 % sous notre prix professionnel de 5,20 €, puis la revend 5,20 € HT aux boutiques. Volume prévu : 150 boîtes par mois.\n\nEnseigne Marché Clair : elle achète 4,40 € HT et veut vendre 6,90 € TTC. Volume prévu : 600 boîtes par mois.\n\nPlace de marché Tablée : nous vendons 7,90 € TTC. Commission de 15 % sur le prix TTC, plus 39 € par mois. Volume prévu : 40 boîtes par mois."
+      },
+      {
+       "de": "Paul Weiss",
+       "objet": "Rappel",
+       "texte": "TVA à 5,5 % : 7,90 € TTC font 7,49 € HT ; 6,90 € TTC font 6,54 € HT.\n\nLes volumes de Karim sont des promesses de vendeurs. Merci de l’écrire."
+      }
+     ],
+     "ecran": "Comparaison des canaux, Nuit calme",
+     "champs": [
+      {
+       "l": "TVA contenue dans une boîte à 7,90 €",
+       "n": 0.41,
+       "tol": 0.006,
+       "u": "€",
+       "e": "7,90 − 7,49 = 0,41 €. Personne ne la garde : elle est reversée à l’État."
+      },
+      {
+       "l": "Grossiste : prix payé à Brumelle, par boîte",
+       "n": 4.16,
+       "tol": 0.005,
+       "u": "€ HT",
+       "e": "5,20 × 0,80 = 4,16 €. Le grossiste gagne 1,04 € par boîte pour stocker, livrer et prendre le risque d’impayé."
+      },
+      {
+       "l": "Enseigne : marge du magasin, par boîte",
+       "n": 2.14,
+       "tol": 0.006,
+       "u": "€ HT",
+       "e": "6,54 − 4,40 = 2,14 €. L’enseigne vend moins cher que Mme Lutz et garde presque autant (2,29 €) : c’est Brumelle qui finance la baisse."
+      },
+      {
+       "l": "Place de marché : ce qui revient à Brumelle, par boîte, avant l’abonnement",
+       "n": 6.3,
+       "tol": 0.012,
+       "u": "€ HT",
+       "e": "Commission : 7,90 × 15 % = 1,19 € environ. 7,49 − 1,19 = 6,30 €."
+      },
+      {
+       "l": "Place de marché : ce qui revient à Brumelle sur un mois, abonnement déduit",
+       "n": 213,
+       "tol": 1,
+       "u": "€ HT",
+       "e": "40 × 6,30 = 252 €, moins 39 € = 213 €. L’abonnement pèse presque 1 € par boîte quand on en vend si peu."
+      },
+      {
+       "l": "Quel canal risque le plus de fâcher les épiceries ?",
+       "o": [
+        "L’enseigne, avec ses 6,90 €",
+        "Le grossiste, avec ses 4,16 €",
+        "La place de marché, à 7,90 €"
+       ],
+       "e": "Le client voit 6,90 € en rayon, contre 7,90 € chez l’épicière. Il ne voit jamais le prix payé par le grossiste."
+      }
+     ],
+     "bouton": "Enregistrer la comparaison"
+    },
+    {
+     "id": "m6-distrib-1e",
+     "phase": "mission",
+     "type": "ordre",
+     "titre": "L’idée de Mme Lutz",
+     "consigne": "Mme Lutz propose que des clients commandent sur notre site et retirent leur colis chez elle, sans payer les 4,90 € de port. Remettez ce retrait en magasin dans l’ordre.",
+     "items": [
+      "La cliente choisit « Retrait à l’Épicerie Lutz » et paie en ligne",
+      "Le site transmet la commande à Inès avec le nom du point de retrait",
+      "Inès prépare le colis et l’ajoute à la prochaine livraison de l’épicerie",
+      "Mme Lutz reçoit le colis et le déclare « arrivé »",
+      "La cliente reçoit un message : son colis l’attend, avec un numéro",
+      "Elle présente son numéro et repart avec son colis",
+      "Mme Lutz déclare « remis » : notre service client voit que tout est terminé"
+     ],
+     "e": "Le message ne part qu’après l’arrivée réelle du colis : une cliente qui se déplace pour rien ne revient pas. La dernière étape semble administrative, mais c’est elle qui permet de répondre à « Où est mon colis ? ». Voilà la différence entre un simple point de vente de plus et un canal relié aux autres."
+    },
+    {
+     "id": "m6-distrib-1f",
+     "phase": "mission",
+     "type": "appel",
+     "titre": "Mme Lutz a trouvé moins cher",
+     "qui": "Mme Lutz, Épicerie Lutz",
+     "ton": 1.05,
+     "debit": 0.98,
+     "tours": [
+      {
+       "dit": "Bonjour, c’est madame Lutz. Dites-moi, votre Nuit calme est à six euros cinquante sur internet, et moi, je la vends sept euros quatre-vingt-dix. Vous m’expliquez ?",
+       "o": [
+        "Je comprends votre surprise. Sur quel site l’avez-vous vue, et quel est le nom du vendeur ?",
+        "C’est impossible, notre boutique en ligne affiche le même prix que le vôtre, madame Lutz.",
+        "Je suis désolée, je vous fais une remise sur votre prochaine commande pour compenser."
+       ],
+       "e": "Vous accueillez, puis vous cherchez le fait. Notre site n’est peut-être pas en cause, et une remise ne se promet jamais sans Claire."
+      },
+      {
+       "dit": "Sur Tablée. Le vendeur s’appelle Le Panier de Rémi. C’est vous ?",
+       "o": [
+        "Non. C’est peut-être une boutique qui nous achète et qui revend.",
+        "Non, c’est donc sûrement une contrefaçon, je vais prévenir la police.",
+        "Non, nous n’avons aucun rapport avec les ventes sur internet."
+       ],
+       "e": "Vous dites ce que vous savez et ce que vous supposez. Un revendeur a le droit de vendre en dessous du prix conseillé."
+      },
+      {
+       "dit": "Alors, obligez-le à remonter son prix !",
+       "o": [
+        "Je ne peux pas : chaque boutique fixe librement son prix de vente.",
+        "Je vais lui interdire de descendre sous 7,90 €, comptez sur moi.",
+        "Je peux l’appeler pour que vous vous mettiez d’accord tous les deux."
+       ],
+       "e": "Imposer un prix minimum est interdit. Et organiser un accord de prix entre deux commerçants serait encore plus grave."
+      },
+      {
+       "dit": "Et moi, je fais quoi ? Mes clientes ont un téléphone, vous savez.",
+       "o": [
+        "Vous faites goûter et vous conseillez. Et votre idée de retrait en boutique m’intéresse : on peut en parler ?",
+        "Vous pourriez baisser votre prix à 6,50 €, au moins jusqu’à ce que ce vendeur n’ait plus de stock.",
+        "Vous pouvez commander une autre marque pendant quelques mois, je comprendrais tout à fait votre choix."
+       ],
+       "e": "Vous rappelez sa vraie valeur et vous ouvrez une piste concrète. À 6,50 €, il lui resterait moins d’un euro par boîte."
+      },
+      {
+       "dit": "Ah, enfin quelqu’un qui m’écoute ! Oui, mais je veux être payée pour le temps que j’y passe.",
+       "o": [
+        "C’est normal. Je vois ce point avec Claire et je vous rappelle jeudi avant midi.",
+        "C’est normal. Disons deux euros par colis, et je vous envoie le contrat ce soir.",
+        "Vous gagnerez déjà des visites en boutique, c’est une forme de paiement, non ?"
+       ],
+       "e": "La demande est légitime, le montant ne dépend pas de vous. Une date de rappel précise prouve que vous avez entendu."
+      }
+     ],
+     "fiche": [
+      {
+       "l": "Prix vu sur internet",
+       "n": 6.5,
+       "tol": 0,
+       "u": "€",
+       "e": "Six euros cinquante, contre 7,90 € chez elle."
+      },
+      {
+       "l": "Nom du vendeur",
+       "r": [
+        "panier de remi",
+        "le panier de remi",
+        "remi"
+       ],
+       "e": "Le Panier de Rémi, sur la place de marché Tablée."
+      },
+      {
+       "l": "Ce qu’elle demande pour le retrait en boutique",
+       "o": [
+        "Une rémunération",
+        "Une exclusivité",
+        "Un présentoir"
+       ],
+       "e": "Elle veut être payée pour son temps."
+      },
+      {
+       "l": "Rappel promis",
+       "o": [
+        "Jeudi avant midi",
+        "Jeudi après-midi",
+        "Vendredi matin"
+       ],
+       "e": "Une promesse se note tout de suite."
+      }
+     ],
+     "travail": "m6-appel-canaux",
+     "nom": "Notes d’appel : conflit de prix"
+    },
+    {
+     "id": "m6-distrib-1g",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Un seul essai cette année",
+     "travail": "m6-distribution",
+     "nom": "Recommandation de canal",
+     "document": {
+      "de": "Claire Muller",
+      "objet": "On choisit",
+      "texte": "Je ne veux tester qu’un seul nouveau canal, pendant six mois : le grossiste, l’enseigne, la place de marché ou le retrait chez les épiceries.\n\nPour le retrait, je pense à 1 € HT par colis versé à la boutique. Six épiceries sont prêtes à essayer.\n\nN’oublie pas que nos épiceries reculent déjà de 6 %. Dis-moi ce que tu choisis, ce que nous risquons et comment nous saurons si cela marche."
+     },
+     "consigne": "Recommandez un canal à Claire. Aucun choix n’est parfait : montrez que vous le savez. De 110 à 180 mots.",
+     "aide": "Ce qui revient à Brumelle par boîte, HT : vente directe 7,49 € ; place de marché 6,30 € avant 39 € par mois ; épicerie 5,20 € ; enseigne 4,40 € ; grossiste 4,16 €. Volumes annoncés, non vérifiés : enseigne 600 boîtes par mois, grossiste 150, place de marché 40.",
+     "amorces": [
+      "Je recommande de tester…",
+      "Ce canal nous apporte…",
+      "Le risque principal :…",
+      "Nous arrêterons si…"
+     ],
+     "min": 110,
+     "max": 180,
+     "verifs": [
+      "Un seul canal, annoncé au début",
+      "Un chiffre exact et son origine",
+      "L’effet sur les épiceries",
+      "Un critère pour continuer ou arrêter"
+     ],
+     "depart": "Objet : \n\nBonjour Claire,\n\n",
+     "modele": "Objet : Nuit calme : tester le retrait dans six épiceries\n\nBonjour Claire,\n\nJe recommande de tester le retrait en boutique, avec les six épiceries volontaires, pendant six mois.\n\nCe canal répond à un frein connu : les 4,90 € de livraison. La vente reste sur notre site, à 7,90 €. Il nous revient 7,49 € HT par boîte, moins 1 € par colis pour l’épicerie. Et nos revendeurs y gagnent des visites, au lieu d’un concurrent de plus.\n\nJe laisse de côté l’enseigne. Les 600 boîtes par mois sont tentantes, mais ce volume est une promesse, et un prix public de 6,90 € fragiliserait des épiceries qui reculent déjà de 6 %.\n\nLe risque principal est l’organisation : un colis annoncé trop tôt, et la cliente se déplace pour rien.\n\nJe propose un point après trois mois. Nous arrêterons si moins de 60 colis ont été retirés ou si les épiceries passent trop de temps à les gérer.\n\nEs-tu d’accord pour que j’appelle Mme Lutz avant jeudi midi ?"
+    },
+    {
+     "id": "m6-distrib-1h",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Et les autres canaux ?",
+     "travail": "m6-distribution",
+     "sujet": "recommandation à une responsable : choisir un seul nouveau canal à tester pendant six mois pour l’infusion Nuit calme (grossiste, enseigne, place de marché ou retrait dans six épiceries). Tout choix est acceptable s’il est justifié. Données exactes, ce qui revient à Brumelle par boîte HT : vente directe 7,49 € ; place de marché 6,30 € avant 39 € d’abonnement mensuel ; épicerie 5,20 € ; enseigne 4,40 € avec un prix public de 6,90 € ; grossiste 4,16 €. Retrait : 1 € HT par colis pour la boutique, livraison de 4,90 € évitée au client. Volumes annoncés non vérifiés : 600, 150 et 40 boîtes par mois. Les épiceries reculent de 6 %. Ces montants sont avant coût de fabrication : signaler toute confusion avec un bénéfice. Signaler toute idée d’imposer un prix de revente",
+     "criteres": {
+      "choix": "Choix clair et justifié",
+      "chiffres": "Chiffres exacts",
+      "canaux": "Effet sur les autres canaux",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m6-distrib-1z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Chaque intermédiaire prend une marge, et rend un service en échange.",
+      "On conseille un prix à un revendeur, on ne l’impose pas.",
+      "Omnicanal : les canaux partagent leurs informations, et le client ne recommence rien."
      ]
     }
    ]
@@ -2482,6 +3569,103 @@
    "s": "m6s10",
    "q": "Complétez : « Pour éviter les allers-retours, une seule personne réunit les ___. »",
    "a": "retours (les remarques de l’équipe)"
+  },
+  {
+   "id": "m6-conso-1-k1",
+   "s": "m6-conso-1",
+   "t": "le risque perçu",
+   "def": "La crainte de se tromper en achetant, même quand le danger réel est faible.",
+   "ex": "Pour un cadeau, on craint surtout le regard de l’autre."
+  },
+  {
+   "id": "m6-conso-1-k2",
+   "s": "m6-conso-1",
+   "t": "la preuve sociale",
+   "def": "Le réflexe qui consiste à imiter les autres quand on hésite.",
+   "ex": "Dans le doute, elle lit les avis et suit la majorité."
+  },
+  {
+   "id": "m6-conso-1-k3",
+   "s": "m6-conso-1",
+   "q": "« Plus que 10 minutes ! », alors que le prix ne changera pas : pourquoi refuser ?",
+   "a": "C’est une fausse urgence, donc une pratique commerciale trompeuse. Une vraie date de fin est permise."
+  },
+  {
+   "id": "m6-conso-1-k4",
+   "s": "m6-conso-1",
+   "q": "Quelles trois questions séparent l’aide au choix de la manipulation ?",
+   "a": "Est-ce vrai ? Est-ce visible à temps ? Oserions-nous l’expliquer au client ?"
+  },
+  {
+   "id": "m6-enquete-1-k1",
+   "s": "m6-enquete-1",
+   "q": "Comment savoir si une question mérite sa place dans une enquête ?",
+   "a": "On se demande quelle décision sa réponse peut changer. Aucune ? On la supprime."
+  },
+  {
+   "id": "m6-enquete-1-k2",
+   "s": "m6-enquete-1",
+   "t": "une échelle équilibrée",
+   "def": "Une liste de réponses avec autant de choix positifs que négatifs.",
+   "ex": "Très bon, bon, moyen, mauvais, très mauvais."
+  },
+  {
+   "id": "m6-enquete-1-k3",
+   "s": "m6-enquete-1",
+   "t": "une question filtre",
+   "def": "Une demande placée au début pour ne poser la suite qu’aux personnes concernées.",
+   "ex": "« Avez-vous déjà contacté notre service client ? »"
+  },
+  {
+   "id": "m6-enquete-1-k4",
+   "s": "m6-enquete-1",
+   "q": "Chaque lien d’enquête contient un numéro de client. Peut-on écrire « réponses anonymes » ?",
+   "a": "Non : on peut relier la réponse à une personne. On explique plutôt qui lit et pourquoi."
+  },
+  {
+   "id": "m6-enquete-2-k1",
+   "s": "m6-enquete-2",
+   "t": "le NPS",
+   "def": "Un score de recommandation, de − 100 à + 100 : part des notes 9 et 10 moins part des notes de 0 à 6.",
+   "ex": "48 % − 20 % = + 28."
+  },
+  {
+   "id": "m6-enquete-2-k2",
+   "s": "m6-enquete-2",
+   "q": "Dans un calcul de NPS, que fait-on des notes 7 et 8 ?",
+   "a": "On ne les soustrait pas, mais on les garde dans le nombre total de réponses."
+  },
+  {
+   "id": "m6-enquete-2-k3",
+   "s": "m6-enquete-2",
+   "q": "41 personnes sur 50 sont contentes ; 200 autres n’ont pas répondu. Quelle phrase écrire ?",
+   "a": "« 82 % des personnes qui ont répondu », jamais « 82 % de nos clients »."
+  },
+  {
+   "id": "m6-distrib-1-k1",
+   "s": "m6-distrib-1",
+   "t": "un grossiste",
+   "def": "Une entreprise qui achète en grande quantité et revend à des commerçants.",
+   "ex": "Il livre les petits cafés que Karim ne peut pas visiter."
+  },
+  {
+   "id": "m6-distrib-1-k2",
+   "s": "m6-distrib-1",
+   "t": "l’omnicanal",
+   "def": "Une organisation où la boutique, le site et le service client partagent les mêmes informations.",
+   "ex": "Je commande en ligne, je retire en boutique, et tout le monde suit mon colis."
+  },
+  {
+   "id": "m6-distrib-1-k3",
+   "s": "m6-distrib-1",
+   "q": "Un revendeur vend moins cher que votre prix conseillé. Que pouvez-vous faire ?",
+   "a": "Pas lui imposer un prix minimum : c’est interdit en France. On peut revoir ses canaux ou ses formats."
+  },
+  {
+   "id": "m6-distrib-1-k4",
+   "s": "m6-distrib-1",
+   "q": "Prix public 7,90 € TTC, commission de 15 % sur le TTC, TVA 5,5 %. Que revient-il au vendeur ?",
+   "a": "7,49 € HT − 1,19 € de commission = 6,30 €, avant les autres frais."
   }
  ],
  "examen": [

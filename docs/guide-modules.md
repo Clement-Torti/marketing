@@ -25,7 +25,7 @@ Une apprenante adulte hispanophone, avec des bases de marketing. **Bon B1 qui de
 - **Karim Haddad**, commercial France et Espagne : sur la route, messages très courts, promet parfois trop vite.
 - **Inès Roth**, logistique : directe, veut référence, quantité, date.
 - Possible à partir du module 2 : **Paul Weiss**, comptable, rigoureux et sec. À partir du module 6 : **Sofia Lang**, graphiste indépendante.
-- Produits (prix HT la boîte) : Tisane des Vosges 4,50 €, Verveine-menthe 4,00 €, Nuit calme 5,20 €. Module 9 : lancement de « Soleil d'hiver » (agrumes, camomille), 5,60 €.
+- Produits (prix HT la boîte) : Tisane des Vosges 4,50 €, Verveine-menthe 4,00 €, Nuit calme 5,20 €. Module 9 : lancement de « Soleil d'hiver » (agrumes, camomille), 5,60 €. Prix de revient, hors transport, usage interne : Vosges 2,70 €, Verveine-menthe 3,00 €, Nuit calme 3,25 €, Soleil d'hiver 2,60 €.
 - Clients : Épicerie Lutz (Mme Lutz), Hôtel du Parc (M. Klein, pressé), Bio Neudorf, hôtel Les Tilleuls à Colmar (M. Vidal) ; en Espagne Casa Verde à Barcelone (Lucia), Té y Más à Valence (Andrés), Herboristería Sol à Séville (Carmen).
 - Références : CMD-1041 à 1051 déjà prises en décembre (voir m0). Module 2 : CMD-11xx, module 3 : CMD-12xx, module 4 : CMD-13xx, module 5 : CMD-14xx. Devis : DEV-2xx, DEV-3xx… selon le module.
 - Règles maison : livraison offerte dès 50 boîtes ; remise jamais accordée sans Claire.
