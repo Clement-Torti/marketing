@@ -4482,5 +4482,345 @@
    ],
    "e": "On commence par ce que l’on a observé chez eux."
   }
+ ],
+ "fiches": [
+  {
+   "id": "f2-equipe",
+   "titre": "Parler vrai avec l’équipe",
+   "couleur": "rouge",
+   "dessin": "bulle",
+   "blocs": [
+    {
+     "s": "m2s1",
+     "t": "Ce que la phrase veut dire",
+     "k": "tableau",
+     "tetes": [
+      "J’entends…",
+      "Ça veut dire…"
+     ],
+     "lignes": [
+      [
+       "Ce serait bien que…",
+       "==à faire== (si c’est ma responsable)"
+      ],
+      [
+       "À l’occasion…",
+       "~~facultatif~~"
+      ],
+      [
+       "On en reparle.",
+       "^^non^^, s’il n’y a pas de date"
+      ]
+     ],
+     "n": "Je demande : « Tu en as besoin pour quand ? »"
+    },
+    {
+     "s": "m2s2",
+     "t": "Alerter dès le premier doute",
+     "k": "etapes",
+     "items": [
+      "Le fait|pas complet à 17 h",
+      "La raison|il manque l’Espagne",
+      "==La proposition==|la France ce soir",
+      "==La question==|ça te suffit ?"
+     ],
+     "n": "« Je vais essayer » = on comprend ((oui)).",
+     "d": "cible"
+    },
+    {
+     "s": "m2s7",
+     "t": "Demander de l’aide",
+     "k": "bulle",
+     "items": [
+      "Je veux changer une date. J’ai cliqué dessus.",
+      "La case reste grise. J’ai oublié une étape ?"
+     ],
+     "n": "But, essai, ==blocage==, question. Je cherche d’abord ~~un quart d’heure~~."
+    },
+    {
+     "s": "m2s8",
+     "t": "Recevoir une critique",
+     "k": "versus",
+     "a": {
+      "t": "Les pièges",
+      "items": [
+       "me justifier tout de suite",
+       "« Je suis nulle »",
+       "« Je ferai attention »"
+      ]
+     },
+     "b": {
+      "t": "Ce qui aide",
+      "items": [
+       "écouter, demander ==un exemple==",
+       "« ~~J’aurais dû~~ te prévenir » (une fois)",
+       "un changement visible"
+      ]
+     },
+     "n": "Elle porte sur le travail, pas sur moi.",
+     "d": "feuille"
+    }
+   ]
+  },
+  {
+   "id": "f2-reunion",
+   "titre": "La réunion : avant, pendant, après",
+   "couleur": "bleu",
+   "dessin": "theiere",
+   "blocs": [
+    {
+     "s": "m2-teams-2",
+     "t": "En ligne, dans Teams",
+     "k": "etapes",
+     "items": [
+      "Entrer|==micro coupé==",
+      "Lever la main|attendre la parole",
+      "Activer|parler",
+      "Couper|de nouveau"
+     ],
+     "n": "« Le son a coupé. Vous pouvez ~~répéter~~ ? »",
+     "d": "telephone"
+    },
+    {
+     "s": "m2s3",
+     "t": "Prendre la parole",
+     "k": "bulle",
+     "items": [
+      "J’aimerais ==ajouter un point==.",
+      "Je ~~termine juste~~ mon idée.",
+      "C’est ^^décidé^^, ou on y réfléchit encore ?"
+     ],
+     "n": "Je prépare ((une)) seule intervention, avec un fait."
+    },
+    {
+     "s": "m2s4",
+     "t": "Le compte rendu",
+     "k": "arbre",
+     "centre": "Sur une page",
+     "items": [
+      "Cadre|sujet, date, présents",
+      "Décisions|sans la dispute",
+      "Actions|==un nom, un verbe, une date==",
+      "À revoir|questions ouvertes"
+     ],
+     "d": "crayon"
+    },
+    {
+     "s": "m2-outlook-1",
+     "t": "Inviter avec Outlook",
+     "k": "points",
+     "items": [
+      "==Assistant Planification== : qui est libre ?",
+      "L’heure dépend des personnes ~~obligatoires~~, pas des facultatives.",
+      "Un titre précis + les sujets."
+     ],
+     "n": "Pas sûre d’être libre ? Je réponds « ^^Provisoire^^ »."
+    }
+   ]
+  },
+  {
+   "id": "f2-organisation",
+   "titre": "Chaque chose à sa place",
+   "couleur": "orange",
+   "dessin": "maison",
+   "blocs": [
+    {
+     "s": "m2-teams-1",
+     "t": "Où écrire dans Teams ?",
+     "k": "tableau",
+     "tetes": [
+      "Pour qui ?",
+      "Où ?"
+     ],
+     "lignes": [
+      [
+       "une personne",
+       "==conversation=="
+      ],
+      [
+       "toute l’équipe, à retrouver",
+       "~~canal~~, avec un objet précis"
+      ],
+      [
+       "à lire dans l’heure",
+       "^^message urgent^^ (rare)"
+      ]
+     ],
+     "n": "Moins de dix minutes ? J’appelle."
+    },
+    {
+     "s": "m2-trello-1",
+     "t": "Lire un tableau Trello",
+     "k": "etapes",
+     "items": [
+      "À faire",
+      "En cours",
+      "==En attente==|dépend d’un autre",
+      "Terminé"
+     ],
+     "n": "1 carte = 1 tâche : ~~un verbe~~ + une date. « Imprimer les badges »."
+    },
+    {
+     "s": "m2s6",
+     "t": "La semaine déborde",
+     "k": "formule",
+     "f": "==le calcul== + ~~une proposition~~ + ^^une question^^",
+     "ex": "Il reste 3 h, il en faut 5. Je commence par la France. Ça te va ?",
+     "n": "Je garde une __marge__, surtout pour ce qui est nouveau.",
+     "d": "soleil"
+    },
+    {
+     "s": "m2-trello-2",
+     "t": "Une carte claire",
+     "k": "mots",
+     "items": [
+      [
+       "Description",
+       "le ==résultat attendu=="
+      ],
+      [
+       "Checklist",
+       "3 à 5 petites étapes"
+      ],
+      [
+       "Membre",
+       "~~un seul~~ responsable"
+      ],
+      [
+       "Commentaire",
+       "un chiffre, une date"
+      ]
+     ],
+     "d": "crayon"
+    },
+    {
+     "s": "m2-outlook-2",
+     "t": "Ranger ses e-mails",
+     "k": "arbre",
+     "centre": "Outlook",
+     "items": [
+      "Dossier|==où== est-ce ?",
+      "Catégorie|c’est ==quoi== ?",
+      "Indicateur|pour ==quand== ?",
+      "Règle|si…, alors…"
+     ],
+     "n": "Jamais de règle pour un client important."
+    }
+   ]
+  },
+  {
+   "id": "f2-excel",
+   "titre": "Excel : trier, comparer, présenter",
+   "couleur": "vert",
+   "dessin": "barres",
+   "blocs": [
+    {
+     "s": "m2-excel-1",
+     "t": "Un tableau prêt à envoyer",
+     "k": "points",
+     "items": [
+      "#### = ==colonne trop étroite==",
+      "€ : je choisis ~~le format Monétaire~~, je ne le tape pas.",
+      "Titres en gras, toujours visibles : ^^figer les volets^^."
+     ],
+     "n": "PDF pour lire, Excel pour travailler ensemble."
+    },
+    {
+     "s": "m2-excel-2",
+     "t": "Trier ou filtrer ?",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "Trier",
+      "items": [
+       "==change l’ordre==",
+       "« la plus grosse »"
+      ]
+     },
+     "b": {
+      "t": "Filtrer",
+      "items": [
+       "~~cache des lignes~~",
+       "« seulement l’Espagne »"
+      ]
+     },
+     "n": "Je clique sur ((une)) seule cellule avant de trier. J’efface le filtre avant d’envoyer."
+    },
+    {
+     "s": "m2-excel-3",
+     "t": "Évolution et part",
+     "k": "formule",
+     "f": [
+      "évolution = ==(nouveau − ancien) ÷ ancien==",
+      "part = ~~partie ÷ total~~"
+     ],
+     "ex": "=(C2-B2)/B2 : de 1 180 à 1 240 €, + 5,1 %",
+     "n": "Pas de × 100 : le format ((%)) s’en charge. Parenthèses obligatoires !",
+     "d": "citron"
+    }
+   ]
+  },
+  {
+   "id": "f2-emploi",
+   "titre": "Viser une entreprise, puis signer",
+   "couleur": "jaune",
+   "dessin": "cible",
+   "blocs": [
+    {
+     "s": "m2s5",
+     "t": "Choisir une entreprise",
+     "k": "arbre",
+     "centre": "Je cible",
+     "items": [
+      "==Le besoin==|des clients hispanophones",
+      "~~L’accès~~|même en janvier, 7 h 30",
+      "^^La taille^^|ni trop grande, ni trop petite"
+     ],
+     "n": "Un indice précis vaut mieux qu’un compliment.",
+     "d": "maison"
+    },
+    {
+     "s": "m2s9",
+     "t": "Contrat, congés, paie",
+     "k": "tableau",
+     "tetes": [
+      "Sujet",
+      "Règle générale"
+     ],
+     "lignes": [
+      [
+       "Essai en CDI",
+       "écrit, ==2 mois== max. (employée)"
+      ],
+      [
+       "Congés",
+       "~~2,5 jours~~ ouvrables par mois"
+      ],
+      [
+       "Transport",
+       "^^la moitié^^ de l’abonnement, en principe"
+      ],
+      [
+       "Bulletin",
+       "vérifier brut, net, impôt"
+      ]
+     ],
+     "n": "L’accord avant le billet. Le contrat peut prévoir autre chose."
+    },
+    {
+     "s": "m2s10",
+     "t": "La candidature spontanée",
+     "k": "etapes",
+     "items": [
+      "==L’indice==|vous vendez à Madrid",
+      "L’aide|suivre ces clients en espagnol",
+      "La preuve|un fait vrai",
+      "==La demande==|quinze minutes ?"
+     ],
+     "n": "Pas de réponse ? Je relance après ~~une dizaine de jours~~.",
+     "d": "enveloppe"
+    }
+   ]
+  }
  ]
 }

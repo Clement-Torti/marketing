@@ -1,5 +1,6 @@
 // Vérifie les modules : node outils/verifier.mjs [m2 m3 …]
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 const lire = f => JSON.parse(fs.readFileSync(new URL(`../data/${f}.json`, import.meta.url), 'utf8'));
 const mods = lire('modules'), cible = process.argv.slice(2);
 const mots = s => (s.trim().match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu) || []).length;
@@ -8,6 +9,33 @@ const COUL = ['bleu', 'rose', 'rouge', 'jaune', 'vert', 'orange'], GOM = ['tasse
 const PH = ['rappel', 'lecon', 'mission', 'tutrice', 'bilan'];
 const dossier = new URL('../js/atelier/', import.meta.url), cacheF = {};
 const fichiers = o => cacheF[o] ||= fs.readdirSync(dossier).filter(f => f.startsWith(o)).map(f => fs.readFileSync(new URL(f, dossier), 'utf8'));
+// Fiches : un bloc par séance, court, et relu chaque fois que la séance change (node outils/verifier.mjs --fiches-relues m3s2 …)
+const EMP = new URL('empreintes.json', import.meta.url), empreintes = fs.existsSync(EMP) ? JSON.parse(fs.readFileSync(EMP, 'utf8')) : {}, relues = cible[0] === '--fiches-relues' ? cible.splice(0).slice(1) : null;
+const empreinte = (m, s) => createHash('sha1').update(JSON.stringify([s.titre, s.etapes, m.cartes.filter(c => c.s === s.id)])).digest('hex').slice(0, 10);
+const FK = { points: b => b.items, etapes: b => b.items, bulle: b => b.items, entonnoir: b => b.items, arbre: b => [b.centre, ...b.items], versus: b => [b.a.t, b.b.t, ...b.a.items, ...b.b.items], formule: b => [].concat(b.f, b.ex || []), mots: b => b.items.flat(), tableau: b => [...b.tetes, ...b.lignes.flat()] };
+function controlerFiches(m, E, W) {
+  const vus = new Map(), ordre = m.seances.map(s => s.id);
+  for (const f of m.fiches || []) {
+    if (!f.id || !f.titre || !COUL.includes(f.couleur) || !GOM.includes(f.dessin)) E(f.id, 'fiche : id, titre, couleur ou dessin');
+    if (f.blocs.length < 2 || f.blocs.length > 7) W(f.id, `${f.blocs.length} blocs`);
+    const rang = f.blocs.map(b => ordre.indexOf(b.s)); if (rang.some((r, i) => i && r <= rang[i - 1])) E(f.id, 'blocs dans le désordre');
+    for (const b of f.blocs) {
+      const ou = `${f.id}/${b.s}`; if (!ordre.includes(b.s)) { E(ou, 'séance inconnue'); continue; }
+      if (vus.has(b.s)) E(ou, 'séance déjà résumée'); vus.set(b.s, f.id);
+      if (!FK[b.k] || !b.t) { E(ou, `forme inconnue ${b.k}`); continue; }
+      if (b.d && !GOM.includes(b.d)) E(ou, `dessin inconnu ${b.d}`);
+      if (b.k === 'tableau' && b.lignes.some(l => l.length !== b.tetes.length)) E(ou, 'ligne de tableau incomplète');
+      const l = [b.t, ...FK[b.k](b), b.n || ''], t = l.join(' '); if (l.some(x => typeof x !== 'string')) E(ou, 'texte attendu');
+      const n = mots(t); if (n > 58) E(ou, `trop long (${n} mots)`); else if (n > 48) W(ou, `un peu long (${n} mots)`);
+      if (!/==.+?==|~~.+?~~|\^\^.+?\^\^/.test(t)) W(ou, 'rien de surligné'); for (const c of ['==', '~~', '^^', '((', '__']) if (l.some(x => (x.split(c).length - 1) % 2 && c !== '((')) E(ou, `signe ${c} non fermé`);
+    }
+  }
+  for (const s of m.seances) {
+    if (!vus.has(s.id)) { E(s.id, 'aucune fiche ne résume cette séance'); continue; }
+    const v = empreinte(m, s); if (relues && (!relues.length || relues.includes(s.id))) empreintes[s.id] = v;
+    else if (empreintes[s.id] !== v) E(s.id, `la séance a changé : relire son bloc dans ${vus.get(s.id)}, puis « --fiches-relues ${s.id} »`);
+  }
+}
 let erreurs = 0; const ids = new Map(), travaux = new Map(), cartes = new Map();
 for (const mod of mods) {
   if (!fs.existsSync(new URL(`../data/${mod.id}.json`, import.meta.url))) continue;
@@ -44,6 +72,7 @@ for (const mod of mods) {
     outil: (e, ou) => { if (!e.tuto && !e.mission) E(ou, 'tuto ou mission'); },
     bilan: (e, ou) => { if (!(e.points?.length >= 3)) E(ou, 'trois points'); }
   };
+  controlerFiches(m, E, W);
   for (const s of m.seances) {
     seul(ids, s.id, s.id);
     if (!COUL.includes(s.couleur) || !GOM.includes(s.gommette) || !s.resume || !s.titre) E(s.id, 'couleur, gommette, resume ou titre');
@@ -68,3 +97,4 @@ for (const mod of mods) {
   if (montrer) console.log(`${mod.id}: ${m.seances.length} séances, ${m.cartes.length} cartes, QCM où la bonne réponse est nettement plus longue : ${Math.round(longue / qcm * 100)} % (viser moins de 35 %)\n   ${Object.entries(types).map(([k, v]) => `${k} ${v}`).join(', ')}`);
 }
 console.log(erreurs ? `${erreurs} erreur(s)` : 'OK'); process.exitCode = erreurs ? 1 : 0;
+if (relues) fs.writeFileSync(EMP, JSON.stringify(empreintes, null, 1) + '\n');

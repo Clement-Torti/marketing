@@ -992,7 +992,7 @@
       "Codez chaque avis par **thème**, comptez, puis gardez une citation. N’oubliez pas la limite : les personnes très contentes ou très fâchées écrivent plus que les autres.",
       "## Deux règles françaises utiles",
       "- Publier ou commander de **faux avis** est une pratique commerciale trompeuse, punie par la loi.\n- La **publicité comparative** est permise, sous conditions : une comparaison objective, vérifiable et non trompeuse. Faites-la toujours valider.",
-      "> Constat : « Ce concurrent livre en cinq jours. »\n> Analyse : « Ses clients se plaignent du délai. Nous livrons en deux jours, donc nous pouvons le dire et le prouver. »"
+      "> Constat : « Ce concurrent livre en cinq jours. »\n> Analyse : « Ses clients se plaignent du délai. Nos colis partent sous 48 heures ouvrées : nous pouvons le dire et le prouver. »"
      ]
     },
     {
@@ -3826,6 +3826,259 @@
    ],
    "e": "On donne le problème et les limites ; la forme est son métier.",
    "c": "m6c36"
+  }
+ ],
+ "fiches": [
+  {
+   "id": "f6-place",
+   "titre": "Choisir sa cible, prendre sa place",
+   "couleur": "rouge",
+   "dessin": "cible",
+   "blocs": [
+    {
+     "s": "m6s1",
+     "t": "Quatre questions avant de cibler",
+     "k": "arbre",
+     "centre": "Ce segment…",
+     "items": [
+      "==assez gros ?==",
+      "~~progresse-t-il ?~~",
+      "^^accessible ?^^|message, canal, coût",
+      "==crédibles ?==|notre avantage réel"
+     ],
+     "n": "Choisir, c’est dire aussi ce qu’on laisse de côté."
+    },
+    {
+     "s": "m6s2",
+     "t": "« Et alors ? »",
+     "k": "etapes",
+     "items": [
+      "==Caractéristique==|sachet sous enveloppe",
+      "==Avantage==|reste propre partout",
+      "==Bénéfice==|chambres prêtes, sans vrac à gérer"
+     ],
+     "n": "Une infusion ~~ne soigne pas~~ : goût, moment, geste.",
+     "d": "tasse"
+    },
+    {
+     "s": "m6s4",
+     "t": "Un benchmark utile",
+     "k": "mots",
+     "items": [
+      [
+       "Concurrent direct",
+       "==même produit==, même client"
+      ],
+      [
+       "Concurrent indirect",
+       "autre produit, ~~même besoin~~"
+      ],
+      [
+       "Prix",
+       "ramené à ^^la même unité^^ : la tasse"
+      ]
+     ],
+     "n": "Je termine par « donc, nous pouvons… ». Faux avis : interdits."
+    },
+    {
+     "s": "m6s5",
+     "t": "La phrase de positionnement",
+     "k": "formule",
+     "f": "Pour ==cible== qui ==besoin==, notre produit est ~~catégorie~~ qui ~~bénéfice~~, parce que ^^preuve^^.",
+     "ex": "Contrairement à un concurrent, ^^différence^^.",
+     "n": "Encore vraie avec le nom d’un concurrent ? Je recommence.",
+     "d": "etoile"
+    }
+   ]
+  },
+  {
+   "id": "f6-ecouter",
+   "titre": "Écouter les clients",
+   "couleur": "bleu",
+   "dessin": "bulle",
+   "blocs": [
+    {
+     "s": "m6s3",
+     "t": "Faire raconter le passé",
+     "k": "bulle",
+     "items": [
+      "« ==Racontez-moi la dernière fois== que vous… »",
+      "« Qu’est-ce qui vous a fait choisir… ? »",
+      "« C’est-à-dire ? » (puis je me tais)"
+     ],
+     "n": "Entretien : ~~pourquoi~~. Questionnaire : ^^combien^^. Accord avant d’enregistrer."
+    },
+    {
+     "s": "m6-conso-1",
+     "t": "Aider ou forcer ?",
+     "k": "points",
+     "items": [
+      "Est-ce ==vrai== ?",
+      "Est-ce visible ==à temps== ?",
+      "Oserions-nous ==l’expliquer== au client ?"
+     ],
+     "n": "Fausse urgence = pratique trompeuse. Un doute ? ~~Une information précise~~, pas un adjectif.",
+     "d": "citron"
+    },
+    {
+     "s": "m6-enquete-1",
+     "t": "Une bonne question d’enquête",
+     "k": "versus",
+     "a": {
+      "t": "Bancal",
+      "items": [
+       "aucune décision derrière",
+       "excellent, très bon, bon",
+       "« anonyme » avec un numéro de client"
+      ]
+     },
+     "b": {
+      "t": "Solide",
+      "items": [
+       "==une question, une décision==",
+       "autant de ~~+~~ que de ~~−~~",
+       "sortie : ^^« je ne sais pas »^^"
+      ]
+     },
+     "n": "Je dis le but, la durée, le sort des données."
+    },
+    {
+     "s": "m6s6",
+     "t": "Un persona avec des preuves",
+     "k": "tableau",
+     "tetes": [
+      "Niveau",
+      "Comment je le sais"
+     ],
+     "lignes": [
+      [
+       "==Établi==",
+       "une donnée : 41 sur 60"
+      ],
+      [
+       "~~À confirmer~~",
+       "1 ou 2 personnes l’ont dit"
+      ],
+      [
+       "^^Inconnu^^",
+       "je l’écris aussi"
+      ]
+     ],
+     "n": "Une part se calcule sur les réponses reçues : 33 ÷ 60 = ((55 %))",
+     "d": "fleur"
+    },
+    {
+     "s": "m6-enquete-2",
+     "t": "Calculer un NPS",
+     "k": "formule",
+     "f": [
+      "NPS = % promoteurs − % détracteurs",
+      "==9-10== − ~~0-6~~"
+     ],
+     "ex": "200 réponses : 45 % − 25 % = ((+ 20)). Les 7-8 ^^restent dans le total^^.",
+     "n": "J’écris « 82 % des personnes qui ont répondu », pas « de nos clients »."
+    }
+   ]
+  },
+  {
+   "id": "f6-plan",
+   "titre": "Du mix marketing au brief",
+   "couleur": "vert",
+   "dessin": "barres",
+   "blocs": [
+    {
+     "s": "m6s7",
+     "t": "Les 4P, deux clients",
+     "k": "tableau",
+     "tetes": [
+      "",
+      "Particulier",
+      "Hôtel"
+     ],
+     "lignes": [
+      [
+       "==Produit==",
+       "20 sachets",
+       "lot de 40 boîtes"
+      ],
+      [
+       "==Prix==",
+       "7,90 € TTC",
+       "5,20 € HT"
+      ],
+      [
+       "==Distribution==",
+       "en ligne",
+       "Karim"
+      ],
+      [
+       "==Communication==",
+       "page, réseaux",
+       "rendez-vous, échantillons"
+      ]
+     ],
+     "n": "Un P bouge, les autres réagissent. Une promo, c’est le prix."
+    },
+    {
+     "s": "m6-distrib-1",
+     "t": "Qui garde quoi ?",
+     "k": "mots",
+     "items": [
+      [
+       "Vente directe",
+       "==toute la marge==, et tout le travail"
+      ],
+      [
+       "Grossiste",
+       "achète beaucoup, livre les petits clients"
+      ],
+      [
+       "Place de marché",
+       "je paie une ~~commission~~"
+      ],
+      [
+       "Omnicanal",
+       "les canaux ^^partagent leurs informations^^"
+      ]
+     ],
+     "n": "Revendeur : je conseille un prix, je ne l’impose pas.",
+     "d": "colis"
+    },
+    {
+     "s": "m6s8",
+     "t": "L’entonnoir, sur téléphone",
+     "k": "entonnoir",
+     "items": [
+      "Visites|2 800",
+      "Paniers|196",
+      "Paiements commencés|112",
+      "Commandes|42, abandon au paiement ==62,5 %=="
+     ],
+     "n": "Conversion = ~~commandes ÷ visites~~ × 100. Il dit ==où==, les clients disent pourquoi."
+    },
+    {
+     "s": "m6s9",
+     "t": "Le coût d’un nouveau client",
+     "k": "formule",
+     "f": "CAC = dépenses ÷ ==nouveaux clients==",
+     "ex": "500 € ÷ 20 = ((25 €)), à comparer à ~~la marge~~, pas au panier.",
+     "n": "Objectif : quel résultat, combien, pour qui, avant quand.",
+     "d": "cible"
+    },
+    {
+     "s": "m6s10",
+     "t": "Un brief d’une page",
+     "k": "etapes",
+     "items": [
+      "Contexte|pourquoi maintenant",
+      "Objectif, cible|mesurable, une situation",
+      "Message|==une seule idée==",
+      "Livrables, limites|format, budget",
+      "Calendrier|~~qui valide~~"
+     ],
+     "n": "Je donne le problème, pas le dessin."
+    }
+   ]
   }
  ]
 }

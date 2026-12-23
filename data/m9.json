@@ -3467,5 +3467,231 @@
    ],
    "e": "Il ne sert pas à évaluer votre travail. Préparez une demande précise."
   }
+ ],
+ "fiches": [
+  {
+   "id": "f9-plan",
+   "titre": "Du constat au plan",
+   "couleur": "vert",
+   "dessin": "cible",
+   "blocs": [
+    {
+     "s": "m9s1",
+     "t": "Analyser, pas constater",
+     "k": "versus",
+     "a": {
+      "t": "Constat seul",
+      "items": [
+       "« Les hôtels achètent 720 boîtes. »"
+      ]
+     },
+     "b": {
+      "t": "Analyse",
+      "items": [
+       "« Beaucoup, mais presque rien ==en automne==. Pas prioritaires pour un produit d’hiver. »"
+      ]
+     },
+     "n": "D’abord les doublons. Puis je sépare ^^fait^^, ^^hypothèse^^ et ^^opinion^^."
+    },
+    {
+     "s": "m9-plan-1",
+     "t": "Le SWOT, puis le cap",
+     "k": "tableau",
+     "tetes": [
+      "Origine",
+      "Aide",
+      "Gêne"
+     ],
+     "lignes": [
+      [
+       "Interne",
+       "==forces==",
+       "~~faiblesses~~"
+      ],
+      [
+       "Externe",
+       "==opportunités==",
+       "~~menaces~~"
+      ]
+     ],
+     "n": "Vrai même sans Brumelle ? ((Externe)). Ensuite : objectif, stratégie, actions, indicateurs."
+    },
+    {
+     "s": "m9s3",
+     "t": "La campagne est-elle remboursée ?",
+     "k": "formule",
+     "f": "seuil = budget ÷ ==marge par boîte==",
+     "ex": "2 400 € ÷ 3 € = ((800)) boîtes, soit 34 commandes de 24.",
+     "n": "~~Pas le prix de vente !~~ Et je dis ce que le calcul oublie : transport, temps de travail."
+    },
+    {
+     "s": "m9s4",
+     "t": "Le rétroplanning",
+     "k": "etapes",
+     "items": [
+      "Semaine 4 avant|étiquettes, ==délai le plus long==",
+      "Semaine 2 avant|échantillons",
+      "6 octobre|annonce",
+      "13 octobre|premières livraisons"
+     ],
+     "n": "J’annonce l’arrivée, pas le départ du camion. Signal d’alerte : ~~un chiffre et une date~~."
+    }
+   ]
+  },
+  {
+   "id": "f9-espagnol",
+   "titre": "Vendre en espagnol",
+   "couleur": "orange",
+   "dessin": "soleil",
+   "blocs": [
+    {
+     "s": "m9s2",
+     "t": "Espagne : à qui écrire ?",
+     "k": "versus",
+     "a": {
+      "t": "Non, même à une entreprise",
+      "items": [
+       "une adresse achetée",
+       "une adresse trouvée sur un site"
+      ]
+     },
+     "b": {
+      "t": "Oui",
+      "items": [
+       "==un client== non désabonné, pour un ==produit semblable==",
+       "un contact ~~qui l’a demandé~~"
+      ]
+     },
+     "n": "Un doute ? Je bloque l’envoi et je pose la question.",
+     "d": "enveloppe"
+    },
+    {
+     "s": "m9s5",
+     "t": "Les mots de la page",
+     "k": "mots",
+     "items": [
+      [
+       "prix HT",
+       "==sin IVA=="
+      ],
+      [
+       "frais de port",
+       "==portes=="
+      ],
+      [
+       "échantillon",
+       "==muestra=="
+      ]
+     ],
+     "n": "À voir vite : prix HT, minimum, date de livraison. Pas d’IA sans ~~fiche produit~~."
+    },
+    {
+     "s": "m9s6",
+     "t": "Adapter un e-mail",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "Ne change jamais",
+      "items": [
+       "==prix, dates, conditions==",
+       "la promesse",
+       "l’action demandée"
+      ]
+     },
+     "b": {
+      "t": "S’adapte",
+      "items": [
+       "« Hola, Lucia: », deux points",
+       "le rythme des phrases",
+       "la saison, ~~jusqu’au 6 janvier~~"
+      ]
+     },
+     "n": "Test A/B : un seul élément change, groupes tirés au hasard."
+    },
+    {
+     "s": "m9s7",
+     "t": "Et si personne ne répond ?",
+     "k": "etapes",
+     "items": [
+      "E-mail|6 octobre",
+      "Contrôle|7 jours après : ==commandé ? désabonné ?==",
+      "Relance|~~un frein~~ levé",
+      "Contrôle|encore 7 jours après",
+      "Karim appelle|clic sans commande"
+     ],
+     "n": "Commande par téléphone ? À saisir dans le CRM, sinon relance inutile."
+    },
+    {
+     "s": "m9-hispano-1",
+     "t": "Même langue, autre marché",
+     "k": "arbre",
+     "centre": "Amérique",
+     "items": [
+      "Saison|décembre : l’été à Buenos Aires",
+      "Pluriel|==ustedes==",
+      "Prix|~~EUR, COP, MXN~~, pas « $ »",
+      "Règles|douane, étiquette"
+     ],
+     "n": "Hors UE, je vérifie ^^avant de promettre^^ : Access2Markets, douane, autorité du pays.",
+     "d": "bulle"
+    }
+   ]
+  },
+  {
+   "id": "f9-bilan",
+   "titre": "Présenter mon travail, et la suite",
+   "couleur": "jaune",
+   "dessin": "etoile",
+   "blocs": [
+    {
+     "s": "m9s8",
+     "t": "Un bilan en quatre temps",
+     "k": "etapes",
+     "items": [
+      "==Résultat==|48 commandes sur 60",
+      "==Explication==|comparer les segments",
+      "==Limite==|ce qu’on ne peut pas conclure",
+      "==Décision==|qui, quand"
+     ],
+     "n": "Groupes déjà différents au départ ? ~~Biais de sélection~~."
+    },
+    {
+     "s": "m9s9",
+     "t": "Tenir face aux questions",
+     "k": "bulle",
+     "items": [
+      "Je vous demande ==de valider le réassort==.",
+      "Je n’ai pas ce chiffre. Je vous l’envoie ==avant 16 h==.",
+      "C’est vrai, il manque douze commandes."
+     ],
+     "n": "Je commence par ~~la décision attendue~~. Puis résultat, explication, suite."
+    },
+    {
+     "s": "m9s10",
+     "t": "De l’ADV au CRM",
+     "k": "tableau",
+     "tetes": [
+      "Mois",
+      "Étape"
+     ],
+     "lignes": [
+      [
+       "1 à 6",
+       "==un poste ADV== ou assistante bilingue"
+      ],
+      [
+       "7 à 12",
+       "~~une petite mission~~ : fichier, segment"
+      ],
+      [
+       "13 à 18",
+       "candidater avec ^^deux exemples réels^^"
+      ]
+     ],
+     "n": "Une simulation se présente comme une simulation. Le plan B a une date.",
+     "d": "soleil"
+    }
+   ]
+  }
  ]
 }

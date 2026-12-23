@@ -5,6 +5,7 @@ import { A, quiz, carteFaces, editerCV, apercuCV, tableauNiveaux } from './activ
 import { editerCandidatures } from './simulateurs.js';
 import { ROLES, promptRole, blocIA, rendreRetour } from './tutrice.js';
 
+import { rendre, relecture, complement, galerie, brancherCache, boutonCache } from './fiches.js';
 import * as sync from './sync.js';
 
 const page = $('#page');
@@ -62,6 +63,25 @@ const COMPAGNONS = { tasse: ['citron', 'fleur'], oiseau: ['telephone', 'envelopp
 const scene = nom => `<div class="scene" aria-hidden="true">${dessin(nom, 'g')}${(COMPAGNONS[nom] || ['fleur', 'citron']).map((n, i) => dessin(n, 'c' + (i + 1))).join('')}${[1, 2, 3, 4].map(i => dessin('mini', 'e' + i)).join('')}</div>`;
 function etape(id) { for (const { s, m } of seances()) { const e = s.etapes.find(e => e.id === id); if (e) return { e, s, m }; } }
 
+// ---------- Fiches récapitulatives ----------
+const fiches = () => modules.flatMap(m => contenus[m.id]?.fiches || []);
+const ficheDe = id => fiches().find(f => f.blocs.some(b => b.s === id));
+// La fiche en cours : celle de la dernière séance terminée, sinon celle de la séance qui précède
+function enCoursAvant(id) {
+  const l = seances().map(x => x.s.id), avant = l.slice(0, l.indexOf(id));
+  const s = avant.filter(x => S.fait[x]).sort((a, b) => S.fait[a] < S.fait[b] ? -1 : S.fait[a] > S.fait[b] ? 1 : l.indexOf(a) - l.indexOf(b)).at(-1) || avant.at(-1);
+  const f = s && ficheDe(s); return f && { f, s };
+}
+const sousmenu = ici => `<nav class="sousmenu" aria-label="Parcours"><a href="#/parcours" ${ici ? '' : 'aria-current="page"'}>Les séances</a><a href="#/parcours/fiches" ${ici ? 'aria-current="page"' : ''}>Mes fiches</a></nav>`;
+function pageFiches() {
+  page.innerHTML = `<h1 tabindex="-1">Mes fiches</h1>${sousmenu(1)}<p class="chapo">L’essentiel de chaque thème sur une page. Une fiche se complète séance après séance, et vous la relisez au début de la suivante. Elles sont toutes ouvertes.</p>${galerie(modules, contenus)}`;
+}
+function fiche(id) {
+  const l = fiches(), i = l.findIndex(f => f.id === id), f = l[i]; if (!f) return introuvable();
+  page.innerHTML = `<p class="petit"><a href="#/parcours/fiches">Toutes mes fiches</a></p>${rendre(f, { liens: true, titre: 'h1' })}<div class="pied">${i ? `<a class="btn clair" href="#/fiche/${l[i - 1].id}">Fiche précédente</a>` : ''}${boutonCache}${l[i + 1] ? `<a class="btn clair" href="#/fiche/${l[i + 1].id}">Fiche suivante</a>` : ''}</div>`;
+  $('.memo h1', page).tabIndex = -1; brancherCache(page);
+}
+
 // ---------- Séance ----------
 function seance(id) {
   const x = seances().find(x => x.s.id === id); if (!x) return introuvable();
@@ -86,11 +106,16 @@ function seance(id) {
       ok: focus => { faites.add(n); suiv.disabled = false; pq.textContent = ''; if (focus) suiv.focus({ preventScroll: true }); },
       attendre: t => { suiv.disabled = true; pq.textContent = t; },
       plusTard: f => { const b = $('.tard', page); b.hidden = !f; b.onclick = () => { f(); aller(n + 1); }; },
-      finir: () => { $('.prec', page).hidden = true; suiv.outerHTML = '<a class="btn grand" href="#/">Terminer</a>'; }
+      finir: () => {
+        $('.prec', page).hidden = true; const f = ficheDe(id);
+        if (!f) { suiv.outerHTML = '<a class="btn grand" href="#/">Terminer</a>'; return; }
+        suiv.disabled = false; pq.textContent = ''; suiv.textContent = 'Compléter ma fiche'; suiv.onclick = () => { nettoyer(); complement(page, f, id); haut(); };
+      }
     });
     haut();
   };
-  aller(n);
+  const memo = S.pos[id] === undefined && !S.fait[id] && enCoursAvant(id);
+  if (memo) menage.push(relecture(page, memo.f, memo.s, () => aller(0))); else aller(n);
 }
 // Sur ordinateur, un exercice lié à un logiciel s'ouvre dedans ; sur petit écran, il garde sa forme simple
 const grand = () => innerWidth >= 1000;
@@ -119,14 +144,15 @@ function rythme(tout) {
   const quand = new Date(jour(Math.ceil(reste / parSem * 7)) + 'T12:00').toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' });
   return `<p class="petit rythme">${fait} Ces dernières semaines : environ ${Math.max(1, Math.round(parSem))} par semaine. À ce rythme, vous finirez le module 5 vers ${quand}.</p>`;
 }
-function parcours() {
+function parcours(vue) {
+  if (vue === 'fiches') return pageFiches();
   const tout = seances();
-  page.innerHTML = `<h1 tabindex="-1">Mon parcours</h1><p class="chapo">Dix modules, ${tout.length} séances, à votre rythme : aucun jour n’est imposé, et une pause ne fait rien perdre. Après le module 5, vous êtes prête pour un premier poste. Un module devient « acquis » si vous vous en souvenez encore 30 jours après. L’ordre proposé est conseillé, mais toutes les séances sont ouvertes.</p>${rythme(tout)}
+  page.innerHTML = `<h1 tabindex="-1">Mon parcours</h1>${sousmenu(0)}<p class="chapo">Dix modules, ${tout.length} séances, à votre rythme : aucun jour n’est imposé, et une pause ne fait rien perdre. Après le module 5, vous êtes prête pour un premier poste. Un module devient « acquis » si vous vous en souvenez encore 30 jours après. L’ordre proposé est conseillé, mais toutes les séances sont ouvertes.</p>${rythme(tout)}
   <ol class="modules">${modules.map((x, i) => {
     const m = contenus[x.id], e = etatModule(x), c = ['bleu', 'jaune', 'rouge', 'rose', 'vert', 'orange'][i % 6], d = ['tasse', 'telephone', 'bulle', 'colis', 'barres', 'maison', 'cible', 'enveloppe', 'crayon', 'etoile'][i];
     return `<li class="${m ? '' : 'futur'}"><div class="vignette ${c}">${dessin(d)}</div><div><p class="petit">Module ${i}${m ? `. ${m.seances.length} séances` : ''}</p><h2>${esc(x.titre)}</h2><p>${esc(x.but)}</p><p><strong>À la fin :</strong> ${esc(x.livrable)}</p>
       <p class="tampon ${e.c || ''}">${esc(e.t)}</p>${e.examen ? `<a class="btn" href="#/examen/${x.id}">Passer l’examen</a>` : ''}
-      ${m ? `<details ${m.seances.some(s => !S.fait[s.id]) && (i === 0 || finModule(contenus[modules[i - 1].id])) ? 'open' : ''}><summary>${m.seances.length} séances</summary><ul class="liens">${m.seances.map((s, k) => `<li><a href="#/seance/${s.id}">${k + 1}. ${esc(s.titre)}</a>${S.fait[s.id] ? ' (terminée)' : ''}${k % 5 === 4 && k + 1 < m.seances.length ? '</li><li class="saut-sem">' : ''}</li>`).join('')}</ul></details>${finModule(m) && m.competences ? `<details><summary>Mon point de départ</summary>${tableauNiveaux(m)}</details>` : ''}` : ''}</div></li>`;
+      ${m ? `<details ${m.seances.some(s => !S.fait[s.id]) && (i === 0 || finModule(contenus[modules[i - 1].id])) ? 'open' : ''}><summary>${m.seances.length} séances</summary><ul class="liens">${m.seances.map((s, k) => `<li><a href="#/seance/${s.id}">${k + 1}. ${esc(s.titre)}</a>${S.fait[s.id] ? ' (terminée)' : ''}${k % 5 === 4 && k + 1 < m.seances.length ? '</li><li class="saut-sem">' : ''}</li>`).join('')}</ul></details>${m.fiches?.length ? `<details><summary>${m.fiches.length} fiche${m.fiches.length > 1 ? 's' : ''} pour réviser</summary><ul class="liens">${m.fiches.map(f => `<li><a href="#/fiche/${f.id}">${esc(f.titre)}</a></li>`).join('')}</ul></details>` : ''}${finModule(m) && m.competences ? `<details><summary>Mon point de départ</summary>${tableauNiveaux(m)}</details>` : ''}` : ''}</div></li>`;
   }).join('')}</ol>`;
 }
 function examen(id) {
@@ -246,13 +272,13 @@ function candidatures() {
 
 function outils(id, tuto) { page.innerHTML = '<p>Un instant…</p>'; const ici = page.firstChild; import('./atelier/index.js').then(async m => { if (!ici.isConnected) return; await m.pageOutils(page, id, tuto, f => menage.push(f)); document.title = `${$('h1', page)?.textContent || 'Outils'} | Brumelle`; haut(); }).catch(e => { console.error(e); introuvable('Ce logiciel ne s’ouvre pas. Rechargez la page.'); }); }
 
-const ROUTES = { outils, candidatures, '': accueil, seance, correction, reviser, parcours, examen, bureau, tutrice, lexique, portfolio, reglages };
+const ROUTES = { outils, candidatures, '': accueil, seance, fiche, correction, reviser, parcours, examen, bureau, tutrice, lexique, portfolio, reglages };
 function router() {
   nettoyer();
   if (!sync.aChoisi()) { bienvenue(); document.title = 'Bienvenue | Brumelle'; haut(); return; }
   sync.integrer();
   const [r, a, b] = location.hash.replace(/^#\/?/, '').split('/');
-  $$('.menu a').forEach(x => { const h = x.getAttribute('href').slice(2), ici = h === r || (h === '' && ['seance', 'reviser', 'correction'].includes(r)); ici ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'); });
+  $$('.menu a').forEach(x => { const h = x.getAttribute('href').slice(2), ici = h === r || (h === 'parcours' && r === 'fiche') || (h === '' && ['seance', 'reviser', 'correction'].includes(r)); ici ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'); });
   (Object.hasOwn(ROUTES, r) ? ROUTES[r] : introuvable)(a, b);
   document.title = `${(r ? $('h1', page)?.textContent : '') || 'Aujourd’hui'} | Brumelle`;
   $('.menu [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });

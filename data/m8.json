@@ -6609,5 +6609,577 @@
    ],
    "e": "5 points d’écart × 200 = 10. Les 20 autres commandes seraient probablement venues sans vous."
   }
+ ],
+ "fiches": [
+  {
+   "id": "f8-plan",
+   "titre": "Un contenu qui sert à quelque chose",
+   "couleur": "bleu",
+   "dessin": "cible",
+   "blocs": [
+    {
+     "s": "m8s1",
+     "t": "Partir de la fin",
+     "k": "etapes",
+     "items": [
+      "==Objectif==|300 commandes en juin",
+      "==Action attendue==|commander une boîte",
+      "==Indicateur==|commandes après un clic",
+      "Contenu|la recette + un lien"
+     ],
+     "n": "Un chiffre flatteur qui ne change aucune décision : ~~vanité~~."
+    },
+    {
+     "s": "m8s3",
+     "t": "Le format suit le rôle",
+     "k": "tableau",
+     "tetes": [
+      "Format",
+      "Rôle"
+     ],
+     "lignes": [
+      [
+       "Vidéo courte",
+       "==se faire découvrir=="
+      ],
+      [
+       "Article",
+       "~~répondre à une recherche~~"
+      ],
+      [
+       "E-mail",
+       "^^faire agir^^ ceux qui nous connaissent"
+      ],
+      [
+       "Carrousel",
+       "==expliquer== en étapes"
+      ]
+     ],
+     "n": "Un contenu source, puis ((une)) idée par pièce."
+    },
+    {
+     "s": "m8s4",
+     "t": "Une ligne du calendrier",
+     "k": "arbre",
+     "centre": "Un contenu",
+     "items": [
+      "Quoi, pour qui ?|un sujet, une cible",
+      "Pour quoi ?|action + indicateur",
+      "Où ?|canal, format, avancement",
+      "Quand ?|publication ==et validation==",
+      "Qui ?|~~une seule~~ personne"
+     ],
+     "n": "Je garde environ ((1/5)) du temps libre.",
+     "d": "crayon"
+    },
+    {
+     "s": "m8s5",
+     "t": "Moins de moyens : que faire ?",
+     "k": "versus",
+     "a": {
+      "t": "Mauvais réflexe",
+      "items": [
+       "couper le plus long",
+       "réduire un peu partout",
+       "tout miser sur un levier"
+      ]
+     },
+     "b": {
+      "t": "Bon réflexe",
+      "items": [
+       "couper ce qui sert le moins ==l’objectif==",
+       "répartir : les ~~premiers euros~~ rapportent le plus"
+      ]
+     },
+     "n": "À mi-parcours, un point de contrôle chiffré."
+    }
+   ]
+  },
+  {
+   "id": "f8-ecrire",
+   "titre": "Écrire pour une marque",
+   "couleur": "rose",
+   "dessin": "crayon",
+   "blocs": [
+    {
+     "s": "m8s2",
+     "t": "Décrire un ton",
+     "k": "formule",
+     "f": "adjectif + ==ce qu’il interdit== + exemple",
+     "ex": "Précise, sans être professorale : « Cinq minutes, pas dix. »",
+     "n": "La phrase irait à une autre marque ? Elle est ~~trop vague~~."
+    },
+    {
+     "s": "m8s6",
+     "t": "Une infusion ne soigne pas",
+     "k": "versus",
+     "a": {
+      "t": "On n’écrit pas",
+      "items": [
+       "« contre l’insomnie »",
+       "« favorise l’endormissement »",
+       "« détox »"
+      ]
+     },
+     "b": {
+      "t": "On raconte",
+      "items": [
+       "==le goût==, les plantes",
+       "l’origine",
+       "==le geste, le moment=="
+      ]
+     },
+     "n": "« En attente » ne veut pas dire « autorisé ». Un avis republié compte aussi.",
+     "d": "feuille"
+    },
+    {
+     "s": "m8s8",
+     "t": "La page produit, dans l’ordre",
+     "k": "etapes",
+     "items": [
+      "Pour moi ?|goût, moment",
+      "C’est quoi ?|plantes, quantité",
+      "Je prépare ?|dosage, temps",
+      "Confiance ?|origine, vrais avis",
+      "Je commande ?|prix, livraison, retours"
+     ],
+     "n": "Aux particuliers : prix ==TTC==, et les ingrédients ==avant l’achat==."
+    },
+    {
+     "s": "m8s9",
+     "t": "Une légende en trois temps",
+     "k": "mots",
+     "items": [
+      [
+       "Accroche",
+       "une situation, avant « voir plus »"
+      ],
+      [
+       "Apport",
+       "un conseil, un geste, un fait"
+      ],
+      [
+       "Appel à l’action",
+       "==un seul=="
+      ]
+     ],
+     "n": "Produit offert contre promotion ? J’écris ~~« Collaboration commerciale »~~.",
+     "d": "telephone"
+    },
+    {
+     "s": "m8s10",
+     "t": "Parler à une graphiste",
+     "k": "bulle",
+     "items": [
+      "On doit comprendre en trois secondes que cette infusion se boit glacée.",
+      "À deux mètres, je ne lis pas le dosage."
+     ],
+     "n": "Précis sur ==le problème==, ouvert sur ==la solution==. Droits fixés : supports, pays, durée."
+    }
+   ]
+  },
+  {
+   "id": "f8-google",
+   "titre": "Google : être trouvé et mesurer",
+   "couleur": "vert",
+   "dessin": "barres",
+   "blocs": [
+    {
+     "s": "m8s7",
+     "t": "Une page, une intention",
+     "k": "tableau",
+     "tetes": [
+      "On tape…",
+      "On veut…"
+     ],
+     "lignes": [
+      [
+       "« combien de temps infuser »",
+       "==apprendre=="
+      ],
+      [
+       "« meilleure infusion glacée »",
+       "~~comparer~~"
+      ],
+      [
+       "« acheter verveine menthe »",
+       "^^acheter^^"
+      ],
+      [
+       "« brumelle infusions »",
+       "==trouver un site=="
+      ]
+     ],
+     "n": "La réponse dès les ((premières)) lignes."
+    },
+    {
+     "s": "m8-pub-1",
+     "t": "Google Ads : trois mots clés",
+     "k": "mots",
+     "items": [
+      [
+       "infusion glacée",
+       "==large== : recherches éloignées possibles"
+      ],
+      [
+       "\"infusion glacée\"",
+       "~~expression exacte~~ : contient ce sens"
+      ],
+      [
+       "[infusion glacée]",
+       "^^exact^^ : presque rien d’autre"
+      ]
+     ],
+     "n": "On paie ((le clic)), pas la commande. 140 € sur 14 jours = 10 € par jour."
+    },
+    {
+     "s": "m8-pub-3",
+     "t": "Lire un résultat",
+     "k": "entonnoir",
+     "items": [
+      "Affichages|l’annonce apparaît",
+      "Clics|quelqu’un vient",
+      "Conversions|une commande"
+     ],
+     "n": "Coût par commande = ==dépense ÷ commandes==. Trop cher ? Mise en veille ou ~~mot clé à exclure~~."
+    },
+    {
+     "s": "m8-pub-4",
+     "t": "Deux chiffres, deux usages",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "Analytics : 66",
+      "items": [
+       "seulement ceux qui ont dit oui",
+       "donne ==des proportions=="
+      ]
+     },
+     "b": {
+      "t": "Boutique : 102",
+      "items": [
+       "toutes les commandes",
+       "donne ==les ventes=="
+      ]
+     },
+     "n": "Cookies : accord ~~avant~~, refus aussi simple, choix modifiable."
+    }
+   ]
+  },
+  {
+   "id": "f8-meta",
+   "titre": "Publicité Instagram : Meta Ads",
+   "couleur": "orange",
+   "dessin": "telephone",
+   "blocs": [
+    {
+     "s": "m8-pub-2",
+     "t": "Chercher ou interrompre",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "Google",
+      "items": [
+       "répond à ==une demande==",
+       "je choisis des mots"
+      ]
+     },
+     "b": {
+      "t": "Instagram",
+      "items": [
+       "~~interrompt~~ quelqu’un",
+       "je choisis une audience"
+      ]
+     },
+     "n": "Je veux vendre ? Objectif ((Ventes)), pas « Interactions » (des « j’aime »)."
+    },
+    {
+     "s": "m8-meta-1",
+     "t": "Trois étages",
+     "k": "arbre",
+     "centre": "Meta Ads",
+     "items": [
+      "Campagne|==l’objectif==",
+      "Ensemble|~~audience, budget, dates~~",
+      "Publicité|^^image, texte, lien^^"
+     ],
+     "n": "Budget par jour : toujours __une date de fin__. Pour comparer, je duplique et je change ((une)) chose.",
+     "d": "maison"
+    },
+    {
+     "s": "m8-meta-2",
+     "t": "Trop vue, ou pas ?",
+     "k": "formule",
+     "f": "répétition = ==impressions ÷ couverture==",
+     "ex": "À 1,5, tout va bien. Elle monte et les ventes baissent ? Image trop vue.",
+     "n": "Je ~~désactive~~, je ne supprime pas. Entre deux contrôles, je ne touche à rien."
+    }
+   ]
+  },
+  {
+   "id": "f8-ia",
+   "titre": "L’IA : premier jet, puis contrôle",
+   "couleur": "jaune",
+   "dessin": "bulle",
+   "blocs": [
+    {
+     "s": "m8s11",
+     "t": "Une bonne demande",
+     "k": "arbre",
+     "centre": "6 blocs",
+     "items": [
+      "Contexte|qui, à qui",
+      "Tâche|un verbe",
+      "Matière|faits validés",
+      "Contraintes|longueur, ton",
+      "Exemple|le bon ton",
+      "Garde-fou|==[À VÉRIFIER]=="
+     ],
+     "n": "Une IA écrit du ==vraisemblable==, pas du vrai."
+    },
+    {
+     "s": "m8s12",
+     "t": "Contrôler en quatre passages",
+     "k": "etapes",
+     "items": [
+      "==Souligner==|chiffre, date, label",
+      "==Rattacher==|à une source",
+      "==Trancher==|confirmé, corrigé, supprimé",
+      "==Chercher==|ce qui manque"
+     ],
+     "n": "Pas de source, ~~pas de phrase~~."
+    },
+    {
+     "s": "m8s13",
+     "t": "Trois tiroirs",
+     "k": "tableau",
+     "tetes": [
+      "Dans l’IA ?",
+      "Quoi"
+     ],
+     "lignes": [
+      [
+       "Libre",
+       "déjà publié, fiche produit"
+      ],
+      [
+       "Après nettoyage",
+       "réclamation ^^sans détail reconnaissable^^"
+      ],
+      [
+       "Jamais",
+       "~~clients, santé, marges, mots de passe~~"
+      ]
+     ],
+     "n": "Retirer le nom ne suffit pas : ==ville, date, quantité== aussi."
+    },
+    {
+     "s": "m8s14",
+     "t": "Avant d’utiliser une image",
+     "k": "mots",
+     "items": [
+      [
+       "Un cliché ?",
+       "partir de ==nos données=="
+      ],
+      [
+       "Ai-je le droit ?",
+       "~~accord écrit~~ de la graphiste"
+      ],
+      [
+       "Trompeur ?",
+       "image réaliste : ^^la signaler^^"
+      ]
+     ],
+     "n": "Jamais de faux client, de faux atelier ni de faux produit.",
+     "d": "fleur"
+    },
+    {
+     "s": "m8s15",
+     "t": "L’erreur est déjà partie",
+     "k": "etapes",
+     "items": [
+      "==Mesurer==|reçus, commandes, coût",
+      "==Prévenir==|la responsable",
+      "==Proposer==|deux options"
+     ],
+     "n": "Avant l’envoi : prix, dates, liens, promesses, santé, ton.",
+     "d": "enveloppe"
+    },
+    {
+     "s": "m8s20",
+     "t": "En entretien",
+     "k": "bulle",
+     "items": [
+      "C’est un ==projet de formation==, pour une entreprise fictive.",
+      "L’IA ? Pour un premier jet. ~~Je vérifie chaque fait~~ et je n’y mets ~~aucune donnée client~~."
+     ],
+     "n": "Un usage, un contrôle, une limite."
+    }
+   ]
+  },
+  {
+   "id": "f8-auto",
+   "titre": "Automatiser sans agacer",
+   "couleur": "rouge",
+   "dessin": "enveloppe",
+   "blocs": [
+    {
+     "s": "m8s16",
+     "t": "Si ceci, alors cela",
+     "k": "etapes",
+     "items": [
+      "Déclencheur|commande livrée",
+      "Condition|e-mails acceptés ?",
+      "Délai|20 − 4 = 16 jours",
+      "Action|un e-mail",
+      "==Sortie==|elle a commandé"
+     ],
+     "n": "Qu’est-ce que j’écris avant les messages ? ==La sortie.=="
+    },
+    {
+     "s": "m8-brevo-1",
+     "t": "Les délais s’ajoutent",
+     "k": "formule",
+     "f": "3 jours + 5 jours = jour ((8))",
+     "ex": "Condition : ==un seul instant==, juste avant l’envoi. Sortie : ~~à tout moment~~.",
+     "n": "Je teste un contact qui change d’avis, puis j’active."
+    },
+    {
+     "s": "m8s17",
+     "t": "Accueillir une abonnée",
+     "k": "tableau",
+     "tetes": [
+      "Quand",
+      "J’envoie"
+     ],
+     "lignes": [
+      [
+       "Tout de suite",
+       "==ce qui était promis=="
+      ],
+      [
+       "Après 3 jours",
+       "~~une aide pour choisir~~"
+      ],
+      [
+       "Après 8 jours",
+       "^^la première commande^^"
+      ]
+     ],
+     "n": "L’accord : une case qu’elle coche elle-même. Je garde la preuve.",
+     "d": "fleur"
+    },
+    {
+     "s": "m8s18",
+     "t": "Le panier oublié",
+     "k": "versus",
+     "a": {
+      "t": "À éviter",
+      "items": [
+       "relancer sans accord",
+       "« Dépêchez-vous ! »",
+       "la remise automatique"
+      ]
+     },
+     "b": {
+      "t": "À faire",
+      "items": [
+       "==accord préalable==",
+       "répondre ~~au frein~~ : livraison 4,90 €",
+       "deux messages, puis stop"
+      ]
+     }
+    },
+    {
+     "s": "m8s19",
+     "t": "L’effet réel d’une relance",
+     "k": "formule",
+     "f": "taux relancé − ==taux du groupe témoin==",
+     "ex": "12 % − 8 % = 4 points. Sur 400 personnes : ((16)) commandes en plus.",
+     "n": "Je teste les accidents : commande entre deux messages, prénom absent, double inscription."
+    }
+   ]
+  },
+  {
+   "id": "f8-powerbi",
+   "titre": "Power BI : une page pour décider",
+   "couleur": "bleu",
+   "dessin": "barres",
+   "blocs": [
+    {
+     "s": "m8-powerbi-1",
+     "t": "Trois questions à un indicateur",
+     "k": "bulle",
+     "items": [
+      "Quelle ==question== pose-t-il ?",
+      "Que ferions-nous ==s’il baissait== ?",
+      "Avec quoi ==le comparer== ?"
+     ],
+     "n": "Sur Mac : Power BI dans ~~le navigateur~~."
+    },
+    {
+     "s": "m8-powerbi-2",
+     "t": "D’où vient la hausse ?",
+     "k": "etapes",
+     "items": [
+      "Question|écrite d’abord",
+      "Filtre|==un seul== à la fois",
+      "Valeurs|notées sur papier",
+      "Filtres|remis ==à zéro=="
+     ],
+     "n": "Le rapport dit ~~où~~, jamais pourquoi. Chiffre trop petit ? Un filtre oublié."
+    },
+    {
+     "s": "m8-powerbi-3",
+     "t": "La question choisit la forme",
+     "k": "tableau",
+     "tetes": [
+      "Question",
+      "Visuel"
+     ],
+     "lignes": [
+      [
+       "Combien ?",
+       "==carte=="
+      ],
+      [
+       "Quelle évolution ?",
+       "~~courbe~~"
+      ],
+      [
+       "Qui est devant ?",
+       "^^barres^^"
+      ],
+      [
+       "Valeur exacte ?",
+       "==table=="
+      ]
+     ],
+     "n": "Panier moyen : ((moyenne)), pas somme.",
+     "d": "crayon"
+    },
+    {
+     "s": "m8-powerbi-4",
+     "t": "Commenter en trois phrases",
+     "k": "mots",
+     "items": [
+      [
+       "==Le constat==",
+       "210 commandes en mai, 12,3 % de plus qu’en mars"
+      ],
+      [
+       "==L’explication prudente==",
+       "surtout l’e-mail, cause inconnue"
+      ],
+      [
+       "==La suite==",
+       "qui fait quoi, et quand"
+      ]
+     ],
+     "n": "Un titre dit quoi, par quoi, et sur ~~quelle période~~."
+    }
+   ]
+  }
  ]
 }

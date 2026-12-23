@@ -688,7 +688,7 @@
       "- **Chercher** : par le nom, puis par l’e-mail. La personne existe peut-être sous une autre adresse.\n- **Commencer par l’e-mail** : HubSpot s’en sert pour reconnaître un contact déjà présent.\n- **Remplir ce qui sert** : fonction, type de client, ville, pays, langue, origine. Ce sont les cases que l’on filtrera.\n- **Relier** : la personne à son entreprise.",
       "## La phase du cycle de vie",
       "HubSpot a ses propres mots pour dire où en est la relation. Trois suffisent pour commencer :",
-      "- **Abonné** : il lit nos messages, rien de plus.\n- **Lead** : il s’intéresse à nos produits, il demande un prix. On dit aussi « un prospect ».\n- **Client** : il a déjà commandé.",
+      "- **Abonné** : il lit nos messages, rien de plus.\n- **Lead** : il s’intéresse à nos produits, il demande un prix. Le mot « prospect » est plus large : toute personne qui n’a pas encore commandé.\n- **Client** : il a déjà commandé.",
       "## Et quand on ne sait pas ?",
       "==On laisse la case vide.== Une case vide se voit et se complète. Une information devinée ressemble à une vraie, et personne ne la vérifiera.",
       "> La carte dit : « Julie Wagner, gérante ». Pas de téléphone.\n> Mauvais réflexe : recopier le numéro du magasin trouvé en ligne, sans le dire.\n> Bon réflexe : laisser vide et le demander au premier échange."
@@ -3246,7 +3246,7 @@
       "- **Combien peut-on en joindre ?** Le nombre de clients moins les refus, les erreurs et les doublons.\n- **Combien peuvent répondre ?** Une estimation tirée d’une campagne passée, jamais d’un souhait.\n- **Qu’est-ce que cela rapporte ?** Commandes attendues × panier moyen.\n- **Que se passerait-il sans campagne ?** ==Des clients qui auraient commandé de toute façon ne sont pas un résultat.==",
       "La dernière question change souvent la décision. Le segment le plus rentable sur le papier est parfois celui qui a le moins besoin de vous.",
       "## Présenter son choix",
-      "Donnez la recommandation d’abord, deux chiffres ensuite, puis le risque. Un responsable accorde plus de confiance à quelqu’un qui nomme lui-même la faiblesse de son idée.",
+      "Donnez la recommandation d’abord, deux chiffres ensuite, puis le risque, et enfin l’action que vous proposez. Un responsable accorde plus de confiance à quelqu’un qui nomme lui-même la faiblesse de son idée.",
       "> « Je recommande les acheteurs de Nuit calme à risque : 600 joignables, environ 30 commandes attendues. Le point faible : nous ne savons pas pourquoi ils se sont arrêtés. »"
      ]
     },
@@ -7576,6 +7576,656 @@
     "Demander à l’outil le nombre d’ouvertures par client"
    ],
    "e": "Le groupe témoin montre ce qui se serait passé sans message."
+  }
+ ],
+ "fiches": [
+  {
+   "id": "f7-crm",
+   "titre": "Le CRM, mémoire de l’équipe",
+   "couleur": "bleu",
+   "dessin": "telephone",
+   "blocs": [
+    {
+     "s": "m7s1",
+     "t": "CRM ou ERP ?",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "CRM",
+      "items": [
+       "qui est ce client",
+       "ce qu’on s’est dit",
+       "la ==prochaine étape=="
+      ]
+     },
+     "b": {
+      "t": "ERP",
+      "items": [
+       "vendu",
+       "livré",
+       "~~facturé, payé~~"
+      ]
+     },
+     "n": "Une bonne note : un fait, une date, une prochaine action, un responsable.",
+     "d": "bulle"
+    },
+    {
+     "s": "m7-hubspot-1",
+     "t": "Une fiche, trois colonnes",
+     "k": "tableau",
+     "tetes": [
+      "À gauche",
+      "Au milieu",
+      "À droite"
+     ],
+     "lignes": [
+      [
+       "qui il est",
+       "==ce qui s’est passé==",
+       "ce qui est lié"
+      ],
+      [
+       "propriétés",
+       "notes, e-mails, appels",
+       "entreprise, ventes, tickets"
+      ]
+     ],
+     "n": "Avant un appel, je lis d’abord ==la dernière note==."
+    },
+    {
+     "s": "m7-hubspot-5",
+     "t": "Je raccroche, je consigne",
+     "k": "arbre",
+     "centre": "L’appel",
+     "items": [
+      "Activité|le ^^passé^^ : qui, quel résultat",
+      "Tâche|~~l’avenir~~ : quoi, pour qui, avant quand"
+     ],
+     "n": "Je note la demande, sans promettre à la place d’un collègue.",
+     "d": "crayon"
+    },
+    {
+     "s": "m7-hubspot-7",
+     "t": "Le pipeline",
+     "k": "formule",
+     "f": "montant pondéré = ==montant × chances==",
+     "ex": "1 000 € à 60 % : ((600 €)). Une prévision, pas une vente.",
+     "n": "La carte avance quand ~~le client~~ avance. Vente perdue : je note la raison, je ne supprime pas."
+    }
+   ]
+  },
+  {
+   "id": "f7-base",
+   "titre": "Une base propre",
+   "couleur": "vert",
+   "dessin": "feuille",
+   "blocs": [
+    {
+     "s": "m7s2",
+     "t": "Quatre contrôles",
+     "k": "mots",
+     "items": [
+      [
+       "==complet==",
+       "les champs utiles remplis"
+      ],
+      [
+       "==unique==",
+       "une personne, une fiche"
+      ],
+      [
+       "==uniforme==",
+       "« France » partout, pas « FR »"
+      ],
+      [
+       "==à jour==",
+       "encore vrai aujourd’hui"
+      ]
+     ],
+     "n": "Un champ qui sert à filtrer = une ~~liste déroulante~~."
+    },
+    {
+     "s": "m7-hubspot-2",
+     "t": "Créer un contact",
+     "k": "etapes",
+     "items": [
+      "==Chercher==|nom, puis e-mail",
+      "Saisir l’e-mail|puis la carte",
+      "Relier|à son entreprise",
+      "Ajouter une tâche|la suite"
+     ],
+     "n": "Je ne sais pas ? Je laisse la case ((vide)).",
+     "d": "crayon"
+    },
+    {
+     "s": "m7-hubspot-3",
+     "t": "Fusionner deux fiches",
+     "k": "points",
+     "items": [
+      "Avant : comparer ville, téléphone, historique",
+      "E-mail : garder l’adresse ^^utilisée aujourd’hui^^",
+      "Opposition : ==le refus gagne toujours=="
+     ],
+     "n": "Une fusion ne s’annule pas ! Je relis l’aperçu."
+    },
+    {
+     "s": "m7-hubspot-4",
+     "t": "Filtre et vue",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "Filtre",
+      "items": [
+       "==cache== des fiches",
+       "ne supprime rien"
+      ]
+     },
+     "b": {
+      "t": "Vue",
+      "items": [
+       "garde ~~filtres, colonnes, tri~~",
+       "un onglet, un nom clair"
+      ]
+     },
+     "n": "Vue commune : j’en fais une ==copie== avant de la modifier.",
+     "d": "cible"
+    }
+   ]
+  },
+  {
+   "id": "f7-droit",
+   "titre": "Le droit de lui écrire",
+   "couleur": "rouge",
+   "dessin": "enveloppe",
+   "blocs": [
+    {
+     "s": "m7s4",
+     "t": "Prospecter par e-mail",
+     "k": "tableau",
+     "tetes": [
+      "En France",
+      "Avant d’écrire"
+     ],
+     "lignes": [
+      [
+       "Particulier",
+       "==son accord==, par une action claire"
+      ],
+      [
+       "Déjà client",
+       "produits ~~similaires~~, informé, libre de refuser"
+      ],
+      [
+       "Professionnel",
+       "lié à ^^son métier^^, informé, libre de refuser"
+      ]
+     ],
+     "n": "Case déjà cochée = aucun accord. Un refus l’emporte toujours."
+    },
+    {
+     "s": "m7s5",
+     "t": "Les délais de la CNIL",
+     "k": "mots",
+     "items": [
+      [
+       "prospect",
+       "==3 ans== après le dernier contact venant de lui"
+      ],
+      [
+       "demande de droits",
+       "réponse sous ==1 mois=="
+      ],
+      [
+       "pixel de suivi",
+       "~~un accord à part~~ pour mesurer les ouvertures"
+      ]
+     ],
+     "n": "Ouvrir un e-mail n’est pas un contact.",
+     "d": "soleil"
+    },
+    {
+     "s": "m7s10",
+     "t": "De 655 à 600",
+     "k": "formule",
+     "f": [
+      "655 − ==refus== − ==erreurs== − ==doublons==",
+      "655 − 31 − 15 − 9 = ((600))"
+     ],
+     "ex": "J’explique chaque écart avant l’envoi.",
+     "n": "Il refuse le suivi ? Il peut quand même recevoir l’e-mail."
+    },
+    {
+     "s": "m7-brevo-1",
+     "t": "Les mots de Brevo",
+     "k": "mots",
+     "items": [
+      [
+       "attribut",
+       "une information : PRENOM, VILLE"
+      ],
+      [
+       "liste",
+       "remplie ==par moi=="
+      ],
+      [
+       "segment",
+       "suit ~~une règle~~, se met à jour seul"
+      ]
+     ],
+     "n": "Je certifie l’accord, l’outil ne le vérifie pas. Désinscrit = reste désinscrit.",
+     "d": "colis"
+    }
+   ]
+  },
+  {
+   "id": "f7-segment",
+   "titre": "Choisir à qui écrire",
+   "couleur": "orange",
+   "dessin": "cible",
+   "blocs": [
+    {
+     "s": "m7s3",
+     "t": "Le cycle de vie",
+     "k": "tableau",
+     "tetes": [
+      "Étape",
+      "Dernier achat",
+      "Je veux"
+     ],
+     "lignes": [
+      [
+       "Nouveau : 1 commande",
+       "==moins de 6 mois==",
+       "rassurer"
+      ],
+      [
+       "Actif : 2 ou plus",
+       "==moins de 6 mois==",
+       "remercier"
+      ],
+      [
+       "À risque",
+       "==6 à 18 mois==",
+       "comprendre"
+      ],
+      [
+       "Inactif",
+       "==plus de 18 mois==",
+       "un dernier essai"
+      ]
+     ],
+     "n": "Les seuils dépendent du rythme d’achat."
+    },
+    {
+     "s": "m7-hubspot-6",
+     "t": "ET, OU",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "ET : même groupe",
+      "items": [
+       "==réduit== la liste",
+       "Particulier ET France"
+      ]
+     },
+     "b": {
+      "t": "OU : autre groupe",
+      "items": [
+       "~~élargit~~ la liste",
+       "OU Abonné"
+      ]
+     },
+     "n": "Segment actif : il se met à jour. Statique : une ==photo==.",
+     "d": "fleur"
+    },
+    {
+     "s": "m7s6",
+     "t": "Un critère utile",
+     "k": "arbre",
+     "centre": "Il change le message, l’offre ou le moment",
+     "items": [
+      "Qui|type, langue, pays",
+      "==Quoi==|produits achetés",
+      "==Combien==|commandes, montant",
+      "==Quand==|dernier achat"
+     ],
+     "n": "Jamais de donnée de santé ni d’origine devinée."
+    },
+    {
+     "s": "m7s7",
+     "t": "RFM : trois notes sur 3",
+     "k": "mots",
+     "items": [
+      [
+       "R, F, M",
+       "==récence, fréquence, montant=="
+      ],
+      [
+       "1-3-3",
+       "~~urgence~~ : un très bon client s’en va"
+      ],
+      [
+       "3-3-1",
+       "^^tout va bien^^ : souvent, petits achats"
+      ]
+     ],
+     "n": "Je lis chiffre par chiffre, je n’additionne pas.",
+     "d": "etoile"
+    }
+   ]
+  },
+  {
+   "id": "f7-campagne",
+   "titre": "Du choix de la cible à l’envoi",
+   "couleur": "jaune",
+   "dessin": "crayon",
+   "blocs": [
+    {
+     "s": "m7s8",
+     "t": "Combien de commandes ?",
+     "k": "formule",
+     "f": "==joignables== × ~~taux d’une campagne comparable~~",
+     "ex": "600 joignables, environ 30 commandes attendues",
+     "n": "Et sans campagne, que se passerait-il ?"
+    },
+    {
+     "s": "m7s9",
+     "t": "Le brief en 8 lignes",
+     "k": "tableau",
+     "tetes": [
+      "Pourquoi, pour qui",
+      "Quoi",
+      "Comment"
+     ],
+     "lignes": [
+      [
+       "contexte",
+       "message ==unique==",
+       "ton et ~~interdits~~"
+      ],
+      [
+       "cible",
+       "offre",
+       "livrables, calendrier"
+      ],
+      [
+       "objectif : chiffre + date",
+       "conditions",
+       "mesure"
+      ]
+     ],
+     "n": "Ni sommeil ni santé : on parle du moment, du goût, du rituel."
+    },
+    {
+     "s": "m7-brevo-2",
+     "t": "Brevo : quatre ronds verts",
+     "k": "etapes",
+     "items": [
+      "Expéditeur",
+      "Destinataires|et ==exclusions==",
+      "Objet|+ texte d’aperçu",
+      "Design"
+     ],
+     "n": "Puis un ~~test~~, et je programme : on peut encore corriger.",
+     "d": "enveloppe"
+    },
+    {
+     "s": "m7s13",
+     "t": "Une adresse en erreur",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "Définitive (hard)",
+      "items": [
+       "l’adresse n’existe pas",
+       "==je bloque=="
+      ]
+     },
+     "b": {
+      "t": "Temporaire (soft)",
+      "items": [
+       "boîte pleine",
+       "~~je réessaie~~, puis j’arrête"
+      ]
+     },
+     "n": "« Délivré » = accepté par le serveur, pas vu en boîte de réception."
+    },
+    {
+     "s": "m7s15",
+     "t": "Avant « Envoyer »",
+     "k": "points",
+     "items": [
+      "Chiffres, dates, liens, prénom, désinscription",
+      "Une ==commande d’essai== sur le site",
+      "La liste, extraite ~~au dernier moment~~"
+     ],
+     "n": "Un blocage ? Je dis ce qui est prêt, ce qui ne l’est pas, et je propose.",
+     "d": "etoile"
+    }
+   ]
+  },
+  {
+   "id": "f7-email",
+   "titre": "Un e-mail qu’on a envie d’ouvrir",
+   "couleur": "rose",
+   "dessin": "enveloppe",
+   "blocs": [
+    {
+     "s": "m7s11",
+     "t": "Objet et pré-en-tête",
+     "k": "mots",
+     "items": [
+      [
+       "objet",
+       "une idée, l’essentiel dans les ==35 à 40== premiers caractères"
+      ],
+      [
+       "pré-en-tête",
+       "~~la condition ou le détail~~, jamais vide"
+      ]
+     ],
+     "n": "Un faux « Re : » gagne une ouverture et perd un client.",
+     "d": "telephone"
+    },
+    {
+     "s": "m7s12",
+     "t": "Les six blocs",
+     "k": "tableau",
+     "tetes": [
+      "Bloc",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "==accroche==, ==raison==",
+       "« Votre boîte est peut-être vide »"
+      ],
+      [
+       "==offre==, ==bouton==",
+       "« Je choisis mes trois boîtes »"
+      ],
+      [
+       "==conditions==, ==pied==",
+       "jusqu’au 23, se désinscrire"
+      ]
+     ],
+     "n": "Un seul bouton principal. Jamais « vous nous avez oubliés »."
+    },
+    {
+     "s": "m7-brevo-3",
+     "t": "Les trois filets",
+     "k": "arbre",
+     "centre": "L’éditeur",
+     "items": [
+      "Téléphone|==une seule== colonne",
+      "Image|un ~~texte alternatif~~",
+      "Prénom|une ^^valeur par défaut^^"
+     ],
+     "n": "L’offre n’est jamais seulement dans une image.",
+     "d": "feuille"
+    },
+    {
+     "s": "m7s14",
+     "t": "En espagnol, j’adapte",
+     "k": "tableau",
+     "tetes": [
+      "Français",
+      "Espagne"
+     ],
+     "lignes": [
+      [
+       "offerte",
+       "==de regalo=="
+      ],
+      [
+       "se désinscrire",
+       "==darse de baja=="
+      ],
+      [
+       "verveine citronnée",
+       "==hierbaluisa=="
+      ],
+      [
+       "vous",
+       "souvent « tú »"
+      ]
+     ],
+     "n": "Je ne change ni l’offre, ni les dates, ni les droits."
+    }
+   ]
+  },
+  {
+   "id": "f7-resultats",
+   "titre": "Lire les résultats",
+   "couleur": "bleu",
+   "dessin": "barres",
+   "blocs": [
+    {
+     "s": "m7s16",
+     "t": "Par quoi diviser ?",
+     "k": "tableau",
+     "tetes": [
+      "Taux",
+      "Calcul"
+     ],
+     "lignes": [
+      [
+       "ouverture, clic",
+       "uniques ÷ ==délivrés=="
+      ],
+      [
+       "réactivité",
+       "clics ÷ ~~ouvertures~~"
+      ],
+      [
+       "conversion",
+       "commandes ÷ ==délivrés=="
+      ],
+      [
+       "désabonnement",
+       "départs ÷ ==délivrés=="
+      ]
+     ],
+     "n": "Avant de comparer deux chiffres, je compare leurs définitions."
+    },
+    {
+     "s": "m7s17",
+     "t": "Ouvert ne veut pas dire lu",
+     "k": "versus",
+     "a": {
+      "t": "À corriger",
+      "items": [
+       "« 41 % ont lu »",
+       "non mesuré = non ouvert"
+      ]
+     },
+     "b": {
+      "t": "Défendable",
+      "items": [
+       "« Parmi les ==clients mesurés==, 41 % des messages comptés comme ouverts »"
+      ]
+     },
+     "n": "Pour décider : ~~les clics et les commandes~~.",
+     "d": "enveloppe"
+    },
+    {
+     "s": "m7-brevo-4",
+     "t": "Dans quel ordre lire ?",
+     "k": "etapes",
+     "items": [
+      "==Délivrabilité==|arrivé ?",
+      "==Clics==|intéressé ?",
+      "==Désinscriptions==|et plaintes",
+      "==Ouvertures==|avec prudence"
+     ],
+     "n": "164 ÷ 590 = 27,8 % mais 164 ÷ 400 = 41 % : je dis par quoi je divise."
+    }
+   ]
+  },
+  {
+   "id": "f7-bilan",
+   "titre": "Tester, puis conclure",
+   "couleur": "vert",
+   "dessin": "etoile",
+   "blocs": [
+    {
+     "s": "m7s18",
+     "t": "Un test A/B propre",
+     "k": "points",
+     "items": [
+      "==Une seule== différence",
+      "Deux groupes ==au hasard==, au même moment",
+      "Critère et durée fixés ==avant=="
+     ],
+     "n": "Taux vers 40 %, 200 personnes par version : un écart sous ((10)) points peut venir du hasard."
+    },
+    {
+     "s": "m7-brevo-5",
+     "t": "La taille des groupes",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "Grande liste : 2 000",
+      "items": [
+       "400 A, 400 B",
+       "puis ==1 200== : la gagnante"
+      ]
+     },
+     "b": {
+      "t": "Petite liste : 600",
+      "items": [
+       "test sur ~~tout le monde~~",
+       "j’apprends pour la suite"
+      ]
+     },
+     "n": "« Gagnante » ne veut pas dire « prouvée ».",
+     "d": "barres"
+    },
+    {
+     "s": "m7s19",
+     "t": "Le bilan en une page",
+     "k": "etapes",
+     "items": [
+      "==Conclusion==|objectif, résultat",
+      "3 chiffres|pas quinze",
+      "Explication|une hypothèse",
+      "==Limites==|pas de ~~groupe témoin~~ ?",
+      "==Recommandation==|qui, quoi, quand"
+     ],
+     "n": "Résultat = ^^marge des commandes − dépenses^^, pas le chiffre d’affaires."
+    },
+    {
+     "s": "m7s20",
+     "t": "En entretien, je dis vrai",
+     "k": "bulle",
+     "items": [
+      "J’ai découvert HubSpot seule : des fiches, un segment, un e-mail test.",
+      "Je ne l’ai ==pas encore utilisé en entreprise==."
+     ],
+     "n": "Compte d’essai : ~~aucune vraie personne~~, des fiches inventées.",
+     "d": "bulle"
+    }
+   ]
   }
  ]
 }

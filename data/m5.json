@@ -2795,5 +2795,144 @@
    ],
    "e": "Une action précise, et sa vraie nature."
   }
+ ],
+ "fiches": [
+  {
+   "id": "f5-journee",
+   "titre": "Tenir une journée d’ADV",
+   "couleur": "rouge",
+   "dessin": "cible",
+   "blocs": [
+    {
+     "s": "m5-teams-1",
+     "t": "Teams : montrer sans tout montrer",
+     "k": "versus",
+     "a": {
+      "t": "À éviter",
+      "items": [
+       "partager tout l’écran",
+       "« Occupée. »"
+      ]
+     },
+     "b": {
+      "t": "À faire",
+      "items": [
+       "partager ==une fenêtre==",
+       "« Je termine les devis. ==Réponse après 11 h.== »"
+      ]
+     },
+     "n": "Je dis où regarder et ce que cela veut dire."
+    },
+    {
+     "s": "m5s1",
+     "t": "Mes trois repères",
+     "k": "points",
+     "items": [
+      "Avant de promettre : ==stock, prix, date==.",
+      "Je ne sais pas : je le dis, avec ^^l’heure de ma réponse^^.",
+      "Avant de demander : je cherche, puis je propose."
+     ],
+     "n": "36 ou 63 ? Je saisis en ~~brouillon~~ et j’appelle.",
+     "d": "tasse"
+    },
+    {
+     "s": "m5s2",
+     "t": "On me presse, je ne sais pas tout",
+     "k": "formule",
+     "f": "==ce qui est sûr== + ^^une heure pour le reste^^",
+     "ex": "Le soir, mon point commence par ==la décision que j’attends==.",
+     "n": "Une remise demandée par un collègue reste une demande."
+    },
+    {
+     "s": "m5s3",
+     "t": "Une bonne alerte",
+     "k": "etapes",
+     "items": [
+      "==Problème==|et sa taille",
+      "==Plan==|ce que je propose",
+      "==Décision==|que j’attends",
+      "==Heure==|limite"
+     ],
+     "n": "Stock trop court : je décale le client pour qui l’attente ~~coûte le moins~~.",
+     "d": "telephone"
+    },
+    {
+     "s": "m5-outlook-1",
+     "t": "Outlook : absente, mais claire",
+     "k": "tableau",
+     "tetes": [
+      "Réponse automatique",
+      "Texte"
+     ],
+     "lignes": [
+      [
+       "À tous",
+       "==date de retour== + ==contact=="
+      ],
+      [
+       "Aux collègues",
+       "qui contacter pour chaque sujet"
+      ],
+      [
+       "À l’extérieur",
+       "jamais ~~la raison~~, ni un détail interne"
+      ]
+     ],
+     "n": "Envoi programmé, tout change ? Je l’annule dans les ((brouillons))."
+    }
+   ]
+  },
+  {
+   "id": "f5-entretien",
+   "titre": "Du bilan à l’entretien",
+   "couleur": "vert",
+   "dessin": "etoile",
+   "blocs": [
+    {
+     "s": "m5s4",
+     "t": "Recevoir une critique",
+     "k": "etapes",
+     "items": [
+      "Je ==reconnais==|sans me défendre",
+      "Je dis ce qu’il ==fallait faire==",
+      "Je dis ce qui ==a changé=="
+     ],
+     "n": "Remarque vague ? Je demande ~~un exemple récent et précis~~."
+    },
+    {
+     "s": "m5-outlook-2",
+     "t": "Le rendez-vous est pris",
+     "k": "arbre",
+     "centre": "Après l’appel",
+     "items": [
+      "Noter|calendrier ==personnel==",
+      "Dans l’événement|^^adresse, nom, numéro^^",
+      "Rappel|==la veille==",
+      "Confirmer|e-mail + pièce demandée"
+     ],
+     "n": "« Je vous confirme ma présence le… à… »",
+     "d": "enveloppe"
+    },
+    {
+     "s": "m5s5",
+     "t": "Parler de ma formation",
+     "k": "versus",
+     "a": {
+      "t": "Jamais",
+      "items": [
+       "comme d’un emploi"
+      ]
+     },
+     "b": {
+      "t": "Toujours",
+      "items": [
+       "comme d’un ==cas pratique==",
+       "avec des ==actions précises=="
+      ]
+     },
+     "n": "Salaire : une ((fourchette)), soit un minimum et un maximum."
+    }
+   ]
+  }
  ]
 }

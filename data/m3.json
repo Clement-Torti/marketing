@@ -6387,5 +6387,478 @@
    ],
    "e": "Tout écart se règle avant la confirmation, jamais sur la facture."
   }
+ ],
+ "fiches": [
+  {
+   "id": "f3-vente",
+   "titre": "Du devis à la facture",
+   "couleur": "bleu",
+   "dessin": "colis",
+   "blocs": [
+    {
+     "s": "m3s1",
+     "t": "Quel document prouve quoi ?",
+     "k": "tableau",
+     "tetes": [
+      "Question",
+      "Document"
+     ],
+     "lignes": [
+      [
+       "Quel prix, jusqu’à quand ?",
+       "==devis=="
+      ],
+      [
+       "Quelle date promise ?",
+       "==confirmation== (ARC)"
+      ],
+      [
+       "Qu’est-ce qui est arrivé ?",
+       "^^bon de livraison^^ signé"
+      ],
+      [
+       "Que rend-on au client ?",
+       "~~avoir~~"
+      ]
+     ],
+     "n": "Un devis signé « Bon pour accord » vaut commande."
+    },
+    {
+     "s": "m3-excel-1",
+     "t": "Trois formules de tous les jours",
+     "k": "formule",
+     "f": [
+      "Remise : prix × ==(1 − 5 %)==",
+      "TTC = HT ^^× 1,055^^",
+      "Échéance = date de facture ~~+ 30~~"
+     ],
+     "ex": "=100*4*(1-5%) → 380 €",
+     "n": "Aujourd’hui − échéance : positif = retard."
+    },
+    {
+     "s": "m3s2",
+     "t": "Cinq lignes, un seul ordre",
+     "k": "etapes",
+     "items": [
+      "Brut|400 €",
+      "==Remise==|− 20 €",
+      "==Port==|offert : 380 € HT",
+      "==TVA==|5,5 % : 20,90 €",
+      "TTC|400,90 €"
+     ],
+     "n": "Du TTC au HT : je ((divise)) par 1,055."
+    },
+    {
+     "s": "m3s3",
+     "t": "Avant de confirmer",
+     "k": "arbre",
+     "centre": "4 contrôles",
+     "items": [
+      "Prix|et remise",
+      "Quantité|et produit",
+      "Adresses|livraison, facturation",
+      "Date|disponible = ==physique − réservé=="
+     ],
+     "n": "J’annonce la date de ~~livraison~~, pas celle du départ.",
+     "d": "cible"
+    },
+    {
+     "s": "m3s4",
+     "t": "La facture ne s’efface pas",
+     "k": "versus",
+     "a": {
+      "t": "Jamais",
+      "items": [
+       "modifier une facture émise",
+       "facturer la quantité commandée"
+      ]
+     },
+     "b": {
+      "t": "Toujours",
+      "items": [
+       "corriger par un ==avoir==",
+       "facturer la quantité ==livrée=="
+      ]
+     },
+     "n": "L’avoir cite le ~~numéro et la date~~ de la facture d’origine."
+    }
+   ]
+  },
+  {
+   "id": "f3-sap",
+   "titre": "SAP : suivre une vente",
+   "couleur": "orange",
+   "dessin": "cible",
+   "blocs": [
+    {
+     "s": "m3-sap-1",
+     "t": "Les codes ont une logique",
+     "k": "tableau",
+     "tetes": [
+      "Fin du code",
+      "Action",
+      "Commande"
+     ],
+     "lignes": [
+      [
+       "01",
+       "==créer==",
+       "VA01"
+      ],
+      [
+       "02",
+       "==modifier==",
+       "VA02"
+      ],
+      [
+       "03",
+       "==afficher==",
+       "VA03"
+      ]
+     ],
+     "n": "Juste regarder ? Toujours ((03)). Et je lis le message du bas."
+    },
+    {
+     "s": "m3-sap-2",
+     "t": "Le devis s’appelle une offre",
+     "k": "etapes",
+     "items": [
+      "J’estime|le total de tête",
+      "^^VA21^^|client, produits, quantités",
+      "Je ==compare==|SAP et mon estimation",
+      "Je sauvegarde|et note le numéro"
+     ],
+     "n": "Remise : seulement avec l’accord de Claire.",
+     "d": "crayon"
+    },
+    {
+     "s": "m3-sap-3",
+     "t": "Combien puis-je promettre ?",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "MMBE",
+      "items": [
+       "ce qui est ==dans l’entrepôt==",
+       "140 boîtes"
+      ]
+     },
+     "b": {
+      "t": "CO09",
+      "items": [
+       "ce que l’on ==peut promettre==",
+       "45 boîtes"
+      ]
+     },
+     "n": "Code inconnu ? Touche ((F4))."
+    },
+    {
+     "s": "m3-sap-4",
+     "t": "De l’offre à la commande",
+     "k": "points",
+     "items": [
+      "Je crée ==avec référence== à l’offre : tout est copié.",
+      "À compléter : ~~référence du client~~, ~~adresse~~, ~~date souhaitée~~."
+     ],
+     "n": "Stock trop court : SAP calcule, le client décide."
+    },
+    {
+     "s": "m3-sap-5",
+     "t": "Pas de sortie, pas de facture",
+     "k": "etapes",
+     "items": [
+      "Livraison|VL01N",
+      "Prélèvement|la quantité prise",
+      "==Sortie==|le stock baisse",
+      "Facture|VF01, n° de la ^^livraison^^"
+     ],
+     "n": "Un client conteste ? J’ouvre le flux de documents.",
+     "d": "colis"
+    },
+    {
+     "s": "m3-sap-6",
+     "t": "L’avoir, en deux documents",
+     "k": "etapes",
+     "items": [
+      "Demande|VA01, référence à la ^^facture^^",
+      "Preuve|motif + pièce jointe",
+      "==Blocage levé==|après l’accord de Paul",
+      "Avoir|VF01"
+     ],
+     "n": "SAP copie aussi ~~le port~~ : s’il y a eu livraison, il reste dû."
+    }
+   ]
+  },
+  {
+   "id": "f3-incidents",
+   "titre": "Livraison : réagir aux incidents",
+   "couleur": "rouge",
+   "dessin": "telephone",
+   "blocs": [
+    {
+     "s": "m3s6",
+     "t": "Rupture : offrir un choix",
+     "k": "arbre",
+     "centre": "4 solutions",
+     "items": [
+      "==Partielle==|le reliquat plus tard",
+      "==Remplacement==|jamais sans accord",
+      "==Report==|tout à la nouvelle date",
+      "==Annulation==|toujours possible"
+     ],
+     "n": "D’abord : « De quelle quantité avez-vous besoin, et pour quel jour ? »"
+    },
+    {
+     "s": "m3s7",
+     "t": "Une réserve qui prouve",
+     "k": "versus",
+     "a": {
+      "t": "Trop vague",
+      "items": [
+       "« Sous réserve de déballage »"
+      ]
+     },
+     "b": {
+      "t": "Utilisable",
+      "items": [
+       "==combien== + ==quel dommage==",
+       "« 1 carton sur 5 écrasé, 3 boîtes ouvertes »"
+      ]
+     },
+     "n": "Lettre recommandée au transporteur : ((3 jours)), hors jours fériés.",
+     "d": "colis"
+    },
+    {
+     "s": "m3s8",
+     "t": "Réparer ou offrir ?",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "Réparer",
+      "items": [
+       "c’est ==dû==",
+       "remplacement ou avoir"
+      ]
+     },
+     "b": {
+      "t": "Geste commercial",
+      "items": [
+       "c’est ~~un choix~~, validé par ^^Claire^^",
+       "un plus, pour le dérangement"
+      ]
+     },
+     "n": "Avant de répondre : commande, BL, photo, facture."
+    }
+   ]
+  },
+  {
+   "id": "f3-impayes",
+   "titre": "Retrouver la preuve, être payé",
+   "couleur": "jaune",
+   "dessin": "enveloppe",
+   "blocs": [
+    {
+     "s": "m3-outlook-1",
+     "t": "Outlook : la pièce en 10 secondes",
+     "k": "etapes",
+     "items": [
+      "Chercher|==un seul mot rare==",
+      "Filtrer|pièces jointes",
+      "Ouvrir|version signée ?",
+      "Transférer|avec une phrase"
+     ],
+     "n": "~~Toute la conversation~~ part avec : je la relis."
+    },
+    {
+     "s": "m3s9",
+     "t": "L’escalier de la relance",
+     "k": "etapes",
+     "items": [
+      "Message|quelques jours après",
+      "==Appel==|1 à 2 semaines",
+      "E-mail ferme|avec un délai",
+      "==Mise en demeure==|Paul et Claire"
+     ],
+     "n": "Avant : facture reçue ? litige ? déjà payée en partie ?",
+     "d": "telephone"
+    },
+    {
+     "s": "m3-sap-7",
+     "t": "Lire FBL5N",
+     "k": "mots",
+     "items": [
+      [
+       "DR",
+       "==une facture=="
+      ],
+      [
+       "DZ",
+       "==un paiement reçu==, avec un signe moins"
+      ],
+      [
+       "Solde",
+       "ce que le client doit vraiment"
+      ],
+      [
+       "Blocage de relance",
+       "avec ~~une raison~~ et ~~une date~~"
+      ]
+     ],
+     "n": "Bloquer la relance n’efface pas la dette."
+    }
+   ]
+  },
+  {
+   "id": "f3-entretien",
+   "titre": "En entretien : une scène vraie",
+   "couleur": "vert",
+   "dessin": "bulle",
+   "blocs": [
+    {
+     "s": "m3s5",
+     "t": "La méthode STAR",
+     "k": "etapes",
+     "items": [
+      "==Situation==|1 phrase",
+      "==Tâche==|1 phrase",
+      "==Action==|la moitié : « j’ai… »",
+      "==Résultat==|et ce que j’ai appris"
+     ],
+     "n": "Moins d’((une)) minute, et toujours une histoire vraie."
+    },
+    {
+     "s": "m3s10",
+     "t": "Le client difficile",
+     "k": "versus",
+     "a": {
+      "t": "Les pièges",
+      "items": [
+       "« Il était fou. »",
+       "« Je reste toujours calme. »",
+       "« Chez Brumelle, je gérais… »"
+      ]
+     },
+     "b": {
+      "t": "Ma réponse",
+      "items": [
+       "1 phrase sur sa colère, ==3 sur mes actions==",
+       "« ~~Dans une simulation~~, j’ai… »"
+      ]
+     }
+    },
+    {
+     "s": "m3s15",
+     "t": "Être claire, avec mon accent",
+     "k": "points",
+     "items": [
+      "Une idée, ^^une respiration^^.",
+      "Les chiffres : ==plus lentement==, et répétés.",
+      "« je commande » ou « j’ai commandé » : je finis mes mots."
+     ],
+     "n": "On ne me comprend pas ? Je ~~change de mots~~, pas plus fort.",
+     "d": "soleil"
+    }
+   ]
+  },
+  {
+   "id": "f3-nego",
+   "titre": "Négocier sans tout céder",
+   "couleur": "rose",
+   "dessin": "tasse",
+   "blocs": [
+    {
+     "s": "m3-nego-1",
+     "t": "« C’est trop cher ! »",
+     "k": "etapes",
+     "items": [
+      "Accueillir|« Je vous écoute. »",
+      "==Questionner==|« Vous comparez avec quel produit ? »",
+      "Répondre|au vrai besoin"
+     ],
+     "n": "Un non clair, puis une ouverture : « 10 %, non. ==En revanche==… »",
+     "d": "bulle"
+    },
+    {
+     "s": "m3-nego-2",
+     "t": "Rien sans rien",
+     "k": "formule",
+     "f": "==Si vous…== (condition) ^^alors nous…^^ (avantage)",
+     "ex": "« Si vous passez à 100 boîtes, alors nous vous faisons 5 %. »",
+     "n": "Après le oui : récapituler, puis écrire ~~le jour même~~."
+    },
+    {
+     "s": "m3s12",
+     "t": "En espagnol, avec Andrés",
+     "k": "bulle",
+     "items": [
+      "Reconnaître : « ==Entiendo== que compares ofertas. »",
+      "Fixer : « El 8 % ==es nuestro máximo== para este volumen. »",
+      "Élargir : « ==Pero incluye== el transporte hasta Valencia. »"
+     ],
+     "n": "Je compare ~~le prix livré~~, pas le pourcentage. Puis je me tais."
+    }
+   ]
+  },
+  {
+   "id": "f3-espagne",
+   "titre": "Vendre en Espagne",
+   "couleur": "orange",
+   "dessin": "soleil",
+   "blocs": [
+    {
+     "s": "m3s11",
+     "t": "Les mots du dossier",
+     "k": "tableau",
+     "tetes": [
+      "Français",
+      "Espagnol"
+     ],
+     "lignes": [
+      [
+       "devis",
+       "==presupuesto=="
+      ],
+      [
+       "commande",
+       "==pedido== (« comanda » : au restaurant)"
+      ],
+      [
+       "bon de livraison",
+       "==albarán=="
+      ],
+      [
+       "échéance",
+       "==vencimiento=="
+      ]
+     ],
+     "n": "« Hola, Andrés((:)) » Deux points, jamais une virgule."
+    },
+    {
+     "s": "m3s13",
+     "t": "Vendre sans TVA française",
+     "k": "arbre",
+     "centre": "4 conditions",
+     "items": [
+      "Client pro|TVA d’un autre pays de l’UE",
+      "Numéro valide|vérifié sur ==VIES==",
+      "Sortie de France|==avec preuve==",
+      "Vente déclarée|par Paul"
+     ],
+     "n": "^^EXW^^ : le client paie le transport. ^^DAP^^ : nous, jusqu’au lieu précis.",
+     "d": "colis"
+    },
+    {
+     "s": "m3s14",
+     "t": "Commande et devis différents",
+     "k": "etapes",
+     "items": [
+      "==En attente==|je ne confirme pas",
+      "Décrire|« He visto dos diferencias… »",
+      "==Accord écrit==|puis je confirme"
+     ],
+     "n": "Facture UE : 2 numéros de TVA, 0 TVA, la mention d’exonération."
+    }
+   ]
+  }
  ]
 }

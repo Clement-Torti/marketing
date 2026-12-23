@@ -1678,5 +1678,129 @@
    ],
    "e": "Relancer = recontacter."
   }
+ ],
+ "fiches": [
+  {
+   "id": "f0-methode",
+   "titre": "Bien démarrer chez Brumelle",
+   "couleur": "bleu",
+   "dessin": "tasse",
+   "blocs": [
+    {
+     "s": "m0s1",
+     "t": "Retenir pour longtemps",
+     "k": "etapes",
+     "items": [
+      "Chercher|sans regarder",
+      "Vérifier|même si j’hésite",
+      "Revoir|1 jour, 1 semaine, 1 mois"
+     ],
+     "n": "Relire ne suffit pas : c’est ==l’effort de chercher== qui fixe.",
+     "d": "soleil"
+    },
+    {
+     "s": "m0s2",
+     "t": "L’e-mail en 5 blocs",
+     "k": "etapes",
+     "items": [
+      "Objet|le sujet précis",
+      "Salutation|Bonjour Inès,",
+      "==L’essentiel==|dès la 1re phrase",
+      "Détails|chiffres, dates",
+      "Demande|+ merci"
+     ],
+     "n": "Beaucoup ((de)) clients, jamais « des ».",
+     "d": "enveloppe"
+    },
+    {
+     "s": "m0s4",
+     "t": "Urgent, vraiment ?",
+     "k": "bulle",
+     "items": [
+      "Que se passe-t-il ~~si j’attends demain~~ ?",
+      "Qui est ~~bloqué~~ ?"
+     ],
+     "n": "Un retard annoncé passe mieux qu’un retard découvert."
+    },
+    {
+     "s": "m0s5",
+     "t": "Un CV à la française",
+     "k": "versus",
+     "a": {
+      "t": "À laisser",
+      "items": [
+       "âge, nationalité",
+       "« Responsable de… »",
+       "un chiffre inventé"
+      ]
+     },
+     "b": {
+      "t": "À montrer",
+      "items": [
+       "==1 page==, 1 titre",
+       "verbe + résultat vrai",
+       "les langues"
+      ]
+     },
+     "d": "crayon"
+    }
+   ]
+  },
+  {
+   "id": "f0-calcul",
+   "titre": "Excel : mes premiers calculs",
+   "couleur": "jaune",
+   "dessin": "barres",
+   "blocs": [
+    {
+     "s": "m0-excel-1",
+     "t": "L’adresse d’une cellule",
+     "k": "formule",
+     "f": "colonne ==D== + ligne ~~3~~ = ((D3))",
+     "ex": "Une cellule, une information. L’unité va dans le titre.",
+     "n": "Un nombre collé à gauche ? Excel l’a pris pour du texte."
+    },
+    {
+     "s": "m0-excel-2",
+     "t": "Toute formule commence par =",
+     "k": "mots",
+     "items": [
+      [
+       "=D2*E2",
+       "une ligne, puis je recopie"
+      ],
+      [
+       "=SOMME(D2:D7)",
+       "de D2 ==jusqu’à== D7"
+      ]
+     ],
+     "n": "J’écris les adresses, pas les nombres : le résultat suit."
+    },
+    {
+     "s": "m0s3",
+     "t": "Trois calculs à savoir",
+     "k": "tableau",
+     "tetes": [
+      "Question",
+      "Calcul"
+     ],
+     "lignes": [
+      [
+       "Quelle part ?",
+       "==partie ÷ total== × 100"
+      ],
+      [
+       "Quelle évolution ?",
+       "~~(nouveau − ancien) ÷ ancien~~ × 100"
+      ],
+      [
+       "Panier moyen ?",
+       "^^total ÷ commandes^^"
+      ]
+     ],
+     "n": "D’abord, je cherche les doublons."
+    }
+   ]
+  }
  ]
 }

@@ -3841,5 +3841,350 @@
    ],
    "e": "Hier d’abord, puis aujourd’hui et demain : le recruteur comprend votre parcours avant votre projet."
   }
+ ],
+ "fiches": [
+  {
+   "id": "f1-telephone",
+   "titre": "Au téléphone avec un client",
+   "couleur": "rose",
+   "dessin": "telephone",
+   "blocs": [
+    {
+     "s": "m1s1",
+     "t": "Un appel en 4 temps",
+     "k": "etapes",
+     "items": [
+      "Accueillir|Brumelle, bonjour !",
+      "Écouter|noms, chiffres, dates",
+      "==Reformuler==|Si j’ai bien compris…",
+      "Conclure|qui, quoi, quand"
+     ],
+     "n": "Un moment précis, jamais « bientôt »."
+    },
+    {
+     "s": "m1s2",
+     "t": "Lettres et chiffres pièges",
+     "k": "mots",
+     "items": [
+      [
+       "G / J",
+       "~~« jé »~~ comme Gérard / ~~« ji »~~ comme Julie"
+      ],
+      [
+       "arobase",
+       "le signe @"
+      ],
+      [
+       "- / _",
+       "tiret (du six) / tiret bas (du huit)"
+      ]
+     ],
+     "n": "« Soixante… douze » = ((72)). J’attends la fin du nombre.",
+     "d": "crayon"
+    },
+    {
+     "s": "m1s3",
+     "t": "Je demande ce qui manque",
+     "k": "bulle",
+     "items": [
+      "Vous avez dit ==quinze ou cinquante== ?",
+      "La ligne est mauvaise, je vous ~~entends mal~~.",
+      "Je ^^répète pour être sûre^^ : vendredi, après 9 h…"
+     ],
+     "n": "Ne jamais dire « oui » pour en finir."
+    },
+    {
+     "s": "m1s4",
+     "t": "Filtrer sans bloquer",
+     "k": "tableau",
+     "tetes": [
+      "Je veux…",
+      "Je dis…"
+     ],
+     "lignes": [
+      [
+       "son nom",
+       "C’est ==de la part de qui== ?"
+      ],
+      [
+       "la raison",
+       "C’est ~~à quel sujet~~ ?"
+      ],
+      [
+       "transférer",
+       "^^Ne quittez pas^^, je vous mets en relation."
+      ]
+     ],
+     "n": "Aucun détail privé : « Elle est absente ce matin. »"
+    },
+    {
+     "s": "m1s11",
+     "t": "Le client est en colère",
+     "k": "versus",
+     "a": {
+      "t": "Ça aggrave",
+      "items": [
+       "Calmez-vous.",
+       "Ce n’est pas ma faute.",
+       "Je ne peux rien faire."
+      ]
+     },
+     "b": {
+      "t": "Ça apaise",
+      "items": [
+       "laisser parler",
+       "==« Je comprends que ce soit gênant »==",
+       "chercher les faits, puis agir"
+      ]
+     },
+     "d": "bulle"
+    }
+   ]
+  },
+  {
+   "id": "f1-email",
+   "titre": "L’e-mail qui obtient une réponse",
+   "couleur": "orange",
+   "dessin": "enveloppe",
+   "blocs": [
+    {
+     "s": "m1s6",
+     "t": "Demander poliment",
+     "k": "formule",
+     "f": "une question + ==une raison== + ~~une date~~",
+     "ex": "Je **voudrais**… **Pourriez**-vous… Il me **faudrait**…",
+     "n": "Tu ou vous ? Dans le doute : ((vous)).",
+     "d": "cible"
+    },
+    {
+     "s": "m1s7",
+     "t": "Annoncer un problème",
+     "k": "etapes",
+     "items": [
+      "Excuse|une seule fois",
+      "Fait|en une phrase",
+      "==Solution==|Je vous propose…",
+      "Suite|le numéro de suivi"
+     ],
+     "n": "__En raison de__ + ~~nom~~, __car__ + ~~phrase~~."
+    },
+    {
+     "s": "m1s8",
+     "t": "Relancer : les mots du temps",
+     "k": "tableau",
+     "tetes": [
+      "Mot",
+      "Sens",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "==depuis==",
+       "ça continue",
+       "J’attends depuis lundi."
+      ],
+      [
+       "~~il y a~~",
+       "c’est fini",
+       "J’ai écrit il y a trois jours."
+      ],
+      [
+       "^^jusqu’à^^",
+       "la limite",
+       "Valable jusqu’au 20."
+      ]
+     ],
+     "n": "Une relance rappelle, aide et donne une date."
+    },
+    {
+     "s": "m1s9",
+     "t": "Un non clair, une porte ouverte",
+     "k": "bulle",
+     "items": [
+      "Merci pour votre demande. ~~Malheureusement~~, ce n’est pas possible avant lundi.",
+      "==En revanche==, je peux vous proposer…"
+     ],
+     "n": "« Ça va être compliqué » : trop flou !"
+    },
+    {
+     "s": "m1s12",
+     "t": "De l’espagnol au français",
+     "k": "versus",
+     "a": {
+      "t": "Faux amis",
+      "items": [
+       "attendre un client",
+       "contester un e-mail",
+       "quitter une ligne"
+      ]
+     },
+     "b": {
+      "t": "Le bon mot",
+      "items": [
+       "==s’occuper== d’un client",
+       "==répondre à== un e-mail",
+       "==retirer== une ligne"
+      ]
+     },
+     "n": "Lire, repérer, __fermer__, écrire, vérifier.",
+     "d": "oiseau"
+    }
+   ]
+  },
+  {
+   "id": "f1-outlook",
+   "titre": "Outlook et Teams au quotidien",
+   "couleur": "vert",
+   "dessin": "tasse",
+   "blocs": [
+    {
+     "s": "m1-outlook-1",
+     "t": "La boîte, chaque matin",
+     "k": "points",
+     "items": [
+      "Je regarde ==Prioritaire et Autres==.",
+      "Lu, mais pas traité ? Je remets en ~~non lu~~.",
+      "Un message manque ? Je vérifie d’abord ^^le filtre^^."
+     ],
+     "d": "soleil"
+    },
+    {
+     "s": "m1-outlook-2",
+     "t": "À, Cc ou Cci ?",
+     "k": "arbre",
+     "centre": "Mon e-mail",
+     "items": [
+      "À|qui doit ==agir==",
+      "Cc|qui doit ~~savoir~~",
+      "Cci|copie ^^invisible^^"
+     ],
+     "n": "L’objet dit le sujet et, si possible, le résultat."
+    },
+    {
+     "s": "m1-outlook-3",
+     "t": "Envoyer le bon fichier",
+     "k": "etapes",
+     "items": [
+      "Joindre|d’abord",
+      "==Ouvrir==|client, numéro, montant",
+      "Écrire|« ci-joint » + numéro",
+      "Relire|le destinataire"
+     ],
+     "n": "Le plus grave : le fichier d’un autre client.",
+     "d": "enveloppe"
+    },
+    {
+     "s": "m1-teams-1",
+     "t": "Teams, entre collègues",
+     "k": "mots",
+     "items": [
+      [
+       "Mention",
+       "==@ + nom== : la personne est prévenue"
+      ],
+      [
+       "Réaction",
+       "un pouce : ~~« j’ai vu »~~"
+      ],
+      [
+       "Répondre",
+       "mon message cite le sien"
+      ]
+     ],
+     "n": "Court, mais écrit : on peut le relire.",
+     "d": "bulle"
+    },
+    {
+     "s": "m1s14",
+     "t": "Tout arrive en même temps",
+     "k": "etapes",
+     "items": [
+      "==Tout parcourir==|avant de répondre",
+      "Trier|qui est bloqué ?",
+      "Finir|une chose à la fois"
+     ],
+     "n": "Faire patienter : « Je vous réponds ~~avant 11 h~~. »"
+    }
+   ]
+  },
+  {
+   "id": "f1-candidature",
+   "titre": "Postuler et me présenter",
+   "couleur": "bleu",
+   "dessin": "etoile",
+   "blocs": [
+    {
+     "s": "m1s5",
+     "t": "Lire une offre",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "Exigé",
+      "items": [
+       "==indispensable==",
+       "impératif",
+       "vous maîtrisez"
+      ]
+     },
+     "b": {
+      "t": "Un plus",
+      "items": [
+       "~~souhaité~~",
+       "~~apprécié~~",
+       "idéalement"
+      ]
+     },
+     "n": "Environ ((2/3)) des critères exigés : je postule."
+    },
+    {
+     "s": "m1s10",
+     "t": "L’e-mail de candidature",
+     "k": "etapes",
+     "items": [
+      "==Vous==|ce qui m’intéresse",
+      "==Moi==|deux preuves",
+      "==Nous==|ce que j’apporte"
+     ],
+     "n": "Une preuve = un fait. « Je suis motivée » ne prouve rien.",
+     "d": "enveloppe"
+    },
+    {
+     "s": "m1s13",
+     "t": "« Parlez-moi de vous »",
+     "k": "arbre",
+     "centre": "Pourquoi ce poste",
+     "items": [
+      "==Hier==|études, expérience",
+      "~~Aujourd’hui~~|ce que je sais faire",
+      "^^Demain^^|pourquoi ce poste, ici"
+     ],
+     "n": "((3)) mots-clés par partie, rien par cœur. Je vise 45 secondes."
+    },
+    {
+     "s": "m1s15",
+     "t": "Les questions d’entretien",
+     "k": "tableau",
+     "tetes": [
+      "On me dit…",
+      "Je réponds…"
+     ],
+     "lignes": [
+      [
+       "Expérience courte ?",
+       "« Oui, et ==j’ai appris à==… »"
+      ],
+      [
+       "Votre défaut ?",
+       "un vrai + ~~ce que je fais pour le corriger~~"
+      ],
+      [
+       "Des questions ?",
+       "« Comment se passe la ^^première semaine^^ ? »"
+      ]
+     ],
+     "d": "bulle"
+    }
+   ]
+  }
  ]
 }

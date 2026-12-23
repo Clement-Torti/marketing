@@ -6807,5 +6807,362 @@
    ],
    "e": "Des actions vérifiables, pas un adjectif."
   }
+ ],
+ "fiches": [
+  {
+   "id": "f4-nettoyer",
+   "titre": "Nettoyer, puis recopier",
+   "couleur": "vert",
+   "dessin": "feuille",
+   "blocs": [
+    {
+     "s": "m4-excel-1",
+     "t": "Réparer un export .csv",
+     "k": "tableau",
+     "tetes": [
+      "Je vois",
+      "J’utilise"
+     ],
+     "lignes": [
+      [
+       "tout en colonne A",
+       "==Convertir==, séparateur « ; »"
+      ],
+      [
+       "« 60 boîtes »",
+       "~~Rechercher et remplacer~~"
+      ],
+      [
+       "espaces, MAJUSCULES",
+       "^^=SUPPRESPACE(A2)^^ ^^=NOMPROPRE(A2)^^"
+      ],
+      [
+       "prénom + nom",
+       "=A2&\" \"&B2"
+      ]
+     ],
+     "n": "Je travaille sur une copie. L’original reste intact."
+    },
+    {
+     "s": "m4s1",
+     "t": "Doublon ou commande ?",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "Tout est identique",
+      "items": [
+       "même numéro",
+       "même produit",
+       "→ ~~doublon~~, je supprime"
+      ]
+     },
+     "b": {
+      "t": "Produit différent",
+      "items": [
+       "même numéro",
+       "autre produit",
+       "→ ==commande de 2 lignes==, je garde"
+      ]
+     },
+     "n": "« 52 boîtes » est du texte : SOMME l’ignore ==en silence==.",
+     "d": "colis"
+    },
+    {
+     "s": "m4-excel-2",
+     "t": "Avant de recopier",
+     "k": "etapes",
+     "items": [
+      "Je me demande|la case d’en dessous, ou toujours la même ?",
+      "Toujours la même|touche ==F4==",
+      "Je contrôle|la formule de la ~~dernière ligne~~"
+     ],
+     "n": "Une cellule vide vaut ((0)) : résultat faux, aucun message."
+    },
+    {
+     "s": "m4s2",
+     "t": "Le dollar, le tri, le filtre",
+     "k": "mots",
+     "items": [
+      [
+       "=G2*(1+$J$1)",
+       "G2 suit la ligne, J1 ==ne bouge pas=="
+      ],
+      [
+       "Trier",
+       "~~tout le tableau~~, jamais une seule colonne"
+      ],
+      [
+       "=SOUS.TOTAL(109;…)",
+       "compte seulement ^^les lignes visibles^^"
+      ]
+     ],
+     "n": "« Dès 50 » inclut 50 : ((>=50))",
+     "d": "crayon"
+    }
+   ]
+  },
+  {
+   "id": "f4-conditions",
+   "titre": "SI, NB.SI, SOMME.SI",
+   "couleur": "jaune",
+   "dessin": "bulle",
+   "blocs": [
+    {
+     "s": "m4-excel-3",
+     "t": "SI : une règle en trois parties",
+     "k": "formule",
+     "f": [
+      "=SI(==G2>=50==;~~0~~;^^12^^)",
+      "==test== ; ~~si vrai~~ ; ^^si faux^^"
+     ],
+     "ex": "« Si G2 vaut 50 ou plus, écris 0, sinon écris 12. »",
+     "n": "Je dis la règle en français avant de l’écrire."
+    },
+    {
+     "s": "m4-excel-4",
+     "t": "Combien ? Pour quel montant ?",
+     "k": "mots",
+     "items": [
+      [
+       "Combien de retards ?",
+       "=NB.SI(==J2:J13==; ~~\"En retard\"~~)"
+      ],
+      [
+       "Pour quel montant ?",
+       "=SOMME.SI(==J2:J13==; ~~\"En retard\"~~; ^^H2:H13^^)"
+      ]
+     ],
+     "n": "==Où==, ~~quoi~~, ^^ce que j’additionne^^. Mêmes lignes partout.",
+     "d": "cible"
+    },
+    {
+     "s": "m4s3",
+     "t": "Trois cas, donc deux SI",
+     "k": "formule",
+     "f": "=SI(==F2=\"\"==;\"En attente\";SI(~~F2>E2~~;\"En retard\";\"À l’heure\"))",
+     "ex": "F2 : date de livraison. E2 : date prévue. Taux de retard = retards ÷ commandes ==livrées==.",
+     "n": "Texte et critère entre guillemets : \">=50\""
+    }
+   ]
+  },
+  {
+   "id": "f4-defendre",
+   "titre": "Des chiffres que je défends",
+   "couleur": "rouge",
+   "dessin": "cible",
+   "blocs": [
+    {
+     "s": "m4s4",
+     "t": "Pour cent, mais de quoi ?",
+     "k": "tableau",
+     "tetes": [
+      "Je cherche",
+      "Calcul",
+      "Je dis"
+     ],
+     "lignes": [
+      [
+       "une part",
+       "==partie ÷ total==",
+       "pèse 49 %"
+      ],
+      [
+       "une évolution",
+       "~~(nouveau − ancien) ÷ ancien~~",
+       "+ 16 %"
+      ],
+      [
+       "41 % → 49 %",
+       "49 − 41",
+       "+ 8 ^^points^^"
+      ]
+     ],
+     "n": "TTC → HT à 5,5 % : je divise par ((1,055))"
+    },
+    {
+     "s": "m4-marge-1",
+     "t": "Une marge, deux taux",
+     "k": "formule",
+     "f": [
+      "Taux de marge = marge ÷ ==prix de revient==",
+      "Taux de marque = marge ÷ ~~prix de vente HT~~"
+     ],
+     "ex": "Vosges : 4,50 − 2,70 = 1,80 €. Marge 66,7 %, marque 40 %.",
+     "n": "10 % de remise sur la Vosges = ((25 %)) de marge en moins.",
+     "d": "theiere"
+    },
+    {
+     "s": "m4s5",
+     "t": "Deux totaux différents ?",
+     "k": "arbre",
+     "centre": "Je compare la base",
+     "items": [
+      "==HT ou TTC==",
+      "~~Période~~",
+      "^^Périmètre^^|clients, pays, produits inclus"
+     ],
+     "n": "Mon niveau d’Excel ? Je dis ce que je sais faire, pas « moyen »."
+    },
+    {
+     "s": "m4s9",
+     "t": "Commenter en trois temps",
+     "k": "etapes",
+     "items": [
+      "==Constat==|un fait chiffré",
+      "==Cause possible==|« coïncide avec » ou « est dû à » ?",
+      "==Action==|qui, quoi, quand"
+     ],
+     "n": "Total exactement doublé ? Je cherche des ~~sous-totaux~~.",
+     "d": "crayon"
+    },
+    {
+     "s": "m4s10",
+     "t": "Le test du recruteur",
+     "k": "points",
+     "items": [
+      "Je lis ==toutes les questions== d’abord.",
+      "J’écris mes ~~hypothèses~~ : ce que j’exclus, et pourquoi.",
+      "Je contrôle le total ^^par un autre chemin^^."
+     ],
+     "d": "etoile"
+    }
+   ]
+  },
+  {
+   "id": "f4-relier",
+   "titre": "Relier deux tableaux",
+   "couleur": "bleu",
+   "dessin": "colis",
+   "blocs": [
+    {
+     "s": "m4-excel-5",
+     "t": "RECHERCHEV en quatre parties",
+     "k": "formule",
+     "f": "=RECHERCHEV(==C2==;~~$H$2:$J$8~~;^^3^^;((FAUX)))",
+     "ex": "==le code== ; ~~le tarif, bloqué~~ ; ^^la 3e colonne^^ ; le code exact",
+     "n": "Le code doit être dans la ==première colonne== du tarif."
+    },
+    {
+     "s": "m4s6",
+     "t": "V ou X ?",
+     "k": "versus",
+     "neutre": true,
+     "a": {
+      "t": "RECHERCHEV",
+      "items": [
+       "sans FAUX : ~~prix faux, sans alerte~~",
+       "encore très utilisée"
+      ]
+     },
+     "b": {
+      "t": "RECHERCHEX",
+      "items": [
+       "==exacte par défaut==",
+       "cherche aussi à gauche",
+       "absente d’Excel 2016 et 2019"
+      ]
+     },
+     "n": "=RECHERCHEX(C2;$F$2:$F$8;$H$2:$H$8;\"Code inconnu\")",
+     "d": "oiseau"
+    },
+    {
+     "s": "m4-excel-6",
+     "t": "Ce que dit l’erreur",
+     "k": "mots",
+     "items": [
+      [
+       "#VALEUR!",
+       "==un texte== à la place d’un nombre"
+      ],
+      [
+       "#REF!",
+       "une cellule ==supprimée=="
+      ],
+      [
+       "#DIV/0!",
+       "division par ~~zéro ou vide~~"
+      ],
+      [
+       "#NOM?",
+       "fonction mal écrite, guillemets oubliés"
+      ],
+      [
+       "#N/A",
+       "recherche ^^sans résultat^^"
+      ]
+     ],
+     "n": "=SIERREUR((C2-B2)/B2;\"nouveau\") : un mot clair, jamais 0."
+    }
+   ]
+  },
+  {
+   "id": "f4-montrer",
+   "titre": "Résumer et montrer",
+   "couleur": "orange",
+   "dessin": "barres",
+   "blocs": [
+    {
+     "s": "m4-excel-7",
+     "t": "Avant un tableau croisé (TCD)",
+     "k": "points",
+     "items": [
+      "==un titre== au-dessus de chaque colonne",
+      "aucune ~~ligne vide~~",
+      "des noms écrits ^^toujours pareil^^"
+     ],
+     "n": "Liste corrigée ? J’((actualise)) le TCD."
+    },
+    {
+     "s": "m4s7",
+     "t": "Où va chaque champ ?",
+     "k": "arbre",
+     "centre": "« la somme des montants par source, en mars »",
+     "items": [
+      "la somme de…|==Valeurs==",
+      "par…|~~Lignes ou Colonnes~~",
+      "seulement…|^^Filtres^^"
+     ],
+     "n": "40 au lieu de 1 017,60 € ? Il compte au lieu d’additionner.",
+     "d": "tasse"
+    },
+    {
+     "s": "m4-excel-8",
+     "t": "Colorer toute la ligne",
+     "k": "formule",
+     "f": "=ET(==$D2=\"À payer\"==;~~$E2<$I$1~~)",
+     "ex": "==à payer== ET ~~échéance avant la date en I1~~",
+     "n": "$D2 : la colonne est bloquée, la ligne suit."
+    },
+    {
+     "s": "m4s8",
+     "t": "Quel graphique ?",
+     "k": "tableau",
+     "tetes": [
+      "Je veux",
+      "Je prends"
+     ],
+     "lignes": [
+      [
+       "comparer",
+       "==des barres==, triées"
+      ],
+      [
+       "suivre dans le temps",
+       "~~une courbe~~"
+      ],
+      [
+       "montrer une part",
+       "^^un camembert^^, 3 ou 4 morceaux"
+      ],
+      [
+       "un seul chiffre",
+       "une phrase"
+      ]
+     ],
+     "n": "Le titre donne le message : « Nuit calme chute en mars ».",
+     "d": "soleil"
+    }
+   ]
+  }
  ]
 }
