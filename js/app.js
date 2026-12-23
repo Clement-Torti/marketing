@@ -102,12 +102,12 @@ function reviser() {
 
 // ---------- Parcours ----------
 function parcours() {
-  page.innerHTML = `<h1 tabindex="-1">Mon parcours</h1><p class="chapo">Dix modules en 24 semaines. À la semaine 12, vous êtes prête pour un premier poste. Un module devient « acquis » si vous vous en souvenez encore 30 jours après.</p>
+  page.innerHTML = `<h1 tabindex="-1">Mon parcours</h1><p class="chapo">Dix modules en 24 semaines. À la semaine 12, vous êtes prête pour un premier poste. Un module devient « acquis » si vous vous en souvenez encore 30 jours après. L’ordre proposé est conseillé, mais toutes les séances sont ouvertes.</p>
   <ol class="modules">${modules.map((x, i) => {
     const m = contenus[x.id], e = etatModule(x), c = ['bleu', 'jaune', 'rouge', 'rose', 'vert', 'orange'][i % 6], d = ['tasse', 'telephone', 'bulle', 'colis', 'barres', 'maison', 'cible', 'enveloppe', 'crayon', 'etoile'][i];
     return `<li class="${m ? '' : 'futur'}"><div class="vignette ${c}">${dessin(d)}</div><div><p class="petit">Module ${i}. ${x.sem[0] === x.sem[1] ? `Semaine ${x.sem[0]}` : `Semaines ${x.sem[0]} à ${x.sem[1]}`}</p><h2>${esc(x.titre)}</h2><p>${esc(x.but)}</p><p><strong>À la fin :</strong> ${esc(x.livrable)}</p>
       <p class="tampon ${e.c || ''}">${esc(e.t)}</p>${e.examen ? `<a class="btn" href="#/examen/${x.id}">Passer l’examen</a>` : ''}
-      ${m ? `<details ${m.seances.some(s => !S.fait[s.id]) && (i === 0 || finModule(contenus[modules[i - 1].id])) ? 'open' : ''}><summary>${m.seances.length} séances</summary><ul class="liens">${m.seances.map((s, k) => { const ouvert = S.fait[s.id] || (k ? S.fait[m.seances[k - 1].id] : i === 0 || finModule(contenus[modules[i - 1].id])); return `<li>${ouvert ? `<a href="#/seance/${s.id}">${esc(s.jour)} : ${esc(s.titre)}</a>` : `<span>${esc(s.jour)} : ${esc(s.titre)}</span>`}${S.fait[s.id] ? ' (terminée)' : ''}${k % 5 === 4 && k + 1 < m.seances.length ? '</li><li class="saut-sem">' : ''}</li>`; }).join('')}</ul></details>${finModule(m) && m.competences ? `<details><summary>Mon point de départ</summary>${tableauNiveaux(m)}</details>` : ''}` : ''}</div></li>`;
+      ${m ? `<details ${m.seances.some(s => !S.fait[s.id]) && (i === 0 || finModule(contenus[modules[i - 1].id])) ? 'open' : ''}><summary>${m.seances.length} séances</summary><ul class="liens">${m.seances.map((s, k) => `<li><a href="#/seance/${s.id}">${esc(s.jour)} : ${esc(s.titre)}</a>${S.fait[s.id] ? ' (terminée)' : ''}${k % 5 === 4 && k + 1 < m.seances.length ? '</li><li class="saut-sem">' : ''}</li>`).join('')}</ul></details>${finModule(m) && m.competences ? `<details><summary>Mon point de départ</summary>${tableauNiveaux(m)}</details>` : ''}` : ''}</div></li>`;
   }).join('')}</ol>`;
 }
 function examen(id) {
