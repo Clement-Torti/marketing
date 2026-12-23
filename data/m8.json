@@ -752,7 +752,7 @@
       "Un plan de cinq publications par semaine s’effondre au premier imprévu. Gardez environ un cinquième du temps libre pour les urgences et les occasions. Deux contenus utiles par semaine valent mieux que cinq remplissages.",
       "## Le rétroplanning",
       "On part de la date de publication et on remonte : validation, relecture, photos, rédaction. C’est la date de **début** qui fait peur, et c’est elle qu’il faut regarder.",
-      "> Trop vague : « Semaine 2 : post recette. »\n> Utilisable : « Mardi 9, article “Verveine-menthe glacée”, pour les clientes qui cherchent une boisson d’été ; action : commander une boîte ; je rédige, Claire valide le vendredi 5. »"
+      "> Trop vague : « Semaine 2 : post recette. »\n> Utilisable : « Le 9, article “Verveine-menthe glacée”, pour les clientes qui cherchent une boisson d’été ; action : commander une boîte ; je rédige, Claire valide le vendredi 5. »"
      ]
     },
     {
@@ -760,7 +760,7 @@
      "phase": "lecon",
      "type": "ordre",
      "titre": "Remonter le temps",
-     "consigne": "L’article doit sortir mardi 9 juin. Remettez les étapes de production dans l’ordre où l’équipe va les vivre.",
+     "consigne": "L’article doit sortir le 9 juin. Remettez les étapes de production dans l’ordre où l’équipe va les vivre.",
      "items": [
       "Choisir l’action attendue et le sujet",
       "Réunir les faits et la fiche produit",
@@ -853,7 +853,7 @@
      "aide": "Objectif : 300 commandes sur le site en juin (240 l’an dernier). Temps disponible : 20 heures dans le mois, dont 4 à garder libres. Durées observées : article 4 h, e-mail 3 h, reel 5 h, fiche pro 2 h, carrousel 2 h. Claire valide en deux jours.",
      "amorces": [
       "Objectif du mois : …",
-      "1. Vendredi 5 juin, …",
+      "1. Le 5 juin, …",
       "Ce que je ne fais pas : …"
      ],
      "min": 150,
@@ -865,7 +865,7 @@
       "Un renoncement est expliqué"
      ],
      "depart": "Plan de contenu, juin\n\nObjectif du mois : ",
-     "modele": "Plan de contenu, juin\n\nObjectif du mois : passer de 240 à 300 commandes sur le site, en installant la verveine-menthe comme boisson d’été.\n\n1. Vendredi 5 : fiche « bar » pour les hôtels (2 h). Action attendue : commander avant l’impression des cartes. Indicateur : commandes des hôtels. Validation le 3.\n\n2. Mardi 9 : article « Verveine-menthe glacée » (4 h), pour les personnes qui cherchent une boisson fraîche. Action : cliquer vers le produit. Indicateur : commandes après clic. Validation le 5.\n\n3. Jeudi 11 : e-mail aux abonnés (3 h), avec le geste de la recette et un lien vers l’article. Action : commander une boîte. Indicateur : commandes. Validation le 9.\n\n4. Mercredi 17 : carrousel « Quelle infusion avec des glaçons ? » (2 h), pour nos abonnés Instagram. Action : enregistrer, puis visiter la page. Indicateur : clics vers le site. Validation le 15.\n\nJe suis responsable des quatre contenus. Total : 11 heures. Il reste de la place pour une réponse à l’actualité ou une correction.\n\nCe que je ne fais pas : un nouveau reel sur l’atelier. Il a pris cinq heures en avril pour une commande. Nous pourrons le programmer en septembre, avec un objectif de découverte.\n\nPoint d’étape : lundi 15, avec les commandes de la première quinzaine."
+     "modele": "Plan de contenu, juin\n\nObjectif du mois : passer de 240 à 300 commandes sur le site, en installant la verveine-menthe comme boisson d’été.\n\n1. Le 5 : fiche « bar » pour les hôtels (2 h). Action attendue : commander avant l’impression des cartes. Indicateur : commandes des hôtels. Validation le 3.\n\n2. Le 9 : article « Verveine-menthe glacée » (4 h), pour les personnes qui cherchent une boisson fraîche. Action : cliquer vers le produit. Indicateur : commandes après clic. Validation le 5.\n\n3. Le 11 : e-mail aux abonnés (3 h), avec le geste de la recette et un lien vers l’article. Action : commander une boîte. Indicateur : commandes. Validation le 9.\n\n4. Le 17 : carrousel « Quelle infusion avec des glaçons ? » (2 h), pour nos abonnés Instagram. Action : enregistrer, puis visiter la page. Indicateur : clics vers le site. Validation le 15.\n\nJe suis responsable des quatre contenus. Total : 11 heures. Il reste de la place pour une réponse à l’actualité ou une correction.\n\nCe que je ne fais pas : un nouveau reel sur l’atelier. Il a pris cinq heures en avril pour une commande. Nous pourrons le programmer en septembre, avec un objectif de découverte.\n\nPoint d’étape : le 15, avec les commandes de la première quinzaine."
     },
     {
      "id": "m8s4f",
@@ -1883,6 +1883,719 @@
    ]
   },
   {
+   "id": "m8-pub-1",
+   "titre": "Payer pour être vu",
+   "couleur": "bleu",
+   "gommette": "cible",
+   "resume": "Comprendre l’enchère, puis créer une première campagne sur un moteur de recherche.",
+   "etapes": [
+    {
+     "id": "m8-pub-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m8-pub-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire : que veut cette personne ?",
+     "consigne": "Une personne tape « acheter verveine menthe en sachets », une autre « combien de temps infuser la verveine ». Que veut chacune ? À laquelle montreriez-vous une page de vente, et pourquoi ?",
+     "reponse": "La première veut acheter : la page produit lui répond. La seconde veut apprendre : une recette ou un conseil lui répond, et une page de vente la ferait partir. C’est l’intention de recherche. Elle devient très concrète aujourd’hui, car chaque clic mal choisi va coûter de l’argent."
+    },
+    {
+     "id": "m8-pub-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une vente aux enchères en une fraction de seconde",
+     "texte": [
+      "La recette et la page produit de la verveine-menthe sont prêtes. Mais le référencement naturel prend des semaines. Claire vous accorde un petit test, en plus des 600 € de juin : ==140 € pour deux semaines d’annonces== sur un moteur de recherche.",
+      "## Ce qui se passe à chaque recherche",
+      "Quelqu’un tape quelques mots. Les entreprises qui ont choisi ces [[mots clés|les mots pour lesquels l’entreprise accepte de payer une annonce]] entrent dans une **enchère** automatique. Le gagnant n’est pas toujours celui qui paie le plus. Le moteur regarde surtout :",
+      "- **l’enchère** : ce que l’on accepte de payer pour un clic ;\n- **l’annonce** : répond-elle à la recherche ?\n- **la page d’arrivée** : tient-elle la promesse de l’annonce ?",
+      "L’annonce s’affiche avec une mention comme « Sponsorisé ». On paie en général au clic : c’est le **CPC**, ou coût par clic. ==Un clic se paie même si la personne repart aussitôt.==",
+      "## La question qui économise de l’argent",
+      "Avant d’acheter un mot, demandez-vous : la personne qui le tape a-t-elle envie de notre produit, ou d’autre chose ?",
+      "> « infusion » : recette, bienfaits, définition, théière ? Trop vague, on paierait pour tout le monde.\n> « verveine menthe en sachets » : on sait ce qu’elle cherche, et nous l’avons."
+     ]
+    },
+    {
+     "id": "m8-pub-1d",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "De la recherche à la commande",
+     "consigne": "Remettez le parcours dans l’ordre. Où commence-t-on à payer ?",
+     "items": [
+      "Une personne tape « infusion glacée menthe ».",
+      "Les annonceurs intéressés par ces mots entrent dans l’enchère.",
+      "L’annonce de Brumelle s’affiche au-dessus des résultats.",
+      "La personne clique : Brumelle paie, par exemple 0,58 €.",
+      "La page de la verveine-menthe s’ouvre.",
+      "La personne commande une boîte."
+     ],
+     "e": "Le paiement arrive au clic, pas à l’affichage ni à la commande. Entre le clic et la commande, tout dépend de la page d’arrivée : une bonne annonce vers une mauvaise page ne fait que perdre de l’argent plus vite."
+    },
+    {
+     "id": "m8-pub-1e",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Google Ads, avant d’ouvrir l’outil",
+     "texte": [
+      "**Google Ads** est l’outil qui sert à acheter ces annonces. Une assistante marketing y prépare des campagnes et relève les résultats ; dans une grande entreprise, un spécialiste ou une agence les pilote. Microsoft Advertising, pour Bing, fonctionne de façon proche.",
+      "## Trois étages",
+      "- **La campagne** : l’objectif, le budget, la zone.\n- **Le groupe d’annonces** : les mots clés d’un même sujet.\n- **L’annonce** : des titres de 30 caractères au plus, des descriptions de 90, une adresse.",
+      "## À quel point le mot clé est-il strict ?",
+      "- infusion glacée : **requête large**. Des recherches éloignées peuvent passer.\n- \"infusion glacée\" : **expression exacte**. La recherche contient ce sens.\n- [infusion glacée] : **mot clé exact**. Le même sens, presque rien d’autre.",
+      "Avec 140 €, on préfère les guillemets : assez ouvert pour apprendre, assez fermé pour ne pas tout dépenser.",
+      "## Trois réglages qui coûtent cher",
+      "Le budget est **quotidien** : 140 € sur 14 jours, cela fait ==10 € par jour==. Le moteur peut dépenser davantage un jour donné, puis moins un autre. La zone et les réseaux proposés au départ sont souvent plus larges que nécessaire.",
+      "Enfin, une annonce suit la même règle que le site : ==aucun effet sur le corps==.",
+      "> « Infusion détox digestion » : refusé chez Brumelle.\n> « Verveine-menthe glacée » : 22 caractères, le produit, et rien à prouver."
+     ]
+    },
+    {
+     "id": "m8-pub-1f",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "googleads",
+     "tuto": "googleads-creer",
+     "titre": "La campagne de la verveine-menthe",
+     "consigne": "Claire : « Lance le test pour la verveine-menthe glacée. En France seulement, et sur les recherches uniquement. » Vous avancez réglage par réglage. Rien n’est réel : aucune annonce ne sera diffusée, aucun euro dépensé. Si vous manquez de temps, gardez le défi pour plus tard."
+    },
+    {
+     "id": "m8-pub-1g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant de dépenser le premier euro",
+     "q": [
+      {
+       "q": "Votre annonce promet « La recette glacée en 5 minutes ». Vers quelle page l’envoyez-vous ?",
+       "o": [
+        "La page de la recette glacée",
+        "La page d’accueil, plus complète",
+        "Le panier, pour gagner une étape"
+       ],
+       "e": "La page doit continuer la phrase commencée par l’annonce. Sur l’accueil, la personne devrait chercher seule, et beaucoup repartent."
+      },
+      {
+       "q": "Claire a 140 € pour deux semaines. Un collègue tape 140 dans le champ « budget quotidien ». Que risque-t-on ?",
+       "o": [
+        "Dépenser tout le test en un jour",
+        "Voir l’annonce refusée par l’outil",
+        "Payer chaque clic dix fois plus cher"
+       ],
+       "e": "Le champ demande un montant par jour. L’outil ne connaît pas la limite de Claire : il propose un budget élevé et le dépense si les clics viennent."
+      },
+      {
+       "q": "Pour Nuit calme, Karim propose d’acheter le mot clé « insomnie ». Que répondez-vous ?",
+       "o": [
+        "Non : cela suggère un effet",
+        "Oui, si l’annonce parle de goût",
+        "Oui, mais avec un petit budget"
+       ],
+       "e": "Montrer une infusion à quelqu’un qui cherche « insomnie », c’est déjà laisser entendre qu’elle la soigne. Le texte de l’annonce ne corrige pas ce message."
+      },
+      {
+       "q": "Une annonce reçoit beaucoup de clics et aucune commande. Où regardez-vous en premier ?",
+       "o": [
+        "Les recherches tapées et la page d’arrivée",
+        "Le montant de l’enchère, sûrement trop faible",
+        "La couleur du site et la taille du logo"
+       ],
+       "e": "Les clics prouvent que l’annonce est vue et attirante. Le problème vient donc des personnes qu’elle attire, ou de ce qu’elles trouvent ensuite."
+      },
+      {
+       "q": "Un concurrent accepte de payer plus cher que vous pour le même mot clé. Votre annonce peut-elle passer devant ?",
+       "o": [
+        "Oui, si elle répond mieux",
+        "Non, le plus cher gagne",
+        "Oui, mais seulement la nuit"
+       ],
+       "e": "Le classement tient compte de la qualité de l’annonce et de la page. Bien répondre à la recherche fait souvent baisser le prix du clic."
+      }
+     ]
+    },
+    {
+     "id": "m8-pub-1h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une bonne annonce répond à une intention, puis mène à une page qui tient sa promesse.",
+      "On paie le clic, pas la commande : les mots trop vagues coûtent cher.",
+      "Avant de publier : objectif, réseaux, zone, mots clés, budget par jour."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m8-pub-2",
+   "titre": "Interrompre au bon endroit",
+   "couleur": "orange",
+   "gommette": "telephone",
+   "resume": "Corriger la campagne d’un collègue, puis préparer une publicité pour des gens qui ne cherchent rien.",
+   "etapes": [
+    {
+     "id": "m8-pub-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m8-pub-2b",
+     "phase": "rappel",
+     "type": "outil",
+     "outil": "googleads",
+     "mission": "googleads-brouillon",
+     "titre": "Le brouillon de Karim",
+     "document": {
+      "de": "Claire Muller",
+      "objet": "Nuit calme : je n’ai pas encore publié",
+      "texte": "Karim a préparé une campagne pour Nuit calme entre deux rendez-vous. J’ai failli cliquer sur Publier… Peux-tu la reprendre ?\n\nCe que je veux : la France seulement, et uniquement les recherches. 6 € par jour, pas plus. L’annonce doit ouvrir www.brumelle.exemple/nuit-calme.\n\nPour les mots clés, au moins deux, précis : le moment, le tilleul, la camomille. Et tu connais la règle : rien qui parle de santé ou de sommeil, ni dans l’annonce, ni dans les mots clés.\n\nClaire"
+     },
+     "consigne": "Vous avez déjà créé une campagne pas à pas. Cette fois, vous relisez celle d’un collègue, seule. Les erreurs ne sont pas signalées : comparez chaque étape au message de Claire."
+    },
+    {
+     "id": "m8-pub-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Sur les réseaux, personne ne vous cherche",
+     "texte": [
+      "Claire a coupé le test en deux : 140 € sur Google, et ==140 € sur Instagram==. Même durée, même produit, mais une logique inverse.",
+      "- **La recherche** répond à une demande qui existe déjà : la personne écrit ce qu’elle veut.\n- **Le réseau social** interrompt : la personne regardait autre chose. On ne choisit pas des mots, on choisit une **audience**.",
+      "## Trois étages, là aussi",
+      "Les publicités d’Instagram et de Facebook se préparent dans le **Gestionnaire de publicités** de Meta. TikTok et Pinterest ont des outils proches.",
+      "- **La campagne** porte l’objectif : notoriété, trafic, interactions, prospects, ventes…\n- **L’ensemble de publicités** porte l’audience, le budget et les dates.\n- **La publicité** porte l’image ou la vidéo, le texte et le lien.",
+      "L’objectif n’est pas une étiquette. ==L’outil cherche les personnes les plus susceptibles de faire ce que vous demandez.== Demandez des interactions : vous aurez des « j’aime ». Demandez des ventes : vous aurez moins de cœurs et plus de paniers.",
+      "## Le format fait la moitié du travail",
+      "Une vidéo courte et verticale montre un geste en trois secondes. Une image se lit plus vite, mais elle s’oublie aussi plus vite. Dans les deux cas, la marque et le produit doivent se voir tout de suite.",
+      "> Trop large : « Tout le monde, 18 à 65 ans, tous centres d’intérêt. »\n> Utile : « France, adultes intéressés par la cuisine et les boissons maison. »"
+     ]
+    },
+    {
+     "id": "m8-pub-2d",
+     "phase": "lecon",
+     "type": "fiche",
+     "titre": "Remplir la publicité Instagram",
+     "consigne": "Lisez les deux messages, puis préparez la publicité. Les deux collègues ne veulent pas tout à fait la même chose : à vous de trancher.",
+     "documents": [
+      {
+       "de": "Claire Muller",
+       "objet": "Le test Instagram",
+       "texte": "140 € pour deux semaines, à partager entre deux publicités : le reel de la recette glacée et la photo de la carafe. La même somme pour chacune, sinon on ne pourra rien comparer.\n\nJe veux savoir une seule chose : est-ce que cela vend ? Nous livrons en France."
+      },
+      {
+       "de": "Karim Haddad",
+       "objet": "Idée",
+       "texte": "Vise les gens qui veulent maigrir, l’été ils sont partout ! Et mets le plus de likes possible, ça fait sérieux auprès des épiceries."
+      }
+     ],
+     "ecran": "Gestionnaire de publicités : verveine-menthe glacée",
+     "champs": [
+      {
+       "l": "Objectif de la campagne",
+       "o": [
+        "Ventes",
+        "Interactions",
+        "Notoriété"
+       ],
+       "e": "La question de Claire est « est-ce que cela vend ? ». Avec « Interactions », l’outil aurait cherché les likes de Karim."
+      },
+      {
+       "l": "Zone",
+       "o": [
+        "France",
+        "France et Espagne",
+        "Union européenne"
+       ],
+       "e": "Le site livre en France pour ce test. Une personne qui ne peut pas être livrée coûte autant que les autres."
+      },
+      {
+       "l": "Audience",
+       "o": [
+        "Cuisine et boissons maison",
+        "Régime et perte de poids",
+        "Tous les centres d’intérêt"
+       ],
+       "e": "Viser les régimes laisserait entendre un effet sur le poids. « Tous » ne permet pas de choisir un message."
+      },
+      {
+       "l": "Budget pour chacune des deux publicités",
+       "n": 70,
+       "tol": 0.01,
+       "u": "€",
+       "e": "140 € ÷ 2 = 70 €. À budget égal, la comparaison a du sens."
+      },
+      {
+       "l": "Dépense par jour, les deux publicités ensemble",
+       "n": 10,
+       "tol": 0.01,
+       "u": "€",
+       "e": "140 € ÷ 14 jours = 10 €. C’est le même rythme que sur Google."
+      },
+      {
+       "l": "Page qui s’ouvre après le clic",
+       "o": [
+        "La page produit",
+        "La page d’accueil",
+        "Le profil Instagram"
+       ],
+       "e": "L’objectif est la vente. Le profil garderait les gens sur Instagram, et l’accueil les obligerait à chercher."
+      },
+      {
+       "l": "Texte de la publicité",
+       "o": [
+        "« 4 sachets, 1 litre, 5 minutes. »",
+        "« La boisson légère de votre été. »",
+        "« Votre allié ventre plat dès juin. »"
+       ],
+       "e": "« Ventre plat » promet un effet, et « légère » peut se lire comme une promesse sur la ligne. Un dosage est utile et vrai."
+      }
+     ]
+    },
+    {
+     "id": "m8-pub-2e",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Recherche, réseau social, ou ni l’un ni l’autre ?",
+     "q": [
+      {
+       "q": "Un hôtelier tape « infusion en vrac pour hôtel ». Où faut-il être visible ?",
+       "o": [
+        "Dans les résultats de recherche",
+        "Dans une vidéo sur Instagram",
+        "Dans un e-mail aux abonnés"
+       ],
+       "e": "Il exprime un besoin précis, maintenant. C’est là que l’annonce de recherche est la plus utile."
+      },
+      {
+       "q": "Personne ne connaît encore l’infusion glacée. Pourquoi essayer un réseau social ?",
+       "o": [
+        "On ne cherche pas ce que l’on ne connaît pas",
+        "Les clics y sont toujours gratuits",
+        "Les ventes y sont toujours plus nombreuses"
+       ],
+       "e": "Une recherche suppose une idée déjà présente. Le réseau social peut faire naître l’idée, sans garantir l’achat."
+      },
+      {
+       "q": "Karim propose 100 € pour le reel et 40 € pour la photo, puis de comparer les ventes. Quel est le problème ?",
+       "o": [
+        "Les budgets ne sont pas comparables",
+        "La photo devrait recevoir plus",
+        "Le total dépasse les 140 € prévus"
+       ],
+       "e": "Avec plus d’argent, le reel aura presque sûrement plus de ventes. On ne saura pas s’il est meilleur."
+      },
+      {
+       "q": "La campagne a l’objectif « Interactions ». Elle obtient 900 « j’aime » et une vente. Que concluez-vous ?",
+       "o": [
+        "L’outil a fait ce qu’on lui demandait",
+        "L’outil a mal fonctionné ce mois-ci",
+        "Le produit ne plaît à personne"
+       ],
+       "e": "On a demandé des réactions, on a eu des réactions. Pour juger les ventes, il fallait choisir l’objectif « Ventes »."
+      }
+     ]
+    },
+    {
+     "id": "m8-pub-2z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "La recherche répond à une demande ; le réseau social interrompt une personne.",
+      "L’outil cherche exactement ce qu’on lui demande : l’objectif se choisit avant de lancer.",
+      "Même budget et même durée, sinon on ne compare rien."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m8-pub-3",
+   "titre": "Arrêter ce qui gaspille",
+   "couleur": "jaune",
+   "gommette": "barres",
+   "resume": "Lire les résultats d’un test, couper une dépense inutile et proposer une décision à Claire.",
+   "etapes": [
+    {
+     "id": "m8-pub-3a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m8-pub-3b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Le test a coûté 140 € par canal. Avant d’ouvrir les résultats : quelle question Claire a-t-elle posée ? Quel chiffre y répond, et lequel n’y répond pas ?",
+     "reponse": "Claire veut savoir si la publicité vend. Le coût par commande y répond. Le nombre d’affichages ou de « j’aime » n’y répond pas."
+    },
+    {
+     "id": "m8-pub-3c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Lire un résultat dans le bon ordre",
+     "texte": [
+      "Le test est fini : deux semaines, du 11 au 24 mai. Un tableau de publicité montre dix colonnes à la fois. Claire a fixé une limite avant de lancer : ==20 € au plus par commande==. Vous savez donc où regarder.",
+      "## Du plus loin au plus près de la vente",
+      "- **Affichages** (ou impressions) : l’annonce est apparue.\n- **Clics** : quelqu’un est venu. Le **CTR** est la part des affichages suivis d’un clic.\n- **Conversions** : ici, des commandes.\n- **Coût par conversion** : dépense ÷ commandes. C’est lui que l’on compare à la limite.",
+      "## Où se cache le gaspillage ?",
+      "Une moyenne correcte peut cacher une ligne qui ne vend rien. On ouvre donc le détail, ligne par ligne. Puis on regarde les **termes de recherche** : ce que les gens ont vraiment tapé, et qui diffère souvent du mot clé acheté.",
+      "Pour agir, deux gestes : ==mettre en veille== ce qui coûte sans vendre, et ajouter un ==mot clé à exclure== pour ne plus payer une recherche hors sujet.",
+      "> Trop vite : « 233 clics, c’est un succès. »\n> Utile : « 134,95 € pour 8 commandes, soit 16,87 € chacune : nous sommes sous la limite. »"
+     ]
+    },
+    {
+     "id": "m8-pub-3d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "googleads",
+     "tuto": "googleads-nettoyer",
+     "titre": "Où est passé l’argent ?",
+     "consigne": "Commencez par Google : la moyenne est correcte, mais une partie du budget n’a servi à rien. Vous allez trouver laquelle, puis fermer le robinet."
+    },
+    {
+     "id": "m8-pub-3e",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Recherche ou Instagram ?",
+     "consigne": "Voici les trois publicités du test, avant votre nettoyage. Une commande est comptée quand elle suit un clic. Claire accepte de dépenser 20 € au plus par commande. Calculez, puis comparez.",
+     "fichier": "test-publicite-mai.csv",
+     "colonnes": [
+      "Publicité",
+      "Affichages",
+      "Clics",
+      "Dépense (€)",
+      "Commandes"
+     ],
+     "lignes": [
+      [
+       "Google, verveine-menthe glacée",
+       "3900",
+       "233",
+       "134,95",
+       "8"
+      ],
+      [
+       "Instagram, reel de la recette",
+       "21000",
+       "290",
+       "70,00",
+       "4"
+      ],
+      [
+       "Instagram, photo de la carafe",
+       "14000",
+       "170",
+       "70,00",
+       "1"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Coût par commande, Google",
+       "r": 16.87,
+       "tol": 0.02,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 0.58,
+         "m": "0,58 €, c’est le coût par clic. Divisez la dépense par les commandes."
+        }
+       ],
+       "e": "134,95 ÷ 8 = 16,87 €. Sous la limite de 20 €."
+      },
+      {
+       "l": "Coût par commande, reel de la recette",
+       "r": 17.5,
+       "tol": 0.02,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 28,
+         "m": "28 €, c’est la moyenne des deux publicités Instagram. Prenez seulement la ligne du reel."
+        },
+        {
+         "v": 0.24,
+         "m": "0,24 €, c’est le coût par clic."
+        }
+       ],
+       "e": "70 ÷ 4 = 17,50 €. Le reel tient la limite, lui aussi."
+      },
+      {
+       "l": "Coût par commande, Instagram en entier",
+       "r": 28,
+       "tol": 0.05,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 43.75,
+         "m": "Vous avez fait la moyenne de 17,50 € et de 70 €. Additionnez d’abord les dépenses, puis les commandes."
+        }
+       ],
+       "e": "140 ÷ 5 = 28 €. Une moyenne mauvaise cache ici une bonne publicité."
+      },
+      {
+       "l": "Coût par clic, Instagram en entier",
+       "r": 0.3,
+       "tol": 0.006,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 28,
+         "m": "C’est le coût par commande. Divisez par le nombre de clics."
+        }
+       ],
+       "e": "140 ÷ 460 = 0,30 €. Le clic coûte deux fois moins cher que sur Google, mais il achète moins souvent."
+      },
+      {
+       "l": "Part des clics Google suivis d’une commande",
+       "r": 3.43,
+       "tol": 0.05,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 5.97,
+         "m": "5,97 %, c’est la part des affichages suivis d’un clic. Divisez les commandes par les clics."
+        },
+        {
+         "v": 0.034,
+         "m": "Le calcul est bon. Multipliez par 100 pour obtenir un pourcentage."
+        }
+       ],
+       "e": "8 ÷ 233 × 100 = 3,43 %."
+      },
+      {
+       "l": "Part des clics Instagram suivis d’une commande",
+       "r": 1.09,
+       "tol": 0.03,
+       "u": "%",
+       "pieges": [
+        {
+         "v": 1.38,
+         "m": "C’est le reel seul. Prenez les deux publicités : 5 commandes, 460 clics."
+        }
+       ],
+       "e": "5 ÷ 460 × 100 = 1,09 %. Trois fois moins : ces personnes ne cherchaient rien au moment du clic."
+      }
+     ]
+    },
+    {
+     "id": "m8-pub-3f",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "titre": "Claire veut une décision",
+     "qui": "Claire Muller",
+     "ton": 1.05,
+     "intro": "Vous avez envoyé votre tableau. Claire a cinq minutes entre deux réunions et veut une décision, pas un cours.",
+     "tours": [
+      {
+       "dit": "J’ai ton tableau. Alors, on garde quoi : Google ou Instagram ?",
+       "o": [
+        "Les deux, mais j’arrête la photo : 70 € pour une seule commande.",
+        "Google, sans hésiter : 16,87 € par commande contre 28 € en moyenne.",
+        "Instagram : le clic y coûte deux fois moins cher que sur Google."
+       ],
+       "e": "La question oppose deux canaux, mais le gaspillage vient d’une seule publicité. S’arrêter à la moyenne ferait couper le reel, qui tient la limite."
+      },
+      {
+       "dit": "Karim adore la photo. Elle a été affichée 14 000 fois, quand même.",
+       "o": [
+        "Et elle n’a vendu qu’une fois. On voulait des ventes, pas des vues.",
+        "Alors laissons-la une semaine de plus, pour ne pas le vexer.",
+        "Karim regarde les mauvais chiffres, comme souvent avec Instagram."
+       ],
+       "e": "Vous revenez à l’objectif fixé avant le test, sans juger Karim. C’est l’intérêt de choisir l’indicateur au départ."
+      },
+      {
+       "dit": "Quatre commandes contre une… Tu en es sûre, avec si peu ?",
+       "o": [
+        "Non, c’est une tendance. Je la vérifierais avec un second test.",
+        "Oui : quatre fois plus de commandes, l’écart est très clair.",
+        "Non, donc mieux vaut ne rien décider avant plusieurs mois."
+       ],
+       "e": "Deux ou trois commandes de plus changeraient tout. On peut agir sur un petit nombre, à condition de dire qu’il est petit et de prévoir une vérification."
+      },
+      {
+       "dit": "D’accord. Et l’argent de la photo, j’en fais quoi ?",
+       "o": [
+        "70 € sur le reel, deux semaines, avec un point au milieu.",
+        "Tout sur Google, en triplant le budget dès cet après-midi.",
+        "Un tiers partout, c’est plus juste pour les trois publicités."
+       ],
+       "e": "Un montant, une durée, un moment de contrôle : Claire peut dire oui tout de suite. Tripler d’un coup ne garantit pas trois fois plus de commandes."
+      }
+     ]
+    },
+    {
+     "id": "m8-pub-3z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "On compare le coût par commande à une limite fixée avant le test.",
+      "Une moyenne peut cacher une bonne publicité à côté d’une mauvaise.",
+      "On coupe ce qui coûte sans vendre, on déplace l’argent, puis on vérifie."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m8-pub-4",
+   "titre": "Ce que le site sait, et ce qu’il ne sait pas",
+   "couleur": "bleu",
+   "gommette": "maison",
+   "resume": "Lire une mesure d’audience, respecter le choix des visiteurs et en rendre compte à Claire.",
+   "etapes": [
+    {
+     "id": "m8-pub-4a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m8-pub-4b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Suivre une visite, sans suivre les gens malgré eux",
+     "texte": [
+      "Google compte 8 commandes, Instagram 5. Chaque plateforme juge sa propre publicité. Claire veut un arbitre : l’outil installé **sur le site**. Chez Brumelle, c’est **Google Analytics** ; d’autres utilisent Matomo ou Piano Analytics.",
+      "## Quatre mots suffisent",
+      "- **La source, le canal** : d’où vient la visite. Recherche naturelle, e-mail, publicité…\n- **La session** : une visite. Elle se termine après 30 minutes sans activité, par défaut.\n- **L’événement** : tout ce qui se passe, une page vue, un clic, un achat.\n- **L’événement clé** : celui qui compte pour l’entreprise. Pour nous, l’achat. On parle aussi de **conversion**.",
+      "## Demander avant de mesurer",
+      "Ces outils déposent des [[cookies|petits fichiers enregistrés sur l’appareil du visiteur]]. Pour la CNIL, l’autorité française des données personnelles, il faut en général un ==accord donné par un geste clair, avant le dépôt==. Refuser doit être aussi simple qu’accepter, et l’on peut changer d’avis à tout moment.",
+      "Il existe une exception pour une mesure d’audience très limitée et anonyme. Google Analytics n’en fait pas partie : on demande donc l’accord.",
+      "## La conséquence sur vos chiffres",
+      "Ceux qui refusent sont invisibles. Du 11 au 24 mai, le site a reçu 102 commandes, et Analytics en montre 66. ==L’outil donne des proportions, la boutique donne les ventes.==",
+      "> Faux : « Nous avons eu 66 commandes. »\n> Juste : « Sur les 66 commandes mesurées, 19 viennent de l’e-mail. »"
+     ]
+    },
+    {
+     "id": "m8-pub-4c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Le bandeau est-il correct ?",
+     "consigne": "Sofia vous montre des idées de bandeau pour les cookies. Lesquelles peut-on garder ?",
+     "cats": [
+      "On peut garder",
+      "À corriger"
+     ],
+     "items": [
+      {
+       "t": "« Tout accepter » et « Tout refuser » côte à côte, de la même taille.",
+       "c": 0,
+       "e": "Refuser demande un clic, comme accepter. C’est le principe posé par la CNIL."
+      },
+      {
+       "t": "« En poursuivant votre visite, vous acceptez les cookies. »",
+       "c": 1,
+       "e": "Continuer à lire n’est pas un accord. Sans geste clair, on considère que la personne a refusé."
+      },
+      {
+       "t": "« Tout accepter » en vert, et le refus caché derrière « Paramètres ».",
+       "c": 1,
+       "e": "Accepter prend un clic, refuser en prend trois. Le choix n’est plus vraiment libre."
+      },
+      {
+       "t": "Un lien « Gérer mes cookies » en bas de toutes les pages.",
+       "c": 0,
+       "e": "On doit pouvoir retirer son accord à tout moment, facilement."
+      },
+      {
+       "t": "Analytics démarre à l’ouverture, et le bandeau apparaît ensuite.",
+       "c": 1,
+       "e": "L’accord doit venir avant. Un bandeau bien dessiné ne sert à rien si la mesure a déjà commencé."
+      },
+      {
+       "t": "Le site retient le contenu du panier sans poser de question.",
+       "c": 0,
+       "e": "Ce cookie est indispensable au service demandé par le client : il n’a pas besoin d’accord."
+      },
+      {
+       "t": "La case « Mesure d’audience » est déjà cochée dans les réglages.",
+       "c": 1,
+       "e": "Une case cochée d’avance n’est pas un geste de la personne. Elle doit la cocher elle-même."
+      }
+     ]
+    },
+    {
+     "id": "m8-pub-4d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "analytics",
+     "tuto": "analytics-lire",
+     "titre": "D’où viennent les visiteurs ?",
+     "consigne": "Claire vous ouvre la mesure d’audience de la boutique. L’outil contient des dizaines de rapports ; deux suffisent pour lui répondre. Vous allez choisir une période, la comparer, puis suivre la publicité jusqu’à l’achat. Gardez le défi pour plus tard si vous manquez de temps."
+    },
+    {
+     "id": "m8-pub-4e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "analytics",
+     "mission": "analytics-bilan",
+     "titre": "Les chiffres du compte rendu",
+     "document": {
+      "de": "Claire Muller",
+      "objet": "Bilan du test",
+      "texte": "Je décide du budget de juin cet après-midi. Il me faut le test, du 11 au 24 mai, face aux deux semaines d’avant.\n\nNe me donne pas seulement les canaux qui amènent du monde : je veux ceux qui transforment une visite en commande. Et dis-moi quelle page les gens lisent vraiment.\n\nClaire"
+     },
+     "consigne": "Personne ne vous indique où cliquer. Gardez une feuille à côté de vous : sessions, événements clés, taux."
+    },
+    {
+     "id": "m8-pub-4f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Le compte rendu du test",
+     "travail": "m8-bilan-pub",
+     "nom": "Compte rendu : test de publicité en ligne",
+     "consigne": "Écrivez à Claire. Elle doit pouvoir décider en une minute : le résultat d’abord, deux ou trois chiffres utiles, une limite, votre proposition. De 90 à 150 mots.",
+     "aide": "Test du 11 au 24 mai, 140 € par canal. Google : 8 commandes, 16,87 € chacune, dont 44,20 € perdus sur « infusion été ». Instagram : 5 commandes, 28 € ; le reel 17,50 €, la photo 70 €. Limite de Claire : 20 €. Analytics : e-mail, 19 achats pour 318 sessions (5,97 %) ; recherche sponsorisée, 13 pour 296 (4,39 %), toutes nos campagnes Google réunies ; réseaux payants, 3 pour 287 (1,05 %). Analytics ne montre que 66 commandes sur 102. Page lue le plus longtemps : la recette, 1 min 36 s.",
+     "amorces": [
+      "En deux mots : …",
+      "Je propose de…",
+      "À prendre avec prudence : …"
+     ],
+     "min": 90,
+     "max": 150,
+     "verifs": [
+      "La décision proposée se trouve dans les premières lignes",
+      "Chaque chiffre a une période et une source",
+      "Je dis ce que l’outil ne voit pas",
+      "Je ne mélange pas les chiffres de deux outils"
+     ],
+     "depart": "Objet : \n\nBonjour Claire,\n\n",
+     "modele": "Objet : Test de publicité du 11 au 24 mai : garder Google et le reel\n\nBonjour Claire,\n\nJe propose de garder Google et le reel, et d’arrêter la photo.\n\nD’après les plateformes, Google a coûté 16,87 € par commande et le reel 17,50 €. Les deux restent sous ta limite de 20 €. La photo a coûté 70 € pour une seule commande.\n\nAnalytics va dans le même sens : 4,39 % des visites de la recherche sponsorisée finissent par un achat, contre 1,05 % pour les réseaux payants. L’e-mail reste le meilleur, avec 5,97 %.\n\nÀ prendre avec prudence : les volumes sont petits, et Analytics ne voit que 66 commandes sur 102, à cause des refus de cookies.\n\nEnfin, la recette est la page la plus longuement lue. J’aimerais y ajouter un lien visible vers la verveine-menthe.\n\nPeux-tu me donner ton accord avant ce soir ?\n\nBonne journée,"
+    },
+    {
+     "id": "m8-pub-4g",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Claire peut-elle décider ?",
+     "travail": "m8-bilan-pub",
+     "sujet": "compte rendu à la responsable marketing après un test de publicité du 11 au 24 mai, 140 € par canal. Données exactes. Google : 8 commandes, 16,87 € par commande, 44,20 € perdus sur le mot clé « infusion été ». Instagram : 5 commandes, 28 € en moyenne ; reel 4 commandes, 17,50 € ; photo 1 commande, 70 €. Limite fixée : 20 € par commande. Google Analytics : e-mail 19 achats pour 318 sessions, 5,97 % ; recherche sponsorisée 13 pour 296, 4,39 %, toutes campagnes Google réunies ; réseaux sociaux payants 3 pour 287, 1,05 %. Analytics mesure 66 commandes sur 102, car il ne voit que les visiteurs qui acceptent les cookies. Page lue le plus longtemps : la recette, 1 min 36 s. Les chiffres des plateformes et ceux d’Analytics ne s’additionnent pas",
+     "criteres": {
+      "decision": "Décision claire",
+      "chiffres": "Chiffres exacts",
+      "prudence": "Limites dites",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m8-pub-4h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Premier réflexe devant un rapport : quelle période, et comparée à quoi ?",
+      "L’outil ne voit que les visiteurs qui ont dit oui : il donne des proportions, pas le total des ventes.",
+      "Un compte rendu commence par la décision, puis donne les chiffres et leurs limites."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m8s10",
    "titre": "Sofia ne lit pas dans les pensées",
    "couleur": "jaune",
@@ -2782,7 +3495,7 @@
      "consigne": "Claire est partie en rendez-vous. L’e-mail part dans trente minutes. L’IA l’a rédigé à partir du brief. Trouvez les sept passages à corriger, de sens comme de langue.",
      "document": {
       "de": "Claire Muller",
-      "objet": "Brief : e-mail du jeudi 11 juin",
+      "objet": "Brief : e-mail du 11 juin",
       "texte": "But : faire lire la recette glacée.\n\nLien : article « Infusion glacée sans amertume ».\n\nRecette : 4 sachets, 1 litre, 90 °C, 5 minutes, on retire les sachets, on laisse refroidir.\n\nPas de remise. Livraison : aucun changement.\n\nVouvoiement. Rien sur la santé."
      },
      "texte": "Objet : Votre infusion glacée est amère ? Voici pourquoi\n\nBonjour,\n\nLe plus souvent, c’est une question de temps. Si les sachets {{reste|restent|Le sujet est « les sachets », au pluriel.}} dans l’eau pendant qu’elle refroidit, l’infusion devient amère.\n\nNotre méthode : {{quatre sachets pour un demi-litre|quatre sachets pour un litre|L’IA a divisé l’eau par deux. L’infusion serait bien trop forte.}} d’eau à 90 °C, cinq minutes. Retirez les sachets, laissez refroidir, puis servez avec des glaçons. {{Fraîcheur et digestion légère garanties|Le goût reste franc|Une allusion à la digestion, et en plus « garantie ».}}.\n\n{{Tu veux|Vous voulez|Le tutoiement s’est glissé au milieu de l’e-mail.}} aller plus loin ? Nous avons réuni les erreurs les plus fréquentes {{pour toi|pour vous|Même incohérence.}}. Lisez l’article complet : « Infusion glacée sans amertume ».\n\n{{Profitez de 10 % de remise jusqu’à dimanche|À supprimer|Le brief dit : pas de remise. Une promesse envoyée aux clients engage l’entreprise.}}.\n\nÀ très bientôt,\nL’équipe Brumelle\n\nPS : {{la livraison est offerte tout l’été|dites-nous si la recette vous a plu|Aucun changement n’est prévu : la livraison reste à 4,90 €. Et un post-scriptum est très lu.}}."
@@ -5273,6 +5986,91 @@
    "t": "une séparation conditionnelle",
    "def": "Une étape qui pose une question et envoie la personne vers le chemin Oui ou Non.",
    "ex": "« A passé une commande ? » Non : on envoie l’e-mail de réachat."
+  },
+  {
+   "id": "m8-pub-1-k1",
+   "s": "m8-pub-1",
+   "q": "Pourquoi l’annonceur qui paie le plus n’obtient-il pas toujours la première place ?",
+   "a": "Parce que le moteur tient compte aussi de la qualité de l’annonce et de la page d’arrivée : répondent-elles à la recherche ?"
+  },
+  {
+   "id": "m8-pub-1-k2",
+   "s": "m8-pub-1",
+   "t": "le CPC (coût par clic)",
+   "def": "La somme payée chaque fois qu’une personne ouvre l’annonce, même si elle n’achète rien.",
+   "ex": "Avec 134,95 € pour 233 clics, notre CPC moyen est de 0,58 €."
+  },
+  {
+   "id": "m8-pub-1-k3",
+   "s": "m8-pub-1",
+   "t": "la page d’arrivée",
+   "def": "Celle qui s’ouvre après le clic et qui doit tenir la promesse de l’annonce.",
+   "ex": "La page d’arrivée de cette annonce est la recette, pas l’accueil."
+  },
+  {
+   "id": "m8-pub-1-k4",
+   "s": "m8-pub-1",
+   "t": "une requête large",
+   "def": "Un réglage de mot clé très ouvert : l’annonce peut apparaître pour des recherches assez éloignées.",
+   "ex": "En requête large, « infusion été » a attiré des gens qui voulaient planter des fleurs."
+  },
+  {
+   "id": "m8-pub-2-k1",
+   "s": "m8-pub-2",
+   "q": "Quelle différence entre une annonce sur un moteur de recherche et une publicité sur un réseau social ?",
+   "a": "La première répond à une demande : la personne cherche. La seconde interrompt : elle s’adresse à une audience qui faisait autre chose."
+  },
+  {
+   "id": "m8-pub-3-k2",
+   "s": "m8-pub-3",
+   "t": "un mot clé à exclure",
+   "def": "Un terme pour lequel on refuse d’afficher son annonce, afin de ne pas payer des clics inutiles.",
+   "ex": "J’ai ajouté « machine » comme mot clé à exclure."
+  },
+  {
+   "id": "m8-pub-3-k3",
+   "s": "m8-pub-3",
+   "t": "mettre en veille",
+   "def": "Arrêter la diffusion sans supprimer : l’historique reste et l’on peut reprendre.",
+   "ex": "Je mets la photo en veille, on gardera ses chiffres."
+  },
+  {
+   "id": "m8-pub-3-k4",
+   "s": "m8-pub-3",
+   "q": "Un canal coûte 28 € par commande en moyenne, pour une limite de 20 €. Que faut-il vérifier avant de l’arrêter ?",
+   "a": "Chaque publicité séparément. Une très mauvaise peut cacher une bonne."
+  },
+  {
+   "id": "m8-pub-4-k1",
+   "s": "m8-pub-4",
+   "t": "une session",
+   "def": "Une visite du site, du début jusqu’à une période sans activité.",
+   "ex": "L’e-mail a amené 318 sessions en deux semaines."
+  },
+  {
+   "id": "m8-pub-4-k2",
+   "s": "m8-pub-4",
+   "t": "un événement clé",
+   "def": "Une action importante pour l’entreprise, que l’outil de mesure compte à part.",
+   "ex": "Sur notre site, l’achat est l’événement clé."
+  },
+  {
+   "id": "m8-pub-4-k3",
+   "s": "m8-pub-4",
+   "q": "Pourquoi l’outil de mesure montre-t-il moins de commandes que la boutique ?",
+   "a": "Il ne voit que les visiteurs qui ont accepté les cookies. Pour les ventes, on prend le chiffre de la boutique."
+  },
+  {
+   "id": "m8-pub-4-k4",
+   "s": "m8-pub-4",
+   "q": "Quelles sont les trois règles d’un bandeau de cookies ?",
+   "a": "Un accord donné par un geste clair avant la mesure, un refus aussi simple, et la possibilité de changer d’avis."
+  },
+  {
+   "id": "m8-pub-2-k5",
+   "s": "m8-pub-2",
+   "q": "Votre question est « est-ce que cela vend ? ». Quel objectif choisissez-vous pour une publicité sur un réseau social, et pourquoi pas « Interactions » ?",
+   "a": "« Ventes ». L’outil cherche les personnes qui feront ce qu’on lui demande : avec « Interactions », il apporte des « j’aime »."
   },
   {
    "id": "m8-powerbi-1-k1",

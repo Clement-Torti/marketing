@@ -12,8 +12,8 @@ export const CATALOGUE = [
   { id: 'brevo', nom: 'Brevo', editeur: 'Brevo', c: '#0b996e', l: 'B', quoi: 'Les campagnes e-mail et les scénarios automatiques.' },
   { id: 'trello', nom: 'Trello', editeur: 'Atlassian', c: '#0c66e4', l: 'T', quoi: 'Le tableau de tâches partagé : qui fait quoi, et pour quand.' },
   { id: 'powerbi', nom: 'Power BI', editeur: 'Microsoft', c: '#8a6a00', l: 'P', quoi: 'Les tableaux de bord : suivre quelques indicateurs et les explorer.' },
-  { id: 'googleads', nom: 'Google Ads', editeur: 'Google', c: '#1a73e8', l: 'A', cache: 1, quoi: 'La publicité dans les résultats de recherche : mots-clés, annonces, budget.' },
-  { id: 'analytics', nom: 'Google Analytics', editeur: 'Google', c: '#b85c00', l: 'A', cache: 1, quoi: 'La mesure d’audience : d’où viennent les visiteurs, et ce qu’ils font.' }
+  { id: 'googleads', nom: 'Google Ads', editeur: 'Google', c: '#1a73e8', l: 'A', quoi: 'La publicité dans les résultats de recherche : mots-clés, annonces, budget.' },
+  { id: 'analytics', nom: 'Google Analytics', editeur: 'Google', c: '#b85c00', l: 'A', quoi: 'La mesure d’audience : d’où viennent les visiteurs, et ce qu’ils font.' }
 ];
 const charger = async id => (await import(`./${id}.js`)).default;
 const icone = o => `<span class="at-ico" style="--ic:${o.c}" aria-hidden="true">${o.l}</span>`;
