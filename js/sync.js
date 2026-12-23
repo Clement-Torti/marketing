@@ -122,7 +122,7 @@ export function fusion(a, b) {
   r.attente = [...new Set([...(a.attente || []), ...(b.attente || [])])];
   const vus = new Set();
   r.histo = [...(a.histo || []), ...(b.histo || [])].filter(h => { const k = JSON.stringify([h.date, h.titre, h.retour]); return !vus.has(k) && vus.add(k); }).sort((x, y) => x.date < y.date ? 1 : x.date > y.date ? -1 : 0).slice(0, 60);
-  r.prenom = a.prenom || b.prenom || '';
+  r.prenom = a.prenom || b.prenom || ''; r.visite = a.visite || b.visite || null;
   r.sauvegarde = [a.sauvegarde, b.sauvegarde].filter(Boolean).sort().at(-1) || null;
   return r;
 }

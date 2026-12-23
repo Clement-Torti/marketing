@@ -2,7 +2,7 @@
 const CLE = 'brumelle.v1';
 const vide = () => ({
   v: 1, prenom: '', fait: {}, pos: {}, diag: {}, autoeval: {}, cartes: {}, travaux: {}, candidatures: {}, outils: {},
-  attente: [], histo: [], examens: {}, revues: {}, plan: {}, sauvegarde: null
+  attente: [], histo: [], examens: {}, revues: {}, plan: {}, sauvegarde: null, visite: null
 });
 
 export let S = charger();

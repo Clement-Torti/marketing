@@ -7,6 +7,7 @@ import { ROLES, promptRole, blocIA, rendreRetour } from './tutrice.js';
 
 import { rendre, relecture, complement, galerie, brancherCache, boutonCache } from './fiches.js';
 import * as sync from './sync.js';
+import { visiter, aProposer } from './visite.js';
 
 const page = $('#page');
 let modules, contenus = {}, menage = [];
@@ -174,7 +175,7 @@ function bureau() {
   const l = recus.filter(x => { const k = x.e.document?.objet || x.e.id; return !vus.has(k) && vus.add(k); });
   const envois = Object.entries(S.travaux).filter(([k, t]) => k !== 'cv' && t.v1);
   page.innerHTML = `<h1 tabindex="-1">Le bureau Brumelle</h1><p class="chapo">Tout ce que vous recevez et envoyez pendant les missions se range ici.</p>
-  <div class="bureau"><section><h2>Reçus</h2>${l.length ? l.map(({ s, e }) => e.document ? message(e.document.de, e.document.objet, e.document.texte) : e.type === 'ecoute' ? message(e.de || 'Message vocal', e.titre, S.fait[s.id] ? e.texte : 'La transcription apparaît quand la séance est terminée.') : `<article class="mail"><header><b>Claire Muller</b><span>${esc(e.titre)}</span></header><p><button class="btn clair" data-csv="${e.id}">Télécharger ${esc(e.fichier)}</button></p></article>`).join('') : '<p>Votre boîte est vide. Le premier message arrive pendant la séance de lundi.</p>'}</section>
+  <div class="bureau"><section><h2>Reçus</h2>${l.length ? l.map(({ s, e }) => e.document ? message(e.document.de, e.document.objet, e.document.texte) : e.type === 'ecoute' ? message(e.de || 'Message vocal', e.titre, S.fait[s.id] ? e.texte : 'La transcription apparaît quand la séance est terminée.') : `<article class="mail"><header><b>Claire Muller</b><span>${esc(e.titre)}</span></header><p><button class="btn clair" data-csv="${e.id}">Télécharger ${esc(e.fichier)}</button></p></article>`).join('') : '<p>Votre boîte est vide. Le premier message arrive pendant votre première séance.</p>'}</section>
   <section><h2>Envoyés</h2>${envois.length ? envois.map(([, t]) => message('Vous', t.nom, t.v2 || t.v1)).join('') : '<p>Vos réponses apparaîtront ici après votre première mission.</p>'}</section></div>
   <section class="equipe"><h2>L’équipe</h2><dl><div><dt>Claire Muller</dt><dd>Responsable commerciale et marketing. Elle aime les réponses courtes, avec des chiffres.</dd></div><div><dt>Karim Haddad</dt><dd>Commercial, France et Espagne. Il lit ses messages entre deux rendez-vous.</dd></div><div><dt>Inès Roth</dt><dd>Logistique. Donnez-lui toujours la référence, la quantité et la date.</dd></div></dl></section>`;
   $$('[data-csv]', page).forEach(b => b.onclick = () => { const { e } = etape(b.dataset.csv); telecharger(e.fichier, '\ufeff' + [e.colonnes, ...e.lignes].map(l => l.join(';')).join('\r\n'), 'text/csv;charset=utf-8'); });
@@ -213,7 +214,7 @@ function lexique() {
 function portfolio() {
   const l = Object.entries(S.travaux).filter(([k, t]) => k !== 'cv' && t.v1);
   page.innerHTML = `<h1 tabindex="-1">Mon portfolio</h1><p class="chapo">Vos travaux, avant et après correction. En entretien, précisez que Brumelle est une entreprise fictive.</p>
-  ${l.map(([, t]) => `<article class="travail"><h2>${esc(t.nom)}</h2><p class="tampon ${t.v2 ? 'acquis' : ''}">${t.v2 ? 'Version 2' : 'Version 1, à corriger'}</p><div class="versions"><details ${t.v2 ? '' : 'open'}><summary>Version 1</summary><p class="texte">${brut(t.v1)}</p></details>${t.v2 ? `<div><p class="texte">${brut(t.v2)}</p></div>` : ''}</div></article>`).join('') || (S.travaux.cv ? '' : '<p>Votre premier travail arrivera ici pendant la séance de lundi.</p>')}
+  ${l.map(([, t]) => `<article class="travail"><h2>${esc(t.nom)}</h2><p class="tampon ${t.v2 ? 'acquis' : ''}">${t.v2 ? 'Version 2' : 'Version 1, à corriger'}</p><div class="versions"><details ${t.v2 ? '' : 'open'}><summary>Version 1</summary><p class="texte">${brut(t.v1)}</p></details>${t.v2 ? `<div><p class="texte">${brut(t.v2)}</p></div>` : ''}</div></article>`).join('') || (S.travaux.cv ? '' : '<p>Votre premier travail arrivera ici pendant votre première séance.</p>')}
   ${S.travaux.cv ? '<article class="travail"><h2>Mon CV</h2><div class="zone-cv"></div></article>' : ''}
   ${S.plan.objectif ? `<article class="travail"><h2>Mon plan</h2><dl class="plan"><div><dt>Objectif de la première partie</dt><dd>${brut(S.plan.objectif)}</dd></div><div><dt>Mon moment pour étudier</dt><dd>${brut(S.plan.moment)}</dd></div><div><dt>Si je rate un jour</dt><dd>${brut(S.plan.si)}</dd></div></dl></article>` : ''}`;
   if (S.travaux.cv) editerCV($('.zone-cv', page));
@@ -241,11 +242,13 @@ function bienvenue() {
 function reglages() {
   page.innerHTML = `<h1 tabindex="-1">Réglages</h1>
   <section><h2>Mon prénom</h2><label for="pre">Il s’affiche sur la page d’accueil</label><input id="pre" value="${brut(S.prenom)}" autocomplete="given-name"></section>
+  <section><h2>Visite du site</h2><p>Trois minutes pour revoir les pages et la façon de travailler.</p><button class="btn clair revoir">Revoir la visite</button></section>
   <section><h2>Ma feuille Google</h2>${sync.connecte() ? `<p>${esc(sync.etat.erreur || 'Vos progrès, vos textes et votre CV sont enregistrés dans votre feuille Google.')}</p><button class="btn synchro">Synchroniser maintenant</button> <button class="btn clair deco">Déconnecter ce navigateur</button><p role="status" class="etat-sync"></p>` : `<form class="connexion">${champsSync}</form>`}</section>
   <section><h2>Copie dans un fichier</h2><p>${sync.connecte() ? 'Une sécurité de plus, si vous le souhaitez.' : 'Vos progrès n’existent que dans ce navigateur. Téléchargez une copie chaque semaine et gardez-la dans un dossier sûr.'} Le fichier contient aussi votre CV.</p><p>${S.sauvegarde ? `Dernière copie : ${esc(enLettres(S.sauvegarde))}.` : 'Aucune copie pour le moment.'}</p>
   <button class="btn exp">Télécharger une copie</button> <label class="btn clair fichier">Restaurer une copie<input type="file" accept=".json,application/json"></label><p role="status" class="etat"></p></section>
   <section><h2>Recommencer à zéro</h2><p>Efface vos progrès, vos travaux et votre CV dans ce navigateur, et le déconnecte. Votre feuille Google n’est pas modifiée.</p><button class="btn clair eff">Tout effacer</button></section>`;
   const etat = $('.etat', page);
+  $('.revoir', page).onclick = () => visiter(router);
   if (sync.connecte()) {
     $('.synchro', page).onclick = async ev => { ev.target.disabled = true; await sync.maintenant(); if (!ev.target.isConnected) return; ev.target.disabled = false; $('.etat-sync', page).textContent = sync.etat.erreur || 'Tout est synchronisé.'; };
     $('.deco', page).onclick = () => { if (confirm('Déconnecter ce navigateur ? Vos progrès restent ici et dans la feuille Google.')) { sync.oublier(); sync.sansCompte(); reglages(); } };
@@ -283,6 +286,7 @@ function router() {
   document.title = `${(r ? $('h1', page)?.textContent : '') || 'Aujourd’hui'} | Brumelle`;
   $('.menu [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   haut();
+  if (!r && aProposer()) visiter(router);
 }
 
 page.addEventListener('click', ev => { const b = ev.target.closest('.mot'); if (b) { const d = b.nextElementSibling; d.hidden = !d.hidden; b.setAttribute('aria-expanded', !d.hidden); } });
