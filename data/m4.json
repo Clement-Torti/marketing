@@ -2,8 +2,125 @@
  "id": "m4",
  "seances": [
   {
+   "id": "m4-excel-1",
+   "titre": "Le fichier arrive en désordre",
+   "couleur": "rouge",
+   "gommette": "colis",
+   "resume": "Ouvrir un export illisible, séparer les colonnes, corriger les nombres et les noms.",
+   "etapes": [
+    {
+     "id": "m4-excel-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4-excel-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Une remise et une échéance",
+     "consigne": "Prix HT total en E2, remise en D2, date de facture en C2. Écrivez le net après remise, puis l’échéance à 30 jours.",
+     "reponse": "=E2*(1-D2), puis =C2+30. Pour le retard : =AUJOURDHUI() moins l’échéance."
+    },
+    {
+     "id": "m4-excel-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "D’où viennent ces fichiers ?",
+     "texte": [
+      "Jusqu’ici, vos tableaux étaient propres. En entreprise, on part souvent d’un [[export|un fichier que l’on sort d’un logiciel pour travailler ailleurs]] : le logiciel de gestion, la boutique en ligne ou un transporteur vous donne un fichier **.csv**. C’est un simple texte. Les colonnes y sont séparées par un signe, en France presque toujours un point-virgule.",
+      "> CMD-1332;Casa Verde;Verveine-menthe;60 boîtes;4,00",
+      "Selon la façon de l’ouvrir, Excel range tout au bon endroit, ou met tout dans la colonne A. Ce n’est pas grave : l’outil **Convertir** sépare le texte en colonnes.",
+      "## Ce que l’on répare avec Excel",
+      "- **Tout est dans une colonne** : Convertir, avec le bon séparateur.\n- **« 60 boîtes » au lieu de 60** : Rechercher et remplacer, sur toute la feuille.\n- **Une ligne répétée** : Supprimer les doublons.\n- **« Casa Verde  » avec un espace, « FERRER » en majuscules** : les fonctions SUPPRESPACE et NOMPROPRE.\n- **Un prénom et un nom à réunir** : le signe **&** colle deux textes.",
+      "## Deux habitudes de professionnelle",
+      "==On garde toujours le fichier d’origine==, et on travaille sur une copie. Et quand une colonne de formules remplace l’ancienne, on **colle les valeurs** : le résultat reste, la formule disparaît.",
+      "Premier exercice : les colonnes et les nombres. Deuxième exercice : les noms."
+     ]
+    },
+    {
+     "id": "m4-excel-1d",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "Dans quel ordre nettoyer ?",
+     "consigne": "Le fichier vient d’arriver. Remettez les étapes dans l’ordre.",
+     "items": [
+      "Enregistrer une copie du fichier reçu",
+      "Séparer le texte en colonnes",
+      "Corriger les quantités et les noms",
+      "Supprimer les lignes répétées",
+      "Calculer le total"
+     ],
+     "e": "On corrige avant de chercher les doublons : deux lignes identiques, mais écrites différemment, ne seraient pas reconnues. Et on calcule seulement à la fin."
+    },
+    {
+     "id": "m4-excel-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-nettoyer",
+     "titre": "Remettre l’export en ordre",
+     "consigne": "Voici un export d’avril, tel qu’il sort du logiciel. Claire attend un total. Avant de calculer, il faut en faire un vrai tableau."
+    },
+    {
+     "id": "m4-excel-1f",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-textes",
+     "titre": "Des noms propres et complets",
+     "consigne": "Brumelle prépare des invitations. La liste des contacts a été saisie par plusieurs personnes : espaces en trop, majuscules, prénom et nom séparés. Vous préparez une colonne prête à envoyer."
+    },
+    {
+     "id": "m4-excel-1g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Réparé, vraiment ?",
+     "q": [
+      {
+       "q": "Vous supprimez les doublons en ne cochant que la colonne Commande. Quel est le risque ?",
+       "o": [
+        "Perdre une commande de deux produits",
+        "Garder toutes les lignes répétées",
+        "Effacer les titres du tableau"
+       ],
+       "e": "Une commande peut occuper deux lignes, avec deux produits. Seule une ligne identique partout est un doublon."
+      },
+      {
+       "q": "Pourquoi coller les valeurs avant de supprimer la colonne d’origine ?",
+       "o": [
+        "La formule en a encore besoin",
+        "Excel refuse de supprimer une colonne",
+        "Les valeurs prennent moins de place"
+       ],
+       "e": "Si vous supprimez la colonne lue par la formule, elle affiche #REF!. Avec les valeurs, plus de dépendance."
+      },
+      {
+       "q": "Avec =A2&B2, vous obtenez « LuciaFerrer ». Que faut-il écrire ?",
+       "o": [
+        "Un espace entre guillemets, entre deux &",
+        "Un espace seul, sans guillemets, entre deux &",
+        "Le signe + à la place du signe &"
+       ],
+       "e": "=A2&\" \"&B2. L’espace est un texte : il se met entre guillemets. Le signe + additionne des nombres, il ne colle pas des textes."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-1z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "On copie, on sépare, on corrige, on dédoublonne, puis on calcule.",
+      "SUPPRESPACE nettoie, NOMPROPRE met les majuscules, & assemble.",
+      "Coller les valeurs : le résultat reste, sans la formule."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m4s1",
-   "jour": "Lundi",
    "titre": "Le fichier qui ment",
    "couleur": "vert",
    "gommette": "crayon",
@@ -29,12 +146,12 @@
      "type": "info",
      "titre": "Avant de calculer, on nettoie",
      "texte": [
-      "Un export d’ERP ressemble à un tableau propre. Il ne l’est presque jamais : plusieurs personnes ont saisi les données, chacune à sa façon. ==Une formule juste sur des données fausses donne un résultat faux, sans message d’erreur.==",
-      "## Quatre pièges, quatre réflexes",
-      "- **Le nombre qui est du texte.** « 30 boîtes » dans une cellule, et SOMME l’ignore en silence. Une cellule ne contient que le nombre ; l’unité va dans le titre de colonne.\n- **Le même client, trois orthographes.** Pour vous, « Epicerie Lutz » et « Épicerie Lutz » sont une seule cliente. Pour le tableur, ce sont deux.\n- **L’espace invisible** à la fin d’un nom. SUPPRESPACE l’enlève.\n- **Le doublon.** Toute la ligne est répétée. Mais un même numéro avec deux produits différents, c’est ==une commande de deux lignes==, pas un doublon.",
+      "Vous venez de nettoyer un fichier dans Excel. Le fichier d’aujourd’hui est plus long, et personne ne vous dira où sont les erreurs. ==Une formule juste sur des données fausses donne un résultat faux, sans message d’erreur.==",
+      "## Le piège du doublon",
+      "Deux lignes entièrement identiques : c’est un doublon. Mais un même numéro avec deux produits différents, c’est ==une commande de deux lignes==. On la garde.",
       "## L’ordre de travail",
-      "Gardez l’original intact et travaillez sur une copie. Corrigez les textes et les nombres, puis cherchez les doublons : deux lignes identiques écrites différemment ne se voient qu’après. Notez chaque correction : quelqu’un vous demandera pourquoi votre total a changé.",
-      "> Dans un tableur, un nombre se place à droite de la cellule et un texte à gauche, si personne n’a modifié l’alignement. Un « nombre » collé à gauche est suspect."
+      "Gardez l’original intact et travaillez sur une copie. Corrigez les textes et les nombres (SUPPRESPACE enlève les espaces invisibles), puis cherchez les doublons : deux lignes identiques écrites différemment ne se voient qu’après. Notez chaque correction : quelqu’un vous demandera pourquoi votre total a changé.",
+      "> Un nombre se place à droite de la cellule et un texte à gauche, si personne n’a modifié l’alignement. Un « nombre » collé à gauche est suspect, et SOMME l’ignore en silence."
      ]
     },
     {
@@ -544,8 +661,155 @@
    ]
   },
   {
+   "id": "m4-excel-2",
+   "titre": "La formule qui glisse",
+   "couleur": "jaune",
+   "gommette": "fleur",
+   "resume": "Comprendre pourquoi une formule juste devient fausse quand on la recopie, et la bloquer.",
+   "etapes": [
+    {
+     "id": "m4-excel-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4-excel-2b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Que fait la recopie ?",
+     "consigne": "En F2, il y a =D2*E2. Vous la recopiez jusqu’en F10. Que contient F6, et pourquoi est-ce pratique ?",
+     "reponse": "=D6*E6. Excel décale les adresses de quatre lignes. Chaque ligne calcule avec ses propres cellules."
+    },
+    {
+     "id": "m4-excel-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Quand le décalage devient un problème",
+     "texte": [
+      "Vous recopiez des formules depuis le début, et Excel décale les adresses. Jusqu’ici, c’était parfait : chaque commande avait sa quantité et son prix.",
+      "Maintenant, Claire prépare une hausse de tarif. Le taux, 4 %, est écrit ==une seule fois==, dans une cellule à part. C’est une bonne idée : si elle préfère 5 %, on ne change qu’une case. Mais quand vous recopiez la formule, Excel décale **aussi** cette adresse. À la deuxième ligne, il cherche le taux une case plus bas. Elle est vide.",
+      "## Une cellule vide vaut zéro",
+      "Et c’est le plus gênant : aucun message d’erreur. Les prix s’affichent, ils sont seulement faux.",
+      "> Ligne 2 : 4,50 € plus 4 % = 4,68 €. Juste.\n> Ligne 3 : 4,00 € plus « rien » = 4,00 €. Faux, mais très crédible.",
+      "## Dire à Excel « ne bouge pas »",
+      "On ajoute des **dollars** à l’adresse : $E$2. Ils n’ont aucun rapport avec l’argent, ils veulent dire « bloqué ». La touche **F4** les écrit pour vous.",
+      "## La question à se poser",
+      "Avant de recopier, pour chaque adresse : « Sur la ligne suivante, est-ce que je veux la case d’en dessous, ou toujours la même ? » Toujours la même : dollars.",
+      "On va d’abord provoquer l’erreur, pour la reconnaître, puis la réparer."
+     ]
+    },
+    {
+     "id": "m4-excel-2d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Faut-il la bloquer ?",
+     "consigne": "Vous allez recopier une formule vers le bas. Que doit faire chaque adresse ?",
+     "cats": [
+      "Doit suivre la ligne",
+      "Doit rester bloquée"
+     ],
+     "items": [
+      {
+       "t": "La quantité de chaque commande",
+       "c": 0,
+       "e": "Chaque ligne a sa quantité."
+      },
+      {
+       "t": "Le taux de TVA écrit dans une seule cellule",
+       "c": 1,
+       "e": "Toutes les lignes utilisent la même case."
+      },
+      {
+       "t": "Le prix de chaque produit, dans la colonne voisine",
+       "c": 0,
+       "e": "Le prix change à chaque ligne."
+      },
+      {
+       "t": "Le total des ventes, pour calculer des parts",
+       "c": 1,
+       "e": "Chaque client est divisé par le même total."
+      },
+      {
+       "t": "La date de facture de chaque ligne",
+       "c": 0,
+       "e": "Chaque facture a sa date."
+      },
+      {
+       "t": "Le tarif complet, dans lequel on cherche un prix",
+       "c": 1,
+       "e": "Le tableau de référence ne doit pas se déplacer."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-2e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-dollar",
+     "titre": "Une hausse de 4 %",
+     "consigne": "Claire veut voir le nouveau tarif avant de décider. Vous calculez les six prix, vous constatez l’erreur, puis vous la corrigez avec F4. Vous découvrirez aussi ARRONDI, parce qu’un client ne paie pas 5,408 €."
+    },
+    {
+     "id": "m4-excel-2f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Relire une formule recopiée",
+     "q": [
+      {
+       "q": "En C2, =B2/B8 donne une part correcte. En C3, vous lisez #DIV/0!. Pourquoi ?",
+       "o": [
+        "La formule divise par B9, qui est vide",
+        "Le client de la ligne 3 n’a rien acheté",
+        "La colonne C n’est pas en pourcentage"
+       ],
+       "e": "Le total s’est décalé d’une ligne. Une cellule vide vaut zéro, et l’on ne peut pas diviser par zéro. Il faut $B$8."
+      },
+      {
+       "q": "Comment vérifier rapidement une colonne recopiée ?",
+       "o": [
+        "Lire la formule de la dernière ligne",
+        "Recopier la colonne une deuxième fois",
+        "Changer le format de la colonne"
+       ],
+       "e": "Si la dernière formule regarde les bonnes cellules, les autres aussi. C’est un contrôle de dix secondes."
+      },
+      {
+       "q": "Pourquoi écrire le taux dans une cellule plutôt que dans la formule ?",
+       "o": [
+        "On le voit, et on le change une seule fois",
+        "Excel calcule plus vite",
+        "Une formule ne peut pas contenir de %"
+       ],
+       "e": "Un taux caché dans cinquante formules est invisible pour vos collègues, et long à corriger."
+      },
+      {
+       "q": "Le prix affiché est 5,41 €, mais la cellule contient 5,408. Quel est le risque ?",
+       "o": [
+        "Le total ne correspond pas aux prix affichés",
+        "Excel refuse d’additionner la colonne",
+        "Le client paie trois décimales"
+       ],
+       "e": "Le format cache les décimales, il ne les supprime pas. ARRONDI, lui, change la valeur."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-2z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "À la recopie, une adresse se décale ; avec des dollars, elle reste.",
+      "Une adresse décalée donne souvent un résultat faux, sans message.",
+      "Je lis toujours la formule de la dernière ligne."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m4s2",
-   "jour": "Mardi",
    "titre": "Le dollar qui change tout",
    "couleur": "bleu",
    "gommette": "soleil",
@@ -561,16 +825,12 @@
      "id": "m4s2b",
      "phase": "lecon",
      "type": "info",
-     "titre": "Relative ou absolue ?",
+     "titre": "Le dollar, et trois pièges du tri",
      "texte": [
-      "Quand vous recopiez une formule vers le bas, le tableur décale les cellules : =F2*G2 devient =F3*G3. C’est une **référence relative**, et c’est ce qu’on veut presque toujours.",
-      "Mais si votre taux de hausse est dans une seule cellule, J1, il ne doit pas bouger. Sinon, la deuxième ligne cherche J2, qui est vide, et une cellule vide vaut zéro.",
-      "## Le dollar bloque",
-      "- **J1** : la colonne et la ligne se décalent.\n- **$J$1** : rien ne bouge. C’est la **référence absolue**.\n- **J$1** : seule la ligne est bloquée. Utile dans un tableau à deux entrées.",
+      "À retenir de votre tutoriel : **J1** se décale quand on recopie, **$J$1** ne bouge jamais. **J$1** bloque seulement la ligne, ce qui sert dans un tableau à deux entrées.",
       "> =G2*(1+$J$1), recopiée jusqu’en bas, applique le même taux à chaque prix. Claire hésite entre 3 % et 5 % ? Vous changez une seule cellule.",
-      "## Trier et filtrer",
-      "**Filtrer** cache des lignes. **Trier** change leur ordre. Avant de trier, sélectionnez ==tout le tableau== : si vous triez une seule colonne, les prix changent de ligne et plus rien ne correspond. Et après un filtre, SOMME continue d’additionner les lignes cachées. SOUS.TOTAL(109;…), lui, ne compte que ce qui est visible.",
-      "Trier du plus grand au plus petit sert aussi de contrôle : les valeurs absurdes montent en haut."
+      "## Trier et filtrer sans casser le tableau",
+      "- **Triez tout le tableau.** Si vous triez une seule colonne, les prix changent de ligne et plus rien ne correspond.\n- **Après un filtre, SOMME additionne aussi les lignes cachées.** SOUS.TOTAL(109;…), lui, ne compte que ce qui est visible.\n- **Trier sert aussi à contrôler.** Du plus grand au plus petit, les valeurs absurdes montent en haut."
      ]
     },
     {
@@ -1196,7 +1456,9 @@
        "v": "0"
       }
      ],
-     "e": "Té y Más, Herboristería Sol, La Hoja et Tienda Lola. Trois critères reliés par « et » : chaque filtre réduit la liste. Le nombre de jours depuis le dernier achat n’était pas demandé : on n’ajoute pas un critère parce que la colonne existe."
+     "e": "Té y Más, Herboristería Sol, La Hoja et Tienda Lola. Trois critères reliés par « et » : chaque filtre réduit la liste. Le nombre de jours depuis le dernier achat n’était pas demandé : on n’ajoute pas un critère parce que la colonne existe.",
+     "outil": "excel",
+     "contexte": "Une hausse de prix se prépare, et Karim veut parler lui-même à certains clients avant la lettre officielle. Claire et lui se sont partagé la liste, il ne faut donc pas se tromper de clients. Vous connaissez les filtres : traduisez sa demande en conditions, une par colonne. « Au moins 3 » inclut 3."
     },
     {
      "id": "m4s2f",
@@ -1242,7 +1504,8 @@
        ],
        "e": "Un tableau utile est un tableau que l’autre peut utiliser sans vous."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m4s2g",
@@ -1258,8 +1521,287 @@
    ]
   },
   {
+   "id": "m4-excel-3",
+   "titre": "Si… alors… sinon",
+   "couleur": "orange",
+   "gommette": "theiere",
+   "resume": "Apprendre à Excel une règle de la maison avec la fonction SI.",
+   "etapes": [
+    {
+     "id": "m4-excel-3a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4-excel-3b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Le dollar, en une phrase",
+     "consigne": "Expliquez à Karim, en une ou deux phrases, pourquoi vous écrivez $E$2 et non E2 dans votre formule.",
+     "reponse": "Par exemple : « Le taux est dans une seule case. Sans les dollars, Excel la décale quand je recopie la formule, et il lit une case vide. »"
+    },
+    {
+     "id": "m4-excel-3c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une règle que vous appliquez déjà",
+     "texte": [
+      "« Dès 50 boîtes, la livraison est offerte ; sinon, 12 €. » Vous appliquez cette règle depuis longtemps, commande après commande. Sur trente lignes, on se fatigue, on se trompe. La fonction **SI** la fait appliquer par Excel.",
+      "## Trois parties, toujours dans cet ordre",
+      "- **Un test** : une question à laquelle on répond par oui ou non.\n- **Si c’est vrai**, ce que l’on écrit.\n- **Si c’est faux**, ce que l’on écrit.",
+      "> =SI(G2>=50;0;12)\n> « Si G2 vaut 50 ou plus, écris 0, sinon écris 12. »",
+      "Les parties sont séparées par des **points-virgules**. ==Dites votre règle en français avant de l’écrire== : la formule suit exactement la phrase.",
+      "## Les signes du test",
+      "- **=** égal, **<>** différent, **>** et **<** ;\n- **>=** supérieur ou égal, **<=** inférieur ou égal.\n- Un texte se met entre guillemets : \"Payée\". Une cellule vide s’écrit \"\".",
+      "## Quand il y a trois cas",
+      "Une commande peut être à l’heure, en retard, ou pas encore livrée. Un seul SI ne donne que deux réponses. On place donc un deuxième SI dans la partie « sinon » du premier : d’abord on écarte un cas, ensuite on pose une nouvelle question.",
+      "On commence avec deux cas. Le troisième viendra à la fin de l’exercice."
+     ]
+    },
+    {
+     "id": "m4-excel-3d",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Dire la règle",
+     "intro": "Pas de formule à écrire : vérifiez seulement que vous lisez bien.",
+     "q": [
+      {
+       "q": "=SI(D2=\"Payée\";\"Rien\";\"Relancer\"). La facture est « À payer ». Qu’écrit Excel ?",
+       "o": [
+        "Relancer",
+        "Rien",
+        "À payer"
+       ],
+       "e": "Le test est faux : D2 n’est pas « Payée ». Excel prend la troisième partie."
+      },
+      {
+       "q": "« Remise à partir de 100 boîtes. » Quel est le bon test ?",
+       "o": [
+        "G2>=100",
+        "G2>100",
+        "G2=100"
+       ],
+       "e": "« À partir de » inclut 100. Avec >, le client qui commande 100 boîtes perd sa remise."
+      },
+      {
+       "q": "Dans =SI(G2>=50;0;12), que veut dire le 12 ?",
+       "o": [
+        "Le port quand il y a moins de 50 boîtes",
+        "Le nombre maximum de boîtes",
+        "La ligne où s’arrête la formule"
+       ],
+       "e": "Troisième partie : ce que l’on écrit quand le test est faux."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-3e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-si",
+     "titre": "Port et statut des livraisons",
+     "consigne": "Inès suit douze livraisons à la main : port offert ou non, à l’heure ou en retard. Vous écrivez les deux règles une fois, et la feuille se remplit. Deux commandes ne sont pas encore livrées : il faudra y penser."
+    },
+    {
+     "id": "m4-excel-3f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Les cas que l’on oublie",
+     "q": [
+      {
+       "q": "=SI(F2>E2;\"En retard\";\"À l’heure\"). F2, la date de livraison, est vide. Qu’affiche Excel ?",
+       "o": [
+        "À l’heure",
+        "En retard",
+        "Un message d’erreur"
+       ],
+       "e": "Une cellule vide vaut zéro, et zéro n’est pas plus grand que la date promise. La commande n’est pas livrée, mais le tableau dit « À l’heure »."
+      },
+      {
+       "q": "Pour trois cas, pourquoi tester d’abord la cellule vide ?",
+       "o": [
+        "Le test suivant donnerait une réponse trompeuse",
+        "Excel lit les tests de droite à gauche",
+        "Les cellules vides ralentissent le calcul"
+       ],
+       "e": "Excel s’arrête au premier test vrai. On écarte donc en premier le cas qui fausserait les autres."
+      },
+      {
+       "q": "Vous écrivez =SI(D2=Payée;\"Rien\";\"Relancer\") et vous obtenez #NOM?. Que manque-t-il ?",
+       "o": [
+        "Des guillemets autour de Payée",
+        "Une troisième partie",
+        "Un dollar devant D2"
+       ],
+       "e": "Sans guillemets, Excel cherche une fonction ou un nom appelé Payée."
+      },
+      {
+       "q": "Comment contrôler une colonne SI avant de l’envoyer ?",
+       "o": [
+        "Je vérifie une ligne de chaque cas, et 50 pile",
+        "Je relis seulement la première ligne",
+        "Je compte le nombre de points-virgules"
+       ],
+       "e": "Un exemple par cas, plus la valeur limite : c’est là que se trouvent presque toutes les erreurs."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-3z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "SI : un test, la réponse si vrai, la réponse si faux.",
+      "On dit la règle en français avant d’écrire la formule.",
+      "On contrôle un exemple de chaque cas, et la valeur limite."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4-excel-4",
+   "titre": "Combien, et pour combien ?",
+   "couleur": "bleu",
+   "gommette": "cible",
+   "resume": "Répondre à « combien ? » et « quel montant ? » avec NB.SI et SOMME.SI.",
+   "etapes": [
+    {
+     "id": "m4-excel-4a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4-excel-4b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Écrire une règle",
+     "consigne": "« Au-delà de 30 jours de retard, écris Relancer, sinon Attendre. » Le retard est en C2. Écrivez la formule.",
+     "reponse": "=SI(C2>30;\"Relancer\";\"Attendre\"). « Au-delà de 30 » n’inclut pas 30 : on utilise >, et non >=."
+    },
+    {
+     "id": "m4-excel-4c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "De la ligne au résumé",
+     "texte": [
+      "Avec SI, chaque ligne a maintenant un statut. Mais Claire ne lit pas les lignes. Elle demande : « **Combien** de retards ? » ou « **Pour quel montant** ? » Elle attend un seul chiffre.",
+      "## Deux questions, deux fonctions",
+      "- **NB.SI** compte les cellules qui remplissent une condition.\n- **SOMME.SI** additionne des montants, seulement pour les lignes qui remplissent la condition.",
+      "> « Combien de commandes en retard ? » : =NB.SI(J2:J13;\"En retard\")\n> « Pour quel montant ? » : =SOMME.SI(J2:J13;\"En retard\";H2:H13)",
+      "## Lire dans l’ordre",
+      "NB.SI : **où** je cherche, **quoi**. SOMME.SI ajoute une troisième partie : **ce que j’additionne**. Les deux plages doivent commencer et finir aux mêmes lignes.",
+      "## Le critère",
+      "- Un texte est entre guillemets, écrit exactement comme dans la colonne.\n- Une comparaison aussi, signe compris : ==\">=50\"==.\n- Plusieurs conditions à la fois : les versions en **.ENS**, comme NB.SI.ENS.",
+      "Pourquoi ne pas filtrer et lire en bas de l’écran ? Pour une question unique, c’est très bien. Pour un suivi, la formule reste dans la feuille et se met à jour toute seule."
+     ]
+    },
+    {
+     "id": "m4-excel-4d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Compter ou additionner ?",
+     "consigne": "Lisez la question. Quelle fonction répond ?",
+     "cats": [
+      "NB.SI",
+      "SOMME.SI",
+      "Une simple SOMME"
+     ],
+     "items": [
+      {
+       "t": "« Combien de factures sont payées ? »",
+       "c": 0,
+       "e": "On compte des lignes."
+      },
+      {
+       "t": "« Combien nous doit l’Hôtel du Parc ? »",
+       "c": 1,
+       "e": "Un montant, pour un seul client."
+      },
+      {
+       "t": "« Combien de boîtes avons-nous vendues en tout ? »",
+       "c": 2,
+       "e": "Aucune condition : tout s’additionne."
+      },
+      {
+       "t": "« Quel chiffre d’affaires en Espagne ? »",
+       "c": 1,
+       "e": "On additionne des montants, à condition que le pays soit l’Espagne."
+      },
+      {
+       "t": "« Combien de clients ont commandé 50 boîtes ou plus ? »",
+       "c": 0,
+       "e": "On compte des lignes, avec une comparaison comme critère."
+      },
+      {
+       "t": "« Combien de boîtes sont parties chez Casa Verde ? »",
+       "c": 1,
+       "e": "Attention : « combien » ne suffit pas. On additionne des quantités."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-4e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-compter",
+     "titre": "Les questions de Claire",
+     "consigne": "Le suivi des livraisons est rempli : le port et le statut sont calculés. À droite, Claire a écrit ses questions. Vous y répondez avec une formule par question."
+    },
+    {
+     "id": "m4-excel-4f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Le résultat est-il crédible ?",
+     "q": [
+      {
+       "q": "=NB.SI(D2:D13;\"Rapidis\") affiche 0, alors que vous voyez trois Rapidis. Que vérifiez-vous d’abord ?",
+       "o": [
+        "Un espace ou une faute dans le nom",
+        "Le format de la cellule du résultat",
+        "Le nombre de lignes de la feuille"
+       ],
+       "e": "Pour Excel, « Rapidis » et « Rapidis  » sont deux textes. SUPPRESPACE peut aider."
+      },
+      {
+       "q": "SOMME.SI(C2:C29;\"France\";H2:H20). Quel est le problème ?",
+       "o": [
+        "Les deux plages n’ont pas la même hauteur",
+        "« France » ne doit pas avoir de guillemets",
+        "La colonne à additionner doit être en premier"
+       ],
+       "e": "Les plages doivent couvrir les mêmes lignes, sinon le résultat peut être incomplet."
+      },
+      {
+       "q": "Retards : 5. Commandes à l’heure : 5. En attente : 2. La liste contient 12 lignes. Que concluez-vous ?",
+       "o": [
+        "Mes trois comptes couvrent toute la liste",
+        "Il manque deux commandes",
+        "Un retard est compté deux fois"
+       ],
+       "e": "5 + 5 + 2 = 12. Vérifier que les cas s’additionnent est un excellent contrôle."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-4z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "NB.SI compte des lignes ; SOMME.SI additionne des montants.",
+      "Où chercher, quoi, puis ce que l’on additionne.",
+      "La somme des cas doit retrouver le total."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m4s3",
-   "jour": "Mercredi",
    "titre": "Compter sous condition",
    "couleur": "vert",
    "gommette": "colis",
@@ -1282,11 +1824,9 @@
      "id": "m4s3c",
      "phase": "lecon",
      "type": "info",
-     "titre": "Trois fonctions, une même logique",
+     "titre": "SI, NB.SI, SOMME.SI : les détails qui bloquent",
      "texte": [
-      "Trois fonctions répondent à la plupart des questions de Claire. Elles commencent toutes par un test.",
-      "- **SI** décide, ligne par ligne : =SI(G2>=50;0;12) écrit 0 € de port dès 50 boîtes, sinon 12 €.\n- **NB.SI** compte les lignes : =NB.SI(C2:C29;\"Espagne\").\n- **SOMME.SI** additionne : =SOMME.SI(C2:C29;\"Espagne\";H2:H29). D’abord où chercher, puis quoi, enfin ce qu’on additionne.",
-      "## Quatre détails qui bloquent",
+      "Vous connaissez les trois fonctions : **SI** décide, **NB.SI** compte, **SOMME.SI** additionne. Voici ce qui les fait échouer au travail.",
       "- Un **texte** se met entre guillemets droits, un nombre non.\n- Un **critère de comparaison** aussi : =NB.SI(G2:G29;\">=50\").\n- Majuscule ou minuscule, peu importe. Mais un espace en trop, et la ligne n’est pas comptée.\n- En français, on sépare par des **points-virgules**. Si votre feuille Google Sheets est réglée sur un autre pays, elle peut attendre des virgules.",
       "## Penser à la cellule vide",
       "Une commande pas encore livrée n’a pas de date de livraison. ==« Pas en retard » ne veut pas dire « à l’heure ».== Il faut trois cas, donc deux SI :",
@@ -1343,7 +1883,9 @@
        ],
        "e": "50 compris : c’est la règle de la maison."
       }
-     ]
+     ],
+     "outil": "excel",
+     "contexte": "Claire a une réunion avec le transporteur dans l’heure. Elle attend quelques chiffres fiables, et une colonne que l’équipe pourra lire sans calculer. Vous avez appris SI, puis NB.SI et SOMME.SI sur une petite liste : ici, elle a 28 lignes, mais les formules sont les mêmes. Avant d’écrire, demandez-vous pour chaque question si l’on compte des lignes ou si l’on additionne des montants."
     },
     {
      "id": "m4s3e",
@@ -1774,7 +2316,6 @@
   },
   {
    "id": "m4s4",
-   "jour": "Jeudi",
    "titre": "Pour cent, mais de quoi ?",
    "couleur": "rose",
    "gommette": "feuille",
@@ -2180,7 +2721,6 @@
   },
   {
    "id": "m4s5",
-   "jour": "Vendredi",
    "titre": "Le désaccord avec Paul",
    "couleur": "jaune",
    "gommette": "tasse",
@@ -2207,7 +2747,7 @@
      "texte": [
       "Pour un poste d’assistante commerciale, beaucoup d’employeurs font passer un petit test : 15 à 30 minutes, un fichier, quelques questions. Ils demandent rarement des prouesses. ==Ils regardent comment vous travaillez.==",
       "## Ce qui revient souvent",
-      "- nettoyer et trier une liste, repérer un doublon ;\n- SOMME, MOYENNE, SI, NB.SI, SOMME.SI ;\n- une recherche entre deux tableaux et un tableau croisé dynamique : c’est votre programme de la semaine prochaine.",
+      "- nettoyer et trier une liste, repérer un doublon ;\n- SOMME, MOYENNE, SI, NB.SI, SOMME.SI ;\n- une recherche entre deux tableaux et un tableau croisé dynamique : c’est votre programme des prochaines séances.",
       "## Pendant le test",
       "- Lisez **toutes** les questions avant de commencer.\n- Gardez une copie du fichier de départ.\n- Bloquée plus de trois minutes ? Passez, puis revenez.\n- Écrivez vos hypothèses : « J’ai compté les commandes annulées à part. »",
       "## « Quel est votre niveau d’Excel ? »",
@@ -2348,8 +2888,127 @@
    ]
   },
   {
+   "id": "m4-excel-5",
+   "titre": "Relier deux tableaux",
+   "couleur": "vert",
+   "gommette": "soleil",
+   "resume": "Aller chercher automatiquement un prix dans le tarif, à partir d’un code.",
+   "etapes": [
+    {
+     "id": "m4-excel-5a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4-excel-5b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Compter sous condition",
+     "consigne": "Pays en C2:C29, montants en H2:H29. Écrivez la formule qui donne le nombre de commandes espagnoles, puis celle qui donne leur montant.",
+     "reponse": "=NB.SI(C2:C29;\"Espagne\"), puis =SOMME.SI(C2:C29;\"Espagne\";H2:H29)."
+    },
+    {
+     "id": "m4-excel-5c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Vous le faites déjà avec vos yeux",
+     "texte": [
+      "Une commande arrive : code **TV020**, 40 boîtes. Pour connaître le prix, vous ouvrez le tarif, vous descendez la première colonne jusqu’à TV020, puis vous suivez la ligne vers la droite jusqu’au prix. C’est exactement ce que fait **RECHERCHEV**, « recherche verticale ».",
+      "## Pourquoi des codes ?",
+      "Un nom s’écrit de dix façons : « Tisane Vosges », « tisane des vosges »… Un [[code article|une référence unique donnée à chaque produit]] est unique. Le même code figure dans les commandes, le tarif, le stock : il relie les tableaux entre eux.",
+      "## Quatre informations à donner",
+      "- **Ce que je cherche** : le code de la commande.\n- **Où** : le tarif, avec les codes dans la première colonne.\n- **Quelle colonne je veux** : la 3e, celle du prix.\n- **FAUX** : je veux ce code exactement.",
+      "> =RECHERCHEV(C2;$H$2:$J$8;3;FAUX)\n> « Cherche C2 dans le tarif, et rapporte ce qu’il y a dans sa troisième colonne. »",
+      "Le tarif est le même pour toutes les lignes : il est donc bloqué avec des dollars, comme le taux dans la séance sur F4.",
+      "## Si le code n’existe pas",
+      "Excel répond **#N/A** : « je n’ai pas trouvé ». ==C’est une bonne nouvelle : il vous prévient avant le client.==",
+      "Vous verrez aussi RECHERCHEX, plus récente et plus simple. Beaucoup d’entreprises utilisent encore RECHERCHEV : il faut reconnaître les deux."
+     ]
+    },
+    {
+     "id": "m4-excel-5d",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "Avec vos yeux d’abord",
+     "consigne": "Vous cherchez le prix de TV020 dans un tarif imprimé. Remettez vos gestes dans l’ordre : ce sont ceux de RECHERCHEV.",
+     "items": [
+      "Je lis le code dans la commande",
+      "J’ouvre le tarif",
+      "Je descends la première colonne jusqu’à ce code exact",
+      "Je suis la ligne jusqu’à la colonne du prix",
+      "Je reporte le prix dans la commande"
+     ],
+     "e": "Le code cherché, le tableau, la première colonne, le numéro de la colonne à rapporter : chaque geste correspond à une partie de la formule."
+    },
+    {
+     "id": "m4-excel-5e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-recherche",
+     "titre": "Le prix de huit commandes",
+     "consigne": "Huit commandes sont arrivées avec un code, mais sans prix. Le tarif est dans la même feuille, à droite. Vous construisez la formule partie par partie, puis vous la recopiez."
+    },
+    {
+     "id": "m4-excel-5f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Peut-on faire confiance au prix ?",
+     "q": [
+      {
+       "q": "Vous oubliez FAUX et le code NC250 n’existe pas. Que peut faire Excel ?",
+       "o": [
+        "Donner le prix d’un code voisin",
+        "Afficher zéro dans la cellule",
+        "Demander quel prix choisir"
+       ],
+       "e": "Il accepte une valeur approchante, sans prévenir. C’est l’erreur la plus dangereuse, car le résultat semble normal."
+      },
+      {
+       "q": "Le tarif contient, dans l’ordre : Désignation, Code, Prix. RECHERCHEV sur le code ne marche pas. Pourquoi ?",
+       "o": [
+        "Le code n’est pas dans la première colonne",
+        "Le tarif doit être trié par prix",
+        "Le prix doit être placé au milieu"
+       ],
+       "e": "RECHERCHEV cherche toujours dans la première colonne de la plage. RECHERCHEX n’a pas cette limite."
+      },
+      {
+       "q": "Un produit affiche #N/A. Que faites-vous ?",
+       "o": [
+        "Je demande à Karim ce que le client voulait",
+        "Je mets 0 pour que le total s’affiche",
+        "Je prends le prix du produit au-dessus"
+       ],
+       "e": "Le code est faux ou nouveau. Avec 0, la commande partirait gratuitement et personne ne le verrait."
+      },
+      {
+       "q": "Les premiers prix sont justes, les derniers affichent #N/A. Quelle est la cause la plus probable ?",
+       "o": [
+        "Le tarif n’est pas bloqué par des dollars",
+        "Les derniers clients sont nouveaux",
+        "Les dernières quantités sont trop petites"
+       ],
+       "e": "À chaque ligne, la plage descend d’une case. Au bout de quelques lignes, le tarif n’est plus dedans."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-5z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Le code relie les tableaux ; on ne recopie pas les prix à la main.",
+      "Quoi, où (avec des dollars), quelle colonne, FAUX.",
+      "#N/A est une question à poser, pas une case à cacher."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m4s6",
-   "jour": "Lundi",
    "titre": "Aller chercher le bon prix",
    "couleur": "bleu",
    "gommette": "citron",
@@ -2373,13 +3032,10 @@
      "id": "m4s6c",
      "phase": "lecon",
      "type": "info",
-     "titre": "Un code, deux tableaux",
+     "titre": "RECHERCHEV, et sa cousine plus récente",
      "texte": [
-      "Dans une liste de commandes, il y a souvent un code produit mais pas de prix. Le prix est dans le tarif. Recopier à la main 200 prix, c’est 200 occasions de se tromper. Une fonction va les chercher.",
-      "## RECHERCHEV, la plus répandue",
-      "=RECHERCHEV(C2;$F$2:$H$8;3;FAUX)",
-      "- **C2** : le code que je cherche.\n- **$F$2:$H$8** : le tarif, bloqué par des dollars. Le code doit être dans sa ==première colonne==.\n- **3** : je veux la troisième colonne de cette plage, le prix.\n- **FAUX** : le code exact, ou rien.",
-      "Si vous oubliez FAUX, la fonction accepte une valeur approchante. ==Elle donne alors un prix faux, sans aucune alerte.== C’est l’erreur la plus chère de la semaine.",
+      "Vous avez déjà relié deux tableaux. Rappel : =RECHERCHEV(C2;$F$2:$H$8;3;FAUX) cherche le code de C2 dans la ==première colonne== du tarif et rapporte la troisième.",
+      "Si vous oubliez FAUX, la fonction accepte une valeur approchante. ==Elle donne alors un prix faux, sans aucune alerte.== C’est l’erreur la plus chère de toutes.",
       "## RECHERCHEX, la plus récente",
       "=RECHERCHEX(C2;$F$2:$F$8;$H$2:$H$8;\"Code inconnu\")",
       "Où chercher, quoi rapporter, et quoi écrire si rien n’est trouvé. Elle est exacte par défaut et peut chercher vers la gauche. Elle existe dans Excel pour le web et dans Google Sheets, mais pas dans Excel 2016 ni 2019. En entreprise, il faut donc savoir lire les deux.",
@@ -2438,7 +3094,9 @@
        ],
        "e": "Deux corrections : des dollars autour du tarif, et FAUX à la fin."
       }
-     ]
+     ],
+     "outil": "excel",
+     "contexte": "Karim a récupéré le fichier d’un ancien collègue et l’utilise pour annoncer des prix à ses clients. Certains sont absents, un autre est faux, et il ne s’en est pas rendu compte tout de suite. Vous connaissez la recherche dans un tarif, les dollars et FAUX : vous savez donc déjà ce qu’il faut vérifier. Comparez la formule de la première ligne avec celle de la dernière."
     },
     {
      "id": "m4s6e",
@@ -2808,7 +3466,8 @@
        ],
        "e": "« Dans les deux cas » : elle veut une réponse même si rien n’est décidé. Une heure vaut mieux que « dès que possible »."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m4s6g",
@@ -2831,8 +3490,285 @@
    ]
   },
   {
+   "id": "m4-excel-6",
+   "titre": "Ce qu’Excel essaie de vous dire",
+   "couleur": "jaune",
+   "gommette": "bulle",
+   "resume": "Lire #VALEUR!, #REF!, #DIV/0!, #NOM? et #N/A, réparer la cause, répondre avec SIERREUR.",
+   "etapes": [
+    {
+     "id": "m4-excel-6a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4-excel-6b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Construire une recherche",
+     "consigne": "Le code est en C2, le tarif en F2:H8, le prix dans la troisième colonne. Écrivez la formule et expliquez les dollars et FAUX.",
+     "reponse": "=RECHERCHEV(C2;$F$2:$H$8;3;FAUX). Les dollars gardent le tarif en place quand on recopie. FAUX demande le code exact."
+    },
+    {
+     "id": "m4-excel-6c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une erreur est un message",
+     "texte": [
+      "Une collègue vous envoie son fichier : « Il est cassé ! » Vous l’ouvrez, et vous voyez des dièses et des majuscules partout. Pas de panique. Une seule petite faute peut se transmettre à tout le tableau : le total affiche une erreur parce qu’**une** ligne en contient une. On cherche donc la première, et souvent tout le reste se répare.",
+      "## Le petit dictionnaire",
+      "- **####** : colonne trop étroite. Ce n’est pas une erreur.\n- **#VALEUR!** : un texte à la place d’un nombre, par exemple « 60 boîtes ».\n- **#NOM?** : un mot inconnu. Fonction mal écrite ou guillemets oubliés.\n- **#REF!** : une cellule utilisée par la formule a été supprimée.\n- **#DIV/0!** : une division par zéro ou par une cellule vide.\n- **#N/A** : une recherche n’a rien trouvé.",
+      "## Réparer, ou prévoir",
+      "La plupart du temps, on **répare la cause**. Mais parfois, l’erreur est normale : un nouveau client n’a pas d’évolution, puisqu’il n’achetait rien l’an dernier. On **prévoit** alors ce cas avec SIERREUR.",
+      "> =SIERREUR((C2-B2)/B2;\"nouveau\")\n> « Calcule l’évolution ; si c’est impossible, écris nouveau. »",
+      "==SIERREUR ne répare rien, elle remplace l’affichage.== Si vous la mettez partout, vous ne verrez plus les vrais problèmes. Et si elle écrit 0, elle invente un chiffre."
+     ]
+    },
+    {
+     "id": "m4-excel-6d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Quelle est la cause ?",
+     "consigne": "Associez chaque situation au message qu’elle provoque.",
+     "cats": [
+      "#VALEUR!",
+      "#REF!",
+      "#DIV/0!",
+      "#N/A"
+     ],
+     "items": [
+      {
+       "t": "La quantité est écrite « 12 btes » et on la multiplie par un prix",
+       "c": 0,
+       "e": "On ne multiplie pas un texte."
+      },
+      {
+       "t": "On a supprimé la colonne Prix, utilisée par la formule",
+       "c": 1,
+       "e": "La formule a perdu son adresse. Ctrl+Z si vous venez de le faire."
+      },
+      {
+       "t": "On calcule l’évolution d’un client absent l’an dernier",
+       "c": 2,
+       "e": "Le départ vaut zéro."
+      },
+      {
+       "t": "Le code de la commande n’est pas dans le tarif",
+       "c": 3,
+       "e": "La recherche n’a rien trouvé."
+      },
+      {
+       "t": "On calcule un panier moyen avant d’avoir saisi le nombre de commandes",
+       "c": 2,
+       "e": "Une cellule vide compte pour zéro."
+      },
+      {
+       "t": "Le nom du client a un espace en trop, et on cherche sa ville",
+       "c": 3,
+       "e": "Les deux textes sont différents pour Excel."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-6e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-erreurs",
+     "titre": "Réparer un fichier cassé",
+     "consigne": "Un collègue a travaillé trop vite : une colonne supprimée, une fonction mal écrite, du texte dans les quantités. Vous réparez les messages un par un, en partant de la cause."
+    },
+    {
+     "id": "m4-excel-6f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Réparer ou masquer ?",
+     "q": [
+      {
+       "q": "Le total affiche #VALEUR!. Où cherchez-vous ?",
+       "o": [
+        "Dans les lignes additionnées",
+        "Dans le format du total",
+        "Dans le nom de la feuille"
+       ],
+       "e": "Une erreur se transmet. La première ligne fautive explique presque toujours toutes les autres."
+      },
+      {
+       "q": "Un prix introuvable : que mettez-vous dans SIERREUR ?",
+       "o": [
+        "\"À vérifier\"",
+        "0",
+        "\"\" (rien)"
+       ],
+       "e": "Zéro est un faux prix, et le vide passe inaperçu. Un mot clair fait agir la bonne personne."
+      },
+      {
+       "q": "Vous venez de supprimer une colonne et tout affiche #REF!. Que faites-vous ?",
+       "o": [
+        "J’annule la suppression",
+        "Je réécris toutes les formules",
+        "J’ajoute SIERREUR partout"
+       ],
+       "e": "Ctrl+Z ramène la colonne et les adresses. Ensuite, collez les valeurs avant de supprimer."
+      },
+      {
+       "q": "Pourquoi ne pas mettre SIERREUR dans toutes les formules dès le début ?",
+       "o": [
+        "Elle cacherait des fautes à corriger",
+        "Elle ralentit trop les petits fichiers",
+        "Elle ne marche qu’avec des recherches"
+       ],
+       "e": "On l’ajoute quand on connaît la cause et que l’erreur est normale."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-6z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Chaque message indique une cause précise.",
+      "On répare la première erreur : les autres suivent souvent.",
+      "SIERREUR pour un cas prévu, avec un mot clair, jamais zéro."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4-excel-7",
+   "titre": "Résumer sans formule",
+   "couleur": "orange",
+   "gommette": "maison",
+   "resume": "Construire votre premier tableau croisé dynamique et le lire.",
+   "etapes": [
+    {
+     "id": "m4-excel-7a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4-excel-7b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Lire les erreurs",
+     "consigne": "Que veulent dire #DIV/0! et #N/A ? Donnez un exemple pour chacun.",
+     "reponse": "#DIV/0! : une division par zéro, par exemple l’évolution d’un nouveau client. #N/A : une recherche sans résultat, par exemple un code absent du tarif."
+    },
+    {
+     "id": "m4-excel-7c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Quand les questions se multiplient",
+     "texte": [
+      "Claire demande les ventes par source. Vous écrivez une SOMME.SI pour Instagram, une pour la newsletter, une pour le moteur de recherche… Puis elle ajoute : « Et par type de client ? » Il faudrait dix formules, et recommencer à chaque nouvelle question.",
+      "Le **tableau croisé dynamique** fait ce travail en quelques clics. Les Français disent souvent « un TCD ».",
+      "## L’idée",
+      "Votre liste ne change pas. Excel crée, sur une autre feuille, un petit résumé. Vous dites seulement ce que vous voulez voir : une ligne par source, une somme des montants. Il regroupe et calcule.",
+      "> Quarante commandes deviennent quatre lignes : Newsletter, moteur de recherche, Instagram, lien direct.",
+      "## Ce qu’il faut avant de commencer",
+      "- **Un titre au-dessus de chaque colonne** : ces titres deviennent les [[champs|les colonnes de la liste, que l’on place dans le résumé]].\n- **Aucune ligne vide** au milieu.\n- **Des données propres** : « Instagram » et « instagram  » pourraient donner deux lignes.",
+      "## Dynamique, mais pas magique",
+      "Vous pouvez déplacer un champ et tout se recalcule : c’est le sens de « dynamique ». Mais ==si vous corrigez la liste, le résumé garde les anciennes valeurs== jusqu’à ce que vous l’actualisiez.",
+      "Dans l’exercice, on place un champ à la fois, et on lit le résultat à chaque étape."
+     ]
+    },
+    {
+     "id": "m4-excel-7d",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "La liste est-elle prête ?",
+     "q": [
+      {
+       "q": "Dans votre liste, la colonne des montants n’a pas de titre. Que se passe-t-il ?",
+       "o": [
+        "Le champ n’a pas de nom : il faut un titre",
+        "Excel choisit « Montant » tout seul",
+        "La colonne devient une ligne"
+       ],
+       "e": "Dans Excel, un message vous demande de compléter les titres. Chaque champ prend le nom de sa colonne."
+      },
+      {
+       "q": "« Les ventes par produit. » Où placez-vous le champ Produit ?",
+       "o": [
+        "En lignes",
+        "En valeurs",
+        "Nulle part, il est automatique"
+       ],
+       "e": "Une ligne par produit. En valeurs, on met ce que l’on additionne : le montant."
+      },
+      {
+       "q": "Un TCD est-il un bon choix pour connaître le prix d’un seul code ?",
+       "o": [
+        "Non, une recherche suffit",
+        "Oui, il trouve tout",
+        "Oui, mais il faut le trier"
+       ],
+       "e": "Un TCD résume un ensemble. Pour une information précise, RECHERCHEV est plus rapide."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-7e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-tcd",
+     "titre": "D’où viennent les ventes ?",
+     "consigne": "La boutique en ligne a reçu quarante commandes. Claire demande : « Combien rapporte chaque source ? Et combien de commandes ? » Vous construisez le résumé, champ après champ."
+    },
+    {
+     "id": "m4-excel-7f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Lire un tableau croisé",
+     "q": [
+      {
+       "q": "La somme attendue est 1 017,60 €, et votre TCD affiche 40. Que s’est-il passé ?",
+       "o": [
+        "Il compte les commandes",
+        "Il a perdu des lignes",
+        "Il arrondit les montants"
+       ],
+       "e": "La zone Valeurs est réglée sur « Nombre ». On choisit « Somme » dans les paramètres du champ."
+      },
+      {
+       "q": "Vous corrigez une commande dans la liste. Le TCD ne change pas. Pourquoi ?",
+       "o": [
+        "Il faut l’actualiser",
+        "Il faut le reconstruire",
+        "Les corrections sont interdites"
+       ],
+       "e": "Il garde une copie des données. Actualiser lui fait relire la liste."
+      },
+      {
+       "q": "Quel est le premier contrôle sur un nouveau TCD ?",
+       "o": [
+        "Comparer son total à celui de la liste",
+        "Vérifier la largeur des colonnes",
+        "Compter le nombre de champs"
+       ],
+       "e": "Si les deux totaux sont égaux, aucune ligne n’a été oubliée."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-7z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une liste propre, avec des titres, avant de résumer.",
+      "Ce que je compare en lignes, ce que je calcule en valeurs.",
+      "Je compare le total, et j’actualise après une correction."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m4s7",
-   "jour": "Mardi",
    "titre": "Le tableau qui résume tout",
    "couleur": "rose",
    "gommette": "cible",
@@ -2848,14 +3784,12 @@
      "id": "m4s7b",
      "phase": "lecon",
      "type": "info",
-     "titre": "Croiser sans formule",
+     "titre": "Choisir la bonne question, vérifier le bon total",
      "texte": [
-      "Un tableau croisé dynamique (on dit souvent ==un TCD==) regroupe une longue liste en un petit tableau. Il répond à des questions du type « combien, par quoi ? » : ventes par pays, commandes par client, boîtes par produit et par mois.",
-      "## Quatre zones à remplir",
-      "- **Lignes** : ce que je compare (les sources).\n- **Colonnes** : le deuxième critère, si j’en ai un (nouveau client ou client connu).\n- **Valeurs** : ce que je calcule (la somme des montants).\n- **Filtres** : ce que je garde (seulement mars).",
-      "Pour choisir, dites votre question à voix haute : « Je veux la **somme des montants** par **source** et par **type de client**. » Ce qui suit « par » va en lignes ou en colonnes.",
+      "Vous savez construire un tableau croisé dynamique. Le plus difficile est de choisir quoi mettre dans chaque zone.",
+      "Dites votre question à voix haute : « Je veux la **somme des montants** par **source** et par **type de client**. » Ce que l’on calcule va dans **Valeurs** ; ce qui suit « par » va en **Lignes** ou en **Colonnes** ; ce que l’on garde (« seulement mars ») va dans **Filtres**.",
       "## Somme ou nombre ?",
-      "La même zone Valeurs peut additionner, compter ou faire une moyenne. Vérifiez toujours laquelle est choisie : si une colonne contient du texte, l’outil compte souvent les lignes au lieu d’additionner.",
+      "Vérifiez toujours le calcul choisi : si une colonne contient du texte, l’outil compte souvent les lignes au lieu d’additionner.",
       "## Deux réflexes",
       "- Comparez le total général avec votre total connu.\n- Si vous corrigez les données, pensez à [[actualiser|mettre à jour, pour relire les données]] le TCD dans Excel : il peut garder les anciennes valeurs. Google Sheets le fait en général seul.",
       "> Un TCD compte des lignes, pas des commandes. Une commande de deux lignes compte deux fois."
@@ -2925,7 +3859,9 @@
        ],
        "e": "« Tous les produits ensemble » : rien à exclure."
       }
-     ]
+     ],
+     "outil": "excel",
+     "contexte": "Claire doit décider où dépenser le petit budget publicité de la boutique en ligne. Pour cela, elle ne veut pas quarante lignes, mais un résumé qu’elle lit en dix secondes. Vous avez construit un premier tableau croisé avec un guide ; cette fois, c’est à vous de traduire sa phrase en champs. Rappel : ce que l’on compare va en lignes ou en colonnes, ce que l’on calcule va en valeurs."
     },
     {
      "id": "m4s7d",
@@ -3405,8 +4341,163 @@
    ]
   },
   {
+   "id": "m4-excel-8",
+   "titre": "Attirer l’œil au bon endroit",
+   "couleur": "vert",
+   "gommette": "oiseau",
+   "resume": "Une couleur qui change toute seule, puis un graphique qui conclut.",
+   "etapes": [
+    {
+     "id": "m4-excel-8a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m4-excel-8b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Votre premier TCD",
+     "consigne": "Claire demande « le nombre de commandes par pays ». Que placez-vous en lignes et en valeurs ? Quel réglage vérifiez-vous ?",
+     "reponse": "Pays en lignes, Commande en valeurs, avec « Nombre » et non « Somme ». Puis on compare le total avec le nombre de lignes de la liste."
+    },
+    {
+     "id": "m4-excel-8c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Voir avant de lire",
+     "texte": [
+      "Paul reçoit une liste de vingt-quatre factures. Son œil cherche où commencer. Si trois lignes sont rouges, il a compris avant de lire. Mais si vous colorez à la main, une facture restera rouge même après le paiement, et votre tableau mentira.",
+      "## Une règle plutôt qu’un pinceau",
+      "La **mise en forme conditionnelle** applique une couleur quand une condition est vraie. C’est la même logique que SI : un test, puis un effet. Si la donnée change, la couleur aussi.",
+      "- Pour une seule colonne, une règle toute prête suffit : « Texte qui contient », « Inférieur à ».\n- Pour colorer toute la ligne, on écrit une **formule** qui répond vrai ou faux. On bloque la colonne avec un dollar : $D2.",
+      "> =ET($D2=\"À payer\";$E2<$I$1)\n> « La facture est à payer ET l’échéance est passée. » **ET** demande que les deux soient vraies.",
+      "## Un graphique plutôt que six chiffres",
+      "Un graphique sert à montrer ==une seule idée==. On choisit la forme selon la question : comparer, des barres ; suivre dans le temps, une courbe. Ensuite, on écrit l’idée dans le titre. « Ventes par produit » décrit. « Nuit calme chute en mars » informe.",
+      "Premier exercice : les couleurs. Deuxième exercice, plus court : les graphiques."
+     ]
+    },
+    {
+     "id": "m4-excel-8d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Couleur, graphique ou phrase ?",
+     "consigne": "Que préparez-vous pour chaque demande ?",
+     "cats": [
+      "Une règle de couleur",
+      "Un graphique",
+      "Une phrase"
+     ],
+     "items": [
+      {
+       "t": "« Je veux repérer les stocks sous 20 boîtes. »",
+       "c": 0,
+       "e": "On travaille dans la liste : la couleur montre où agir."
+      },
+      {
+       "t": "« Montre-moi les ventes, mois après mois. »",
+       "c": 1,
+       "e": "Une courbe montre le mouvement d’un coup d’œil."
+      },
+      {
+       "t": "« Combien avons-nous vendu en mars ? »",
+       "c": 2,
+       "e": "Un seul chiffre : une phrase suffit."
+      },
+      {
+       "t": "« Compare nos six premiers clients. »",
+       "c": 1,
+       "e": "Des barres, de la plus grande à la plus petite."
+      },
+      {
+       "t": "« Signale les factures échues, tous les jours. »",
+       "c": 0,
+       "e": "La liste change : la règle s’adapte toute seule."
+      },
+      {
+       "t": "« Quel est notre meilleur client ? »",
+       "c": 2,
+       "e": "Un nom et un montant. Un graphique serait trop."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-8e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-couleurs",
+     "titre": "Les factures qui demandent une action",
+     "consigne": "Paul veut voir d’un coup d’œil les factures à payer dont la date est passée. On commence avec une règle toute prête, puis on la rend plus précise."
+    },
+    {
+     "id": "m4-excel-8f",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-graphique",
+     "titre": "Deux questions, deux graphiques",
+     "consigne": "Claire présente les ventes en réunion. Elle veut comparer février et mars, puis comprendre ce qui est arrivé à Nuit calme."
+    },
+    {
+     "id": "m4-excel-8g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Montrer honnêtement",
+     "q": [
+      {
+       "q": "Votre règle colore une cellule par ligne, pas toute la ligne. Que manque-t-il souvent ?",
+       "o": [
+        "Le dollar devant la lettre de colonne",
+        "Le dollar devant le numéro de ligne",
+        "Une deuxième couleur"
+       ],
+       "e": "Sans $D, la cellule de la colonne E regarde le statut en E, puis F en F… Avec $D2, toute la ligne regarde la colonne D."
+      },
+      {
+       "q": "Un camembert de douze clients : quel est le problème ?",
+       "o": [
+        "Les parts sont trop petites pour être comparées",
+        "Excel n’accepte que huit parts",
+        "Il faut douze légendes différentes"
+       ],
+       "e": "Au-delà de quatre parts, l’œil ne compare plus. Des barres triées sont bien plus claires."
+      },
+      {
+       "q": "Quel titre aide le plus Claire ?",
+       "o": [
+        "« L’Espagne porte la hausse de mars »",
+        "« Graphique des ventes par pays »",
+        "« Données du premier trimestre »"
+       ],
+       "e": "Il donne la conclusion. Les deux autres disent seulement ce que l’on regarde."
+      },
+      {
+       "q": "Un collègue distingue mal le rouge et le vert. Que faites-vous ?",
+       "o": [
+        "J’ajoute un mot, comme « En retard »",
+        "Je choisis un rouge plus vif",
+        "J’imprime en plus grand"
+       ],
+       "e": "La couleur ne doit jamais être la seule information."
+      }
+     ]
+    },
+    {
+     "id": "m4-excel-8z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une couleur doit dire « agis ici », et suivre les données.",
+      "Comparer : des barres. Suivre dans le temps : une courbe.",
+      "Le titre d’un graphique donne la conclusion."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m4s8",
-   "jour": "Mercredi",
    "titre": "Montrer sans tromper",
    "couleur": "orange",
    "gommette": "bulle",
@@ -3805,7 +4896,9 @@
        "tol": 0,
        "e": "FAC-2104 (52 jours), FAC-2108 (41 jours) et FAC-2111 (34 jours)."
       }
-     ]
+     ],
+     "outil": "excel",
+     "contexte": "Paul ouvre cette liste chaque matin et ne veut plus la relire en entier. Il demande une couleur qui se mette à jour sans lui. Vous avez déjà créé une règle avec une formule et un dollar devant la colonne. La nouveauté : on ne regarde plus seulement si la date est passée, mais **depuis combien de jours**. Vous savez calculer cet écart, c’est une simple soustraction de dates."
     },
     {
      "id": "m4s8g",
@@ -3835,7 +4928,6 @@
   },
   {
    "id": "m4s9",
-   "jour": "Jeudi",
    "titre": "Constat, cause, action",
    "couleur": "vert",
    "gommette": "enveloppe",
@@ -4259,7 +5351,6 @@
   },
   {
    "id": "m4s10",
-   "jour": "Vendredi",
    "titre": "Le test du recruteur",
    "couleur": "rose",
    "gommette": "theiere",
@@ -4275,7 +5366,7 @@
      "id": "m4s10b",
      "phase": "rappel",
      "type": "melange",
-     "titre": "Deux semaines, tout mélangé",
+     "titre": "Tout le module, mélangé",
      "n": 8
     },
     {
@@ -5025,6 +6116,131 @@
    "t": "une hypothèse de travail",
    "def": "Un choix que l’on fait et que l’on écrit, quand une consigne n’est pas complète.",
    "ex": "La mienne : les annulations ne comptent pas."
+  },
+  {
+   "id": "xl21",
+   "s": "m4-excel-1",
+   "t": "un export",
+   "def": "Un fichier sorti d’un logiciel pour travailler dans un autre outil, souvent au format .csv.",
+   "ex": "Je télécharge celui des commandes de mars et je le nettoie dans Excel."
+  },
+  {
+   "id": "xl22",
+   "s": "m4-excel-1",
+   "t": "coller les valeurs",
+   "def": "Copier une formule et ne garder que son résultat à l’arrivée.",
+   "ex": "Fais-le avant de supprimer la colonne d’origine, sinon tu auras #REF!."
+  },
+  {
+   "id": "xl23",
+   "s": "m4-excel-1",
+   "q": "Tout le fichier est dans la colonne A, avec des « ; ». Quel outil utilisez-vous ?",
+   "a": "Convertir (onglet Données), en choisissant le point-virgule comme séparateur."
+  },
+  {
+   "id": "xl24",
+   "s": "m4-excel-1",
+   "q": "Quelle formule réunit le prénom (A2) et le nom (B2) avec un espace ?",
+   "a": "=A2&\" \"&B2"
+  },
+  {
+   "id": "xl25",
+   "s": "m4-excel-2",
+   "q": "Avant de recopier une formule, quelle question vous posez-vous pour chaque adresse ?",
+   "a": "« Sur la ligne suivante, est-ce que je veux la case d’en dessous, ou toujours la même ? » Toujours la même : je la bloque avec F4."
+  },
+  {
+   "id": "xl26",
+   "s": "m4-excel-2",
+   "q": "Quelle différence entre afficher deux décimales et utiliser ARRONDI ?",
+   "a": "Le format change seulement l’affichage. ARRONDI change la valeur utilisée dans les calculs suivants."
+  },
+  {
+   "id": "xl27",
+   "s": "m4-excel-3",
+   "t": "un test",
+   "def": "Dans une formule, une question à laquelle Excel répond par vrai ou faux.",
+   "ex": "Dans =SI(G2>=50;0;12), c’est G2>=50."
+  },
+  {
+   "id": "xl28",
+   "s": "m4-excel-3",
+   "q": "Quelles sont les trois parties de SI, dans l’ordre ?",
+   "a": "Le test, la valeur si c’est vrai, la valeur si c’est faux. Elles sont séparées par des points-virgules."
+  },
+  {
+   "id": "xl29",
+   "s": "m4-excel-3",
+   "q": "Comment teste-t-on qu’une cellule F2 est vide ?",
+   "a": "F2=\"\" : deux guillemets, sans rien entre eux."
+  },
+  {
+   "id": "xl30",
+   "s": "m4-excel-4",
+   "q": "« Combien de boîtes pour Casa Verde ? » : NB.SI ou SOMME.SI ?",
+   "a": "SOMME.SI. On additionne des quantités ; NB.SI donnerait seulement le nombre de commandes."
+  },
+  {
+   "id": "xl31",
+   "s": "m4-excel-4",
+   "q": "NB.SI affiche 0 alors que le mot est bien dans la colonne. Quelle est la cause la plus fréquente ?",
+   "a": "Le texte n’est pas exactement le même : espace en trop, accent, faute de frappe."
+  },
+  {
+   "id": "xl32",
+   "s": "m4-excel-5",
+   "t": "un code article",
+   "def": "Une référence unique qui désigne un produit dans tous les fichiers de l’entreprise.",
+   "ex": "TV020 veut dire « Tisane des Vosges, boîte de 20 » partout chez Brumelle."
+  },
+  {
+   "id": "xl33",
+   "s": "m4-excel-5",
+   "q": "Dans RECHERCHEV, où doit se trouver la valeur que l’on cherche ?",
+   "a": "Dans la première colonne de la plage. On compte ensuite les colonnes à partir d’elle."
+  },
+  {
+   "id": "xl34",
+   "s": "m4-excel-6",
+   "q": "#VALEUR! apparaît dans une multiplication. Que cherchez-vous ?",
+   "a": "Un texte à la place d’un nombre, par exemple « 60 boîtes », dans une cellule utilisée par la formule."
+  },
+  {
+   "id": "xl35",
+   "s": "m4-excel-6",
+   "q": "Que veut dire #REF! ?",
+   "a": "Une cellule utilisée par la formule a été supprimée. On annule, ou on réécrit l’adresse."
+  },
+  {
+   "id": "xl36",
+   "s": "m4-excel-6",
+   "q": "À quoi sert SIERREUR, et quel est son danger ?",
+   "a": "Elle affiche un texte choisi quand le calcul est impossible. Mal utilisée, elle cache de vraies fautes."
+  },
+  {
+   "id": "xl37",
+   "s": "m4-excel-7",
+   "t": "un champ",
+   "def": "Dans un TCD, une colonne de la liste d’origine, que l’on place en lignes, en colonnes ou en valeurs.",
+   "ex": "Mets « Source » en lignes et « Montant » en valeurs."
+  },
+  {
+   "id": "xl38",
+   "s": "m4-excel-7",
+   "q": "Que faut-il vérifier dans une liste avant de créer un tableau croisé ?",
+   "a": "Un titre par colonne, aucune ligne vide, et des noms écrits toujours de la même façon."
+  },
+  {
+   "id": "xl39",
+   "s": "m4-excel-8",
+   "q": "Pourquoi une règle de couleur plutôt qu’un remplissage à la main ?",
+   "a": "Parce que la couleur suit les données : une facture payée n’est plus rouge."
+  },
+  {
+   "id": "xl40",
+   "s": "m4-excel-8",
+   "q": "Dans une règle de couleur, que fait ET($D2=\"À payer\";$E2<$I$1) ?",
+   "a": "La ligne se colore seulement si les deux conditions sont vraies : à payer, et échéance avant la date en I1."
   }
  ],
  "examen": [
@@ -5058,7 +6274,8 @@
    "c": "m4c07",
    "q": "Écrivez la formule qui compte, dans G2:G29, les quantités de 50 ou plus.",
    "r": [
-    "=NB.SI(G2:G29;\">=50\")", "=NB.SI($G$2:$G$29;\">=50\")"
+    "=NB.SI(G2:G29;\">=50\")",
+    "=NB.SI($G$2:$G$29;\">=50\")"
    ],
    "e": "Le critère entier est entre guillemets."
   },

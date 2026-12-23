@@ -2,8 +2,143 @@
  "id": "m5",
  "seances": [
   {
+   "id": "m5-teams-1",
+   "titre": "Teams : montrer son écran sans tout montrer",
+   "couleur": "jaune",
+   "gommette": "soleil",
+   "resume": "Partager une seule fenêtre, commenter un tableau et protéger son temps de travail.",
+   "etapes": [
+    {
+     "id": "m5-teams-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m5-teams-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Vous entrez dans une réunion Teams et vous voulez donner un chiffre. Citez vos gestes, dans l’ordre.",
+     "reponse": "J’entre micro coupé, je lève la main, j’attends qu’on me donne la parole, j’active le micro et je parle. Ensuite je coupe le micro, je baisse la main et j’écris le chiffre dans la conversation."
+    },
+    {
+     "id": "m5-teams-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Deux secondes de trop",
+     "texte": [
+      "Vous savez maintenant construire un tableau. En réunion, il faut aussi le **montrer**. Au lieu d’envoyer un fichier que personne n’ouvre, vous partagez votre écran et vous expliquez.",
+      "## Écran ou fenêtre ?",
+      "- **Écran** : les autres voient tout, y compris vos e-mails et vos notifications.\n- **Fenêtre** : ils voient un seul document. ==C’est le bon choix presque toujours.==",
+      "Avant de partager, fermez ce qui est confidentiel : un bulletin de paie, une remise, les coordonnées d’un client. Une information vue par un partenaire ne se reprend pas.",
+      "## Parler pendant qu’on montre",
+      "Dites ce qu’on regarde, l’endroit exact, puis ce que cela veut dire. « Vous voyez mon tableau ? Regardez la ligne de Bio Neudorf : le départ est jeudi. »",
+      "## Se protéger pour travailler",
+      "Votre **statut** indique si l’on peut vous déranger. **Ne pas déranger** coupe les notifications. Ajoutez un **message de statut** avec une heure : vos collègues sauront quand vous répondrez.",
+      "> Inutile : « Occupée. »\n> Utile : « Je termine les devis. Réponse après 11 h. »"
+     ]
+    },
+    {
+     "id": "m5-teams-1d",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Avant de partager",
+     "q": [
+      {
+       "q": "Vous devez montrer un tableau à un client. Votre boîte e-mail est ouverte à côté. Que faites-vous ?",
+       "o": [
+        "Je partage la fenêtre du tableau",
+        "Je partage l’écran, mais très vite",
+        "Je lui demande de ne pas regarder"
+       ],
+       "e": "Quelques secondes suffisent pour lire un nom ou un prix. La fenêtre seule évite le problème."
+      },
+      {
+       "q": "Pendant votre partage, Claire dit : « On voit tes e-mails. » Quelle est la première chose à faire ?",
+       "o": [
+        "Arrêter le partage",
+        "Fermer chaque e-mail",
+        "S’excuser et expliquer"
+       ],
+       "e": "On arrête d’abord, on s’excuse en trois mots, puis on partage la bonne fenêtre."
+      }
+     ]
+    },
+    {
+     "id": "m5-teams-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "teams",
+     "tuto": "teams-partage",
+     "titre": "Partager, puis se concentrer",
+     "consigne": "Claire et Inès vous attendent pour un point rapide sur les livraisons. Vous allez leur montrer votre tableau, et seulement votre tableau. Ensuite, vous aurez besoin d’une heure de calme pour finir des devis."
+    },
+    {
+     "id": "m5-teams-1f",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Commenter le tableau à voix haute",
+     "consigne": "Imaginez que votre fenêtre Excel est partagée. En 40 secondes, présentez ces trois lignes à Claire et Inès : **Bio Neudorf**, 50 boîtes, départ jeudi 4 ; **Hôtel Les Tilleuls**, 40 boîtes, départ jeudi 4 ; **Épicerie Lutz**, 24 boîtes, départ vendredi 5. Vérifiez qu’on vous voit, guidez le regard, puis finissez par une question.",
+     "modele": "Vous voyez bien mon tableau ? Parfait. Je commence par la première ligne : Bio Neudorf, cinquante boîtes, départ jeudi quatre. Juste en dessous, l’Hôtel Les Tilleuls part le même jour, avec quarante boîtes. Il reste l’Épicerie Lutz, vingt-quatre boîtes, vendredi cinq. Donc deux départs jeudi et un vendredi. Inès, est-ce que cela te convient pour les camions ?",
+     "grille": [
+      "Je vérifie que l’on voit mon écran.",
+      "Je dis quelle ligne il faut regarder.",
+      "Je résume : deux départs jeudi, un vendredi.",
+      "Je termine par une question à une personne précise."
+     ]
+    },
+    {
+     "id": "m5-teams-1g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Disponible, mais pas toujours",
+     "q": [
+      {
+       "q": "Vous êtes en « Ne pas déranger » toute la journée, sans message. Que pensent vos collègues ?",
+       "o": [
+        "Qu’ils ne savent pas quand me joindre",
+        "Que je travaille mieux que les autres",
+        "Que mon ordinateur est éteint"
+       ],
+       "e": "Le statut protège un moment, pas une journée entière. Une heure de retour rassure tout le monde."
+      },
+      {
+       "q": "Quel message de statut est le plus utile ?",
+       "o": [
+        "« De retour à 10 h 30. »",
+        "« Je reviens très vite ! »",
+        "« En pause, comme tout le monde. »"
+       ],
+       "e": "« Très vite » veut dire cinq minutes pour vous et une heure pour un autre. Une heure exacte évite les relances."
+      },
+      {
+       "q": "Vous préparez une réunion avec Lucia, cliente à Barcelone. Que vérifiez-vous dans le tableau avant de le montrer ?",
+       "o": [
+        "Qu’il ne contient aucun autre client",
+        "Qu’il a de belles couleurs",
+        "Qu’il contient toutes les commandes"
+       ],
+       "e": "Les commandes et les prix des autres clients sont confidentiels. Préparez une version avec ses lignes seulement."
+      }
+     ]
+    },
+    {
+     "id": "m5-teams-1h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Je partage une fenêtre, pas tout mon écran.",
+      "Je dis où regarder et ce que cela veut dire.",
+      "Un statut utile donne une heure de retour.",
+      "La semaine de simulation peut commencer : téléphone, documents et Teams se mélangent."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m5s1",
-   "jour": "Lundi",
    "titre": "Lundi 5 avril : votre bureau vous attend",
    "couleur": "bleu",
    "gommette": "maison",
@@ -21,7 +156,7 @@
      "type": "info",
      "titre": "Les règles de la simulation",
      "texte": [
-      "Cette semaine, vous rejouez votre premier mois chez Brumelle en cinq jours : 5, 13, 21, 29 et 30 avril. Vous êtes nouvelle, l’équipe est occupée, et les messages arrivent quand ils veulent.",
+      "En cinq journées, vous rejouez votre premier mois chez Brumelle : 5, 13, 21, 29 et 30 avril. Vous êtes nouvelle, l’équipe est occupée, et les messages arrivent quand ils veulent.",
       "==Presque plus de leçons : à vous de décider avec ce que vous savez.== Les documents se contredisent parfois. C’est voulu.",
       "## Vos trois repères",
       "- **Avant de promettre**, je vérifie le stock, le prix, la date.\n- **Quand je ne sais pas**, je le dis, et je donne l’heure de ma réponse.\n- **Avant de demander**, je cherche. Puis je pose une question précise, avec ce que j’ai déjà trouvé.",
@@ -190,7 +325,9 @@
        ],
        "e": "C’est la consigne de Claire : saisir sans valider."
       }
-     ]
+     ],
+     "outil": "sap",
+     "contexte": "Claire vous a demandé de saisir cette commande sans la valider. La hausse de prix étudiée le mois dernier n’a pas été retenue, donc le tarif reste : Tisane des Vosges **4,50 €**, Verveine-menthe **4,00 €**, Nuit calme **5,20 €** HT. Il n’y a pas de devis : créez la commande directement, type **CDCL**. Pour la bloquer et laisser une note, vous avez déjà fait ces gestes avec la commande d’Andrés."
     },
     {
      "id": "m5s1f",
@@ -260,7 +397,6 @@
   },
   {
    "id": "m5s2",
-   "jour": "Mardi",
    "titre": "Mardi 13 avril : une journée normale",
    "couleur": "jaune",
    "gommette": "telephone",
@@ -761,7 +897,9 @@
        ],
        "e": "60 boîtes : offerte dès 50."
       }
-     ]
+     ],
+     "outil": "sap",
+     "contexte": "Carmen écrit en espagnol, vous saisissez en français. Elle a une promotion et compte sur une date sûre. Croisez son message avec celui d’Inès, puis vérifiez que SAP confirme la même chose que vous. Son numéro de TVA, qui posait problème en février, est maintenant valide : sa commande est donc sans TVA, et l’on raisonne en **HT**."
     },
     {
      "id": "m5s2f",
@@ -807,7 +945,8 @@
        ],
        "e": "Vous fermez la boucle : qui, quoi, quand."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m5s2g",
@@ -849,7 +988,6 @@
   },
   {
    "id": "m5s3",
-   "jour": "Mercredi",
    "titre": "Mercredi 21 avril : tout tombe en même temps",
    "couleur": "rouge",
    "gommette": "etoile",
@@ -1330,7 +1468,8 @@
        ],
        "e": "Vous fixez votre propre limite. Le jour de la crise n’est pas celui des reproches : on en parlera jeudi prochain."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m5s3g",
@@ -1385,8 +1524,129 @@
    ]
   },
   {
+   "id": "m5-outlook-1",
+   "titre": "Le bon message au bon moment",
+   "couleur": "vert",
+   "gommette": "soleil",
+   "resume": "Prévenir de son absence, programmer un envoi, puis exécuter un plan de crise.",
+   "etapes": [
+    {
+     "id": "m5-outlook-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m5-outlook-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Les outils du calme",
+     "consigne": "De mémoire : comment donnez-vous une échéance à un message que vous ne pouvez pas traiter aujourd’hui ? Et quels sont les quatre éléments d’une bonne alerte ?",
+     "reponse": "Un indicateur avec une date : le message apparaît aussi dans les tâches. L’alerte : le problème et sa taille, le plan, la décision attendue, l’heure limite."
+    },
+    {
+     "id": "m5-outlook-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Écrire maintenant, envoyer plus tard",
+     "texte": [
+      "Jusqu’ici, vous écriviez et vous envoyiez. Mais ==le moment où un message arrive compte autant que son contenu==. Une boutique fermée le lundi ne lira pas votre catalogue le lundi. Claire, en pleine conférence, ne lira pas votre alerte.",
+      "## Planifier l’envoi",
+      "Vous écrivez quand vous avez le temps, Outlook envoie à l’heure choisie. En attendant, le message reste dans vos brouillons : vous pouvez encore l’annuler ou le corriger. Si la situation change, pensez-y.",
+      "## Les réponses automatiques",
+      "Quand vous êtes absente, Outlook répond à votre place. On les prépare avant de partir, avec une date de début et de fin. On peut écrire deux textes :",
+      "- **Pour les collègues** : la date de retour, et qui contacter pour chaque sujet.\n- **Pour l’extérieur** : la date de retour et un contact, avec « vous ». Ni la raison de l’absence, ni un détail interne.",
+      "> « Bonjour, je suis absente jusqu’au lundi 15 février. Pour une livraison en cours, vous pouvez écrire à Inès Roth. Je vous répondrai à mon retour. »",
+      "Prévenez toujours la personne que vous citez : elle va recevoir vos messages.",
+      "## Dans cette séance",
+      "Le tutoriel reprend une semaine de février, avant votre congé. Ensuite, vous revenez au 21 avril : le plan pour la palette tombée est prêt, il faut l’exécuter dans Outlook."
+     ]
+    },
+    {
+     "id": "m5-outlook-1d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "outlook",
+     "tuto": "outlook-absence",
+     "titre": "Partir l’esprit tranquille",
+     "consigne": "Vous préparez un vendredi de congé : réponses automatiques, puis un envoi programmé. Au défi, une journée de formation et un message à faire partir à l’heure d’ouverture d’une boutique."
+    },
+    {
+     "id": "m5-outlook-1e",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "Une réponse automatique trop bavarde",
+     "consigne": "Une stagiaire a préparé ce message pour les clients. Trouvez ce qui ne convient pas et corrigez-le.",
+     "texte": "Objet : {{Absente !!!|Absence jusqu’au 15 février|L’objet doit donner l’information utile : la durée. Trois points d’exclamation font penser à une publicité.}}\n\nBonjour,\n\nJe suis absente {{car j’ai une opération au genou|jusqu’au lundi 15 février au matin|La raison est privée. Le client a seulement besoin de savoir quand vous serez de retour.}}.\n\nPour une livraison en cours, {{débrouillez-vous avec|vous pouvez écrire à|Le ton est familier et renvoie le problème au client. On propose un contact, on ne se débarrasse pas de lui.}} Inès Roth, à notre service logistique.\n\nJe vous répondrai {{un de ces jours|dès mon retour|Une réponse vague inquiète. « Dès mon retour » s’appuie sur la date donnée plus haut.}}.\n\nCordialement,"
+    },
+    {
+     "id": "m5-outlook-1f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Le moment et le destinataire",
+     "q": [
+      {
+       "q": "Vous avez programmé un e-mail pour demain, 9 h. Ce soir, le client annule sa commande. Vous :",
+       "o": [
+        "annulez l’envoi et corrigez le message",
+        "laissez partir, puis envoyez un correctif",
+        "bloquez l’adresse du client jusqu’à demain"
+       ],
+       "e": "Tant qu’il n’est pas parti, le message est à vous. Deux messages contradictoires font douter le client de tout le reste."
+      },
+      {
+       "q": "Il est 22 h et vous finissez un message pour Paul. Rien n’est urgent. Quel est l’intérêt de le programmer pour 8 h 30 ?",
+       "o": [
+        "Il ne se sent pas obligé de répondre le soir",
+        "Il ne saura pas que vous écrivez tard",
+        "Il lira forcément votre message en premier"
+       ],
+       "e": "En France, le droit à la déconnexion existe : on n’attend pas d’un collègue qu’il réponde le soir. Programmer respecte son temps."
+      },
+      {
+       "q": "Votre réponse automatique cite Inès pour les livraisons. Qu’avez-vous oublié si elle est surprise ?",
+       "o": [
+        "De la prévenir avant votre départ",
+        "De la mettre en copie de chaque réponse",
+        "De donner son numéro personnel aux clients"
+       ],
+       "e": "Citer quelqu’un, c’est lui confier du travail. Un mot avant de partir évite un reproche au retour."
+      },
+      {
+       "q": "Un jour de crise, trois messages faciles arrivent. Pourquoi leur donner une date plutôt que d’y répondre ?",
+       "o": [
+        "Pour garder l’esprit libre pour l’urgence",
+        "Pour montrer aux clients que vous êtes débordée",
+        "Pour laisser un collègue répondre à votre place"
+       ],
+       "e": "Répondre au facile donne l’impression d’avancer pendant que l’heure limite approche. Avec une date, rien n’est perdu."
+      }
+     ]
+    },
+    {
+     "id": "m5-outlook-1g",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "outlook",
+     "mission": "m5-outlook-crise",
+     "titre": "11 h 05 : exécuter le plan",
+     "consigne": "Retour au 21 avril. Vous avez les faits, les chiffres et l’accord de Maison Garance. Il reste à envoyer chaque information à la bonne personne, au bon moment. Vous pouvez reprendre votre alerte à Claire : elle est dans votre portfolio. La seule décision qui lui revient : 5 % de remise pour Maison Garance, soit 10,40 €, avant 14 h."
+    },
+    {
+     "id": "m5-outlook-1h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Je choisis aussi l’heure d’arrivée d’un message.",
+      "Réponse automatique : une date de retour, un contact, aucune raison privée.",
+      "En crise : les messages qui débloquent d’abord, une date pour les autres."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m5s4",
-   "jour": "Jeudi",
    "titre": "Jeudi 29 avril : le point avec Claire",
    "couleur": "rose",
    "gommette": "theiere",
@@ -1859,25 +2119,42 @@
    ]
   },
   {
-   "id": "m5s5",
-   "jour": "Vendredi",
-   "titre": "Vendredi 30 avril : à vous de jouer",
-   "couleur": "bleu",
-   "gommette": "soleil",
-   "resume": "Fin de la simulation : entretien blanc complet et dossier prêt à envoyer.",
+   "id": "m5-outlook-2",
+   "titre": "Le rendez-vous est pris",
+   "couleur": "jaune",
+   "gommette": "telephone",
+   "resume": "Répondre à une recruteuse, noter l’entretien et le confirmer par écrit.",
    "etapes": [
     {
-     "id": "m5s5a",
+     "id": "m5-outlook-2a",
      "phase": "rappel",
      "type": "cartes",
      "titre": "Rappel du jour"
     },
     {
-     "id": "m5s5b",
+     "id": "m5-outlook-2b",
      "phase": "rappel",
-     "type": "melange",
-     "titre": "Douze semaines dans le désordre",
-     "n": 8
+     "type": "libre",
+     "titre": "Un rendez-vous noté",
+     "consigne": "De mémoire : vous prenez un rendez-vous au téléphone. Que répétez-vous à voix haute avant de raccrocher ?",
+     "reponse": "Le jour avec la date, l’heure, l’adresse et le nom de la personne. Répéter permet à l’autre de corriger tout de suite une erreur."
+    },
+    {
+     "id": "m5-outlook-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "De l’appel à l’entretien",
+     "texte": [
+      "Après les clients de Brumelle, c’est vous qui êtes au centre. Vous avez postulé à une offre d’assistante ADV bilingue, et une recruteuse va vous appeler. Tout ce que vous avez appris pour Mme Lutz ou M. Vidal sert ici : prendre des notes, répéter, confirmer par écrit.",
+      "## Après l’appel, trois gestes",
+      "- **Noter** l’entretien dans votre calendrier personnel, pas dans celui de votre employeur : vos collègues pourraient le voir.\n- **Confirmer** par e-mail, avec la date, l’heure et la pièce demandée.\n- **Prévoir un rappel** la veille : pour le trajet, les documents, une dernière lecture de l’offre.",
+      "## Ce que contient l’événement",
+      "Le jour J, vous serez peut-être stressée, dans la rue, avec votre téléphone. ==Tout doit tenir dans l’événement== : l’adresse dans le lieu, le nom de la personne, le numéro à appeler en cas de retard.",
+      "## La confirmation",
+      "Trois phrases suffisent. Votre recruteuse lit déjà votre façon de travailler : une assistante ADV confirme des informations toute la journée.",
+      "> « Bonjour Madame, je vous confirme ma présence le mardi 4 mai à 14 h, dans vos bureaux de Colmar. Vous trouverez ci-joint le document demandé. Je vous remercie et vous souhaite une bonne journée. »",
+      "Commencez par l’appel. Gardez de quoi écrire : la suite dépend de vos notes."
+     ]
     },
     {
      "id": "m5s5c",
@@ -1983,6 +2260,92 @@
      ]
     },
     {
+     "id": "m5-outlook-2d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "outlook",
+     "mission": "m5-outlook-entretien",
+     "titre": "La confirmation arrive",
+     "consigne": "Vous venez de raccrocher. L’e-mail de Mme Lambert est déjà là. Comparez-le avec vos notes, puis faites les trois gestes. Attention : votre ordinateur contient plusieurs versions de votre CV."
+    },
+    {
+     "id": "m5-outlook-2e",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Entre l’appel et l’entretien",
+     "q": [
+      {
+       "q": "L’e-mail indique 9 h 15, mais vous avez noté 9 h 45 au téléphone. Vous :",
+       "o": [
+        "demandez une confirmation, en citant les deux heures",
+        "venez à 9 h 15, sans rien dire, pour être sûre",
+        "gardez vos notes, car vous avez bien entendu"
+       ],
+       "e": "Une question courte et précise fait bonne impression. Le silence vous fait prendre un risque inutile."
+      },
+      {
+       "q": "Vous confirmez l’entretien. Quelle phrase choisissez-vous ?",
+       "o": [
+        "« Je vous confirme ma présence le jeudi 13 mai à 9 h 45. »",
+        "« Pas de problème, à jeudi alors, et encore merci ! »",
+        "« J’accuse réception de votre courrier électronique du 30 avril. »"
+       ],
+       "e": "La date et l’heure répétées évitent un malentendu. La deuxième phrase est trop familière, la troisième ne confirme rien."
+      },
+      {
+       "q": "Le matin de l’entretien, votre train est bloqué. Que faites-vous ?",
+       "o": [
+        "J’appelle tout de suite, avec une heure d’arrivée estimée",
+        "J’envoie un e-mail et j’attends la réponse",
+        "J’attends d’être sûre du retard avant de prévenir"
+       ],
+       "e": "Un e-mail peut rester non lu pendant que M. Weber vous attend. Prévenir avant l’heure du rendez-vous change tout."
+      },
+      {
+       "q": "Pourquoi prévoir le rappel la veille, et pas une heure avant ?",
+       "o": [
+        "Pour avoir le temps de tout préparer",
+        "Pour pouvoir annuler sans donner de raison",
+        "Pour ne pas être dérangée pendant le trajet"
+       ],
+       "e": "Vérifier le trajet, imprimer le CV, relire l’offre, revoir les bases d’Excel : une heure avant, il est trop tard."
+      }
+     ]
+    },
+    {
+     "id": "m5-outlook-2f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Au téléphone, je note et je récapitule. Par écrit, je confirme.",
+      "L’événement contient l’adresse et le nom de la personne.",
+      "Mon CV est à jour, et je l’ai ouvert avant de l’envoyer."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m5s5",
+   "titre": "Vendredi 30 avril : à vous de jouer",
+   "couleur": "bleu",
+   "gommette": "soleil",
+   "resume": "Fin de la simulation : entretien blanc complet et dossier prêt à envoyer.",
+   "etapes": [
+    {
+     "id": "m5s5a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m5s5b",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Les six premiers modules, dans le désordre",
+     "n": 8
+    },
+    {
      "id": "m5s5d",
      "phase": "mission",
      "type": "quiz",
@@ -1993,7 +2356,7 @@
        "q": "Première question : quelle réponse choisissez-vous ?",
        "dit": "Vous n’avez jamais occupé ce poste. Pourquoi est-ce que je vous choisirais ?",
        "o": [
-        "« J’en connais déjà les gestes : devis, commande, réclamation. Je me suis exercée douze semaines. »",
+        "« J’en connais déjà les gestes : devis, commande, réclamation. Je me suis exercée plusieurs mois. »",
         "« J’ai déjà un mois d’expérience en ADV, dans une entreprise d’infusions qui vend en Espagne. »",
         "« Parce que je suis très motivée, dynamique, et que j’apprends plus vite que les autres. »"
        ],
@@ -2070,7 +2433,7 @@
       "Je l’ai relu à voix haute"
      ],
      "depart": "1. Message d’envoi\n\nObjet : \n\n",
-     "modele": "1. Message d’envoi\n\nObjet : Candidature : assistante ADV bilingue espagnol\n\nBonjour,\n\nVous vendez en France et en Espagne, et c’est précisément entre ces deux pays que je souhaite travailler. L’espagnol est ma langue maternelle ; je travaille en français chaque jour.\n\nDiplômée en marketing, j’ai créé des contenus pendant six mois. Depuis douze semaines, je me prépare au métier d’assistante ADV sur des cas pratiques : commandes, réclamations, relances et tableaux de suivi.\n\nJe suis disponible immédiatement et serais heureuse de vous rencontrer. Vous trouverez mon CV en pièce jointe.\n\nCordialement,\n\n2. Trois exigences, trois preuves\n\nEspagnol courant : langue maternelle. En exercice, je lis une commande en espagnol et je la saisis en français.\n\nExcel : j’ai nettoyé un export de 33 lignes, trouvé deux doublons et un prix faux, puis rédigé la synthèse. Je peux refaire l’exercice devant vous.\n\nRigueur : pendant six mois, j’ai tenu un calendrier de publication chaque semaine.\n\n3. Mon point faible\n\nAu téléphone, je peux perdre un détail quand mon interlocuteur parle vite. Ma méthode : je note, je reformule chaque chiffre et je confirme par écrit. Je m’entraîne chaque semaine avec des appels simulés.\n\n4. Mes deux questions\n\nComment se répartit le travail entre les commerciaux et l’assistante, pour l’Espagne ?\n\nÀ quoi verriez-vous, après trois mois, que la personne recrutée a réussi ?"
+     "modele": "1. Message d’envoi\n\nObjet : Candidature : assistante ADV bilingue espagnol\n\nBonjour,\n\nVous vendez en France et en Espagne, et c’est précisément entre ces deux pays que je souhaite travailler. L’espagnol est ma langue maternelle ; je travaille en français chaque jour.\n\nDiplômée en marketing, j’ai créé des contenus pendant six mois. Depuis plusieurs mois, je me prépare au métier d’assistante ADV sur des cas pratiques : commandes, réclamations, relances et tableaux de suivi.\n\nJe suis disponible immédiatement et serais heureuse de vous rencontrer. Vous trouverez mon CV en pièce jointe.\n\nCordialement,\n\n2. Trois exigences, trois preuves\n\nEspagnol courant : langue maternelle. En exercice, je lis une commande en espagnol et je la saisis en français.\n\nExcel : j’ai nettoyé un export de 33 lignes, trouvé deux doublons et un prix faux, puis rédigé la synthèse. Je peux refaire l’exercice devant vous.\n\nRigueur : pendant six mois, j’ai tenu un calendrier de publication chaque semaine.\n\n3. Mon point faible\n\nAu téléphone, je peux perdre un détail quand mon interlocuteur parle vite. Ma méthode : je note, je reformule chaque chiffre et je confirme par écrit. Je m’entraîne chaque semaine avec des appels simulés.\n\n4. Mes deux questions\n\nComment se répartit le travail entre les commerciaux et l’assistante, pour l’Espagne ?\n\nÀ quoi verriez-vous, après trois mois, que la personne recrutée a réussi ?"
     },
     {
      "id": "m5s5f",
@@ -2104,7 +2467,7 @@
      "id": "m5s5i",
      "phase": "bilan",
      "type": "bilan",
-     "titre": "Bilan des douze semaines",
+     "titre": "Bilan de la première partie",
      "points": [
       "Je peux décrire une journée d’ADV, parce que je l’ai déjà travaillée cas par cas.",
       "Un cas pratique est une preuve, si je le présente comme un cas pratique.",
@@ -2238,6 +2601,56 @@
    "t": "une fourchette",
    "def": "Un minimum et un maximum, pour un prix ou un salaire.",
    "ex": "Entre 2 000 et 2 200 € bruts par mois."
+  },
+  {
+   "id": "m5-outlook-1-c1",
+   "s": "m5-outlook-1",
+   "t": "une réponse automatique",
+   "def": "Un message qu’Outlook envoie tout seul à ceux qui vous écrivent pendant votre absence.",
+   "ex": "Elle donne ma date de retour et le nom d’Inès."
+  },
+  {
+   "id": "m5-outlook-1-c2",
+   "s": "m5-outlook-1",
+   "q": "Dans un message d’absence pour les clients, que met-on, et que ne met-on pas ?",
+   "a": "La date de retour et un contact. Jamais la raison privée."
+  },
+  {
+   "id": "m5-outlook-1-c3",
+   "s": "m5-outlook-1",
+   "q": "Vous avez programmé un envoi et la situation change. Que faites-vous ?",
+   "a": "J’annule l’envoi dans les brouillons, puis je corrige le message."
+  },
+  {
+   "id": "m5-outlook-2-c1",
+   "s": "m5-outlook-2",
+   "q": "Quelles informations mettez-vous dans l’événement « Entretien » de votre calendrier ?",
+   "a": "L’adresse, le nom de la personne, un numéro à appeler et un rappel la veille."
+  },
+  {
+   "id": "m5-outlook-2-c2",
+   "s": "m5-outlook-2",
+   "q": "Par quelle phrase confirmez-vous un entretien par e-mail ?",
+   "a": "« Je vous confirme ma présence le… à… »"
+  },
+  {
+   "id": "m5-teams-1-c1",
+   "s": "m5-teams-1",
+   "q": "En réunion en ligne, faut-il partager l’écran ou une fenêtre ? Pourquoi ?",
+   "a": "Une fenêtre : les autres ne voient ni mes e-mails ni mes notifications."
+  },
+  {
+   "id": "m5-teams-1-c2",
+   "s": "m5-teams-1",
+   "q": "Écrivez un message de statut utile pour une heure de concentration.",
+   "a": "Par exemple : « Je termine les devis. Réponse après 11 h. »"
+  },
+  {
+   "id": "m5-teams-1-c3",
+   "s": "m5-teams-1",
+   "t": "confidentiel",
+   "def": "Qui ne doit être vu que par certaines personnes.",
+   "ex": "Le prix accordé à ce client est confidentiel."
   }
  ],
  "examen": [

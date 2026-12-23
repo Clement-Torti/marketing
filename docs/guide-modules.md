@@ -34,7 +34,7 @@ Une apprenante adulte hispanophone, avec des bases de marketing. **Bon B1 qui de
 ```json
 {"id":"m2","seances":[…],"cartes":[…],"examen":[…]}
 ```
-Séance : `id` (`m2s1`), `jour` (Lundi à Vendredi), `titre` (court, vivant), `couleur` (bleu, rose, rouge, jaune, vert, orange), `gommette` (tasse, theiere, oiseau, soleil, feuille, etoile, telephone, bulle, colis, barres, maison, cible, enveloppe, crayon, fleur, citron ; le dessin doit se détacher de la couleur ; pas deux jours de suite les mêmes), `resume` (une phrase), `etapes`.
+Séance : `id` (`m2s1`), `titre` (court, vivant), `couleur` (bleu, rose, rouge, jaune, vert, orange), `gommette` (tasse, theiere, oiseau, soleil, feuille, etoile, telephone, bulle, colis, barres, maison, cible, enveloppe, crayon, fleur, citron ; le dessin doit se détacher de la couleur ; pas deux jours de suite les mêmes), `resume` (une phrase), `etapes`.
 
 7 à 9 étapes, environ 40 minutes : rappel 8, leçon 9, mission 14, tutrice 7, bilan 2. `phase` dans cet ordre : `rappel`, `lecon`, `mission`, `tutrice`, `bilan` (une mission peut suivre la tutrice). Première étape : `{"type":"cartes","phase":"rappel","titre":"Rappel du jour"}`. Dernière : `bilan`. Les `id` d'étape commencent par l'id de séance (`m2s1a`) ; `travail` par l'id du module (`m2-compte-rendu`).
 
@@ -67,3 +67,14 @@ Typographie : apostrophe ’, guillemets « », espace avant : ; ? ! % €, pas 
 1. `node outils/verifier.mjs m2` : aucune erreur, traiter les avis.
 2. Le parcours automatique dans un navigateur (commande donnée à l'auteur).
 3. Relire tout le module comme une élève exigeante, puis comme une recruteuse française.
+
+## Rythme libre
+
+L'élève commence quand elle veut et peut sauter des jours : pas de champ `jour`, et jamais « demain » ou « la semaine dernière » à propos de ses séances. Écrire « à la prochaine séance ». Les dates de l'histoire de Brumelle restent permises.
+
+## Logiciels simulés
+
+- Étape `outil` : `{ "type": "outil", "outil": "sap", "tuto": "sap-devis", "consigne": "…" }`, ou `"mission": "…"` pour un TP en autonomie.
+- Une étape ordinaire (`fiche`, `segment`, `appel`, `erreurs`, `redaction`, `tri`, `ordre`) avec `"outil"` s'ouvre dans le logiciel sur ordinateur et garde sa forme simple sous 1000 px. Mission : même identifiant que l'étape, ou champ `mission`. `contexte` s'affiche au-dessus.
+- Les étapes `tableur` contiennent d'office une feuille Excel.
+- Toujours présenter l'outil et la situation (`info`) avant la pratique. Un tutoriel par séance, deux s'ils sont courts. Contrat des outils : `guide-outils.md`.

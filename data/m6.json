@@ -3,7 +3,6 @@
  "seances": [
   {
    "id": "m6s1",
-   "jour": "Lundi",
    "titre": "Choisir, donc renoncer",
    "couleur": "bleu",
    "gommette": "cible",
@@ -246,7 +245,8 @@
        ],
        "e": "Une demande précise, une quantité, une date : Karim peut répondre entre deux rendez-vous."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m6s1e",
@@ -303,7 +303,6 @@
   },
   {
    "id": "m6s2",
-   "jour": "Mardi",
    "titre": "« Et alors ? »",
    "couleur": "jaune",
    "gommette": "tasse",
@@ -490,7 +489,6 @@
   },
   {
    "id": "m6s3",
-   "jour": "Mercredi",
    "titre": "Ne soufflez pas la réponse",
    "couleur": "vert",
    "gommette": "bulle",
@@ -691,7 +689,6 @@
   },
   {
    "id": "m6s4",
-   "jour": "Jeudi",
    "titre": "Ce que disent les autres",
    "couleur": "rose",
    "gommette": "barres",
@@ -917,11 +914,10 @@
   },
   {
    "id": "m6s5",
-   "jour": "Vendredi",
    "titre": "Une place dans la tête du client",
    "couleur": "orange",
    "gommette": "etoile",
-   "resume": "Rassembler la semaine dans une fiche de positionnement, puis la défendre.",
+   "resume": "Rassembler l’essentiel du module dans une fiche de positionnement, puis la défendre.",
    "etapes": [
     {
      "id": "m6s5r",
@@ -1077,7 +1073,6 @@
   },
   {
    "id": "m6s6",
-   "jour": "Lundi",
    "titre": "Une cliente qui n’est pas un cliché",
    "couleur": "bleu",
    "gommette": "fleur",
@@ -1350,7 +1345,6 @@
   },
   {
    "id": "m6s7",
-   "jour": "Mardi",
    "titre": "Même boîte, autre marketing",
    "couleur": "vert",
    "gommette": "maison",
@@ -1636,7 +1630,6 @@
   },
   {
    "id": "m6s8",
-   "jour": "Mercredi",
    "titre": "Où les clients disparaissent",
    "couleur": "rose",
    "gommette": "oiseau",
@@ -1812,7 +1805,6 @@
   },
   {
    "id": "m6s9",
-   "jour": "Jeudi",
    "titre": "Combien coûte un nouveau client ?",
    "couleur": "jaune",
    "gommette": "theiere",
@@ -2045,7 +2037,6 @@
   },
   {
    "id": "m6s10",
-   "jour": "Vendredi",
    "titre": "Un brief sans aller-retour",
    "couleur": "rouge",
    "gommette": "enveloppe",
@@ -2061,7 +2052,7 @@
      "id": "m6s10a",
      "phase": "rappel",
      "type": "quiz",
-     "titre": "Les deux semaines, dans le désordre",
+     "titre": "Tout le module, dans le désordre",
      "intro": "Tous les sujets du module reviennent, dans des cas nouveaux.",
      "q": [
       {
@@ -2181,7 +2172,8 @@
        ],
        "e": "Un nombre, une date, une seule personne qui réunit les retours : c’est ce qui évite les corrections contradictoires."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m6s10d",

@@ -50,6 +50,17 @@ export function quiz(el, liste, { cle, diagnostic, reprise = true, enCartes, fin
 }
 
 export const A = {
+  // Logiciel simulé, chargé à la demande
+  outil(el, e, ctx) {
+    if (innerWidth < 1000) {
+      el.innerHTML = '<p class="souci">Ce tutoriel a besoin d’un écran d’ordinateur. Vous le retrouverez dans la section « Outils ».</p>';
+      return ctx.ok();
+    }
+    el.innerHTML = `${e.contexte || (e.type === 'outil' && e.consigne) ? `<p>${riche(e.contexte || e.consigne)}</p>` : ''}${documents(e)}`;
+    import('./atelier/index.js').then(m => m.etapeOutil(el, e, ctx)).catch(x => {
+      console.error(x); el.insertAdjacentHTML('beforeend', '<p class="souci">Le logiciel ne s’est pas ouvert. Rechargez la page, ou passez à la suite.</p>'); ctx.ok();
+    });
+  },
   ...SIM,
   // Questions tirées des séances déjà terminées, les plus anciennes d'abord
   melange(el, e, ctx) {
@@ -144,10 +155,12 @@ export const A = {
   tableur(el, e, ctx) {
     // Une colonne est numérique si la plupart de ses cellules remplies sont des nombres
     const nombre = i => { const v = e.lignes.map(l => l[i]).filter(Boolean); return v.filter(x => /^-?[\d\s\u00a0\u202f]+([.,]\d+)?\s*[€%]?$/.test(x)).length > v.length / 2; };
+    const xl = innerWidth >= 1000;
     const csv = '\ufeff' + [e.colonnes, ...e.lignes].map(l => l.join(';')).join('\r\n');
-    el.innerHTML = `<p>${esc(e.consigne)}</p><button class="btn clair dl">Télécharger ${esc(e.fichier)}</button>
-      <div class="defile" tabindex="0" role="region" aria-label="Tableau des commandes"><table><thead><tr>${e.colonnes.map((c, i) => `<th${nombre(i) ? ' class="n"' : ''}>${esc(c)}</th>`).join('')}</tr></thead><tbody>${e.lignes.map(l => `<tr>${l.map((c, i) => `<td${nombre(i) ? ' class="n"' : ''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+    el.innerHTML = `<p>${esc(e.consigne)}</p>${xl ? '<p class="petit">Travaillez directement dans la feuille ci-dessous, puis reportez vos résultats en bas de page. Vous pouvez aussi utiliser le vrai Excel.</p><div class="at-hote"></div>' : ''}<button class="btn clair dl">Télécharger ${esc(e.fichier)}</button>
+      <div class="defile" tabindex="0" role="region" aria-label="Tableau des commandes" ${xl ? 'hidden' : ''}><table><thead><tr>${e.colonnes.map((c, i) => `<th${nombre(i) ? ' class="n"' : ''}>${esc(c)}</th>`).join('')}</tr></thead><tbody>${e.lignes.map(l => `<tr>${l.map((c, i) => `<td${nombre(i) ? ' class="n"' : ''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
       <div class="champs">${e.champs.map((c, i) => `<form data-i="${i}"><label for="ch${i}">${esc(c.l)}</label><div class="saisie">${c.prefixe ? `<span>${c.prefixe}</span>` : ''}<input id="ch${i}" inputmode="decimal" autocomplete="off">${c.u ? `<span>${c.u}</span>` : ''}<button class="btn">Vérifier</button></div><div role="status"></div></form>`).join('')}</div>`;
+    if (xl) import('./atelier/index.js').then(m => m.excelLibre($('.at-hote', el), e, ctx)).catch(x => { console.error(x); $('.at-hote', el).remove(); $('.defile', el).hidden = false; });
     $('.dl', el).onclick = () => telecharger(e.fichier, csv, 'text/csv;charset=utf-8');
     let finis = 0;
     $$('.champs form', el).forEach(f => {
@@ -285,9 +298,9 @@ export const A = {
 
   plan(el, e, ctx) {
     const p = S.plan;
-    el.innerHTML = `<p>Voici ce que montre votre semaine. Ce n’est pas une note : c’est le point de départ de votre parcours.</p>${tableauNiveaux(ctx.module)}
+    el.innerHTML = `<p>Voici ce que montrent vos premières séances. Ce n’est pas une note : c’est le point de départ de votre parcours.</p>${tableauNiveaux(ctx.module)}
       <form class="engagement"><h3>Vos trois décisions</h3>
-      <label for="p1">Mon objectif pour la semaine 12</label><input id="p1" name="objectif" value="${brut(p.objectif)}" placeholder="Passer un entretien de 20 minutes en français">
+      <label for="p1">Mon objectif à la fin du module 5</label><input id="p1" name="objectif" value="${brut(p.objectif)}" placeholder="Passer un entretien de 20 minutes en français">
       <label for="p2">Mon moment pour étudier</label><input id="p2" name="moment" value="${brut(p.moment)}" placeholder="Après le café, à 9 h, dans la cuisine">
       <label for="p3">Si je rate un jour, alors…</label><input id="p3" name="si" value="${brut(p.si)}" placeholder="je fais seulement mes cartes le lendemain matin"></form>`;
     const maj = () => { if (p.objectif && p.moment && p.si) ctx.ok(); else ctx.attendre('Complétez vos trois décisions.'); };

@@ -3,7 +3,6 @@
  "seances": [
   {
    "id": "m9s1",
-   "jour": "Lundi",
    "titre": "Les chiffres avant les idées",
    "couleur": "orange",
    "gommette": "barres",
@@ -27,7 +26,7 @@
      "id": "m9s1b",
      "phase": "lecon",
      "type": "info",
-     "titre": "Votre projet pour deux semaines",
+     "titre": "Votre projet final",
      "texte": [
       "Nous sommes début septembre. Brumelle lance **Soleil d’hiver**, une infusion aux agrumes et à la camomille, vendue 5,60 € HT la boîte de 20 sachets aux professionnels. Rien n’est prévu pour les particuliers cette année. Claire vous confie le marché espagnol. ==Vous analysez, vous décidez, vous justifiez.== Elle valide.",
       "## Le cadre, qui ne changera pas",
@@ -404,7 +403,6 @@
   },
   {
    "id": "m9s2",
-   "jour": "Mardi",
    "titre": "À qui parler, et pour dire quoi",
    "couleur": "bleu",
    "gommette": "cible",
@@ -712,7 +710,9 @@
        "v": "Non"
       }
      ],
-     "e": "Neuf établissements, dont une herboristerie pour le test. Le filtre sur l’ancienneté écarte aussi les prospects : le CRM leur donne la valeur 99, une convention qu’il faut connaître avant de calculer une moyenne. Pour plus de sûreté, on peut ajouter « Relation est Client » : la liste ne change pas."
+     "e": "Neuf établissements, dont une herboristerie pour le test. Le filtre sur l’ancienneté écarte aussi les prospects : le CRM leur donne la valeur 99, une convention qu’il faut connaître avant de calculer une moyenne. Pour plus de sûreté, on peut ajouter « Relation est Client » : la liste ne change pas.",
+     "outil": "hubspot",
+     "contexte": "Chaque colis d’échantillons coûte de l’argent, et Karim appellera ensuite ces clients un par un. Il a besoin d’une liste sûre, enregistrée dans une vue qu’il pourra ouvrir en Espagne. Vous combinez déjà plusieurs critères sans difficulté. Cette fois, l’un d’eux sert à écarter un type de client au lieu de le choisir."
     },
     {
      "id": "m9s2d",
@@ -806,7 +806,6 @@
   },
   {
    "id": "m9s3",
-   "jour": "Mercredi",
    "titre": "2 400 euros, pas un de plus",
    "couleur": "jaune",
    "gommette": "theiere",
@@ -984,7 +983,8 @@
        ],
        "e": "Une heure précise et le contenu annoncé. « Dès que j’ai un moment » n’est pas une réponse à « d’ici ce soir »."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m9s3d",
@@ -1036,7 +1036,6 @@
   },
   {
    "id": "m9s4",
-   "jour": "Jeudi",
    "titre": "Le plan tient sur une page",
    "couleur": "vert",
    "gommette": "colis",
@@ -1331,7 +1330,6 @@
   },
   {
    "id": "m9s5",
-   "jour": "Vendredi",
    "titre": "Una página que vende",
    "couleur": "rose",
    "gommette": "citron",
@@ -1481,7 +1479,6 @@
   },
   {
    "id": "m9s6",
-   "jour": "Lundi",
    "titre": "Deux langues, une seule campagne",
    "couleur": "rouge",
    "gommette": "enveloppe",
@@ -1659,7 +1656,9 @@
        ],
        "e": "Certaines messageries chargent les images toutes seules et gonflent les ouvertures. Le clic est plus fiable, la commande plus encore."
       }
-     ]
+     ],
+     "outil": "brevo",
+     "contexte": "Claire a validé vos deux versions : la campagne espagnole peut être créée. Cette fois, vous partez d’une page vide et vous faites tout : destinataires, test A/B, contrôle du contenu, programmation. En Espagne, une erreur de liste serait plus grave qu’en France : relisez les noms des listes avant d’en choisir une."
     },
     {
      "id": "m9s6f",
@@ -1690,7 +1689,6 @@
   },
   {
    "id": "m9s7",
-   "jour": "Mardi",
    "titre": "Et si personne ne répond ?",
    "couleur": "bleu",
    "gommette": "telephone",
@@ -1723,7 +1721,9 @@
       "Attendre encore sept jours et refaire le même contrôle",
       "Créer une tâche pour Karim : appeler ceux qui ont cliqué sans commander"
      ],
-     "e": "Un contrôle a lieu avant chaque nouveau contact. Relancer un client qui a commandé hier abîme la confiance pour rien. Et l’appel, qui coûte du temps, est réservé à ceux qui ont montré un intérêt."
+     "e": "Un contrôle a lieu avant chaque nouveau contact. Relancer un client qui a commandé hier abîme la confiance pour rien. Et l’appel, qui coûte du temps, est réservé à ceux qui ont montré un intérêt.",
+     "outil": "brevo",
+     "contexte": "L’e-mail est parti, et Claire demande : « Et si personne ne répond ? » Vous construisez la suite automatique, puis vous passez le relais à Karim pour les boutiques vraiment intéressées. C’est votre scénario le plus long : deux attentes et plusieurs questions. Dessinez-le d’abord sur papier, puis testez un cas où la boutique commande."
     },
     {
      "id": "m9s7b",
@@ -1915,7 +1915,6 @@
   },
   {
    "id": "m9s8",
-   "jour": "Mercredi",
    "titre": "48 sur 60 : échec ou réussite ?",
    "couleur": "orange",
    "gommette": "etoile",
@@ -2220,7 +2219,6 @@
   },
   {
    "id": "m9s9",
-   "jour": "Jeudi",
    "titre": "Dix minutes face à Claire",
    "couleur": "rose",
    "gommette": "bulle",
@@ -2377,7 +2375,6 @@
   },
   {
    "id": "m9s10",
-   "jour": "Vendredi",
    "titre": "Et maintenant, dix-huit mois",
    "couleur": "jaune",
    "gommette": "maison",
@@ -2469,7 +2466,7 @@
      "travail": "m9-plan-18-mois",
      "nom": "Mon projet professionnel sur 18 mois",
      "consigne": "Cette fois, il s’agit de vous, pas de Brumelle. Écrivez un plan que vous pourrez relire dans six mois. Restez honnête sur ce qui vous manque, et n’indiquez aucune information que vous ne voudriez pas copier dans une IA. De 220 à 350 mots.",
-     "aide": "Votre base : une formation en marketing, l’espagnol, une expérience courte en création de contenu, vingt-quatre semaines d’entraînement. Prévoyez un repère vérifiable par étape et un plan B.",
+     "aide": "Votre base : une formation en marketing, l’espagnol, une expérience courte en création de contenu, plusieurs mois d’entraînement. Prévoyez un repère vérifiable par étape et un plan B.",
      "amorces": [
       "Je saurai que cette étape est réussie quand…",
       "Ce qui me manque aujourd’hui :",
@@ -2506,7 +2503,7 @@
      "phase": "mission",
      "type": "candidature",
      "titre": "Le marché réel, compté par vous",
-     "consigne": "Ouvrez un site d’emploi et lisez dix annonces de chargée de CRM ou d’assistante marketing. Comptez combien acceptent une débutante, demandent l’anglais, citent un outil précis. Si ces chiffres contredisent votre plan, corrigez-le. Ajoutez ensuite ici **une offre d’assistante commerciale ou ADV bilingue** à laquelle vous répondrez cette semaine."
+     "consigne": "Ouvrez un site d’emploi et lisez dix annonces de chargée de CRM ou d’assistante marketing. Comptez combien acceptent une débutante, demandent l’anglais, citent un outil précis. Si ces chiffres contredisent votre plan, corrigez-le. Ajoutez ensuite ici **une offre d’assistante commerciale ou ADV bilingue** à laquelle vous répondrez dans les prochains jours."
     },
     {
      "id": "m9s10f",

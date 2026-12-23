@@ -3,7 +3,6 @@
  "seances": [
   {
    "id": "m3s1",
-   "jour": "Lundi",
    "titre": "Une vente, six documents",
    "couleur": "orange",
    "gommette": "colis",
@@ -127,77 +126,9 @@
        ],
        "e": "Un devis porte une date de fin de validité. Sans elle, le client peut revenir six mois plus tard avec l’ancien prix."
       }
-     ]
-    },
-    {
-     "id": "m3s1e",
-     "phase": "mission",
-     "type": "fiche",
-     "titre": "Créer le devis DEV-301",
-     "consigne": "Saisissez le devis de Mme Lutz. Tout est dans les documents, sauf les calculs. TVA sur les infusions : **5,5 %**.",
-     "documents": [
-      {
-       "de": "Mme Lutz, Épicerie Lutz",
-       "objet": "Prix pour février",
-       "texte": "Bonjour,\n\nComme vu avec M. Haddad, je suis intéressée par 40 boîtes de tisane des Vosges et 20 boîtes de Nuit calme. Pouvez-vous m’envoyer votre meilleur prix, livraison comprise ?\n\nMerci d’envoyer le devis à compta@epicerie-lutz.exemple, c’est mon mari qui valide.\n\nN. Lutz"
-      },
-      {
-       "de": "Tarif Brumelle",
-       "objet": "Prix HT par boîte, valable en 2027",
-       "texte": "Tisane des Vosges : 4,50 €\nVerveine-menthe : 4,00 €\nNuit calme : 5,20 €\n\nLivraison : offerte dès 50 boîtes. En dessous, forfait de 12,00 € HT."
-      }
      ],
-     "ecran": "ERP Brumelle · Nouveau devis · DEV-301",
-     "bouton": "Enregistrer le devis",
-     "champs": [
-      {
-       "l": "Client",
-       "r": [
-        "lutz"
-       ],
-       "e": "La fiche client existe déjà : on la sélectionne, on n’en crée pas une deuxième."
-      },
-      {
-       "l": "Envoyer le devis à",
-       "r": [
-        "compta@epicerie-lutz.exemple"
-       ],
-       "e": "Son mari valide : un devis envoyé à la mauvaise personne attend une semaine."
-      },
-      {
-       "l": "Total HT, tisane des Vosges",
-       "n": 180,
-       "u": "€",
-       "e": "40 × 4,50 = 180 €."
-      },
-      {
-       "l": "Total HT, Nuit calme",
-       "n": 104,
-       "u": "€",
-       "e": "20 × 5,20 = 104 €."
-      },
-      {
-       "l": "Frais de port",
-       "o": [
-        "0 € (60 boîtes)",
-        "12 € (deux produits)",
-        "12 € (moins de 50 boîtes par produit)"
-       ],
-       "e": "Le seuil de 50 boîtes concerne la commande entière, pas chaque produit."
-      },
-      {
-       "l": "Montant de la TVA",
-       "n": 15.62,
-       "u": "€",
-       "e": "284 € HT × 5,5 % = 15,62 €."
-      },
-      {
-       "l": "Total TTC",
-       "n": 299.62,
-       "u": "€",
-       "e": "284 + 15,62 = 299,62 €. « TTC » veut dire « toutes taxes comprises »."
-      }
-     ]
+     "outil": "teams",
+     "contexte": "Karim est en tournée et vous demande un document pour Mme Lutz, entre deux visites. Il écrit vite, sans détails, et c’est vous qui décidez ce qui part chez la cliente. Vous venez de voir à quoi sert chaque document : c’est le moment de vous en servir. Les règles de la maison sur la livraison et les remises restent valables."
     },
     {
      "id": "m3s1f",
@@ -220,8 +151,326 @@
    ]
   },
   {
+   "id": "m3-sap-1",
+   "titre": "SAP, sans avoir peur",
+   "couleur": "jaune",
+   "gommette": "crayon",
+   "resume": "Comprendre pourquoi toute l’entreprise travaille dans le même logiciel, puis y entrer, lire une commande et en sortir.",
+   "etapes": [
+    {
+     "id": "m3-sap-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3-sap-1b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un seul logiciel pour toute la maison",
+     "texte": [
+      "Imaginez Brumelle avec trois fichiers séparés : un pour les ventes, un pour l’entrepôt, un pour la comptabilité. Vous vendez 60 boîtes, Inès ne le sait pas, et Paul facture un prix qui a changé. Chacun a raison dans son fichier, et le client reçoit une erreur.",
+      "Un [[ERP|logiciel de gestion commun à toute l’entreprise ; on dit aussi PGI, progiciel de gestion intégré]] évite cela : ==tout le monde travaille dans la même base==. On saisit une information une fois, et les autres services s’en servent.",
+      "- **Vous** saisissez la commande.\n- **Inès** voit ce qu’elle doit préparer. Quand le camion part, le stock baisse.\n- **Paul** suit la facture, puis le paiement.",
+      "> M. Klein appelle : « Où est ma commande ? » Vous tapez son numéro. En une minute, vous savez si elle est partie et si elle est facturée, sans déranger personne.",
+      "## Pourquoi SAP ?",
+      "SAP est l’un des ERP les plus demandés dans les offres d’assistante commerciale. Il équipe surtout des groupes et leurs filiales ; une petite société choisit souvent un logiciel plus léger, comme Sage, Cegid ou Odoo. Les écrans changent, mais la suite devis, commande, livraison, facture reste la même. ==Qui a compris l’un apprend l’autre plus vite.==",
+      "SAP impressionne, avec ses codes et ses champs. Même les habitués n’en utilisent qu’une petite partie : la vôtre tient en une dizaine d’écrans, vus un par un."
+     ]
+    },
+    {
+     "id": "m3-sap-1c",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Qui saisit, qui s’en sert ?",
+     "consigne": "Chaque information entre une seule fois dans SAP. Quel service la saisit, chez Brumelle ?",
+     "cats": [
+      "Vous, à l’ADV",
+      "Inès, à la logistique",
+      "Paul, à la comptabilité"
+     ],
+     "items": [
+      {
+       "t": "La référence du bon de commande de M. Klein",
+       "c": 0,
+       "e": "Elle fait partie de la commande. Paul la retrouvera sur la facture sans la ressaisir."
+      },
+      {
+       "t": "58 boîtes réellement chargées dans le camion",
+       "c": 1,
+       "e": "Seul l’entrepôt a compté. Cette quantité servira ensuite de base à la facture."
+      },
+      {
+       "t": "Le virement reçu d’un client ce matin",
+       "c": 2,
+       "e": "Paul l’enregistre. Vous le voyez aussitôt dans le compte du client, avant de le relancer."
+      },
+      {
+       "t": "La date de livraison souhaitée par une épicerie",
+       "c": 0,
+       "e": "Le client vous la donne. SAP la compare ensuite avec le stock et les jours de camion."
+      },
+      {
+       "t": "200 boîtes produites qui entrent en stock",
+       "c": 1,
+       "e": "Dès qu’Inès les enregistre, vous pouvez les promettre."
+      },
+      {
+       "t": "Une demande de devis reçue par e-mail",
+       "c": 0,
+       "e": "Le devis est le premier document de la vente. Les suivants vont le recopier."
+      }
+     ]
+    },
+    {
+     "id": "m3-sap-1d",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Lire l’écran avant de cliquer",
+     "texte": [
+      "Un écran SAP montre beaucoup de choses à la fois. Quatre repères suffisent pour commencer.",
+      "- **La zone de commande**, en haut à gauche : on y tape un code pour ouvrir un écran.\n- **L’en-tête** : ce qui vaut pour tout le document, par exemple le client.\n- **Les postes** : les lignes de produits.\n- **Le message du bas** : vert, c’est fait ; rouge, il faut corriger. ==Lisez-le à chaque fois.==",
+      "## Les codes ont une logique",
+      "Chaque écran de travail s’appelle une [[transaction|un écran de SAP qui fait un travail précis, comme créer une commande]] et porte un code. Les deux derniers chiffres disent ce que vous allez faire :",
+      "- **01** : créer. VA01 crée une commande.\n- **02** : modifier. VA02 la modifie.\n- **03** : afficher. VA03 la montre, sans rien changer.",
+      "Pour les devis, ce sera VA21, VA22, VA23. Pour les factures, VF01, VF02, VF03. ==Quand vous voulez seulement regarder, prenez toujours 03== : aucune erreur n’est possible.",
+      "> « Regarde dans VA03, commande 1201. » Au bureau, vos collègues parlent ainsi. Vous savez déjà ce qu’ils demandent : afficher une commande.",
+      "Si vous vous perdez : la touche F3 recule d’un écran. Tant que vous n’avez pas sauvegardé, rien n’est enregistré."
+     ]
+    },
+    {
+     "id": "m3-sap-1e",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Trois codes avant d’entrer",
+     "q": [
+      {
+       "q": "Dans SAP, quel code affiche une commande client sans risque de la modifier ?",
+       "r": [
+        "VA03",
+        "va 03"
+       ],
+       "e": "VA pour la vente, 03 pour afficher. VA02 ouvrirait la même commande, mais en modification."
+      },
+      {
+       "q": "Votre collègue dit : « Passe par VF03. » Que vous demande-t-elle ?",
+       "o": [
+        "D’afficher une facture",
+        "De créer une facture",
+        "De corriger une facture"
+       ],
+       "e": "VF concerne la facturation, et 03 veut dire afficher. Pour créer, ce serait VF01."
+      },
+      {
+       "q": "Un message rouge apparaît en bas de SAP. Quel est votre premier geste ?",
+       "o": [
+        "Le lire en entier",
+        "Fermer la fenêtre et recommencer toute la saisie depuis le début",
+        "Appeler le service informatique"
+       ],
+       "e": "Il dit presque toujours quel champ corriger. Fermer fait perdre la saisie sans expliquer l’erreur."
+      }
+     ]
+    },
+    {
+     "id": "m3-sap-1f",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "sap",
+     "tuto": "sap-reperes",
+     "titre": "Votre première visite dans SAP",
+     "consigne": "Mme Lutz a appelé au sujet de sa commande 1201. Vous allez l’ouvrir, trouver le montant TTC, puis ressortir. Vous regardez seulement : vous ne pouvez rien abîmer. Prenez votre temps, le guide attend."
+    },
+    {
+     "id": "m3-sap-1g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Que feriez-vous ?",
+     "q": [
+      {
+       "q": "Un client demande au téléphone si sa commande est partie. Pourquoi ouvrir VA03 plutôt que VA02 ?",
+       "o": [
+        "Parce qu’on veut lire, pas modifier",
+        "Parce que VA02 est réservé au service comptable",
+        "Parce que VA03 est plus récent"
+       ],
+       "e": "En modification, une touche mal placée peut changer une quantité. De plus, le document est bloqué pour vos collègues tant que vous l’avez ouvert ainsi."
+      },
+      {
+       "q": "Une collègue garde sa propre liste de prix dans un fichier, « au cas où ». Quel est le risque ?",
+       "o": [
+        "Deux prix différents pour le même produit",
+        "Le fichier prend trop de place",
+        "SAP refusera ses prochaines commandes"
+       ],
+       "e": "Dès que le tarif change, son fichier devient faux sans prévenir. La base commune sert justement à n’avoir qu’une seule vérité."
+      },
+      {
+       "q": "Dans une commande SAP, la « valeur nette » est de 284 €. Que répondez-vous au client qui demande ce qu’il va payer ?",
+       "o": [
+        "Je cherche le TTC dans les conditions",
+        "284 €, c’est le total de sa commande",
+        "284 €, moins la TVA"
+       ],
+       "e": "La valeur nette est hors taxes. Annoncer 284 € créerait un écart avec la facture."
+      }
+     ]
+    },
+    {
+     "id": "m3-sap-1h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Dans un ERP, on saisit une fois, et toute l’entreprise s’en sert.",
+      "01 crée, 02 modifie, 03 affiche.",
+      "Le message du bas de l’écran dit si c’est fait, ou ce qu’il faut corriger."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3-excel-1",
+   "titre": "Remises, TVA et échéances",
+   "couleur": "vert",
+   "gommette": "barres",
+   "resume": "Trois calculs de tous les jours : le prix après remise, le TTC, et la date où la facture doit être payée.",
+   "etapes": [
+    {
+     "id": "m3-excel-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3-excel-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "L’évolution, de mémoire",
+     "consigne": "L’an dernier est en B2, cette année en C2. Écrivez la formule de l’évolution. Que faites-vous pour voir « 5 % » et non « 0,05 » ?",
+     "reponse": "=(C2-B2)/B2, puis le format %. On ne multiplie pas par 100 dans la formule."
+    },
+    {
+     "id": "m3-excel-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Du devis à la facture payée",
+     "texte": [
+      "Une vente chez Brumelle suit toujours le même chemin. On calcule un prix, on ajoute la TVA, on envoie la facture, on attend le paiement. À chaque étape, un petit calcul revient. Excel le fait très bien, si vous savez lui dire **quoi** enlever, ajouter ou diviser.",
+      "## Enlever une remise",
+      "Une [[remise|réduction accordée sur le prix]] de 5 %, c’est garder 95 %. On multiplie donc par **(1 − 5 %)**.",
+      "> 100 boîtes à 4,00 € avec 5 % de remise : =100*4*(1-5%) donne 380 €.",
+      "## Du HT au TTC, et retour",
+      "La TVA de nos infusions est de 5,5 %. Pour l’ajouter, on multiplie par **1,055**. Pour revenir au HT, on **divise** par 1,055. Retirer 5,5 % du TTC serait faux : ces 5,5 % ont été calculés sur le HT.",
+      "## Les dates se calculent aussi",
+      "Pour Excel, une date est un nombre de jours. ==Date de facture + 30 donne l’échéance==, sans regarder un calendrier. Et la différence entre deux dates donne un nombre de jours.",
+      "- **AUJOURDHUI()** donne la date du jour, et change chaque matin.\n- Aujourd’hui − échéance : un résultat positif est un retard ; un résultat négatif est le temps qu’il reste.\n- « 30 jours **fin de mois** » : on ajoute 30 jours, puis on va au dernier jour de ce mois. Certaines entreprises comptent dans l’autre ordre : vérifiez les conditions écrites sur la facture.",
+      "Deux exercices guidés courts : d’abord les prix, ensuite les dates."
+     ]
+    },
+    {
+     "id": "m3-excel-1d",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Multiplier, diviser ou ajouter ?",
+     "q": [
+      {
+       "q": "Prix HT en B2. Quelle formule donne le prix après une remise de 10 % ?",
+       "o": [
+        "=B2*(1-10%)",
+        "=B2-10%",
+        "=B2*1,10"
+       ],
+       "e": "On garde 90 % du prix. =B2-10% enlèverait seulement 0,10 €."
+      },
+      {
+       "q": "Un ticket indique 21,10 € TTC, TVA 5,5 %. Quelle formule donne le HT ?",
+       "o": [
+        "=21,10/1,055",
+        "=21,10*(1-5,5%)",
+        "=21,10-5,5"
+       ],
+       "e": "20 €. En retirant 5,5 % du TTC, on trouve 19,94 € : c’est proche, mais faux."
+      },
+      {
+       "q": "Une facture est datée du 20 janvier, paiement à 30 jours. Que fait Excel avec la date + 30 ?",
+       "o": [
+        "Il donne le 19 février",
+        "Il donne le 50 janvier",
+        "Il refuse le calcul"
+       ],
+       "e": "Janvier a 31 jours. Excel connaît la longueur de chaque mois."
+      }
+     ]
+    },
+    {
+     "id": "m3-excel-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-remise",
+     "titre": "Trois devis, une remise",
+     "consigne": "Karim a négocié trois devis. Il vous donne les quantités, les prix et les remises. À vous de calculer ce que chaque client va vraiment payer."
+    },
+    {
+     "id": "m3-excel-1f",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-dates",
+     "titre": "Qui paie en retard ?",
+     "consigne": "Paul, le comptable, veut savoir quelles factures sont en retard. Il a les dates de facture ; il manque les échéances et le nombre de jours. Dans cet exercice, nous sommes le 10 février 2027."
+    },
+    {
+     "id": "m3-excel-1g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant d’écrire au client",
+     "q": [
+      {
+       "q": "Une facture affiche − 12 dans la colonne « Jours de retard ». Que faites-vous ?",
+       "o": [
+        "Rien, le client a encore 12 jours",
+        "Je relance, elle a 12 jours de retard",
+        "Je corrige, un délai n’est jamais négatif"
+       ],
+       "e": "Négatif veut dire que l’échéance n’est pas passée. Relancer maintenant serait maladroit."
+      },
+      {
+       "q": "Vous préparez une attestation que le client gardera cinq ans. Pour la date, vous écrivez :",
+       "o": [
+        "la date du jour, tapée au clavier",
+        "=AUJOURDHUI()",
+        "la date d’échéance plus 30"
+       ],
+       "e": "AUJOURDHUI() changera à chaque ouverture. Un document que l’on garde a besoin d’une date fixe."
+      },
+      {
+       "q": "Remise de 10 %, puis port de 12 €. Quelle formule respecte nos règles ? (brut en B2)",
+       "o": [
+        "=B2*(1-10%)+12",
+        "=(B2+12)*(1-10%)",
+        "=B2+12-10%"
+       ],
+       "e": "La remise porte sur les produits, pas sur le transport. On ajoute donc le port après, hors des parenthèses."
+      }
+     ]
+    },
+    {
+     "id": "m3-excel-1z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Remise : on multiplie par ce qui reste, (1 − 5 %).",
+      "HT vers TTC : fois 1,055. TTC vers HT : divisé par 1,055.",
+      "Date + 30 = échéance ; aujourd’hui − échéance = retard."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m3s2",
-   "jour": "Mardi",
    "titre": "Du prix catalogue au total TTC",
    "couleur": "bleu",
    "gommette": "citron",
@@ -633,12 +882,201 @@
    ]
   },
   {
+   "id": "m3-sap-2",
+   "titre": "Votre premier devis dans SAP",
+   "couleur": "rose",
+   "gommette": "crayon",
+   "resume": "Créer une offre, appliquer une remise accordée et contrôler le total avant de sauvegarder.",
+   "etapes": [
+    {
+     "id": "m3-sap-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3-sap-2b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Vous voulez seulement regarder un devis dans SAP. Quel chiffre termine le code ? Et comment passez-vous d’un écran à un autre sans revenir au menu ?",
+     "reponse": "03 : on affiche, sans modifier. Pour un devis, c’est donc VA23. Pour changer d’écran, on tape /n devant le nouveau code, par exemple /nVA23."
+    },
+    {
+     "id": "m3-sap-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le devis, de votre calcul à SAP",
+     "texte": [
+      "Vous savez calculer un devis : brut, remise, port, TVA, TTC. Dans SAP, vous ne tapez aucun total. ==Vous donnez le client, le produit et la quantité ; SAP trouve le reste.== Un devis fait dans un fichier, personne d’autre ne le voit. Dans SAP, il pourra devenir une commande, puis une facture, sans nouvelle saisie.",
+      "## Les mots de l’écran",
+      "- **Offre** : le nom du devis dans SAP. On la crée avec VA21.\n- **Donneur d’ordre** : le client qui commande.\n- **Fin de validité** : le dernier jour où le prix tient.\n- **Poste** : une ligne de produit.\n- **Condition** : une ligne de prix, comme le tarif, la remise, le port ou la TVA.",
+      "## Alors, à quoi servez-vous ?",
+      "SAP calcule juste, mais à partir de ce que vous lui donnez. Avec 400 boîtes au lieu de 40, il calculera parfaitement un devis faux. Vous choisissez le bon client, vous vérifiez que la remise a été accordée, et vous comparez le total avec votre estimation.",
+      "> « Environ 100 boîtes à 4 €, moins 5 %. J’attends un peu moins de 400 € HT. » SAP affiche 380 € : c’est cohérent, je sauvegarde.",
+      "Chez Brumelle, SAP connaît aussi la règle du port et celle de Claire : une remise non accordée bloque le document. D’autres entreprises ont d’autres réglages."
+     ]
+    },
+    {
+     "id": "m3-sap-2d",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "Avant de toucher au clavier",
+     "consigne": "Une cliente demande un prix. Remettez votre travail dans l’ordre.",
+     "items": [
+      "Lire sa demande et noter produits, quantités et destinataire",
+      "Estimer le total de tête",
+      "Chercher sa fiche client dans SAP et créer l’offre",
+      "Saisir les produits et les quantités",
+      "Comparer le total de SAP avec votre estimation",
+      "Sauvegarder et noter le numéro de l’offre"
+     ],
+     "e": "L’estimation vient avant la saisie : après, on a tendance à croire le chiffre affiché. Et sans numéro, vous ne retrouverez pas l’offre facilement."
+    },
+    {
+     "id": "m3-sap-2e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "sap",
+     "tuto": "sap-devis",
+     "titre": "Le devis de M. Vidal, pas à pas",
+     "consigne": "Vous avez contrôlé DEV-302 dans le fichier de Karim. Voici maintenant comment ce devis se crée dans SAP. M. Vidal, de l’hôtel Les Tilleuls, veut 100 boîtes, et Claire lui a accordé 5 %."
+    },
+    {
+     "id": "m3s1e",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Créer le devis DEV-301",
+     "consigne": "Saisissez le devis de Mme Lutz. Tout est dans les documents, sauf les calculs. TVA sur les infusions : **5,5 %**.",
+     "documents": [
+      {
+       "de": "Mme Lutz, Épicerie Lutz",
+       "objet": "Prix pour février",
+       "texte": "Bonjour,\n\nComme vu avec M. Haddad, je suis intéressée par 40 boîtes de tisane des Vosges et 20 boîtes de Nuit calme. Pouvez-vous m’envoyer votre meilleur prix, livraison comprise ?\n\nMerci d’envoyer le devis à compta@epicerie-lutz.exemple, c’est mon mari qui valide.\n\nN. Lutz"
+      },
+      {
+       "de": "Tarif Brumelle",
+       "objet": "Prix HT par boîte, valable en 2027",
+       "texte": "Tisane des Vosges : 4,50 €\nVerveine-menthe : 4,00 €\nNuit calme : 5,20 €\n\nLivraison : offerte dès 50 boîtes. En dessous, forfait de 12,00 € HT."
+      }
+     ],
+     "ecran": "ERP Brumelle · Nouveau devis · DEV-301",
+     "bouton": "Enregistrer le devis",
+     "champs": [
+      {
+       "l": "Client",
+       "r": [
+        "lutz"
+       ],
+       "e": "La fiche client existe déjà : on la sélectionne, on n’en crée pas une deuxième."
+      },
+      {
+       "l": "Envoyer le devis à",
+       "r": [
+        "compta@epicerie-lutz.exemple"
+       ],
+       "e": "Son mari valide : un devis envoyé à la mauvaise personne attend une semaine."
+      },
+      {
+       "l": "Total HT, tisane des Vosges",
+       "n": 180,
+       "u": "€",
+       "e": "40 × 4,50 = 180 €."
+      },
+      {
+       "l": "Total HT, Nuit calme",
+       "n": 104,
+       "u": "€",
+       "e": "20 × 5,20 = 104 €."
+      },
+      {
+       "l": "Frais de port",
+       "o": [
+        "0 € (60 boîtes)",
+        "12 € (deux produits)",
+        "12 € (moins de 50 boîtes par produit)"
+       ],
+       "e": "Le seuil de 50 boîtes concerne la commande entière, pas chaque produit."
+      },
+      {
+       "l": "Montant de la TVA",
+       "n": 15.62,
+       "u": "€",
+       "e": "284 € HT × 5,5 % = 15,62 €."
+      },
+      {
+       "l": "Total TTC",
+       "n": 299.62,
+       "u": "€",
+       "e": "284 + 15,62 = 299,62 €. « TTC » veut dire « toutes taxes comprises »."
+      }
+     ],
+     "outil": "sap",
+     "contexte": "Mme Lutz n’a pas encore dit oui : elle veut un prix, et Karim attend le devis ce matin. Vous refaites seule le chemin de l’offre : client, validité, produits, contrôle du total. TVA sur les infusions : **5,5 %**. Une nouveauté : choisissez aussi la personne qui recevra le devis, dans l’en-tête, onglet **Partenaires**."
+    },
+    {
+     "id": "m3-sap-2f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant d’envoyer",
+     "q": [
+      {
+       "q": "SAP propose deux clients qui s’appellent Lutz. Comment choisir ?",
+       "o": [
+        "Je compare l’adresse avec la demande",
+        "Je prends le premier de la liste, c’est en général le plus utilisé",
+        "Je crée une nouvelle fiche"
+       ],
+       "e": "Une épicerie et un magasin de literie peuvent porter le même nom. L’adresse ou l’e-mail tranche ; une fiche en double couperait l’historique du client en deux."
+      },
+      {
+       "q": "Karim écrit : « Mets 5 %, Claire sera d’accord. » Que saisissez-vous dans SAP ?",
+       "o": [
+        "Le devis sans remise, et je demande à Claire",
+        "Le devis avec 5 %, puis je préviens Claire",
+        "Rien, j’attends que Karim se renseigne"
+       ],
+       "e": "« Sera d’accord » n’est pas un accord. Le devis peut être préparé, et vous le modifierez si Claire accepte."
+      },
+      {
+       "q": "Vous avez saisi 400 boîtes au lieu de 40 dans un devis. Que fait SAP ?",
+       "o": [
+        "Il calcule un total juste sur une quantité fausse",
+        "Il affiche une erreur, car la quantité est inhabituelle",
+        "Il corrige d’après la commande précédente"
+       ],
+       "e": "Le logiciel contrôle la forme, rarement le bon sens. Votre estimation de départ sert à voir ce genre d’erreur."
+      },
+      {
+       "q": "Pourquoi la date de fin de validité est-elle obligatoire sur une offre ?",
+       "o": [
+        "Pour que l’ancien prix ne dure pas toujours",
+        "Pour que SAP réserve le stock",
+        "Pour fixer la date de livraison"
+       ],
+       "e": "Après cette date, le prix et la remise peuvent changer. Une offre ne réserve pas de stock et ne promet pas de livraison."
+      }
+     ]
+    },
+    {
+     "id": "m3-sap-2g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Dans SAP, un devis s’appelle une offre : VA21 pour la créer.",
+      "J’estime le total avant, je compare après.",
+      "Une remise se saisit une fois l’accord de Claire obtenu."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m3s3",
-   "jour": "Mercredi",
    "titre": "Vérifier avant de promettre",
    "couleur": "vert",
    "gommette": "theiere",
-   "resume": "Comparer la commande au devis et au stock, puis confirmer une date que Brumelle peut tenir.",
+   "resume": "Comparer la commande au devis et au stock avant toute promesse.",
    "etapes": [
     {
      "id": "m3s3r",
@@ -767,7 +1205,231 @@
        ],
        "e": "Commande ferme, date réaliste : on réserve maintenant. Sinon, un collègue vendra ces boîtes avant ce soir."
       }
+     ],
+     "outil": "teams"
+    },
+    {
+     "id": "m3s3h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Avant de confirmer : prix, quantité, adresses, date.",
+      "Stock disponible = stock physique − stock réservé.",
+      "On confirme une date de livraison, pas une date de départ."
      ]
+    }
+   ]
+  },
+  {
+   "id": "m3-sap-3",
+   "titre": "Combien puis-je promettre ?",
+   "couleur": "jaune",
+   "gommette": "maison",
+   "resume": "Retrouver une fiche client et lire un stock, pour répondre juste à un collègue pressé.",
+   "etapes": [
+    {
+     "id": "m3-sap-3a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3-sap-3b",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Ce que vous savez déjà",
+     "q": [
+      {
+       "q": "Dans SAP, quel préfixe tape-t-on devant un code pour quitter l’écran et ouvrir le suivant ?",
+       "r": [
+        "/n",
+        "n"
+       ],
+       "e": "Par exemple /nMMBE. Sans lui, SAP refuse le code tant qu’une transaction est ouverte."
+      },
+      {
+       "q": "140 boîtes sur l’étagère, 95 déjà promises. Combien en reste-t-il à vendre ?",
+       "r": [
+        "45",
+        "45 boîtes",
+        "quarante-cinq"
+       ],
+       "e": "140 − 95 = 45. Le stock physique ne suffit pas pour répondre."
+      },
+      {
+       "q": "Un client a un bureau à Strasbourg et un dépôt à Illkirch. Où livrez-vous ?",
+       "o": [
+        "À l’adresse écrite sur sa commande",
+        "Au dépôt, puisqu’il sert à cela",
+        "Au bureau, car il paie"
+       ],
+       "e": "On ne devine pas. L’adresse de livraison est écrite sur le bon de commande ; si elle manque, on la demande."
+      }
+     ]
+    },
+    {
+     "id": "m3-sap-3c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Deux questions, deux écrans",
+     "texte": [
+      "Dans une journée d’ADV, deux questions reviennent sans cesse : « C’est quel client ? » et « Il en reste combien ? ». Dans SAP, chacune a son écran, et ==vous pouvez répondre sans déranger Inès==.",
+      "## La fiche client",
+      "Elle contient l’adresse, les contacts, le délai de paiement et le numéro de TVA. Un même client peut avoir plusieurs [[rôles|ce que fait chaque adresse du client : commander, recevoir, être facturé, payer]] :",
+      "- le **donneur d’ordre** commande ;\n- le **réceptionnaire** reçoit la marchandise ;\n- le **client facturé** reçoit la facture.",
+      "Bio Neudorf commande depuis Strasbourg et reçoit à Illkirch. C’est le même client, avec deux adresses.",
+      "## Le stock, en deux temps",
+      "- **MMBE** montre ce qui est dans l’entrepôt.\n- **CO09** montre ce que l’on peut promettre, jour par jour : commandes déjà prises en moins, production prévue en plus.",
+      "==Pour répondre à un client, le premier chiffre ne suffit pas.== Il dit ce que vous voyez, pas ce que vous avez le droit de vendre.",
+      "> « Il y en a 140 en stock, mais 45 seulement sont disponibles. Vendredi, on en produit 200. Tu en as besoin pour quand ? »",
+      "## Quand vous ne connaissez pas le code",
+      "Personne ne retient les numéros. La touche **F4** ouvre une liste de choix dans presque tous les champs. C’est la touche à garder en tête aujourd’hui."
+     ]
+    },
+    {
+     "id": "m3-sap-3d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "sap",
+     "tuto": "sap-client-stock",
+     "titre": "Répondre à Karim, puis à Claire",
+     "consigne": "Karim est sur la route et pose deux questions : une adresse, puis un stock. Ce sont les mêmes 140 boîtes dont Inès vous a parlé. Cette fois, vous trouvez la réponse vous-même. Dans l’exercice final, Claire vous demande la même chose pour un autre client."
+    },
+    {
+     "id": "m3-sap-3e",
+     "phase": "mission",
+     "type": "appel",
+     "chat": true,
+     "outil": "teams",
+     "titre": "Donner la réponse à Claire",
+     "qui": "Claire Muller, responsable commerciale",
+     "tours": [
+      {
+       "dit": "Alors, les 100 boîtes de verveine-menthe pour M. Klein, on peut ?",
+       "o": [
+        "Pas tout de suite : 180 en stock, mais 130 sont promises. Il en reste 50.",
+        "Oui, on en a 180 dans l’entrepôt : 100 boîtes pour M. Klein, cela passe largement.",
+        "Je ne sais pas, il faudrait demander à Inès."
+       ],
+       "e": "Vous donnez la réponse, puis les deux chiffres qui l’expliquent. Avec « 180 », Claire promettrait des boîtes déjà vendues."
+      },
+      {
+       "dit": "Aïe. Et une production est prévue ?",
+       "o": [
+        "Je n’en vois pas dans SAP. Je demande une date à Inès ?",
+        "Oui, sûrement la semaine prochaine, comme pour la tisane.",
+        "Non, il n’y en aura plus."
+       ],
+       "e": "Vous dites ce que montre l’écran, et ce qui reste à vérifier. L’absence de date dans SAP ne veut pas dire que rien n’est possible."
+      },
+      {
+       "dit": "Oui stp. En attendant, je lui dis quoi ?",
+       "o": [
+        "50 disponibles, et la date des 50 autres dans la journée.",
+        "Rien pour l’instant, on attend d’avoir toutes les informations.",
+        "100 boîtes, avec un peu de retard sur la moitié."
+       ],
+       "e": "Un client préfère une réponse partielle et une heure à un silence. La troisième phrase promet une date que personne ne connaît."
+      },
+      {
+       "dit": "Parfait. Il paie bien à 30 jours, lui ?",
+       "o": [
+        "Oui, 30 jours date de facture, c’est dans sa fiche.",
+        "Je crois, comme presque tous nos clients professionnels en France.",
+        "Oui, 30 jours après la livraison."
+       ],
+       "e": "Vous citez la source, et le point de départ exact. Trente jours après la facture ou après la livraison, ce n’est pas la même échéance."
+      }
+     ]
+    },
+    {
+     "id": "m3-sap-3f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Le bon chiffre, au bon moment",
+     "q": [
+      {
+       "q": "MMBE affiche 180 boîtes en « utilisation libre ». Que savez-vous avec certitude ?",
+       "o": [
+        "Elles sont dans l’entrepôt et utilisables",
+        "Aucune n’est promise à un client",
+        "Vous pouvez les promettre pour ce soir"
+       ],
+       "e": "« Utilisation libre » veut dire ni bloquées, ni en contrôle. Certaines peuvent être promises : CO09 le montre."
+      },
+      {
+       "q": "Une commande prévoit la livraison dans une boutique, mais la fiche client indique seulement le siège. Que faites-vous ?",
+       "o": [
+        "Je demande confirmation avant de saisir",
+        "Je livre au siège, seule adresse officielle",
+        "Je remplace l’adresse du siège par celle de la boutique"
+       ],
+       "e": "Modifier l’adresse du siège changerait aussi les factures. On confirme, puis on fait ajouter un réceptionnaire."
+      },
+      {
+       "q": "Deux fiches existent pour le même client dans l’ERP. Quel est le danger ?",
+       "o": [
+        "Son historique et ses impayés sont coupés en deux",
+        "Il reçoit ses livraisons deux fois",
+        "Le logiciel lui applique deux remises"
+       ],
+       "e": "Vous croyez qu’il doit 200 €, alors que l’autre fiche en montre 300 de plus. On cherche toujours avant de créer."
+      }
+     ]
+    },
+    {
+     "id": "m3-sap-3g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "MMBE montre ce qui est là ; CO09, ce que l’on peut promettre.",
+      "Un client peut commander à une adresse et recevoir à une autre.",
+      "F4 propose les valeurs possibles quand on ne connaît pas le code."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3-sap-4",
+   "titre": "Du devis accepté à la commande",
+   "couleur": "rouge",
+   "gommette": "enveloppe",
+   "resume": "Créer la commande de Bio Neudorf à partir du devis, puis lui confirmer la date que Brumelle peut tenir.",
+   "etapes": [
+    {
+     "id": "m3-sap-4a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3-sap-4b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "On ne recopie pas, on continue",
+     "texte": [
+      "Le client accepte le devis. Beaucoup de débutants ouvrent une commande vide et recopient tout. C’est long, et une ligne sur vingt finit par être fausse. Dans SAP, on crée la commande ==avec référence== à l’offre : client, produits, prix et remise sont copiés.",
+      "## Ce que la copie ne peut pas savoir",
+      "- **La référence du client** : le numéro de son bon de commande.\n- **L’adresse de livraison**, si elle est différente.\n- **La date souhaitée**.\n- **Les changements** : une quantité modifiée depuis le devis, par exemple.",
+      "La copie ne remplace donc pas votre contrôle en quatre points. Elle le rend plus court.",
+      "## Quand le stock ne suffit pas",
+      "Vous tapez la date souhaitée. SAP regarde le stock, la production et les jours de camion. S’il ne peut pas tout livrer ce jour-là, il propose des solutions :",
+      "- une partie à la date demandée, sans la suite ;\n- tout en une fois, plus tard ;\n- une partie d’abord, puis le reste.",
+      "==SAP calcule, mais c’est le client qui décide.== Relisez son message avant de choisir.",
+      "> « Je préfère tout recevoir en une seule fois. » Cette petite phrase vaut plus que la solution la plus rapide.",
+      "La date confirmée à l’écran est celle que vous écrirez au client."
+     ]
+    },
+    {
+     "id": "m3-sap-4c",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "sap",
+     "tuto": "sap-commande",
+     "titre": "M. Vidal dit oui",
+     "consigne": "M. Vidal accepte le devis de la séance précédente et envoie son bon de commande. Vous transformez l’offre en commande, puis vous vérifiez la date. L’exercice final ajoute deux difficultés : une quantité qui change et un stock trop court."
     },
     {
      "id": "m3s3e",
@@ -837,6 +1499,52 @@
        ],
        "e": "Le 9 est la date souhaitée, et le jour du départ. Le client reçoit ses cartons le 11."
       }
+     ],
+     "outil": "sap",
+     "contexte": "Bio Neudorf accepte le devis corrigé et envoie son bon de commande. Inès a répondu à votre question sur le stock. Comparez les trois documents avant de saisir : ils ne disent pas tous la même chose. Vous allez réutiliser la création avec référence et le choix d’une solution de livraison."
+    },
+    {
+     "id": "m3-sap-4d",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant de confirmer",
+     "q": [
+      {
+       "q": "Vous créez une commande avec référence au devis. Que faut-il encore vérifier ?",
+       "o": [
+        "Que le bon de commande dit la même chose",
+        "Que le prix copié correspond au tarif de l’année",
+        "Rien, puisque la copie vient de SAP"
+       ],
+       "e": "La copie reprend fidèlement le devis, pas ce que le client a écrit ensuite. L’écart se cache entre ces deux documents."
+      },
+      {
+       "q": "Le client souhaite le 9, SAP confirme le 11. Quelle date gardez-vous dans « date souhaitée » ?",
+       "o": [
+        "Le 9, car c’est sa demande",
+        "Le 11, pour éviter de mélanger les deux dates",
+        "Aucune, tant qu’il n’a pas répondu"
+       ],
+       "e": "Les deux dates ont un sens différent. Garder la vraie demande permet de voir l’écart, et de l’expliquer au client."
+      },
+      {
+       "q": "Pourquoi noter le numéro de bon de commande du client dans l’ERP ?",
+       "o": [
+        "Son comptable le cherchera sur la facture",
+        "SAP en a besoin pour calculer le prix",
+        "Il remplace le numéro de la commande"
+       ],
+       "e": "Sans cette référence, beaucoup de services comptables mettent la facture de côté, et le paiement attend."
+      },
+      {
+       "q": "Stock trop court. L’ERP propose 45 boîtes maintenant et 15 plus tard. Le client voulait tout en une fois. Que choisissez-vous ?",
+       "o": [
+        "La livraison complète, un peu plus tard",
+        "Les deux livraisons, car il sera servi plus vite",
+        "Les 45 boîtes, et une nouvelle commande ensuite"
+       ],
+       "e": "Deux livraisons, c’est aussi deux réceptions à organiser pour lui. Si l’urgence est réelle, on lui repose la question."
+      }
      ]
     },
     {
@@ -878,25 +1586,24 @@
      }
     },
     {
-     "id": "m3s3h",
+     "id": "m3-sap-4e",
      "phase": "bilan",
      "type": "bilan",
      "titre": "Bilan",
      "points": [
-      "Avant de confirmer : prix, quantité, adresses, date.",
-      "Stock disponible = stock physique − stock réservé.",
-      "On confirme une date de livraison, pas une date de départ."
+      "Je crée la commande avec référence à l’offre, puis je compare avec le bon de commande.",
+      "La date souhaitée reste celle du client ; la date confirmée est notre promesse.",
+      "Quand le stock manque, je relis la demande avant de choisir une solution."
      ]
     }
    ]
   },
   {
    "id": "m3s4",
-   "jour": "Jeudi",
    "titre": "La facture qu’on ne peut plus effacer",
    "couleur": "rose",
    "gommette": "crayon",
-   "resume": "Contrôler une facture, repérer une mention manquante et créer un avoir.",
+   "resume": "Contrôler une facture et repérer une mention manquante.",
    "etapes": [
     {
      "id": "m3s4r",
@@ -958,6 +1665,203 @@
       }
      ],
      "texte": "BRUMELLE, facture n° FA-2027-039 du 04/02/2027\n\nClient : Le Comptoir d’Obernai, {{22 route de Boersch|8 rue des Pèlerins|C’est l’adresse du dépôt. La facture va à l’adresse de facturation ; l’adresse de livraison figure à part.}}, 67210 Obernai\n\nVotre commande : C-552. Bon de livraison : {{BL-1220|BL-1202|Deux chiffres inversés : le comptable du client ne retrouvera pas la livraison.}}\n\nTisane des Vosges : 70 boîtes à 4,50 € HT, remise 10 %\n\nTotal HT : 283,50 €\n\nTVA {{20 %|5,5 %|C’est le taux normal. Les infusions, produits alimentaires, sont au taux réduit de 5,5 %.}} : 15,59 €\n\nTotal TTC : {{290,99 €|299,09 €|283,50 + 15,59 = 299,09 €. Un total faux bloque le paiement : refaites toujours l’addition.}}\n\nÀ payer avant le {{06/04/2027|06/03/2027|Trente jours après le 4 février, c’est le 6 mars. Avril ferait deux mois.}}\n\nEscompte pour paiement anticipé : néant. En cas de retard : pénalités au taux prévu par nos conditions de vente et indemnité forfaitaire de {{14 €|40 €|L’indemnité pour frais de recouvrement entre professionnels est fixée à 40 €.}} pour frais de recouvrement."
+    },
+    {
+     "id": "m3s4f",
+     "phase": "tutrice",
+     "type": "jeu",
+     "titre": "Un comptable qui ne comprend pas",
+     "situation": "Tu es le comptable d’un hôtel. Tu as reçu une facture de 232,10 € TTC et un avoir de 10,97 € TTC de Brumelle. Tu veux une facture refaite, puis tu penses qu’on va te rembourser par virement, puis tu demandes pourquoi le port de 12 € n’est pas remboursé. Tu es sec mais raisonnable. Je suis l’assistante commerciale : je dois t’expliquer que tu paies 221,13 €."
+    },
+    {
+     "id": "m3s4g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "On facture ce qui a été livré ; le bon de livraison signé fait preuve.",
+      "Une facture émise se corrige par un avoir, qui cite la facture d’origine.",
+      "Avant l’envoi : adresse, références, taux de TVA, additions, date de paiement."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3-sap-5",
+   "titre": "Le camion part, la facture suit",
+   "couleur": "bleu",
+   "gommette": "colis",
+   "resume": "Enregistrer une livraison, la facturer et retrouver toute l’histoire d’une vente.",
+   "etapes": [
+    {
+     "id": "m3-sap-5a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3-sap-5b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Un client a commandé 60 boîtes et en a reçu 58. Combien lui en facturez-vous, et quel document le prouve ?",
+     "reponse": "58 boîtes : on facture ce qui a été livré. Le bon de livraison signé le prouve."
+    },
+    {
+     "id": "m3-sap-5c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Dans SAP, la facture attend le camion",
+     "texte": [
+      "Vous connaissez la règle : on facture ce qui a été livré. SAP la fait respecter. ==Tant que la marchandise n’est pas sortie, il refuse la facture.==",
+      "## Trois gestes, dans l’ordre",
+      "- **Créer la livraison** (VL01N) à partir de la commande.\n- **Saisir le prélèvement** : la quantité vraiment prise sur l’étagère.\n- **Enregistrer la [[sortie de marchandises|le moment où les produits quittent l’entrepôt dans SAP, comme dans la réalité]]** : le camion part et le stock baisse.",
+      "Ensuite seulement, on crée la facture (VF01), avec le numéro de la **livraison**.",
+      "## Et si ce n’est pas votre travail ?",
+      "Dans beaucoup d’entreprises, l’entrepôt enregistre la livraison et l’ADV facture. Dans une petite équipe, vous ferez parfois les deux. Dans tous les cas, connaître ces étapes vous aide à comprendre pourquoi une facture bloque.",
+      "> Paul : « Je ne peux pas facturer la 1207. » Vous ouvrez la livraison : la sortie n’est pas enregistrée. Un message à Inès, et la facture part avant midi.",
+      "## Le flux de documents",
+      "SAP relie l’offre, la commande, la livraison et la facture. Un seul écran, le **flux de documents**, montre la chaîne et ce qui manque. ==Quand un client conteste, commencez par là.=="
+     ]
+    },
+    {
+     "id": "m3-sap-5d",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "La chaîne d’une vente dans SAP",
+     "consigne": "Chaque document dépend du précédent. Remettez la vente dans l’ordre.",
+     "items": [
+      "L’offre est créée",
+      "La commande est créée avec référence à l’offre",
+      "La livraison est créée à partir de la commande",
+      "La quantité prélevée est saisie",
+      "La sortie de marchandises est enregistrée",
+      "La facture est créée à partir de la livraison"
+     ],
+     "e": "La livraison existe avant le départ du camion : elle sert à préparer. C’est la sortie de marchandises qui ouvre le droit de facturer."
+    },
+    {
+     "id": "m3-sap-5e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "sap",
+     "tuto": "sap-livraison",
+     "titre": "Le camion de Colmar",
+     "consigne": "Mardi 9 février, chez Brumelle. La commande de M. Vidal est prête et Inès charge le camion. Elle vous demande de faire la livraison dans SAP avec elle. Ensuite, un cas moins simple : deux boîtes sont abîmées."
+    },
+    {
+     "id": "m3-sap-5f",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "sap",
+     "tuto": "sap-facture",
+     "titre": "La facture du Comptoir d’Obernai",
+     "consigne": "Un autre dossier, quelques jours plus tôt, le 4 février : vous avez relu cette facture sur papier dans la séance de cours. Vous la créez maintenant dans SAP. À la fin, Paul attend deux factures, et l’une d’elles résiste."
+    },
+    {
+     "id": "m3-sap-5g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Pourquoi ça bloque ?",
+     "q": [
+      {
+       "q": "SAP refuse de créer une facture. Que faites-vous en premier ?",
+       "o": [
+        "Je lis la raison dans le journal",
+        "Je recommence avec le numéro de la commande",
+        "Je fais la facture dans Word pour gagner du temps"
+       ],
+       "e": "Le refus signale souvent une étape oubliée. Une facture faite ailleurs n’aurait ni bon numéro, ni trace en comptabilité."
+      },
+      {
+       "q": "Inès charge 58 boîtes au lieu de 60. Où corrigez-vous la quantité dans l’ERP ?",
+       "o": [
+        "Dans la livraison, avant la sortie",
+        "Dans la facture, une fois le camion parti",
+        "Nulle part, on fera un avoir"
+       ],
+       "e": "La facture reprendra 58 toute seule. L’avoir corrige une erreur déjà envoyée ; ici, on peut l’éviter."
+      },
+      {
+       "q": "Inès dit : « Le camion est parti. » Pourquoi enregistrer la sortie de marchandises le jour même ?",
+       "o": [
+        "Sinon, le stock affiché reste trop haut",
+        "Sinon, le chauffeur ne peut pas livrer",
+        "Sinon, la commande est annulée"
+       ],
+       "e": "Tant que la sortie manque, un collègue peut promettre des boîtes déjà parties, et la facture attend."
+      },
+      {
+       "q": "Un client conteste une facture. Quel écran de SAP ouvrez-vous d’abord ?",
+       "o": [
+        "Le flux de documents",
+        "La synthèse des stocks",
+        "La fiche du client"
+       ],
+       "e": "Il montre la chaîne entière : ce qui a été commandé, livré, facturé, et quand."
+      }
+     ]
+    },
+    {
+     "id": "m3-sap-5h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Livraison, prélèvement, sortie de marchandises, puis facture.",
+      "On facture à partir de la livraison, donc sur la quantité vraiment partie.",
+      "Le flux de documents montre toute la vente sur un écran."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3-sap-6",
+   "titre": "Rendre 10,97 €, et pas un centime de trop",
+   "couleur": "orange",
+   "gommette": "cible",
+   "resume": "Créer un avoir dans SAP avec sa preuve, puis l’expliquer à M. Klein.",
+   "etapes": [
+    {
+     "id": "m3-sap-6a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3-sap-6b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Un client signale deux boîtes manquantes sur une facture déjà envoyée. Que vérifiez-vous, et que faites-vous ?",
+     "reponse": "Je vérifie le bon de livraison signé. Si le manque est noté, je ne modifie pas la facture : je crée un avoir qui cite son numéro, pour les deux boîtes seulement."
+    },
+    {
+     "id": "m3-sap-6c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Deux personnes pour un avoir",
+     "texte": [
+      "Un avoir, c’est de l’argent rendu. Une seule personne ne doit donc pas décider et exécuter à la fois. Dans SAP, le travail se fait en ==deux documents== : vous demandez, puis on facture l’avoir.",
+      "## La demande d’avoir",
+      "On la crée comme une commande, dans VA01, avec référence à la **facture**. Vous indiquez :",
+      "- **les postes concernés**, et seulement la quantité à rembourser ;\n- **un motif** : écart de quantité, dommage pendant le transport, prix incorrect ;\n- **une pièce jointe** qui prouve ce que vous dites.",
+      "## Le blocage, une protection",
+      "La demande naît avec un [[blocage facture|un code qui empêche SAP de créer la facture ou l’avoir tant que quelqu’un ne l’a pas retiré]]. Ici, Paul la vérifie et vous autorise à retirer ce code. Ailleurs, son service le fera peut-être lui-même. Puis VF01 crée l’avoir.",
+      "> « Paul, demande 60000006, 2 boîtes manquantes sur la facture 90270038. Le bon signé est joint. Je peux lever le blocage ? »",
+      "## Attention à la copie",
+      "SAP copie la facture d’origine, donc aussi les 12 € de port. ==Si la livraison a eu lieu, le port reste dû.== Vérifiez chaque ligne de prix avant de sauvegarder.",
+      "Le parcours est plus long que les précédents. C’est normal : chaque étape répond à une question que Paul, ou un contrôleur, posera un jour."
+     ]
+    },
+    {
+     "id": "m3-sap-6d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "sap",
+     "tuto": "sap-avoir",
+     "titre": "Trois boîtes manquantes à Colmar",
+     "consigne": "L’hôtel Les Tilleuls a reçu 37 boîtes au lieu de 40, et la facture est déjà partie. Vous allez faire tout le chemin : la demande, la preuve, l’accord de Paul, puis l’avoir. Faites une pause entre deux étapes si vous en avez besoin."
     },
     {
      "id": "m3s4d",
@@ -1027,6 +1931,52 @@
        "u": "€",
        "e": "232,10 − 10,97 = 221,13 €. C’est ce chiffre qu’il attend de vous."
       }
+     ],
+     "outil": "sap",
+     "contexte": "M. Klein est en colère et demande une nouvelle facture. A-t-il raison ? Paul veut un dossier propre avant midi, avec une preuve. Vous suivez le même chemin que pour Les Tilleuls, sans guide cette fois. Gardez les montants sous les yeux : vous les annoncerez ensuite à M. Klein."
+    },
+    {
+     "id": "m3-sap-6e",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "L’avoir, en quatre décisions",
+     "q": [
+      {
+       "q": "Facture de 232,10 € TTC, avoir de 10,97 € TTC. Combien le client doit-il encore payer ?",
+       "r": [
+        "221,13",
+        "221,13 €",
+        "221.13"
+       ],
+       "e": "232,10 − 10,97 = 221,13 €. Dites ce montant au client : c’est lui qu’il attend, pas celui de l’avoir."
+      },
+      {
+       "q": "Il manque 2 boîtes sur 40, livrées avec 12 € de port. Rendez-vous une partie du port ?",
+       "o": [
+        "Non, la livraison a bien eu lieu",
+        "Oui, 60 centimes, en proportion des boîtes",
+        "Oui, les 12 €, pour s’excuser"
+       ],
+       "e": "Le camion a fait le trajet. Rendre le port serait un geste commercial : possible, mais Claire doit le décider."
+      },
+      {
+       "q": "Quelle preuve joindre à une demande d’avoir pour des boîtes manquantes ?",
+       "o": [
+        "Le bon de livraison signé avec la remarque",
+        "L’e-mail où le client se plaint",
+        "La facture d’origine, déjà enregistrée dans l’ERP"
+       ],
+       "e": "Le bon porte la signature des deux parties. L’e-mail donne seulement la version du client."
+      },
+      {
+       "q": "Une demande d’avoir est bloquée dans SAP. Pourquoi ne pas retirer le code vous-même, sans demander ?",
+       "o": [
+        "Rendre de l’argent demande un deuxième regard",
+        "SAP supprimerait la demande",
+        "Le client doit d’abord payer la facture"
+       ],
+       "e": "Ce contrôle protège l’entreprise des erreurs, et vous protège aussi : la décision n’est pas seulement la vôtre."
+      }
      ]
     },
     {
@@ -1044,32 +1994,24 @@
      ]
     },
     {
-     "id": "m3s4f",
-     "phase": "tutrice",
-     "type": "jeu",
-     "titre": "Un comptable qui ne comprend pas",
-     "situation": "Tu es le comptable d’un hôtel. Tu as reçu une facture de 232,10 € TTC et un avoir de 10,97 € TTC de Brumelle. Tu veux une facture refaite, puis tu penses qu’on va te rembourser par virement, puis tu demandes pourquoi le port de 12 € n’est pas remboursé. Tu es sec mais raisonnable. Je suis l’assistante commerciale : je dois t’expliquer que tu paies 221,13 €."
-    },
-    {
-     "id": "m3s4g",
+     "id": "m3-sap-6f",
      "phase": "bilan",
      "type": "bilan",
      "titre": "Bilan",
      "points": [
-      "On facture ce qui a été livré ; le bon de livraison signé fait preuve.",
-      "Une facture émise se corrige par un avoir, qui cite la facture d’origine.",
-      "Avant l’envoi : adresse, références, taux de TVA, additions, date de paiement."
+      "Un avoir se fait en deux temps : la demande, puis l’avoir lui-même.",
+      "Une demande sans preuve ne passe pas.",
+      "SAP copie aussi le port : je vérifie chaque ligne avant de sauvegarder."
      ]
     }
    ]
   },
   {
    "id": "m3s5",
-   "jour": "Vendredi",
    "titre": "Raconter une réussite, sans inventer",
    "couleur": "jaune",
    "gommette": "etoile",
-   "resume": "Mélanger la semaine, puis préparer un premier exemple solide pour vos entretiens.",
+   "resume": "Mélanger les séances précédentes, puis préparer un premier exemple solide pour vos entretiens.",
    "etapes": [
     {
      "id": "m3s5r",
@@ -1262,7 +2204,6 @@
   },
   {
    "id": "m3s6",
-   "jour": "Lundi",
    "titre": "Il n’y en a pas assez pour tout le monde",
    "couleur": "rouge",
    "gommette": "feuille",
@@ -1490,7 +2431,9 @@
        "v": "18"
       }
      ],
-     "e": "Quatre clients : Les Tilleuls, Le Comptoir d’Obernai, Tetería Luna et le Spa des Trois Sources, soit 220 boîtes. Les commandes expédiées ne sont plus concernées, et celles promises après le 19 peuvent encore arriver à l’heure."
+     "e": "Quatre clients : Les Tilleuls, Le Comptoir d’Obernai, Tetería Luna et le Spa des Trois Sources, soit 220 boîtes. Les commandes expédiées ne sont plus concernées, et celles promises après le 19 peuvent encore arriver à l’heure.",
+     "outil": "excel",
+     "contexte": "Un ingrédient manque, et plusieurs livraisons ne partiront pas. Avant d’appeler les clients, il faut savoir lesquels : appeler trop de monde inquiète pour rien, en oublier un serait pire. Vous allez réutiliser les filtres de la séance « Trouver vite dans une longue liste », cette fois avec trois conditions à la fois : le produit, le statut et la date promise."
     },
     {
      "id": "m3s6c",
@@ -1649,7 +2592,6 @@
   },
   {
    "id": "m3s7",
-   "jour": "Mardi",
    "titre": "Où est passé le camion ?",
    "couleur": "jaune",
    "gommette": "telephone",
@@ -1931,8 +2873,144 @@
    ]
   },
   {
+   "id": "m3-outlook-1",
+   "titre": "Retrouver la preuve",
+   "couleur": "bleu",
+   "gommette": "feuille",
+   "resume": "Trouver un ancien message en quelques secondes et l’envoyer à la bonne personne.",
+   "etapes": [
+    {
+     "id": "m3-outlook-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3-outlook-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Ranger, un peu",
+     "consigne": "De mémoire : à quoi servent un dossier, une catégorie, un indicateur et une règle dans Outlook ?",
+     "reponse": "Le dossier dit où est le message, la catégorie dit ce que c’est, l’indicateur dit pour quand. La règle range toute seule les messages répétitifs."
+    },
+    {
+     "id": "m3-outlook-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Votre boîte est une mémoire",
+     "texte": [
+      "« Vous m’aviez promis ce prix. » « Je n’ai jamais signé. » « Il manquait un carton. » Quand un client conteste, l’entreprise a besoin d’un fait daté. Très souvent, il est dans un e-mail : une commande, un accord, un document signé. ==Celle qui retrouve la pièce en dix secondes fait gagner la discussion à toute l’équipe.==",
+      "## Bien choisir ses mots",
+      "- **Un mot rare** : un nom de société, une référence, un numéro. Évitez « bonjour » ou « commande ».\n- **Un seul mot pour commencer**. Trop de mots, et le bon message peut disparaître.\n- **Puis un filtre**, par exemple **Contient des pièces jointes**.",
+      "> « commande » donne cinquante résultats. « Herboristería », avec le filtre des pièces jointes, en donne un.",
+      "Outlook cherche dans tous les dossiers. Il n’est pas nécessaire de savoir où le message est rangé.",
+      "## Transférer",
+      "**Transférer** envoie un message reçu, avec ses fichiers, à une autre personne. Attention : ==toute la conversation part avec==. Relisez les anciens messages, surtout si le destinataire travaille hors de l’entreprise. Et ajoutez toujours une phrase.",
+      "> « Bonjour Paul, voici le bon de commande signé d’Herboristería Sol, reçu le 21 janvier. Bonne journée. »"
+     ]
+    },
+    {
+     "id": "m3-outlook-1d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "À qui peut-on transférer ?",
+     "consigne": "Vous avez retrouvé plusieurs messages. Que faites-vous avant de les envoyer à quelqu’un d’autre ?",
+     "cats": [
+      "Je transfère tel quel, avec une phrase",
+      "J’écris un nouveau message, avec le fichier seul",
+      "Je n’envoie pas"
+     ],
+     "items": [
+      {
+       "t": "À Paul, le message où Karim envoie le bon signé d’un client",
+       "c": 0,
+       "e": "Paul travaille chez Brumelle et doit solder le dossier : le message et son fichier lui sont utiles."
+      },
+      {
+       "t": "À un client, son devis. Dessous, Karim a écrit : « Il va encore négocier, celui-là. »",
+       "c": 1,
+       "e": "Le devis est pour lui, le commentaire non. Un message neuf évite l’accident."
+      },
+      {
+       "t": "À un hôtel, le tarif spécial accordé à un autre hôtel",
+       "c": 2,
+       "e": "Les conditions d’un client sont confidentielles, même si la question est posée gentiment."
+      },
+      {
+       "t": "À Inès, le message d’une cliente qui signale un carton abîmé, avec ses photos",
+       "c": 0,
+       "e": "Inès a besoin des mots de la cliente et des photos pour contacter le transporteur."
+      }
+     ]
+    },
+    {
+     "id": "m3-outlook-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "outlook",
+     "tuto": "outlook-chercher",
+     "titre": "La pièce que Paul attend",
+     "consigne": "Vous vous souvenez de Paul, qui ne pouvait pas « solder » le dossier d’Herboristería Sol ? Le bon de commande signé est quelque part dans votre boîte. Trouvez-le et transférez-le-lui. Au défi, Karim vous réclame deux documents depuis sa voiture."
+    },
+    {
+     "id": "m3-outlook-1f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "La bonne pièce, à la bonne personne",
+     "q": [
+      {
+       "q": "Votre recherche « devis » donne 140 résultats. Que faites-vous ?",
+       "o": [
+        "J’ajoute le nom du client",
+        "Je les ouvre du plus récent au plus ancien",
+        "Je trie les résultats par taille"
+       ],
+       "e": "Un mot précis réduit la liste en une seconde. Ouvrir les messages un par un, c’est revenir au temps des dossiers en papier."
+      },
+      {
+       "q": "Paul vous demande une pièce reçue par e-mail. Pourquoi « Transférer » plutôt que « Répondre » à l’ancien message ?",
+       "o": [
+        "Le fichier part avec le message",
+        "Paul verra tout de suite que c’est urgent",
+        "L’expéditeur recevra aussi une copie"
+       ],
+       "e": "Avec « Répondre », vous écrivez à l’expéditeur, sans la pièce jointe. « Transférer » envoie le message et son fichier à une autre personne."
+      },
+      {
+       "q": "Vous trouvez deux bons de commande du même client. Lequel sert de preuve ?",
+       "o": [
+        "Celui qui est signé et daté",
+        "Le plus récent, signé ou non",
+        "Celui que Karim a envoyé"
+       ],
+       "e": "La signature montre que le client était d’accord. Ouvrez les deux fichiers : le nom ne le dit pas toujours."
+      },
+      {
+       "q": "Une cliente affirme avoir signalé un carton abîmé. Vous ne trouvez aucun message. Que lui écrivez-vous ?",
+       "o": [
+        "« Pourriez-vous me renvoyer votre message du jour de la livraison ? »",
+        "« Nous n’avons rien reçu, votre réclamation n’est donc pas valable. »",
+        "« Vous avez raison, nous vous remboursons la commande. »"
+       ],
+       "e": "Vous demandez la pièce sans l’accuser. Elle a peut-être écrit à Karim, ou à une autre adresse."
+      }
+     ]
+    },
+    {
+     "id": "m3-outlook-1g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Je cherche avec un mot rare, puis je filtre.",
+      "J’ouvre le fichier avant de le transférer : est-ce la version signée ?",
+      "Avant un transfert, je relis toute la conversation."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m3s8",
-   "jour": "Mercredi",
    "titre": "« Remboursez-moi tout ! »",
    "couleur": "orange",
    "gommette": "bulle",
@@ -2057,7 +3135,8 @@
        ],
        "e": "Ne pas répondre à sa demande, c’est recevoir un deuxième mail. Et la décision se présente au nom de Brumelle, pas contre Claire."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m3s8d",
@@ -2134,7 +3213,6 @@
   },
   {
    "id": "m3s9",
-   "jour": "Jeudi",
    "titre": "La facture que personne ne paie",
    "couleur": "vert",
    "gommette": "enveloppe",
@@ -2443,7 +3521,10 @@
       "La pièce jointe annoncée"
      ],
      "depart": "Objet : \n\nBonjour Madame Roussel,\n\n",
-     "modele": "Objet : Facture FA-2026-298 : virement prévu le 16 février\n\nBonjour Madame Roussel,\n\nSuite à notre échange de ce matin, vous trouverez ci-joint la facture FA-2026-298, d’un montant de 274,30 € TTC, échue le 5 janvier. Votre référence de commande est la HP 88.\n\nVous m’avez indiqué que le virement serait fait le mardi 16 février. Notre RIB figure en bas de la facture.\n\nS’il vous manque un document d’ici là, écrivez-moi directement. Merci pour votre aide.\n\nCordialement,"
+     "modele": "Objet : Facture FA-2026-298 : virement prévu le 16 février\n\nBonjour Madame Roussel,\n\nSuite à notre échange de ce matin, vous trouverez ci-joint la facture FA-2026-298, d’un montant de 274,30 € TTC, échue le 5 janvier. Votre référence de commande est la HP 88.\n\nVous m’avez indiqué que le virement serait fait le mardi 16 février. Notre RIB figure en bas de la facture.\n\nS’il vous manque un document d’ici là, écrivez-moi directement. Merci pour votre aide.\n\nCordialement,",
+     "outil": "outlook",
+     "mission": "m3-outlook-relance",
+     "contexte": "Au téléphone, Mme Roussel vous a donné une date de virement. Tant que rien n’est écrit, cette promesse ne prouve rien : Paul, à la comptabilité, a besoin d’une trace datée. Vous savez déjà joindre une facture, mettre un collègue en copie et choisir un objet facile à retrouver. Nouveauté : pensez aussi à ce qui se passera si l’argent n’arrive pas, et donnez-vous un rendez-vous dans le calendrier ou une échéance."
     },
     {
      "id": "m3s9f",
@@ -2473,12 +3554,165 @@
    ]
   },
   {
+   "id": "m3-sap-7",
+   "titre": "Qui nous doit combien ?",
+   "couleur": "rose",
+   "gommette": "barres",
+   "resume": "Lire les comptes clients dans SAP, éviter une relance maladroite et parler de SAP honnêtement en entretien.",
+   "etapes": [
+    {
+     "id": "m3-sap-7a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m3-sap-7b",
+     "phase": "rappel",
+     "type": "tri",
+     "titre": "Relancer, attendre ou protéger ?",
+     "consigne": "Nous sommes le 11 février 2027. Que faites-vous de chaque facture ?",
+     "cats": [
+      "On peut relancer",
+      "On attend l’échéance",
+      "On bloque la relance"
+     ],
+     "items": [
+      {
+       "t": "Échue le 5 janvier, aucun paiement, aucune explication",
+       "c": 0,
+       "e": "C’est la situation la plus claire, et la plus urgente : plus une facture vieillit, plus elle est difficile à récupérer."
+      },
+      {
+       "t": "Échéance le 20 février, montant de 94,95 €",
+       "c": 1,
+       "e": "Le client est dans les délais. Une relance lui donnerait l’impression que l’on doute de lui."
+      },
+      {
+       "t": "Échue le 2 février, le client signale 10 boîtes manquantes",
+       "c": 2,
+       "e": "On règle d’abord le litige. Une lettre automatique le mettrait en colère, avec raison."
+      },
+      {
+       "t": "Échue le 20 janvier, réglée en partie, reste 47,70 €",
+       "c": 0,
+       "e": "On peut relancer, mais sur le solde de 47,70 €, pas sur le montant d’origine."
+      },
+      {
+       "t": "Échue depuis trois jours, le client promet un virement le 15",
+       "c": 2,
+       "e": "On attend la date promise, en la notant. Si rien n’arrive le 15, on relance avec un argument solide."
+      },
+      {
+       "t": "Échéance le 28 février, bon client depuis des années",
+       "c": 1,
+       "e": "La date suffit pour décider : rien n’est dû avant le 28."
+      }
+     ]
+    },
+    {
+     "id": "m3-sap-7c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le compte client, vu par tout le monde",
+     "texte": [
+      "Vous avez calculé les retards avec un tableau. Paul a dû l’exporter, et il était déjà vieux une heure après. Dans SAP, la liste est toujours à jour : ==un paiement enregistré par Paul à 10 h se voit chez vous à 10 h 01.==",
+      "## Les mots de l’écran FBL5N",
+      "- **Poste non soldé** : une facture ou un paiement qui n’est pas encore réglé entièrement.\n- **Échéance nette** : le dernier jour pour payer.\n- **DR** : une facture. **DZ** : un paiement reçu, écrit avec un signe moins.\n- **Solde** : ce que le client doit vraiment, tout compris.",
+      "## Votre rôle à l’ADV",
+      "Paul relance, mais vous parlez aux clients tous les jours. Vous savez qu’il manque dix boîtes ou qu’un virement est promis. Si vous gardez cette information pour vous, SAP enverra une lettre au mauvais moment. Vous posez donc un [[blocage de relance|un code qui empêche l’envoi automatique d’une lettre de rappel]], ==toujours avec une raison écrite==.",
+      "> Texte noté sur la facture : « Conteste 10 boîtes manquantes, BL en cours de vérification, réponse le 15/02. »",
+      "Un blocage n’efface rien : la facture reste due et visible.",
+      "## Les commandes en cours",
+      "Même idée avec VA05 : une liste que l’on filtre et que l’on trie. Claire demande « On en est où ? », et vous répondez sans ouvrir vingt documents."
+     ]
+    },
+    {
+     "id": "m3-sap-7d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "sap",
+     "tuto": "sap-encours",
+     "titre": "Les relances du 11 février",
+     "consigne": "Vous retrouvez les factures que vous avez analysées dans le tableau, cette fois à leur vraie place. Paul lance les relances cet après-midi : avant cela, protégez celle qui est contestée. Ensuite, préparez la réponse de Claire sur les commandes en cours."
+    },
+    {
+     "id": "m3-sap-7e",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant la lettre de relance",
+     "q": [
+      {
+       "q": "Une facture contestée est bloquée pour la relance dans l’ERP. Le client doit-il encore la payer ?",
+       "o": [
+        "Oui, elle reste due tant qu’un avoir ne la corrige pas",
+        "Non, le blocage annule la facture",
+        "Non, sauf si le client retire sa réclamation par écrit"
+       ],
+       "e": "Le blocage arrête seulement les lettres. Il faut encore régler le litige, sinon la facture dort pendant des mois."
+      },
+      {
+       "q": "Un client a versé 100 € sur 147,70 €. Quel montant citez-vous dans la relance ?",
+       "o": [
+        "47,70 €",
+        "147,70 €",
+        "100 €"
+       ],
+       "e": "On relance sur le solde. Citer le montant d’origine montre qu’on n’a pas vu son paiement."
+      },
+      {
+       "q": "Vous posez un blocage de relance sans écrire la raison. Que se passe-t-il ensuite ?",
+       "o": [
+        "Personne ne sait quand le retirer",
+        "SAP retire le code au bout de trois jours",
+        "Le client reçoit une explication"
+       ],
+       "e": "Dans un mois, vous serez peut-être absente. La raison et une date permettent à un collègue de reprendre le dossier."
+      },
+      {
+       "q": "Le client avait promis un virement le 15. Le 16, que faites-vous ?",
+       "o": [
+        "Je regarde s’il est arrivé dans son compte",
+        "Je lui envoie tout de suite une relance ferme",
+        "J’attends la fin du mois pour vérifier"
+       ],
+       "e": "On vérifie avant d’écrire. Si rien n’est arrivé, vous appelez en citant sa propre date."
+      }
+     ]
+    },
+    {
+     "id": "m3-sap-7f",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "« Vous connaissez SAP ? »",
+     "consigne": "La question tombe presque toujours dans un entretien pour l’ADV. Répondez en 30 secondes, sans exagérer : vous vous êtes entraînée sur une simulation, pas dans une entreprise. Dites ce que vous savez faire, puis comment vous apprendrez le reste.",
+     "modele": "Je n’ai pas encore utilisé SAP en entreprise, mais je me suis formée sur une simulation. J’ai suivi une vente entière : l’offre, la commande, la livraison, la facture, puis un avoir. Je connais la logique des transactions, par exemple VA01 pour créer une commande et VA03 pour l’afficher. Je sais aussi vérifier un stock disponible et lire un compte client. Chaque entreprise a ses réglages : j’aurai besoin de quelques jours pour prendre les vôtres.",
+     "grille": [
+      "J’ai dit tout de suite que c’était une simulation",
+      "J’ai cité une vente du début à la fin, pas une liste de codes",
+      "J’ai donné un ou deux codes, sans réciter",
+      "J’ai terminé sur ma façon d’apprendre"
+     ]
+    },
+    {
+     "id": "m3-sap-7g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "FBL5N montre ce que chaque client doit, paiements compris.",
+      "Un blocage de relance s’accompagne toujours d’une raison et d’une date.",
+      "En entretien : dire « simulation », puis raconter une vente complète."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m3s10",
-   "jour": "Vendredi",
    "titre": "« Parlez-moi d’un client difficile »",
    "couleur": "bleu",
    "gommette": "oiseau",
-   "resume": "Mélanger les incidents de la semaine et transformer votre entraînement en réponses d’entretien.",
+   "resume": "Mélanger les incidents déjà rencontrés et transformer votre entraînement en réponses d’entretien.",
    "etapes": [
     {
      "id": "m3s10r",
@@ -2745,7 +3979,6 @@
   },
   {
    "id": "m3s11",
-   "jour": "Lundi",
    "titre": "Bien parler espagnol ne suffit pas",
    "couleur": "rose",
    "gommette": "soleil",
@@ -2949,7 +4182,6 @@
   },
   {
    "id": "m3s12",
-   "jour": "Mardi",
    "titre": "Negociar sin prometer",
    "couleur": "bleu",
    "gommette": "theiere",
@@ -3070,7 +4302,8 @@
        ],
        "e": "Du 13 au 21 mars, pour les Fallas."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m3s12d",
@@ -3138,7 +4371,9 @@
        ],
        "e": "Inès l’a écrit. Andrés doit donc signer assez tôt : c’est un argument à lui donner."
       }
-     ]
+     ],
+     "outil": "sap",
+     "contexte": "La négociation est finie, Andrés attend une offre écrite. Vous créez une offre comme pour l’Épicerie Lutz, avec deux différences : le client compte en « cajas », et la marchandise n’arrive pas à l’adresse de la boutique. Dans la colonne **UQ**, SAP accepte la boîte (BTE) et le carton de dix (CAR). La TVA sera étudiée à la prochaine séance : aujourd’hui, contrôlez seulement le total **HT**."
     },
     {
      "id": "m3s12e",
@@ -3182,7 +4417,8 @@
      }
     },
     {
-     "id": "m3s12g", "langue": "es",
+     "id": "m3s12g",
+     "langue": "es",
      "phase": "mission",
      "type": "oral",
      "titre": "Laisser un message à Andrés",
@@ -3210,7 +4446,6 @@
   },
   {
    "id": "m3s13",
-   "jour": "Mercredi",
    "titre": "Vendre sans TVA, mais pas sans preuve",
    "couleur": "jaune",
    "gommette": "maison",
@@ -3304,7 +4539,9 @@
        ],
        "e": "Le numéro doit être valide au moment de la vente. Et une boutique qui n’a pas fait l’inscription n’a rien fait d’illégal : elle peut encore la demander."
       }
-     ]
+     ],
+     "outil": "sap",
+     "contexte": "Paul ne veut facturer que des dossiers en règle : si une condition manque, Brumelle paiera la TVA de sa poche. Appliquez la leçon à chaque client. Vous savez déjà joindre une pièce et utiliser un blocage. Le champ nouveau est la **classification fiscale**, dans l’en-tête, onglet **Facture** : 1 applique la TVA française de **5,5 %**, 0 l’enlève."
     },
     {
      "id": "m3s13c",
@@ -3432,7 +4669,6 @@
   },
   {
    "id": "m3s14",
-   "jour": "Jeudi",
    "titre": "Le dossier Té y Más",
    "couleur": "vert",
    "gommette": "cible",
@@ -3517,7 +4753,9 @@
        ],
        "e": "Le 28 février. Après, le prix et la remise peuvent changer."
       }
-     ]
+     ],
+     "outil": "sap",
+     "contexte": "Andrés n’a pas renvoyé notre devis signé : il a envoyé son propre bon de commande, et **deux** points ne correspondent pas. Claire veut que la commande existe dans SAP, pour ne pas perdre le dossier, mais que rien ne parte avant un accord écrit. Vous connaissez la création avec référence et le principe du blocage. Ici, il faut bloquer la **livraison**, dans l’onglet **Ventes**."
     },
     {
      "id": "m3s14c",
@@ -3589,7 +4827,6 @@
   },
   {
    "id": "m3s15",
-   "jour": "Vendredi",
    "titre": "Fermer le dossier, ouvrir l’entretien",
    "couleur": "orange",
    "gommette": "etoile",
@@ -3605,7 +4842,7 @@
      "id": "m3s15a",
      "phase": "rappel",
      "type": "quiz",
-     "titre": "Trois semaines, tout mélangé",
+     "titre": "Tout le module, mélangé",
      "q": [
       {
        "q": "Remise de 5 % sur 200 €, plus 12 € de port. Total HT ?",
@@ -3742,7 +4979,9 @@
        ],
        "e": "En DAP, le risque du transport est pour nous, et le délai de protestation est de trois jours."
       }
-     ]
+     ],
+     "outil": "sap",
+     "contexte": "La commande d’Andrés est arrivée, avec un petit dommage. Il est content et ne demande presque rien : réglez cela vite et bien, c’est le début d’une relation. Vous avez déjà créé un avoir pour un client français. Cette fois, la facture portait une remise et aucune TVA : contrôlez ce que SAP copie."
     },
     {
      "id": "m3s15d",
@@ -4153,6 +5392,182 @@
    "s": "m3s15",
    "q": "Au téléphone, on ne vous comprend pas. Que faites-vous au lieu de répéter plus fort ?",
    "a": "Je change de mots, plus lentement"
+  },
+  {
+   "id": "xl17",
+   "s": "m3-excel-1",
+   "t": "l’échéance",
+   "def": "La date limite à laquelle une facture doit être payée.",
+   "ex": "Elle est au 5 janvier ; nous sommes le 10 février : 36 jours de retard."
+  },
+  {
+   "id": "xl18",
+   "s": "m3-excel-1",
+   "q": "Écrivez la formule du prix après une remise. Prix en B2, remise en C2 (5 %).",
+   "a": "=B2*(1-C2) : on garde ce qui reste, 95 %."
+  },
+  {
+   "id": "xl19",
+   "s": "m3-excel-1",
+   "q": "Pourquoi ne pas écrire =AUJOURDHUI() dans un courrier que l’on archive ?",
+   "a": "Parce que la date change à chaque ouverture du fichier. On tape une date fixe."
+  },
+  {
+   "id": "xl20",
+   "s": "m3-excel-1",
+   "q": "Comment lit-on « 30 jours fin de mois », dans la version la plus courante ici ?",
+   "a": "On ajoute 30 jours à la date de facture, puis on va au dernier jour de ce mois. À vérifier dans les conditions de paiement."
+  },
+  {
+   "id": "m3-outlook-1-c1",
+   "s": "m3-outlook-1",
+   "t": "transférer un message",
+   "def": "Envoyer à une autre personne un e-mail que l’on a reçu, avec ses pièces jointes.",
+   "ex": "Je le fais pour que Paul ait le bon de commande signé."
+  },
+  {
+   "id": "m3-outlook-1-c2",
+   "s": "m3-outlook-1",
+   "q": "Quel type de mot faut-il taper pour retrouver vite un ancien e-mail ?",
+   "a": "Un mot rare : un nom de société, une référence ou un numéro."
+  },
+  {
+   "id": "m3-outlook-1-c3",
+   "s": "m3-outlook-1",
+   "q": "Que vérifiez-vous avant de transférer une conversation à un client ?",
+   "a": "Les anciens messages : ils ne doivent contenir ni commentaire interne ni information sur un autre client."
+  },
+  {
+   "id": "m3-sap-1-c1",
+   "s": "m3-sap-1",
+   "t": "un ERP",
+   "def": "Un logiciel de gestion commun à toute l’entreprise : ventes, stock, comptabilité.",
+   "ex": "La commande est dans l’ERP, Inès la voit déjà."
+  },
+  {
+   "id": "m3-sap-1-c2",
+   "s": "m3-sap-1",
+   "t": "une transaction (SAP)",
+   "def": "Un écran qui fait un travail précis et que l’on ouvre avec un code.",
+   "ex": "Pour voir la commande, ouvre la transaction VA03."
+  },
+  {
+   "id": "m3-sap-1-c3",
+   "s": "m3-sap-1",
+   "q": "Dans les codes SAP, que veulent dire 01, 02 et 03 ?",
+   "a": "Créer, modifier, afficher"
+  },
+  {
+   "id": "m3-sap-2-c1",
+   "s": "m3-sap-2",
+   "t": "le donneur d’ordre",
+   "def": "Le client qui passe la commande, dans le vocabulaire de SAP.",
+   "ex": "Je cherche le donneur d’ordre par son nom."
+  },
+  {
+   "id": "m3-sap-2-c2",
+   "s": "m3-sap-2",
+   "t": "un poste",
+   "def": "Une ligne de produit dans un devis, une commande ou une facture.",
+   "ex": "Le poste 10 contient 40 boîtes de tisane."
+  },
+  {
+   "id": "m3-sap-2-c3",
+   "s": "m3-sap-2",
+   "q": "SAP calcule le total tout seul. Pourquoi l’estimer avant ?",
+   "a": "Pour voir une erreur de quantité, de client ou de remise"
+  },
+  {
+   "id": "m3-sap-3-c1",
+   "s": "m3-sap-3",
+   "t": "le réceptionnaire",
+   "def": "L’adresse, ou la personne, qui reçoit la marchandise.",
+   "ex": "Le réceptionnaire est le dépôt d’Illkirch."
+  },
+  {
+   "id": "m3-sap-3-c2",
+   "s": "m3-sap-3",
+   "q": "Dans SAP, quelle touche affiche la liste des valeurs possibles d’un champ ?",
+   "a": "F4"
+  },
+  {
+   "id": "m3-sap-3-c3",
+   "s": "m3-sap-3",
+   "q": "L’ERP montre 180 boîtes en stock. Quelle question vous posez-vous avant de promettre ?",
+   "a": "Combien sont déjà promises à d’autres clients ?"
+  },
+  {
+   "id": "m3-sap-4-c1",
+   "s": "m3-sap-4",
+   "t": "créer avec référence",
+   "def": "Dans SAP, créer un document en copiant le précédent, qui reste lié à lui.",
+   "ex": "J’ai créé la commande avec référence à l’offre."
+  },
+  {
+   "id": "m3-sap-4-c2",
+   "s": "m3-sap-4",
+   "q": "Commande copiée depuis le devis : que reste-t-il à compléter ? Trois points.",
+   "a": "La référence du client, l’adresse de livraison, la date souhaitée"
+  },
+  {
+   "id": "m3-sap-5-c1",
+   "s": "m3-sap-5",
+   "t": "la sortie de marchandises",
+   "def": "L’enregistrement du départ des produits : le stock baisse et la facture devient possible.",
+   "ex": "Inès a oublié la sortie de marchandises, la facture est bloquée."
+  },
+  {
+   "id": "m3-sap-5-c2",
+   "s": "m3-sap-5",
+   "t": "le flux de documents",
+   "def": "L’écran de SAP qui relie l’offre, la commande, la livraison et la facture.",
+   "ex": "Regarde le flux de documents : la livraison n’est pas partie."
+  },
+  {
+   "id": "m3-sap-5-c3",
+   "s": "m3-sap-5",
+   "q": "Dans SAP, avec quel numéro crée-t-on la facture d’une commande livrée ?",
+   "a": "Celui de la livraison"
+  },
+  {
+   "id": "m3-sap-6-c1",
+   "s": "m3-sap-6",
+   "t": "une demande d’avoir",
+   "def": "Le document SAP qui justifie un remboursement avant que l’avoir soit émis.",
+   "ex": "La demande d’avoir attend l’accord de Paul."
+  },
+  {
+   "id": "m3-sap-6-c2",
+   "s": "m3-sap-6",
+   "t": "un blocage",
+   "def": "Un code qui empêche un document d’avancer tant qu’un point n’est pas vérifié.",
+   "ex": "Paul a levé le blocage, je peux émettre l’avoir."
+  },
+  {
+   "id": "m3-sap-6-c3",
+   "s": "m3-sap-6",
+   "q": "Que copie SAP quand vous créez un avoir depuis la facture, et qu’il faut contrôler ?",
+   "a": "Les quantités et le port"
+  },
+  {
+   "id": "m3-sap-7-c1",
+   "s": "m3-sap-7",
+   "t": "un poste non soldé",
+   "def": "Une ligne du compte client qui n’est pas encore réglée entièrement.",
+   "ex": "Il reste deux postes non soldés sur son compte."
+  },
+  {
+   "id": "m3-sap-7-c2",
+   "s": "m3-sap-7",
+   "t": "l’échéance",
+   "def": "Le dernier jour prévu pour payer une facture.",
+   "ex": "La facture arrive à son terme le 20 février."
+  },
+  {
+   "id": "m3-sap-7-c3",
+   "s": "m3-sap-7",
+   "q": "Que notez-vous toujours avec un blocage de relance ?",
+   "a": "La raison, et la date à laquelle on revérifie"
   }
  ],
  "examen": [

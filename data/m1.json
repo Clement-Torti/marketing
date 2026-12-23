@@ -3,7 +3,6 @@
  "seances": [
   {
    "id": "m1s1",
-   "jour": "Lundi",
    "titre": "Décrocher sans paniquer",
    "couleur": "jaune",
    "gommette": "telephone",
@@ -186,7 +185,6 @@
   },
   {
    "id": "m1s2",
-   "jour": "Mardi",
    "titre": "Épeler, compter, noter",
    "couleur": "vert",
    "gommette": "crayon",
@@ -378,7 +376,6 @@
   },
   {
    "id": "m1s3",
-   "jour": "Mercredi",
    "titre": "Pardon, vous pouvez répéter ?",
    "couleur": "orange",
    "gommette": "bulle",
@@ -632,7 +629,6 @@
   },
   {
    "id": "m1s4",
-   "jour": "Jeudi",
    "titre": "Ne quittez pas",
    "couleur": "rose",
    "gommette": "theiere",
@@ -861,11 +857,10 @@
   },
   {
    "id": "m1s5",
-   "jour": "Vendredi",
    "titre": "Lire une offre d’emploi",
    "couleur": "bleu",
    "gommette": "maison",
-   "resume": "Mélanger la semaine, puis comprendre ce qu’une offre demande vraiment.",
+   "resume": "Mélanger les séances précédentes, puis comprendre ce qu’une offre demande vraiment.",
    "etapes": [
     {
      "id": "t5r",
@@ -1029,8 +1024,149 @@
    ]
   },
   {
+   "id": "m1-outlook-1",
+   "titre": "Votre boîte de réception",
+   "couleur": "rose",
+   "gommette": "soleil",
+   "resume": "Découvrir Outlook, comprendre l’écran et ne perdre aucun message.",
+   "etapes": [
+    {
+     "id": "m1-outlook-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m1-outlook-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Du téléphone à l’écrit",
+     "consigne": "Vous avez appris à prendre un message au téléphone. De mémoire : quelles informations faut-il toujours noter pour que votre collègue puisse agir ?",
+     "reponse": "Qui a appelé, de quelle entreprise, à quel numéro, à quel sujet, et pour quand il faut rappeler. Un e-mail bien lu, c’est pareil : on cherche qui écrit, ce qu’il veut, et pour quand."
+    },
+    {
+     "id": "m1-outlook-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Outlook, le bureau dans votre écran",
+     "texte": [
+      "Chez Brumelle, presque tout passe par la messagerie : commandes, questions des clients, demandes de Claire, papiers d’Inès. Vous êtes la première à ouvrir la boîte le matin.",
+      "**Outlook** est la messagerie de Microsoft. Beaucoup d’entreprises françaises l’utilisent, car il va avec Word, Excel et Teams. Il réunit le **courrier**, le **calendrier**, les **contacts** et les **tâches**. D’autres travaillent avec Gmail ou Thunderbird : les boutons changent, les gestes restent les mêmes.",
+      "## Les mots de l’écran",
+      "- **Le ruban** : la barre de boutons, en haut.\n- **Les dossiers** : à gauche. La boîte de réception est le premier.\n- **La liste** : au milieu, un message par ligne.\n- **Le volet de lecture** : à droite, le message ouvert.\n- **Non lu** : en gras, avec un chiffre à côté du dossier.",
+      "## Prioritaire et Autres",
+      "Outlook sépare tout seul le courrier en deux onglets. Il se trompe parfois : un nouveau client peut arriver dans **Autres**. ==On regarde les deux, chaque matin.==",
+      "> Un message ouvert n’est plus en gras. Vous le lisez à 9 h, le téléphone sonne, et à midi vous l’avez oublié. Remettre un message en « non lu » évite cela.",
+      "Vous allez vous entraîner dans une copie d’Outlook. La boîte est datée d’un lundi de février. Rien ne part vraiment : vous pouvez vous tromper et recommencer."
+     ]
+    },
+    {
+     "id": "m1-outlook-1d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Où est-ce que je regarde ?",
+     "consigne": "Vous cherchez une information. Dans quelle partie d’Outlook la trouvez-vous ?",
+     "cats": [
+      "Courrier",
+      "Calendrier",
+      "Contacts"
+     ],
+     "items": [
+      {
+       "t": "Ce que Mme Lutz a commandé par e-mail",
+       "c": 0,
+       "e": "Une commande écrite est un message : elle reste dans le courrier, même après des mois."
+      },
+      {
+       "t": "L’heure à laquelle Claire est libre",
+       "c": 1,
+       "e": "Les agendas des collègues se consultent dans le calendrier."
+      },
+      {
+       "t": "Le numéro de téléphone de Lucia, à Barcelone",
+       "c": 2,
+       "e": "La fiche contact réunit l’adresse, le téléphone et la société."
+      },
+      {
+       "t": "Un message que Karim a supprimé par erreur",
+       "c": 0,
+       "e": "Il est dans le dossier Éléments supprimés, qui fait partie du courrier."
+      },
+      {
+       "t": "La date de votre prochaine réunion d’équipe",
+       "c": 1,
+       "e": "Une réunion acceptée se place dans le calendrier."
+      }
+     ]
+    },
+    {
+     "id": "m1-outlook-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "outlook",
+     "tuto": "outlook-reperes",
+     "titre": "Lire et trier son courrier",
+     "consigne": "Lundi, 8 h 40. Vous ouvrez la boîte de Brumelle pour la première fois. Laissez-vous guider étape par étape, sans vous presser. Un petit défi vous attend à la fin : Karim a supprimé un message de trop."
+    },
+    {
+     "id": "m1-outlook-1f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Les bons réflexes",
+     "q": [
+      {
+       "q": "Vous lisez un message d’Inès, mais vous ne pourrez répondre que cet après-midi. Que faites-vous ?",
+       "o": [
+        "Je le remets en non lu",
+        "Je le laisse ouvert à l’écran",
+        "Je le supprime après l’avoir noté"
+       ],
+       "e": "En gras, il reste visible dans la liste. Un message ouvert disparaît de votre attention dès que vous passez au suivant."
+      },
+      {
+       "q": "Votre boîte ne montre que trois messages, alors que vous en aviez vingt. Première vérification ?",
+       "o": [
+        "Un filtre est peut-être actif",
+        "Un collègue les a peut-être supprimés",
+        "Outlook les a peut-être archivés tout seul"
+       ],
+       "e": "C’est la cause la plus fréquente. Avec « Non lus », tout le reste est caché, mais rien n’est perdu."
+      },
+      {
+       "q": "Un client dit vous avoir écrit hier, et vous ne voyez rien dans Prioritaire. Où cherchez-vous d’abord ?",
+       "o": [
+        "Dans Autres, puis dans Courrier indésirable",
+        "Dans Éléments envoyés, puis dans Brouillons",
+        "Nulle part : je lui demande de le renvoyer"
+       ],
+       "e": "Outlook classe parfois mal un expéditeur nouveau. Vérifiez vous-même avant de faire travailler le client une deuxième fois."
+      },
+      {
+       "q": "Pourquoi ne pas vider « Éléments supprimés » dès que l’on a fini ?",
+       "o": [
+        "Parce qu’il permet de réparer une erreur",
+        "Parce que les clients peuvent voir qu’il est vide",
+        "Parce qu’il contient aussi les messages envoyés"
+       ],
+       "e": "Ce dossier est une deuxième chance. Une fois vidé, récupérer un message devient difficile, parfois impossible."
+      }
+     ]
+    },
+    {
+     "id": "m1-outlook-1g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Chaque matin, je regarde Prioritaire et Autres.",
+      "Un message lu mais pas traité redevient non lu.",
+      "Si des messages manquent, je vérifie d’abord le filtre."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m1s6",
-   "jour": "Lundi",
    "titre": "Demander poliment",
    "couleur": "vert",
    "gommette": "enveloppe",
@@ -1181,7 +1317,6 @@
   },
   {
    "id": "m1s7",
-   "jour": "Mardi",
    "titre": "Annoncer un problème",
    "couleur": "rouge",
    "gommette": "fleur",
@@ -1341,8 +1476,152 @@
    ]
   },
   {
+   "id": "m1-outlook-2",
+   "titre": "Répondre comme une professionnelle",
+   "couleur": "jaune",
+   "gommette": "crayon",
+   "resume": "L’objet, la copie et la signature : ce que l’on voit avant même de lire.",
+   "etapes": [
+    {
+     "id": "m1-outlook-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m1-outlook-2b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "La boîte du matin",
+     "consigne": "De mémoire : quels sont les deux onglets de la boîte de réception, et que faites-vous d’un message lu mais pas encore traité ?",
+     "reponse": "Prioritaire et Autres : on regarde les deux. Un message lu et pas traité se remet en non lu, pour rester en gras dans la liste."
+    },
+    {
+     "id": "m1-outlook-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Avant le texte, trois lignes qui comptent",
+     "texte": [
+      "M. Klein, de l’Hôtel du Parc, demande une remise de 20 %. Claire a décidé : pas de remise, mais la livraison est offerte dès 50 boîtes. C’est vous qui répondez, au nom de Brumelle.",
+      "Vous savez déjà rédiger un e-mail poli. Il reste ce qui l’entoure, et que le client voit en premier.",
+      "## À, Cc, Cci",
+      "- **À** : la personne qui doit agir ou répondre.\n- **Cc** ([[copie carbone|du temps où l’on copiait une lettre avec un papier spécial]]) : celle qui doit savoir, sans rien faire.\n- **Cci** : une copie invisible pour les autres. Utile pour écrire à plusieurs clients sans montrer leurs adresses.",
+      "## L’objet",
+      "Un client reçoit des dizaines de messages. ==L’objet doit dire le sujet et, si possible, le résultat.== Le « RE: » ajouté par Outlook montre que c’est une réponse : gardez-le.",
+      "> Avant : « Remise »\n> Après : « RE: Remise : notre proposition »",
+      "## Répondre ou répondre à tous ?",
+      "**Répondre** écrit à l’expéditeur seul. **Répondre à tous** écrit aussi aux personnes en copie. Avant de choisir, demandez-vous qui a besoin de lire votre réponse.",
+      "## La signature",
+      "Votre nom, votre poste, votre numéro direct. On la règle une fois, Outlook l’ajoute ensuite."
+     ]
+    },
+    {
+     "id": "m1-outlook-2d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "À, Cc ou Cci ?",
+     "consigne": "Vous préparez plusieurs messages. Où mettez-vous chaque personne ?",
+     "cats": [
+      "À",
+      "Cc",
+      "Cci"
+     ],
+     "items": [
+      {
+       "t": "M. Klein, qui a demandé une remise et attend votre réponse",
+       "c": 0,
+       "e": "C’est à lui que vous répondez."
+      },
+      {
+       "t": "Claire, qui a pris la décision et veut savoir ce que vous avez écrit",
+       "c": 1,
+       "e": "Elle est informée, elle n’a rien à faire."
+      },
+      {
+       "t": "Trente épiceries qui ne se connaissent pas, pour annoncer vos jours de fermeture",
+       "c": 2,
+       "e": "Une adresse e-mail est une donnée personnelle : on ne la montre pas aux autres clients."
+      },
+      {
+       "t": "Inès, à qui vous demandez la date de départ d’un colis",
+       "c": 0,
+       "e": "Vous attendez une action de sa part. En copie, elle pourrait croire que le message n’est pas pour elle."
+      },
+      {
+       "t": "Karim, qui suit ce client mais n’a rien à faire cette fois",
+       "c": 1,
+       "e": "La copie lui évite d’appeler le client sans connaître votre réponse."
+      }
+     ]
+    },
+    {
+     "id": "m1-outlook-2e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "outlook",
+     "tuto": "outlook-repondre",
+     "titre": "Répondre à M. Klein",
+     "consigne": "Vous réglez d’abord votre signature, puis vous répondez à M. Klein avec Claire en copie. Au défi final, vous répondrez seule à Bio Neudorf."
+    },
+    {
+     "id": "m1-outlook-2f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant de cliquer sur Envoyer",
+     "q": [
+      {
+       "q": "Claire vous écrit, avec Karim, Inès et Paul en copie, pour demander si vous serez là vendredi. Vous répondez :",
+       "o": [
+        "à Claire seule",
+        "à tous, par politesse",
+        "à tous, avec Claire en Cci"
+       ],
+       "e": "Votre présence n’intéresse que Claire. Chaque « répondre à tous » inutile fait ouvrir un message à trois personnes pour rien."
+      },
+      {
+       "q": "Quel objet aidera le mieux un client à retrouver votre message dans deux mois ?",
+       "o": [
+        "« Votre commande CMD-1046 : livraison jeudi »",
+        "« Une petite information importante pour vous »",
+        "« Suite à votre message de ce matin »"
+       ],
+       "e": "Une référence se cherche et se retrouve. « Important » ou « ce matin » ne veulent plus rien dire après quelques jours."
+      },
+      {
+       "q": "Vous avez besoin d’une réponse d’Inès. Elle est seulement en Cc. Quel est le risque ?",
+       "o": [
+        "Elle pense que rien n’est attendu d’elle",
+        "Elle ne reçoit pas les pièces jointes",
+        "Le client ne voit pas qu’elle est prévenue"
+       ],
+       "e": "Par convention, la copie veut dire « pour information ». Mettez-la en À, ou écrivez son nom dans la phrase qui la concerne."
+      },
+      {
+       "q": "Le client affirme qu’il n’a rien reçu. Que faites-vous d’abord ?",
+       "o": [
+        "Je vérifie dans Éléments envoyés",
+        "Je renvoie tout de suite le même message",
+        "Je lui demande de regarder ses indésirables"
+       ],
+       "e": "Vous vérifiez d’abord votre côté : le message est-il parti, et à la bonne adresse ? Ensuite seulement, vous pouvez le lui renvoyer."
+      }
+     ]
+    },
+    {
+     "id": "m1-outlook-2g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "À : qui doit agir. Cc : qui doit savoir.",
+      "Un objet utile dit le sujet et, si possible, le résultat.",
+      "Je relis dans l’ordre : destinataire, copie, objet, texte."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m1s8",
-   "jour": "Mercredi",
    "titre": "Relancer sans gêner",
    "couleur": "bleu",
    "gommette": "citron",
@@ -1563,7 +1842,6 @@
   },
   {
    "id": "m1s9",
-   "jour": "Jeudi",
    "titre": "Dire non avec tact",
    "couleur": "jaune",
    "gommette": "oiseau",
@@ -1713,8 +1991,126 @@
    ]
   },
   {
+   "id": "m1-outlook-3",
+   "titre": "Vous trouverez ci-joint…",
+   "couleur": "vert",
+   "gommette": "colis",
+   "resume": "Envoyer le bon fichier, à la bonne personne, sans l’oublier.",
+   "etapes": [
+    {
+     "id": "m1-outlook-3a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m1-outlook-3b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Autour du message",
+     "consigne": "De mémoire : à quoi servent À, Cc et Cci ? Ajoutez ce qu’un bon objet doit dire.",
+     "reponse": "À : la personne qui doit agir. Cc : celle qui doit savoir. Cci : une copie que les autres ne voient pas. L’objet dit le sujet et, si possible, le résultat ou la référence."
+    },
+    {
+     "id": "m1-outlook-3c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un fichier part vite, et ne revient pas",
+     "texte": [
+      "Mme Roussel, comptable de l’Hôtel du Parc, n’a pas reçu sa facture. Elle est au téléphone : « Vous pouvez me la renvoyer aujourd’hui ? » Sans facture, pas de paiement. C’est une demande banale, et une source d’erreurs quotidienne.",
+      "Une [[pièce jointe|un fichier envoyé avec un e-mail]] peut être un devis, une facture, un catalogue ou, bientôt, votre propre CV.",
+      "## Trois erreurs classiques",
+      "- **Le fichier oublié** : vous écrivez « ci-joint », et rien n’est joint. Il faut un deuxième message, avec des excuses.\n- **Le mauvais fichier** : deux factures presque identiques, une ancienne version du catalogue.\n- **Le fichier du voisin** : un client reçoit les prix d’un autre. C’est l’erreur la plus grave.",
+      "## La méthode",
+      "==Joindre d’abord, ouvrir pour vérifier, écrire ensuite.== Dix secondes suffisent. Outlook peut vous prévenir s’il lit « ci-joint » sans trouver de fichier, mais il ne vérifie jamais si c’est le bon.",
+      "## Les formules",
+      "- « Vous trouverez **ci-joint** la facture FA-2026-298. »\n- « Je vous envoie le devis **en pièce jointe**. »",
+      "> « Vous trouverez ci-joint la facture FA-2026-298, d’un montant de 274,30 € TTC. » Avec le numéro et le montant, la comptable sait que c’est la bonne sans ouvrir le fichier."
+     ]
+    },
+    {
+     "id": "m1-outlook-3d",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "La méthode, dans l’ordre",
+     "consigne": "Mme Roussel attend sa facture. Remettez vos gestes dans l’ordre conseillé.",
+     "items": [
+      "Noter le numéro de la facture demandée",
+      "Joindre le fichier au nouveau message",
+      "Ouvrir le fichier joint : client, numéro, montant",
+      "Écrire l’objet et le texte qui annonce le fichier",
+      "Relire le destinataire, puis envoyer"
+     ],
+     "e": "On sait d’abord ce que l’on cherche. On joint et on vérifie avant d’écrire : quand le texte est fini, l’envie de cliquer sur Envoyer est trop forte. L’adresse se contrôle en dernier, juste avant le départ."
+    },
+    {
+     "id": "m1-outlook-3e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "outlook",
+     "tuto": "outlook-piece-jointe",
+     "titre": "La facture de Mme Roussel",
+     "consigne": "Vous envoyez la facture à Mme Roussel. Pour une fois, le guide vous fera commencer par le texte et oublier exprès le fichier : vous verrez ce qui se passe. Au défi, Mme Lutz demande le nouveau catalogue."
+    },
+    {
+     "id": "m1-outlook-3f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Que faites-vous ?",
+     "q": [
+      {
+       "q": "Vous venez d’envoyer un message sans le fichier annoncé. Le mieux est :",
+       "o": [
+        "de renvoyer vite un court message avec le fichier",
+        "d’attendre que la personne vous le réclame",
+        "de renvoyer le même message, sans explication"
+       ],
+       "e": "« Voici la pièce jointe oubliée dans mon message précédent. » Une phrase suffit : tout le monde l’a déjà fait."
+      },
+      {
+       "q": "Deux fichiers s’appellent « Catalogue 2026 » et « Catalogue 2027 ». Comment être sûre d’envoyer le bon ?",
+       "o": [
+        "Je l’ouvre après l’avoir joint",
+        "Je prends celui qui est en premier",
+        "Je joins les deux et le client choisit"
+       ],
+       "e": "Un nom peut être trompeur. Ouvrir la pièce jointe montre exactement ce que le client verra."
+      },
+      {
+       "q": "Vous avez envoyé à un client le devis d’un autre. Que faites-vous en premier ?",
+       "o": [
+        "Je préviens Claire tout de suite",
+        "J’écris au client de ne pas ouvrir le fichier",
+        "Je n’en parle pas, sauf s’il réagit"
+       ],
+       "e": "Des prix ou des coordonnées sont sortis de l’entreprise. Claire décide de ce que l’on dit aux deux clients. Le cacher transforme une erreur en faute."
+      },
+      {
+       "q": "Dans une candidature, quel nom de fichier choisissez-vous ?",
+       "o": [
+        "« CV Prénom Nom.pdf »",
+        "« CV version finale 3.pdf »",
+        "« Mon CV.docx »"
+       ],
+       "e": "Le recruteur en reçoit des dizaines : votre nom lui permet de retrouver le vôtre. Et le PDF garde votre mise en page."
+      }
+     ]
+    },
+    {
+     "id": "m1-outlook-3g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Je joins, j’ouvre pour vérifier, puis j’écris.",
+      "Le texte annonce le fichier : ci-joint, avec son numéro.",
+      "Une erreur d’envoi se dit tout de suite."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m1s10",
-   "jour": "Vendredi",
    "titre": "Postuler par e-mail",
    "couleur": "rose",
    "gommette": "cible",
@@ -1845,7 +2241,7 @@
      "titre": "Votre e-mail de candidature",
      "travail": "mail-candidature",
      "nom": "E-mail de candidature",
-     "consigne": "Écrivez à l’entreprise de l’offre choisie vendredi dernier. Si vous n’en avez pas, utilisez l’offre fictive de matériel de cuisine. N’écrivez que des choses vraies. De 70 à 130 mots.",
+     "consigne": "Écrivez à l’entreprise de l’offre choisie dans la séance « Lire une offre d’emploi ». Si vous n’en avez pas, utilisez l’offre fictive de matériel de cuisine. N’écrivez que des choses vraies. De 70 à 130 mots.",
      "amorces": [
       "Votre offre a retenu mon attention car…",
       "Pendant six mois, j’ai…",
@@ -1899,7 +2295,6 @@
   },
   {
    "id": "m1s11",
-   "jour": "Lundi",
    "titre": "Le client est en colère",
    "couleur": "bleu",
    "gommette": "soleil",
@@ -2112,7 +2507,6 @@
   },
   {
    "id": "m1s12",
-   "jour": "Mardi",
    "titre": "Votre force : deux langues",
    "couleur": "rose",
    "gommette": "feuille",
@@ -2259,7 +2653,6 @@
   },
   {
    "id": "m1s13",
-   "jour": "Mercredi",
    "titre": "Deux minutes pour vous présenter",
    "couleur": "rouge",
    "gommette": "etoile",
@@ -2406,8 +2799,147 @@
    ]
   },
   {
+   "id": "m1-teams-1",
+   "titre": "Teams : la conversation de l’équipe",
+   "couleur": "bleu",
+   "gommette": "bulle",
+   "resume": "Lire, répondre, chercher, mentionner : les gestes de la messagerie d’équipe.",
+   "etapes": [
+    {
+     "id": "m1-teams-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m1-teams-1b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Teams, le couloir de l’entreprise",
+     "texte": [
+      "Jusqu’ici, vous avez surtout utilisé le téléphone et l’e-mail. Chez Brumelle, ils servent aux clients. **Entre collègues**, presque tout passe par Teams, le logiciel de Microsoft pour les conversations et les réunions en ligne.",
+      "## Qui l’utilise, et pourquoi",
+      "- **Inès**, à l’entrepôt, demande une référence avant un départ.\n- **Karim**, sur la route, envoie une question entre deux clients.\n- **Claire** partage une information avec toute l’équipe.",
+      "On écrit court, on répond vite, et on n’a pas besoin de « Cordialement ». Attention tout de même : ==un message Teams reste écrit et peut être relu.==",
+      "## Les mots de l’écran",
+      "- **Conversation** : vos échanges avec une personne ou un groupe.\n- **Présence** : le petit rond sur la photo. Vert, la personne est disponible ; rouge, elle est occupée ; jaune, elle est absente.\n- **Mention** : « @ » puis un nom, pour prévenir quelqu’un.\n- **Réaction** : un pouce ou un cœur sous un message.",
+      "D’autres entreprises utilisent **Slack** ou **Google Chat**. Les noms changent, les gestes sont presque les mêmes.",
+      "> Par e-mail : « Bonjour Inès, je me permets de vous contacter au sujet de… »\n> Dans Teams : « Salut Inès, le colis de Bio Neudorf est parti ? »"
+     ]
+    },
+    {
+     "id": "m1-teams-1c",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Avant d’ouvrir le logiciel",
+     "q": [
+      {
+       "q": "Karim a un rond rouge à côté de sa photo. Vous avez une question simple, sans urgence. Que faites-vous ?",
+       "o": [
+        "Je lui écris, il répondra après",
+        "J’attends que le rond soit vert",
+        "Je l’appelle tout de suite"
+       ],
+       "e": "La présence dit s’il peut répondre maintenant. Un message écrit attend sans le déranger ; un appel l’interrompt."
+      },
+      {
+       "q": "Une collègue vous écrit dans Teams : « Hello, tu as la réf de Lutz ? » Quelle réponse convient ?",
+       "o": [
+        "« Oui : CMD-1115. »",
+        "« Bonjour Madame, suite à votre message, voici la référence. Cordialement. »",
+        "« Oui, je l’ai. »"
+       ],
+       "e": "Entre collègues, on répond court, mais on donne l’information. « Oui, je l’ai » oblige l’autre à écrire une deuxième fois."
+      },
+      {
+       "q": "Le client M. Klein demande un devis. Où lui répondez-vous ?",
+       "o": [
+        "Par e-mail",
+        "Dans Teams",
+        "Dans un groupe avec Karim"
+       ],
+       "e": "Teams sert d’abord à l’équipe. Un devis à un client part par e-mail, avec une trace claire."
+      }
+     ]
+    },
+    {
+     "id": "m1-teams-1d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "teams",
+     "tuto": "teams-reperes",
+     "titre": "Se repérer et répondre",
+     "consigne": "Il est 9 h 12 chez Brumelle. Claire et Inès vous ont écrit pendant que vous étiez au téléphone. Vous allez trouver leurs messages, répondre, puis chercher seule une information. Suivez les indications, sans vous presser."
+    },
+    {
+     "id": "m1-teams-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "teams",
+     "tuto": "teams-equipe",
+     "titre": "Écrire dans un groupe",
+     "consigne": "Dans un groupe, plusieurs questions se croisent. L’équipe prépare le salon de Colmar et tout le monde écrit en même temps. Vous allez montrer **à qui** vous parlez et **de quoi**, puis partager un fichier."
+    },
+    {
+     "id": "m1-teams-1f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Les réflexes à garder",
+     "q": [
+      {
+       "q": "Inès vous demande une référence que vous ne connaissez pas. Quel est le meilleur réflexe ?",
+       "o": [
+        "La chercher dans mes messages",
+        "Demander à Karim tout de suite",
+        "Répondre que je ne sais pas"
+       ],
+       "e": "Un mot rare dans la recherche suffit souvent. Si vous ne trouvez rien, demandez en disant où vous avez déjà cherché."
+      },
+      {
+       "q": "Claire écrit au groupe : « La réunion commence à 14 h. » Vous n’avez rien à ajouter. Que faites-vous ?",
+       "o": [
+        "Je mets un pouce",
+        "J’écris « OK, merci beaucoup »",
+        "Je ne fais rien du tout"
+       ],
+       "e": "Une réaction dit « j’ai vu » sans envoyer de notification à tout le groupe. Sans signe de vous, Claire ne sait pas si vous avez lu."
+      },
+      {
+       "q": "Vous tapez « Inès, tu peux regarder ? » dans un groupe très actif, sans mention. Quel est le risque ?",
+       "o": [
+        "Elle ne remarque pas la question",
+        "Le message est envoyé à un client",
+        "Le groupe entier doit répondre"
+       ],
+       "e": "Écrire son prénom ne la prévient pas. La mention, avec « @ », lui envoie une notification."
+      },
+      {
+       "q": "Vous avez envoyé un mauvais chiffre il y a une minute. Votre collègue l’a déjà vu. Que faites-vous ?",
+       "o": [
+        "Je corrige et je le lui signale",
+        "Je modifie le message sans rien dire",
+        "Je supprime toute la conversation"
+       ],
+       "e": "Elle a peut-être déjà noté l’ancien chiffre. Une ligne suffit : « Je corrige : 60, pas 40. »"
+      }
+     ]
+    },
+    {
+     "id": "m1-teams-1g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Je cherche un mot rare avant de déranger quelqu’un.",
+      "Une mention prévient une personne ; une réaction dit seulement « j’ai vu ».",
+      "Un fichier part toujours avec une phrase qui dit ce que c’est.",
+      "À la prochaine séance, Inès vous écrira dans Teams au milieu d’une matinée chargée."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m1s14",
-   "jour": "Jeudi",
    "titre": "Une matinée complète",
    "couleur": "vert",
    "gommette": "colis",
@@ -2479,7 +3011,10 @@
        "c": 1,
        "e": "Une réponse courte dans la matinée suffit à rassurer."
       }
-     ]
+     ],
+     "outil": "outlook",
+     "mission": "m1-outlook-tri",
+     "contexte": "Claire et Karim sont absents, et la boîte de réception s’est remplie avant votre arrivée. Vous allez retrouver dans Outlook les cinq messages du matin et leur donner une suite. Vous connaissez déjà les gestes : parcourir la liste, supprimer, répondre. Pour donner une date à un message, utilisez le petit drapeau, appelé **Indicateur**. Le numéro qui manque à Inès se trouve peut-être dans vos contacts."
     },
     {
      "id": "t14d",
@@ -2553,7 +3088,9 @@
        ],
        "e": "Vous anticipez sans aller trop vite : le stock sera prêt s’il confirme, mais rien ne part avant sa commande."
       }
-     ]
+     ],
+     "outil": "teams",
+     "contexte": "Vous êtes seule au bureau et Inès prépare les départs à l’entrepôt. Elle vous écrit dans Teams parce qu’elle a besoin de réponses courtes, tout de suite. Vous connaissez déjà l’écran : ouvrez sa conversation, puis choisissez parmi les réponses proposées au-dessus de la zone de saisie. Souvenez-vous du message vocal de Karim : ses conditions comptent autant que ses prix."
     },
     {
      "id": "t14e",
@@ -2579,7 +3116,10 @@
       "Un ton chaleureux"
      ],
      "depart": "Objet : \n\nBonjour Monsieur Vidal,\n\n",
-     "modele": "Objet : Votre nouveau devis : 40 boîtes, 180 € HT\n\nBonjour Monsieur Vidal,\n\nComme convenu, voici notre nouvelle proposition : 40 boîtes de tisane des Vosges à 4,50 € HT, soit un total de 180 € HT. Le prix par boîte reste donc le même.\n\nLa livraison vous est offerte si vous commandez avant le 15.\n\nPour confirmer, il vous suffit de répondre à cet e-mail. Je reste à votre disposition si vous avez des questions.\n\nBonne journée,"
+     "modele": "Objet : Votre nouveau devis : 40 boîtes, 180 € HT\n\nBonjour Monsieur Vidal,\n\nComme convenu, voici notre nouvelle proposition : 40 boîtes de tisane des Vosges à 4,50 € HT, soit un total de 180 € HT. Le prix par boîte reste donc le même.\n\nLa livraison vous est offerte si vous commandez avant le 15.\n\nPour confirmer, il vous suffit de répondre à cet e-mail. Je reste à votre disposition si vous avez des questions.\n\nBonne journée,",
+     "outil": "outlook",
+     "mission": "m1-outlook-vidal",
+     "contexte": "M. Vidal attend cette réponse depuis ce matin, et Karim a obtenu pour lui une condition particulière. Claire et Karim comptent sur vous pour que le client puisse décider vite. Vous réutilisez ce que vous avez appris sur l’objet, la copie et les pièces jointes. Deux devis se ressemblent : ouvrez le fichier avant d’envoyer."
     },
     {
      "id": "t14f",
@@ -2610,11 +3150,10 @@
   },
   {
    "id": "m1s15",
-   "jour": "Vendredi",
    "titre": "Votre premier entretien",
    "couleur": "jaune",
    "gommette": "tasse",
-   "resume": "S’entraîner aux questions classiques et faire le point sur trois semaines.",
+   "resume": "S’entraîner aux questions classiques et faire le point sur tout le module.",
    "etapes": [
     {
      "id": "t15r",
@@ -2626,7 +3165,7 @@
      "id": "t15a",
      "phase": "rappel",
      "type": "quiz",
-     "titre": "Trois semaines, tout mélangé",
+     "titre": "Tout le module, mélangé",
      "q": [
       {
        "q": "Écrivez le numéro.",
@@ -3083,6 +3622,84 @@
    "q": "À la fin d’un entretien, donnez une bonne question à poser.",
    "a": "« Comment se passe la première semaine ? »",
    "id": "d46"
+  },
+  {
+   "id": "m1-outlook-1-c1",
+   "s": "m1-outlook-1",
+   "t": "le volet de lecture",
+   "def": "La partie de l’écran, à droite, où s’affiche le message ouvert.",
+   "ex": "Le devis de M. Vidal s’affiche à droite de la liste."
+  },
+  {
+   "id": "m1-outlook-1-c2",
+   "s": "m1-outlook-1",
+   "t": "un expéditeur",
+   "def": "La personne qui envoie un message.",
+   "ex": "Le nom en haut du message est celui de Mme Lutz."
+  },
+  {
+   "id": "m1-outlook-1-c3",
+   "s": "m1-outlook-1",
+   "q": "Vous avez lu un e-mail, mais vous le traiterez plus tard. Quel geste vous évite de l’oublier ?",
+   "a": "Le remettre en non lu."
+  },
+  {
+   "id": "m1-outlook-2-c1",
+   "s": "m1-outlook-2",
+   "t": "mettre en copie",
+   "def": "Envoyer un message à une personne pour information, sans rien attendre d’elle.",
+   "ex": "Pour la réponse à M. Klein, je le fais avec Claire."
+  },
+  {
+   "id": "m1-outlook-2-c2",
+   "s": "m1-outlook-2",
+   "q": "Vous écrivez à trente clients qui ne se connaissent pas. Dans quel champ mettez-vous leurs adresses, et pourquoi ?",
+   "a": "En Cci : chacun reçoit le message sans voir les adresses des autres."
+  },
+  {
+   "id": "m1-outlook-2-c3",
+   "s": "m1-outlook-2",
+   "q": "Dans quel dossier trouve-t-on la preuve qu’un e-mail est parti ?",
+   "a": "Éléments envoyés."
+  },
+  {
+   "id": "m1-outlook-3-c1",
+   "s": "m1-outlook-3",
+   "t": "ci-joint",
+   "def": "Formule qui annonce, dans un e-mail, un fichier envoyé avec le message.",
+   "ex": "Vous trouverez le devis…"
+  },
+  {
+   "id": "m1-outlook-3-c2",
+   "s": "m1-outlook-3",
+   "q": "Quel geste prouve que vous avez joint le bon fichier ?",
+   "a": "L’ouvrir depuis le message, avant d’envoyer."
+  },
+  {
+   "id": "m1-outlook-3-c3",
+   "s": "m1-outlook-3",
+   "q": "Vous avez oublié la pièce jointe. Quelle phrase écrivez-vous ?",
+   "a": "« Voici la pièce jointe oubliée dans mon message précédent. »"
+  },
+  {
+   "id": "m1-teams-1-c1",
+   "s": "m1-teams-1",
+   "t": "une mention",
+   "def": "Le signe @ suivi d’un nom, qui envoie une notification à cette personne.",
+   "ex": "Ajoute une mention, sinon Inès ne verra pas ta question."
+  },
+  {
+   "id": "m1-teams-1-c2",
+   "s": "m1-teams-1",
+   "t": "une réaction",
+   "def": "Un petit symbole placé sous un message pour dire qu’on l’a vu ou apprécié.",
+   "ex": "Une réaction suffit pour dire que tu viens à la réunion."
+  },
+  {
+   "id": "m1-teams-1-c3",
+   "s": "m1-teams-1",
+   "q": "Dans un groupe Teams, deux questions se suivent. Comment montrer à laquelle vous répondez ?",
+   "a": "Avec « Répondre » sur le bon message : il est cité dans le mien."
   }
  ],
  "examen": [

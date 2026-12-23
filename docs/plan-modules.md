@@ -1,5 +1,7 @@
 # Plan de contenu, modules 2 à 9
 
+Les semaines citées ici sont l'ordre d'écriture d'origine : dans le site, les séances sont numérotées et le rythme est libre. Des séances dédiées aux logiciels ont été ajoutées.
+
 Chaque semaine : 5 séances. Le vendredi mélange la semaine ; il contient une étape `candidature` + un vrai travail de recherche d'emploi chaque vendredi jusqu'à la semaine 12, puis un vendredi sur deux. L'auteur d'un module peut réorganiser les jours, pas déborder sur les sujets d'un autre module.
 
 Déjà vu : m0 (Brumelle, méthode, diagnostic, CV, bases marketing), m1 (téléphone, épeler, chiffres, e-mails types : informer, confirmer, s'excuser, relancer, refuser ; lire une offre, adapter le CV, lettre).

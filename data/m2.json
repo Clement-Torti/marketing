@@ -3,7 +3,6 @@
  "seances": [
   {
    "id": "m2s1",
-   "jour": "Lundi",
    "titre": "Ce que Claire veut vraiment dire",
    "couleur": "orange",
    "gommette": "oiseau",
@@ -293,8 +292,153 @@
    ]
   },
   {
+   "id": "m2-teams-1",
+   "titre": "Teams : à une personne ou à tous ?",
+   "couleur": "rose",
+   "gommette": "enveloppe",
+   "resume": "Choisir entre conversation, canal et message urgent, puis publier une information utile.",
+   "etapes": [
+    {
+     "id": "m2-teams-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2-teams-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Dans la séance précédente sur Teams, vous avez écrit dans un groupe. Expliquez en deux phrases la différence entre une réaction et une mention, et quand vous utilisez chacune.",
+     "reponse": "Une réaction dit seulement « j’ai vu », sans déranger. Une mention, avec @, prévient une personne précise : je l’utilise quand j’attends quelque chose d’elle."
+    },
+    {
+     "id": "m2-teams-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le bon endroit avant les bons mots",
+     "texte": [
+      "Chez Brumelle, le transporteur change souvent ses horaires. Si vous l’écrivez à Inès seule, Karim promettra encore l’ancienne date. Si vous l’écrivez à tous pour chaque détail, plus personne ne lira. ==Avant d’écrire, demandez-vous : qui a besoin de le savoir ?==",
+      "## Deux mots nouveaux",
+      "- **Une équipe** : dans Teams, un espace commun, par exemple « Brumelle ».\n- **Un canal** : un sujet dans cet espace, par exemple « Commandes et livraisons ». Tous les membres lisent les publications, même un mois plus tard.",
+      "## Trois niveaux",
+      "- **Conversation** : une personne, ou un petit groupe. C’est aussi l’endroit de ce qui est personnel.\n- **Canal** : toute l’équipe est concernée et devra retrouver l’information.\n- **Message urgent** : à lire dans l’heure. Teams prévient la personne plusieurs fois, donc on l’utilise rarement.",
+      "Dans un canal, une publication porte un **objet**, comme un e-mail. On doit comprendre le sujet sans l’ouvrir. Et pour réagir, on répond **sous** la publication, sans en créer une autre.",
+      "> Objet flou : « Info importante »\n> Objet utile : « Livraisons de jeudi décalées à vendredi »"
+     ]
+    },
+    {
+     "id": "m2-teams-1d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Où l’écrivez-vous ?",
+     "consigne": "Qui a besoin de l’information, et quand ? Choisissez l’endroit.",
+     "cats": [
+      "Conversation privée",
+      "Canal de l’équipe",
+      "Message urgent"
+     ],
+     "items": [
+      {
+       "t": "L’entrepôt fermera à 15 h le lundi 8 février.",
+       "c": 1,
+       "e": "Tout le monde est concerné et voudra vérifier l’heure plus tard."
+      },
+      {
+       "t": "Votre note de frais contient une erreur de 12 €. Vous écrivez à Paul.",
+       "c": 0,
+       "e": "L’argent personnel ne regarde que vous et Paul."
+      },
+      {
+       "t": "Claire part dans une demi-heure avec un devis au mauvais prix.",
+       "c": 2,
+       "e": "Une seule personne, une vraie échéance, une conséquence chez le client."
+      },
+      {
+       "t": "Les nouveaux tarifs de transport sont arrivés.",
+       "c": 1,
+       "e": "Karim, Inès et Claire vont s’en servir. Dans le canal, chacun les retrouvera."
+      },
+      {
+       "t": "Vous ne comprenez pas une remarque de Claire sur votre travail.",
+       "c": 0,
+       "e": "On demande une explication sur son travail en privé, jamais devant l’équipe."
+      },
+      {
+       "t": "Vous aimeriez avoir la photo d’un carton, quand Inès aura un moment.",
+       "c": 0,
+       "e": "Une question à Inès, sans urgence. Un message simple suffit."
+      }
+     ]
+    },
+    {
+     "id": "m2-teams-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "teams",
+     "tuto": "teams-canal",
+     "titre": "Répondre, publier, prévenir",
+     "consigne": "Trois situations vous attendent : Inès a posé une question dans un canal, le transporteur annonce un retard, et une commande va partir avec le mauvais nombre de boîtes. Chacune demande un endroit différent."
+    },
+    {
+     "id": "m2-teams-1f",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "teams",
+     "mission": "teams-retard",
+     "titre": "À vous : annoncer un départ retardé",
+     "consigne": "Vous venez de raccrocher avec le transporteur. Karim et Claire peuvent parler à l’hôtel à tout moment, et Inès a déjà préparé le colis. Cette fois, personne ne vous dit où écrire."
+    },
+    {
+     "id": "m2-teams-1g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Et après l’envoi ?",
+     "q": [
+      {
+       "q": "Paul répond à votre publication par une question sur votre salaire. Que faites-vous ?",
+       "o": [
+        "Je lui réponds en privé",
+        "Je réponds sous la publication",
+        "Je supprime ma publication"
+       ],
+       "e": "Un sujet personnel quitte le canal. « Je vous écris en privé » suffit."
+      },
+      {
+       "q": "Vous avez marqué « Urgent » trois messages cette semaine, sans vraie urgence. Que va-t-il se passer ?",
+       "o": [
+        "Mes alertes perdront leur force",
+        "Mes messages seront bloqués",
+        "Mes collègues iront plus vite"
+       ],
+       "e": "Si tout est urgent, plus rien ne l’est. Le jour d’un vrai problème, on ne se pressera pas."
+      },
+      {
+       "q": "Un camion part dans dix minutes avec la mauvaise étiquette. Inès n’a pas lu votre message. Que faites-vous ?",
+       "o": [
+        "Je l’appelle ou j’y vais",
+        "Je publie dans le canal",
+        "Je marque le message « Important »"
+       ],
+       "e": "En dessous de dix minutes, l’écrit est trop lent. Vous pourrez laisser une trace ensuite."
+      }
+     ]
+    },
+    {
+     "id": "m2-teams-1h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une personne : conversation. Toute l’équipe, à retrouver : canal.",
+      "« Urgent » reste rare. En dessous de dix minutes, j’appelle.",
+      "Un objet précis, une date, une heure, et une mention pour celle qui doit agir."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m2s2",
-   "jour": "Mardi",
    "titre": "Prévenir avant qu’il soit trop tard",
    "couleur": "jaune",
    "gommette": "bulle",
@@ -459,7 +603,9 @@
        ],
        "e": "Aucune exception n’a été nécessaire : le seuil de 50 est atteint."
       }
-     ]
+     ],
+     "outil": "teams",
+     "contexte": "Karim est debout devant son client, avec son téléphone, et il veut un « oui » immédiat. Pour lui, chaque minute compte ; pour vous, chaque promesse engage Inès et Claire. Vous retrouvez Teams, avec un onglet « Notes » dans la conversation : servez-vous-en, car vous remplirez un compte rendu à la fin. Réutilisez la méthode de la leçon : une limite, puis une proposition."
     },
     {
      "id": "m2s2e",
@@ -529,8 +675,296 @@
    ]
   },
   {
+   "id": "m2-excel-1",
+   "titre": "Un tableau que l’on peut envoyer",
+   "couleur": "bleu",
+   "gommette": "fleur",
+   "resume": "Rendre un tableau lisible : largeurs, titres, euros, nom de feuille, PDF.",
+   "etapes": [
+    {
+     "id": "m2-excel-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2-excel-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Vos deux premières formules",
+     "consigne": "En D2 il y a une quantité, en E2 un prix. Écrivez la formule du montant, puis celle qui additionne les montants de F2 à F7.",
+     "reponse": "=D2*E2, puis =SOMME(F2:F7). On recopie la première vers le bas ; pour la deuxième, on vérifie la plage."
+    },
+    {
+     "id": "m2-excel-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le chiffre est juste, mais qui peut le lire ?",
+     "texte": [
+      "Vous avez calculé, tout est exact, vous envoyez. Dix minutes plus tard : « C’est en euros ou en boîtes ? », « Je ne vois pas la date », « La colonne B, c’est qui ? » ==Un tableau mal présenté vous fait perdre plus de temps que le calcul.==",
+      "## Ce qu’un lecteur attend",
+      "- **Tout se lit** : aucun nom coupé, aucun ####. Ces dièses disent seulement que la colonne est trop étroite.\n- **On distingue les titres** : gras, un fond clair, et ils restent en haut quand on descend.\n- **On sait ce que l’on compte** : € ou boîtes, même nombre de décimales partout.\n- **La feuille porte un nom** : « Janvier », pas « Feuil1 ».",
+      "## Le format ne change pas la valeur",
+      "Quand vous choisissez le format [[Monétaire|affichage avec le signe € et deux décimales]], la cellule contient toujours 180. Excel affiche 180,00 €. ==On ne tape donc jamais « € » soi-même== dans une liste : on choisit un format.",
+      "## Ce qu’il vaut mieux éviter",
+      "Cinq couleurs, des bordures partout, des cellules fusionnées. C’est joli deux minutes, puis plus personne n’ose trier le tableau.",
+      "> « Voici les ventes de janvier, en euros hors taxes. Une feuille par pays. » Avec cette phrase dans l’e-mail, votre fichier est prêt."
+     ]
+    },
+    {
+     "id": "m2-excel-1d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Aide ou décoration ?",
+     "consigne": "Le tableau part à la direction. Chaque choix aide-t-il à lire ?",
+     "cats": [
+      "Aide la lecture",
+      "Gêne ou n’apporte rien"
+     ],
+     "items": [
+      {
+       "t": "Des titres en gras sur un fond gris clair",
+       "c": 0,
+       "e": "On les distingue tout de suite des données."
+      },
+      {
+       "t": "Une couleur différente pour chaque colonne",
+       "c": 1,
+       "e": "L’œil ne sait plus où regarder. La couleur doit signaler quelque chose."
+      },
+      {
+       "t": "Le signe € grâce au format Monétaire",
+       "c": 0,
+       "e": "L’unité est claire et la cellule reste un nombre."
+      },
+      {
+       "t": "Le mot « euros » tapé après chaque montant",
+       "c": 1,
+       "e": "Les montants deviennent du texte : SOMME ne les additionne plus."
+      },
+      {
+       "t": "La ligne de titres figée",
+       "c": 0,
+       "e": "Même en ligne 80, on sait ce que contient la colonne."
+      },
+      {
+       "t": "Une ligne vide entre chaque client, pour aérer",
+       "c": 1,
+       "e": "Les lignes vides coupent le tableau : tris et totaux deviennent dangereux."
+      }
+     ]
+    },
+    {
+     "id": "m2-excel-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-presenter",
+     "titre": "Rendre un tableau présentable",
+     "consigne": "Claire doit transmettre vos chiffres. Ils sont justes, mais le tableau est brut : noms coupés, dates invisibles, aucun euro. Vous le remettez en forme, étape par étape."
+    },
+    {
+     "id": "m2-excel-1f",
+     "phase": "mission",
+     "type": "info",
+     "titre": "Avant d’imprimer ou d’envoyer un PDF",
+     "texte": [
+      "Un fichier Excel peut être modifié par la personne qui le reçoit. Pour un client ou pour la direction, on préfère souvent un **PDF** : la mise en page ne bouge plus, et les formules restent chez vous.",
+      "## Trois réglages utiles",
+      "- **Orientation paysage** : un tableau est souvent plus large que haut.\n- **Ajuster à une page en largeur** : sinon, la dernière colonne part toute seule sur une autre feuille.\n- **Répéter les titres** : utile si le tableau fait plusieurs pages.",
+      "## Toujours regarder l’aperçu",
+      "Dans Excel, l’aperçu avant impression montre exactement le résultat. Vérifiez le nombre de pages et la dernière colonne. Ensuite, on enregistre ou on [[exporte|créer une copie du fichier dans un autre format]] au format PDF.",
+      "> Fichier à modifier avec un collègue : Excel. Document à lire ou à garder : PDF.",
+      "Donnez un nom clair : « ventes-janvier-2027.pdf » se retrouve, « tableau-final-v3.pdf » se perd. Notre simulation n’imprime pas, mais ces trois réglages existent aussi dans Google Sheets."
+     ]
+    },
+    {
+     "id": "m2-excel-1g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant d’appuyer sur « Envoyer »",
+     "q": [
+      {
+       "q": "Une colonne affiche ####. Que faites-vous ?",
+       "o": [
+        "J’élargis la colonne",
+        "Je retape les valeurs",
+        "Je demande un autre fichier"
+       ],
+       "e": "Les données sont là, elles manquent seulement de place."
+      },
+      {
+       "q": "Vous affichez 124,8 au format Monétaire. Que contient la cellule ?",
+       "o": [
+        "124,8",
+        "124,80 €, comme texte",
+        "125, arrondi"
+       ],
+       "e": "Le format change l’affichage, pas la valeur. Les calculs restent exacts."
+      },
+      {
+       "q": "Un client demande la liste de ses commandes. Quel fichier envoyez-vous ?",
+       "o": [
+        "Un PDF, avec ses commandes seulement",
+        "Votre fichier Excel complet",
+        "Une photo de votre écran"
+       ],
+       "e": "Votre classeur peut contenir d’autres clients, des prix, des remarques. On n’envoie que ce qui le concerne."
+      }
+     ]
+    },
+    {
+     "id": "m2-excel-1z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "On élargit, on met les titres en valeur, on choisit un format.",
+      "Le format change l’affichage, jamais la valeur.",
+      "PDF pour lire, Excel pour travailler ensemble."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2-teams-2",
+   "titre": "Teams : entrer dans une réunion",
+   "couleur": "orange",
+   "gommette": "etoile",
+   "resume": "Rejoindre une réunion en ligne, demander la parole et laisser une trace écrite.",
+   "etapes": [
+    {
+     "id": "m2-teams-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2-teams-2b",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Retour sur les canaux",
+     "q": [
+      {
+       "q": "Un retard touche tous les départs de la journée. Où l’annoncez-vous ?",
+       "o": [
+        "Dans le canal des livraisons",
+        "Dans une conversation avec Inès",
+        "Dans un message à chaque client"
+       ],
+       "e": "Toute l’équipe doit pouvoir retrouver l’information. Les clients seront prévenus ensuite, par e-mail ou au téléphone."
+      }
+     ]
+    },
+    {
+     "id": "m2-teams-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une salle de réunion sur l’écran",
+     "texte": [
+      "Karim est souvent sur la route et Inès reste à l’entrepôt. L’équipe se réunit donc en ligne, dans Teams. L’invitation se trouve dans le **calendrier**. D’autres entreprises utilisent **Zoom** ou **Google Meet** : vous y retrouverez les mêmes boutons.",
+      "## Avant d’entrer",
+      "Un écran d’accueil permet de vérifier le **micro** et la **caméra**. Personne ne vous voit encore. ==On entre micro coupé, et on l’active seulement pour parler.== Pour la caméra, faites comme l’équipe.",
+      "## Pendant la réunion",
+      "- **Lever la main** : une icône demande la parole à votre place, sans couper personne.\n- **Les sous-titres** : le texte de ce qui se dit s’affiche. Vous êtes la seule à les voir. Quand on travaille dans une deuxième langue, c’est une aide normale.\n- **La conversation** de la réunion : pour écrire un chiffre, un nom ou un lien.",
+      "## Trois phrases qui sauvent",
+      "- « Pardon, le son a coupé. Vous pouvez répéter ? »\n- « Vous m’entendez bien ? »\n- « Je l’écris dans la conversation. »",
+      "> Trop tard : trente secondes de parole, puis « Tu es en sourdine, on n’a rien entendu ».\n> Mieux : un regard sur le micro, puis « Vous m’entendez ? »."
+     ]
+    },
+    {
+     "id": "m2-teams-2d",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "Une prise de parole en ligne",
+     "consigne": "Remettez ces gestes dans l’ordre.",
+     "items": [
+      "Entrer dans la réunion, micro coupé",
+      "Lever la main",
+      "Attendre que l’organisatrice donne la parole",
+      "Activer le micro et parler",
+      "Couper de nouveau le micro"
+     ],
+     "e": "La main demande, l’organisatrice donne, et le micro n’est ouvert que pendant la phrase. Pensez aussi à baisser la main."
+    },
+    {
+     "id": "m2-teams-2e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "teams",
+     "tuto": "teams-reunion",
+     "titre": "Votre première réunion en ligne",
+     "consigne": "Claire, Karim et Inès préparent le salon. Vous avez un chiffre utile sur les dépliants. Montez le son : les collègues parlent vraiment. Quand on vous donne la parole, **dites votre phrase à voix haute**."
+    },
+    {
+     "id": "m2-teams-2f",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "teams",
+     "mission": "teams-suivi",
+     "titre": "À vous : écrire le suivi",
+     "consigne": "Une réunion sans trace s’oublie en deux jours. Claire vous demande d’envoyer les décisions au groupe, juste après le point. Pas de récit : ce qui est décidé, puis qui fait quoi."
+    },
+    {
+     "id": "m2-teams-2g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Si quelque chose se passe mal",
+     "q": [
+      {
+       "q": "En réunion en ligne, vous parlez et personne ne réagit. Que vérifiez-vous d’abord ?",
+       "o": [
+        "Mon micro",
+        "Ma caméra",
+        "Les sous-titres"
+       ],
+       "e": "C’est l’oubli le plus fréquent. Vérifiez, puis reprenez votre phrase depuis le début, sans long commentaire."
+      },
+      {
+       "q": "Vous avez manqué la date donnée par Claire. Que dites-vous ?",
+       "o": [
+        "« Pardon, tu as dit quelle date ? »",
+        "« Désolée, mon français n’est pas bon. »",
+        "Rien, je demanderai à Karim plus tard"
+       ],
+       "e": "Une question courte et précise. Votre niveau de français n’est pas le sujet, et les autres ont peut-être manqué la date aussi."
+      },
+      {
+       "q": "Un chien aboie chez vous pendant que Karim parle. Que faites-vous ?",
+       "o": [
+        "Je coupe mon micro",
+        "Je quitte la réunion",
+        "Je m’excuse longuement"
+       ],
+       "e": "Un clic suffit. Une longue excuse couperait Karim une deuxième fois."
+      },
+      {
+       "q": "Pourquoi écrire un chiffre dans la conversation après l’avoir dit ?",
+       "o": [
+        "Les absents pourront le lire",
+        "Le chiffre devient une décision",
+        "Cela évite de lever la main"
+       ],
+       "e": "L’oral s’oublie et se comprend parfois mal. Écrire un chiffre ne le valide pas : c’est encore Claire qui décide."
+      }
+     ]
+    },
+    {
+     "id": "m2-teams-2h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "J’entre micro coupé et je vérifie avant de parler.",
+      "Je lève la main au lieu de couper la parole.",
+      "Les sous-titres et « Vous pouvez répéter ? » sont des outils, pas des faiblesses.",
+      "Après la réunion : la décision, puis un nom, un verbe et une date."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m2s3",
-   "jour": "Mercredi",
    "titre": "Prendre la parole en réunion",
    "couleur": "vert",
    "gommette": "tasse",
@@ -628,7 +1062,8 @@
     {
      "id": "m2s3c",
      "phase": "mission",
-     "reunion": true, "type": "appel",
+     "reunion": true,
+     "type": "appel",
      "titre": "Réunion : le salon de Colmar",
      "intro": "Mercredi 3 février, 14 h, réunion en ligne. Vous avez préparé un chiffre : le stand de 12 m² coûte **1 440 €**, celui de 9 m² coûte **1 080 €**. Prenez des notes, vous en aurez besoin demain.",
      "qui": "Réunion, avec Claire, Karim et Inès",
@@ -710,7 +1145,9 @@
        "u": "boîtes",
        "e": "Exception limitée aux commandes prises au salon. Ailleurs, le seuil reste à 50."
       }
-     ]
+     ],
+     "outil": "teams",
+     "contexte": "Claire réunit l’équipe dans Teams et compte sur vous pour noter ce qui est décidé. Vous savez déjà rejoindre une réunion, activer votre micro et afficher les sous-titres. Cette fois, il faut aussi prendre la parole au bon moment et distinguer une idée d’une décision. Ouvrez les notes de la réunion dès le début : le compte rendu viendra à la fin."
     },
     {
      "id": "m2s3d",
@@ -797,7 +1234,6 @@
   },
   {
    "id": "m2s4",
-   "jour": "Jeudi",
    "titre": "Qui fait quoi, pour quand",
    "couleur": "rose",
    "gommette": "crayon",
@@ -954,12 +1390,311 @@
    ]
   },
   {
+   "id": "m2-trello-1",
+   "titre": "Trello : voir le travail de l’équipe",
+   "couleur": "jaune",
+   "gommette": "feuille",
+   "resume": "Lire un tableau de tâches, créer une carte claire et la faire avancer.",
+   "etapes": [
+    {
+     "id": "m2-trello-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2-trello-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Dans un compte rendu, une action utile contient trois éléments. Lesquels ? Donnez un exemple avec Inès.",
+     "reponse": "Un nom, un verbe et une date. Par exemple : « Inès prépare 300 échantillons pour le jeudi 4 mars. »"
+    },
+    {
+     "id": "m2-trello-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un mur de papiers, mais partagé",
+     "texte": [
+      "Le compte rendu du salon est parti. Dix jours plus tard, Claire demande : « Où en est-on ? » Relire les messages prendrait une heure. Elle ouvre plutôt le **tableau de l’équipe**.",
+      "## À quoi sert Trello",
+      "Trello montre les tâches comme des papiers sur un mur. Tout le monde voit ==qui fait quoi, et où cela en est==. Le compte rendu garde les décisions ; le tableau suit le travail.",
+      "## Les mots de l’écran",
+      "- **Un tableau** : un projet, par exemple « Salon de Colmar ».\n- **Une liste** : une colonne, donc une étape du travail. Souvent : « À faire », « En cours », « En attente », « Terminé ».\n- **Une carte** : une seule tâche, avec son titre, sa date et son responsable.",
+      "Une carte avance de gauche à droite. La colonne « En attente » est précieuse : la tâche n’est pas oubliée, mais elle dépend de quelqu’un d’autre.",
+      "Certaines entreprises préfèrent **Microsoft Planner**, **Asana** ou **monday.com**. L’idée est la même : des cartes et des étapes.",
+      "> Titre flou : « Badges »\n> Titre utile : « Imprimer les badges »"
+     ]
+    },
+    {
+     "id": "m2-trello-1d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Dans quelle colonne ?",
+     "consigne": "Le salon approche. Où placez-vous chaque carte ?",
+     "cats": [
+      "À faire",
+      "En cours",
+      "En attente",
+      "Terminé"
+     ],
+     "items": [
+      {
+       "t": "« Écrire l’invitation » : vous avez rédigé la moitié du texte.",
+       "c": 1,
+       "e": "Le travail a commencé et il dépend de vous."
+      },
+      {
+       "t": "« Valider le prix du stand » : l’organisateur n’a pas répondu.",
+       "c": 2,
+       "e": "Vous ne pouvez pas avancer sans lui. La colonne rappelle qu’il faudra peut-être le relancer."
+      },
+      {
+       "t": "« Réserver l’hôtel » : Karim le fera vendredi.",
+       "c": 0,
+       "e": "Une date prévue n’est pas un travail commencé."
+      },
+      {
+       "t": "« Commander les dépliants » : ils sont arrivés ce matin.",
+       "c": 3,
+       "e": "Plus personne n’a rien à faire. On garde la carte comme trace."
+      },
+      {
+       "t": "« Traduire la fiche produit » : Lucia doit confirmer un mot.",
+       "c": 2,
+       "e": "Le texte est presque fini, mais la suite dépend de Lucia."
+      }
+     ]
+    },
+    {
+     "id": "m2-trello-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "trello",
+     "tuto": "trello-carte",
+     "titre": "Votre première carte",
+     "consigne": "Claire a pensé aux badges du salon et vous confie la tâche. Vous allez la noter dans le tableau, lui donner une date, puis montrer que vous avez commencé. À la fin, Inès vous enverra un message à traiter seule."
+    },
+    {
+     "id": "m2-trello-1f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Un tableau auquel on peut se fier",
+     "q": [
+      {
+       "q": "Vous avez fini une tâche, mais la carte est encore « En cours ». Quel est le risque ?",
+       "o": [
+        "Quelqu’un me relance pour rien",
+        "La carte disparaît du tableau",
+        "La date limite est repoussée"
+       ],
+       "e": "Le tableau ne vaut que s’il est à jour. Déplacez la carte dès que c’est fini : quelques secondes suffisent."
+      },
+      {
+       "q": "Quel titre de carte aide le plus l’équipe ?",
+       "o": [
+        "« Confirmer l’heure de livraison »",
+        "« Livraison du matériel »",
+        "« Urgent, voir avec Inès »"
+       ],
+       "e": "Un verbe dit tout de suite l’action attendue. « Livraison » peut vouloir dire préparer, suivre ou annuler."
+      },
+      {
+       "q": "Une tâche importante n’a pas de date limite. Que faites-vous ?",
+       "o": [
+        "Je demande la date à Claire",
+        "Je choisis une date lointaine",
+        "Je mets « urgent » dans le titre"
+       ],
+       "e": "Vous reprenez une question connue : « Tu en as besoin pour quand ? » Une date inventée donne une fausse sécurité."
+      },
+      {
+       "q": "Où notez-vous la décision « Pas de remise sur le stand » ?",
+       "o": [
+        "Dans le compte rendu",
+        "Dans une carte « À faire »",
+        "Dans une carte « En attente »"
+       ],
+       "e": "Une décision n’est pas une tâche. Le tableau suit les actions, le compte rendu garde les décisions."
+      }
+     ]
+    },
+    {
+     "id": "m2-trello-1g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une colonne : une étape. Une carte : une tâche, avec un verbe et une date.",
+      "« En attente » veut dire : la suite dépend de quelqu’un d’autre.",
+      "Un tableau qui n’est pas à jour trompe toute l’équipe."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2-excel-2",
+   "titre": "Trouver vite dans une longue liste",
+   "couleur": "orange",
+   "gommette": "etoile",
+   "resume": "Trier pour ordonner, filtrer pour isoler, sans jamais mélanger ni effacer.",
+   "etapes": [
+    {
+     "id": "m2-excel-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2-excel-2b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Un tableau prêt à partir",
+     "consigne": "Citez trois choses que vous vérifiez avant d’envoyer un tableau à Claire.",
+     "reponse": "Par exemple : aucun nom coupé ni ####, des titres en gras et figés, des montants au format Monétaire, une feuille avec un nom clair."
+    },
+    {
+     "id": "m2-excel-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Trier ou filtrer ?",
+     "texte": [
+      "Trente et une ventes en janvier. Claire vous arrête dans le couloir : « Nos plus grosses commandes ? » Karim appelle : « L’hôtel Les Tilleuls a pris quoi, déjà ? » Ce ne sont pas les mêmes questions, ni le même outil.",
+      "## Trier : changer l’ordre",
+      "**Trier** garde toutes les lignes, mais les range : du plus grand au plus petit, de A à Z, du plus récent au plus ancien. Utile pour « les plus gros », « les premiers », « par client ».",
+      "## Filtrer : cacher ce qui ne sert pas",
+      "**Filtrer** n’affiche que certaines lignes. Les autres sont [[masquées|cachées, mais toujours dans le fichier]]. Utile pour « seulement l’Espagne », « 50 boîtes ou plus ».",
+      "> « Montre-moi les commandes espagnoles, la plus grosse en premier. » Il y a deux demandes : un filtre sur le pays, puis un tri sur le montant.",
+      "## Deux accidents classiques",
+      "- **Trier une seule colonne.** Si vous choisissez uniquement les montants, ils bougent, mais pas les clients : chaque montant change de propriétaire. ==On clique sur une seule cellule, et Excel trie des lignes entières.==\n- **Oublier un filtre.** Votre collègue ouvre le fichier, voit 14 lignes et croit que c’est tout. On efface le filtre avant d’envoyer.",
+      "Vous allez d’abord trier, ensuite filtrer, sur les mêmes ventes."
+     ]
+    },
+    {
+     "id": "m2-excel-2d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Quel outil pour quelle question ?",
+     "consigne": "Avant de toucher au tableau, choisissez.",
+     "cats": [
+      "Trier",
+      "Filtrer",
+      "Les deux"
+     ],
+     "items": [
+      {
+       "t": "« Quelles sont nos cinq plus grosses ventes ? »",
+       "c": 0,
+       "e": "Du plus grand au plus petit : la réponse est en haut."
+      },
+      {
+       "t": "« Je ne veux voir que la Verveine-menthe. »",
+       "c": 1,
+       "e": "On cache les autres produits, l’ordre ne compte pas."
+      },
+      {
+       "t": "« Les commandes de Casa Verde, la plus récente en premier. »",
+       "c": 2,
+       "e": "Filtre sur le client, puis tri sur la date."
+      },
+      {
+       "t": "« Classe la liste par client, pour ma tournée. »",
+       "c": 0,
+       "e": "Toutes les lignes restent, dans un autre ordre."
+      },
+      {
+       "t": "« Sors-moi les commandes de 50 boîtes ou plus. »",
+       "c": 1,
+       "e": "Une condition sur la quantité, donc un filtre."
+      },
+      {
+       "t": "« En France seulement, et de A à Z. »",
+       "c": 2,
+       "e": "Deux demandes dans une phrase, deux gestes."
+      }
+     ]
+    },
+    {
+     "id": "m2-excel-2e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-trier",
+     "titre": "Mettre de l’ordre",
+     "consigne": "Claire veut les plus grosses ventes de janvier ; Karim, lui, veut une liste par client pour préparer ses visites. Même tableau, deux ordres différents."
+    },
+    {
+     "id": "m2-excel-2f",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-trier-filtrer",
+     "titre": "N’afficher que l’utile",
+     "consigne": "Claire prépare un point sur l’Espagne. Elle ne veut voir que ces clients, et seulement les commandes d’au moins 50 boîtes, celles qui ont la livraison offerte."
+    },
+    {
+     "id": "m2-excel-2g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Les pièges de la liste",
+     "q": [
+      {
+       "q": "« Livraison offerte dès 50 boîtes. » Quel filtre choisissez-vous ?",
+       "o": [
+        "Supérieur ou égal à 50",
+        "Supérieur à 50",
+        "Différent de 50"
+       ],
+       "e": "« Dès 50 » inclut 50. Avec « supérieur à », les commandes de 50 pile disparaissent."
+      },
+      {
+       "q": "Vous avez filtré l’Espagne. Sous le tableau, =SOMME(F2:F32) affiche :",
+       "o": [
+        "le total de tous les pays",
+        "le total de l’Espagne",
+        "zéro, car le filtre bloque le calcul"
+       ],
+       "e": "SOMME additionne aussi les lignes masquées. La barre d’état, elle, ne compte que ce qui est visible."
+      },
+      {
+       "q": "Après un tri, un collègue remarque que les montants ne correspondent plus aux clients. Que s’est-il passé ?",
+       "o": [
+        "Une seule colonne a été triée",
+        "Le filtre était encore actif",
+        "Les titres étaient figés"
+       ],
+       "e": "Annulez tout de suite. Si le fichier est déjà enregistré et fermé, il faut repartir de l’original."
+      },
+      {
+       "q": "À quoi voit-on qu’un filtre est actif ?",
+       "o": [
+        "Des numéros de lignes manquent",
+        "Les titres passent en rouge",
+        "Le nom de la feuille change"
+       ],
+       "e": "Les numéros sautent et deviennent bleus, et la flèche du titre se transforme en entonnoir."
+      }
+     ]
+    },
+    {
+     "id": "m2-excel-2z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Trier range, filtrer cache.",
+      "Une seule cellule choisie avant de trier : les lignes restent entières.",
+      "On efface les filtres avant d’envoyer le fichier."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m2s5",
-   "jour": "Vendredi",
    "titre": "Choisir ses entreprises",
    "couleur": "bleu",
    "gommette": "cible",
-   "resume": "Mélanger la semaine, puis cibler les entreprises qui ont besoin de votre profil.",
+   "resume": "Mélanger les séances précédentes, puis cibler les entreprises qui ont besoin de votre profil.",
    "etapes": [
     {
      "id": "m2s5r",
@@ -1234,7 +1969,9 @@
        "v": 20
       }
      ],
-     "e": "Cinq cibles : Alvane, Carmélia, Helmia, Lumiris et Mécavor. Gardez Elvéa et Novéris dans une deuxième liste : un projet en Espagne peut créer un besoin dans six mois."
+     "e": "Cinq cibles : Alvane, Carmélia, Helmia, Lumiris et Mécavor. Gardez Elvéa et Novéris dans une deuxième liste : un projet en Espagne peut créer un besoin dans six mois.",
+     "outil": "excel",
+     "contexte": "Vous cherchez un emploi, et cette fois la liste est pour vous. Dix-huit entreprises, c’est trop pour écrire une vraie candidature à chacune : une conseillère vous conseille d’en choisir quelques-unes. Vous savez filtrer une colonne et ajouter une condition sur un nombre. Ici, il y a trois conditions à combiner. Attention aux mots : « 45 minutes ou moins » et « au moins 20 » incluent la limite."
     },
     {
      "id": "m2s5d",
@@ -1243,7 +1980,7 @@
      "titre": "Une vraie fiche de ciblage",
      "travail": "m2-ciblage",
      "nom": "Fiche de ciblage",
-     "consigne": "Choisissez une **vraie** entreprise près de chez vous. Regardez son site pendant dix minutes, puis écrivez sa fiche. Elle servira vendredi prochain pour une candidature spontanée. De 50 à 100 mots. Notez seulement ce que vous avez vu ; écrivez « à vérifier » pour le reste.",
+     "consigne": "Choisissez une **vraie** entreprise près de chez vous. Regardez son site pendant dix minutes, puis écrivez sa fiche. Elle servira à la fin du module pour une candidature spontanée. De 50 à 100 mots. Notez seulement ce que vous avez vu ; écrivez « à vérifier » pour le reste.",
      "amorces": [
       "Elle fabrique…",
       "Indice hispanophone : …",
@@ -1283,8 +2020,147 @@
    ]
   },
   {
+   "id": "m2-excel-3",
+   "titre": "Plus cinq pour cent, vraiment ?",
+   "couleur": "jaune",
+   "gommette": "barres",
+   "resume": "Calculer une évolution et une part dans Excel, et les afficher correctement.",
+   "etapes": [
+    {
+     "id": "m2-excel-3a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2-excel-3b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Trier et filtrer",
+     "consigne": "Claire demande : « Les commandes françaises, la plus grosse en premier. » Que faites-vous, dans quel ordre, et que faites-vous avant de lui rendre le fichier ?",
+     "reponse": "Je filtre la colonne Pays sur France, puis je trie les montants du plus grand au plus petit. Avant de rendre le fichier, j’efface le filtre, ou je signale clairement qu’il est actif."
+    },
+    {
+     "id": "m2-excel-3c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un écart ne suffit pas",
+     "texte": [
+      "Casa Verde achète 970 € de plus que l’an dernier. L’Épicerie Lutz, 60 € de plus. Est-ce beaucoup ? Impossible à dire sans savoir ==d’où l’on part==. Le pourcentage sert à cela : il compare des clients de tailles différentes.",
+      "## L’évolution",
+      "On cherche combien on a gagné ou perdu **par rapport au départ** : (nouveau − ancien) ÷ ancien.",
+      "> L’an dernier 1 180 €, cette année 1 240 €. Écart : 60. 60 ÷ 1 180 = 0,051, soit + 5,1 %.",
+      "## La part",
+      "On cherche le poids d’un morceau dans l’ensemble : partie ÷ total.",
+      "> Casa Verde : 2 690 € sur 7 200 €. 2 690 ÷ 7 200 = 0,37, soit 37 % des ventes.",
+      "## Ce qui change dans Excel",
+      "- Avec une calculatrice, on multiplie par 100 à la fin. ==Dans Excel, non== : on choisit le format **%**, qui le fait à l’affichage.\n- Dans une cellule, 5 % et 0,05 sont la même valeur.\n- Les [[parenthèses|les signes ( et )]] décident de l’ordre. Excel fait toujours les multiplications et les divisions d’abord. Sans parenthèses, =C2-B2/B2 calcule C2 − 1.",
+      "Dans l’exercice, on fait d’abord deux colonnes, l’écart puis le pourcentage. Quand c’est clair, on réunit tout en une formule."
+     ]
+    },
+    {
+     "id": "m2-excel-3d",
+     "phase": "lecon",
+     "type": "quiz",
+     "titre": "Choisir le bon départ",
+     "q": [
+      {
+       "q": "Les ventes passent de 400 € à 500 €. Par combien divisez-vous l’écart ?",
+       "o": [
+        "Par 400",
+        "Par 500",
+        "Par 900"
+       ],
+       "e": "On divise par la valeur de départ : 100 ÷ 400 = 25 %."
+      },
+      {
+       "q": "Une cellule contient 0,2 et vous cliquez sur le bouton %. Qu’affiche-t-elle ?",
+       "o": [
+        "20 %",
+        "0,2 %",
+        "2000 %"
+       ],
+       "e": "Le format multiplie par 100 à l’affichage. La valeur reste 0,2."
+      },
+      {
+       "q": "« Quel poids a l’Espagne dans nos ventes ? » Quel calcul faut-il ?",
+       "o": [
+        "Ventes d’Espagne ÷ ventes totales",
+        "Ventes totales ÷ ventes d’Espagne",
+        "Ventes d’Espagne − ventes de France"
+       ],
+       "e": "Un poids est une part : la partie, divisée par le tout."
+      }
+     ]
+    },
+    {
+     "id": "m2-excel-3e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "excel",
+     "tuto": "excel-pourcents",
+     "titre": "L’évolution de quatre clients",
+     "consigne": "Claire rencontre bientôt la direction. Elle veut savoir quels clients progressent, lesquels reculent, et quel poids a Casa Verde dans les ventes."
+    },
+    {
+     "id": "m2-excel-3f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Dire le bon chiffre",
+     "q": [
+      {
+       "q": "Vous avez écrit =(C2-B2)/B2*100, puis choisi le format %. Résultat : 508 %. Pourquoi ?",
+       "o": [
+        "La multiplication est faite deux fois",
+        "Les parenthèses sont mal placées",
+        "Le départ et l’arrivée sont inversés"
+       ],
+       "e": "La formule multiplie par 100, le format aussi. Gardez le format, retirez le *100."
+      },
+      {
+       "q": "Deux clients : + 100 % (de 100 à 200 €) et − 10 % (de 1 000 à 900 €). Que dites-vous du total ?",
+       "o": [
+        "Il est stable",
+        "Il progresse de 45 %",
+        "Il progresse de 90 %"
+       ],
+       "e": "1 100 € avant, 1 100 € après. On calcule l’évolution sur les totaux, jamais avec la moyenne des pourcentages."
+      },
+      {
+       "q": "Un client passe de 940 € à 860 €. Vous écrivez :",
+       "o": [
+        "« Ses achats baissent de 8,5 %. »",
+        "« Ses achats baissent de moins 8,5 %. »",
+        "« Ses achats passent à 8,5 %. »"
+       ],
+       "e": "« Baisser » dit déjà que c’est négatif : on n’ajoute pas le signe moins. Dans le tableau, en revanche, on le garde."
+      },
+      {
+       "q": "Quelle formule calcule l’évolution en une seule fois ?",
+       "o": [
+        "=(C2-B2)/B2",
+        "=C2-B2/B2",
+        "=(B2-C2)/C2"
+       ],
+       "e": "La soustraction doit être faite en premier, donc entre parenthèses, et l’on divise par le départ."
+      }
+     ]
+    },
+    {
+     "id": "m2-excel-3z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Évolution : écart divisé par le départ. Part : partie divisée par le total.",
+      "Le format % multiplie par 100 à l’affichage ; la formule ne le fait pas.",
+      "L’évolution d’un ensemble se calcule sur les totaux."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m2s6",
-   "jour": "Lundi",
    "titre": "La semaine qui déborde",
    "couleur": "rouge",
    "gommette": "citron",
@@ -1624,8 +2500,124 @@
    ]
   },
   {
+   "id": "m2-trello-2",
+   "titre": "Trello : confier une tâche clairement",
+   "couleur": "orange",
+   "gommette": "barres",
+   "resume": "Découper, attribuer, expliquer, puis transformer un compte rendu en tâches.",
+   "etapes": [
+    {
+     "id": "m2-trello-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2-trello-2b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Dans la séance précédente sur Trello, vous avez créé une carte. À quoi servent la colonne, le titre et la date ?",
+     "reponse": "La colonne dit où en est le travail. Le titre, avec un verbe, dit ce qu’il faut faire. La date dit pour quand."
+    },
+    {
+     "id": "m2-trello-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une carte qui répond à votre place",
+     "texte": [
+      "Vous êtes en congé un vendredi. Karim ouvre votre carte « Préparer la liste des prospects ». Combien de noms ? Sous quelle forme ? Où en êtes-vous ? S’il doit vous appeler, la carte n’a pas fait son travail.",
+      "## Ce qu’on ajoute dans une carte",
+      "- **La description** : le résultat attendu, en une ou deux phrases.\n- **La checklist** : une liste de petites étapes à cocher.\n- **Le membre** : la personne responsable.\n- **L’étiquette** : une couleur pour classer, par exemple « Urgent ».\n- **Le commentaire** : les nouvelles, avec une date. On garde ainsi l’histoire de la tâche.",
+      "## Découper sans exagérer",
+      "Quand une tâche dure plus d’une demi-journée, trois à cinq étapes suffisent. ==Une carte a un seul responsable, même si plusieurs personnes aident.== Quand tout le monde est responsable, personne ne l’est.",
+      "C’est la même logique que votre planning de la semaine : une petite étape se place facilement dans une journée, un gros bloc se repousse.",
+      "> Flou : « Voir pour les prospects. »\n> Utile : « 30 boutiques d’Alsace, avec nom et e-mail du contact. »"
+     ]
+    },
+    {
+     "id": "m2-trello-2d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "trello",
+     "tuto": "trello-detail",
+     "titre": "Rendre une carte claire",
+     "consigne": "Claire veut savoir où en est la liste des prospects. La carte existe, mais elle est vide. Complétez-la pour que personne n’ait besoin de vous poser une question."
+    },
+    {
+     "id": "m2-trello-2e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "trello",
+     "mission": "trello-reunion",
+     "titre": "À vous : du compte rendu au tableau",
+     "consigne": "Le compte rendu du salon est validé. Claire vous demande de mettre le tableau à jour, pour que chacun y trouve sa tâche. Lisez tout avant de créer la première carte : trois actions, une question ouverte et une idée refusée se suivent.",
+     "document": {
+      "de": "Compte rendu",
+      "objet": "Salon de Colmar, réunion du mercredi 3 février",
+      "texte": "Décisions : stand de 9 m². Pas de remise de 10 % sur le stand.\n\nKarim réserve le stand avant le vendredi 5 février.\n\nInès prépare 300 échantillons de Nuit calme pour le jeudi 4 mars.\n\nInvitations : l’assistante commerciale envoie le texte à Claire le lundi 8 février. Claire valide le mercredi 10, envoi le mercredi 17.\n\nÀ revoir : faut-il inviter Lucia, de Casa Verde ? Claire réfléchit."
+     }
+    },
+    {
+     "id": "m2-trello-2f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Qui fait quoi, vraiment ?",
+     "q": [
+      {
+       "q": "Une carte a trois membres et n’avance pas depuis dix jours. Quelle est la première question à poser ?",
+       "o": [
+        "Qui est responsable de la carte ?",
+        "Qui a créé cette carte ?",
+        "Faut-il ajouter un quatrième membre ?"
+       ],
+       "e": "Chacun croit souvent que l’autre s’en occupe. Un nom unique remet la tâche en mouvement."
+      },
+      {
+       "q": "Vous attendez l’accord de Claire pour envoyer les invitations. Que faites-vous de la carte ?",
+       "o": [
+        "Je la mets « En attente », avec un mot",
+        "Je la mets « Terminé », ma part est finie",
+        "Je la supprime jusqu’à sa réponse"
+       ],
+       "e": "Le commentaire dit ce qu’on attend, de qui, et depuis quand. La tâche n’est finie que lorsque les invitations sont parties."
+      },
+      {
+       "q": "Quel commentaire informe le mieux Claire ?",
+       "o": [
+        "« 12 boutiques sur 30, fin mardi soir. »",
+        "« J’avance bien, ne t’inquiète pas ! »",
+        "« Travail en cours, voir la checklist. »"
+       ],
+       "e": "Un chiffre et une date : Claire peut décider si cela suffit. « J’avance bien » l’oblige à poser une question."
+      },
+      {
+       "q": "Karim écrit dans une carte : « Le client Lutz est pénible. » Que lui conseillez-vous ?",
+       "o": [
+        "De retirer cette phrase",
+        "De la garder pour l’équipe",
+        "De l’écrire dans la description"
+       ],
+       "e": "Un tableau est partagé, parfois aussi avec des partenaires. On écrit des faits : « Mme Lutz demande un appel avant 10 h. »"
+      }
+     ]
+    },
+    {
+     "id": "m2-trello-2g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Description : le résultat attendu. Checklist : trois à cinq étapes.",
+      "Un seul responsable par carte.",
+      "Une décision ou une idée refusée ne devient pas une tâche.",
+      "Un bon commentaire donne un chiffre et une date."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m2s7",
-   "jour": "Mardi",
    "titre": "Demander de l’aide sans déranger",
    "couleur": "vert",
    "gommette": "telephone",
@@ -1891,8 +2883,154 @@
    ]
   },
   {
+   "id": "m2-outlook-1",
+   "titre": "Trouver l’heure qui convient à tous",
+   "couleur": "bleu",
+   "gommette": "tasse",
+   "resume": "Lire les agendas de l’équipe et envoyer une invitation que l’on accepte.",
+   "etapes": [
+    {
+     "id": "m2-outlook-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2-outlook-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Une bonne réunion",
+     "consigne": "Vous avez déjà participé à la réunion sur le salon de Colmar. De mémoire : que faut-il savoir avant d’accepter une réunion ?",
+     "reponse": "Le sujet, ce qu’il faut décider, qui sera là, l’heure de début et de fin, et le lieu ou le lien. Une invitation bien faite donne tout cela sans que personne ait à demander."
+    },
+    {
+     "id": "m2-outlook-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un agenda que toute l’équipe peut lire",
+     "texte": [
+      "Claire veut préparer le salon avec Karim et Inès. Elle vous dit : « Trouve-nous un moment. » Vous pourriez écrire à chacun : « Tu es libre quand ? » Trois réponses plus tard, plus aucun horaire ne convient.",
+      "Dans une entreprise, le **calendrier Outlook** est souvent partagé. Vos collègues voient quand vous êtes occupée, et vous voyez quand ils le sont. ==Un agenda vide veut dire : « Vous pouvez m’inviter. »== Notez donc aussi vos tâches longues.",
+      "## Les mots du calendrier",
+      "- **Un événement** : tout ce qui occupe une place dans l’agenda.\n- **Un créneau** : un moment libre, avec un début et une fin.\n- **Obligatoire** ou **facultatif** : on ne choisit pas l’horaire en fonction d’une personne facultative.\n- **L’Assistant Planification** : une ligne par personne, pour voir d’un coup d’œil qui est libre.\n- **Réunion Teams** : l’invitation contient un lien pour participer à distance.",
+      "## Répondre à une invitation",
+      "Trois boutons : **Accepter**, **Provisoire** (« peut-être »), **Refuser**. Répondez toujours : sans réponse, l’organisateur ne sait pas s’il peut compter sur vous.",
+      "> « Préparer le salon de Colmar, 45 minutes : 1. les échantillons, 2. le planning du stand, 3. les invitations » vaut mieux que « Réunion ».",
+      "La pratique commence par un tutoriel, puis vous organiserez seule une réunion dans une semaine déjà pleine."
+     ]
+    },
+    {
+     "id": "m2-outlook-1d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Qui faut-il inviter ?",
+     "consigne": "Claire veut décider du matériel et des horaires pour le stand de Colmar. Quelle place donnez-vous à chacun ?",
+     "cats": [
+      "Obligatoire",
+      "Facultatif",
+      "Pas invité, mais informé après"
+     ],
+     "items": [
+      {
+       "t": "Karim, qui tiendra le stand toute la journée",
+       "c": 0,
+       "e": "On ne fixe pas les horaires d’une personne sans elle."
+      },
+      {
+       "t": "Inès, qui doit préparer et charger le matériel",
+       "c": 0,
+       "e": "Sans elle, l’équipe pourrait promettre un départ impossible."
+      },
+      {
+       "t": "Paul, qui aimerait donner son avis sur le budget, si son planning le permet",
+       "c": 1,
+       "e": "Son avis est utile, mais il peut aussi l’envoyer par écrit avant la réunion."
+      },
+      {
+       "t": "Le transporteur, qui livrera le matériel au salon",
+       "c": 2,
+       "e": "Il a besoin d’une date et d’une adresse, pas de vos discussions internes."
+      }
+     ]
+    },
+    {
+     "id": "m2-outlook-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "outlook",
+     "tuto": "outlook-reunion",
+     "titre": "Préparer le salon : première réunion",
+     "consigne": "Le guide vous accompagne : vous acceptez l’invitation de Karim, puis vous réunissez toute l’équipe. Au défi, Paul vous demande un rendez-vous plus court."
+    },
+    {
+     "id": "m2-outlook-1f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Choisir et inviter",
+     "intro": "Pour chaque situation, pensez à la réaction de vos collègues.",
+     "q": [
+      {
+       "q": "Tout le monde est libre jeudi à 13 h, à l’heure du déjeuner. Vous :",
+       "o": [
+        "cherchez un autre créneau",
+        "réservez : l’agenda est vide",
+        "réservez, avec un rappel d’une heure"
+       ],
+       "e": "Peu de gens notent leur pause. En France, une réunion entre midi et 14 h est souvent mal reçue si elle n’est pas annoncée comme un déjeuner."
+      },
+      {
+       "q": "Un collègue facultatif est occupé au seul moment où les autres sont libres. Vous :",
+       "o": [
+        "gardez l’horaire et lui enverrez le compte rendu",
+        "annulez, puisqu’il ne peut pas venir",
+        "lui demandez de déplacer son rendez-vous"
+       ],
+       "e": "C’est tout l’intérêt du mot « facultatif » : la réunion peut avoir lieu sans cette personne."
+      },
+      {
+       "q": "Vous recevez une invitation, mais vous attendez encore la confirmation d’un client à la même heure. Vous cliquez sur :",
+       "o": [
+        "Provisoire, avec un mot d’explication",
+        "Accepter, et vous verrez bien",
+        "Rien, tant que le client n’a pas répondu"
+       ],
+       "e": "L’organisateur sait que ce n’est pas sûr et peut s’adapter. Dites-lui quand vous pourrez confirmer."
+      },
+      {
+       "q": "Vous devez finir un tableau de trois heures jeudi. Pourquoi le noter dans le calendrier ?",
+       "o": [
+        "Pour que personne ne prenne ce moment",
+        "Pour montrer à Claire que vous êtes très occupée",
+        "Pour qu’Outlook refuse toutes les invitations"
+       ],
+       "e": "Un bloc visible protège votre temps. Il ne bloque pas les invitations, mais vos collègues voient que vous êtes occupée."
+      }
+     ]
+    },
+    {
+     "id": "m2-outlook-1g",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "outlook",
+     "mission": "m2-outlook-reunion",
+     "titre": "À vous : une semaine déjà pleine",
+     "consigne": "Cette fois, personne ne vous guide. Vous retrouvez la semaine du 8 février, avec vos tâches déjà placées. Claire a des conditions précises : lisez-les toutes avant d’ouvrir le calendrier, puis cherchez le créneau avec l’Assistant Planification."
+    },
+    {
+     "id": "m2-outlook-1h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Je regarde les agendas avant de proposer une heure.",
+      "Obligatoire ou facultatif : cela décide de l’horaire.",
+      "Le titre et les sujets permettent à chacun d’arriver préparé."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m2s8",
-   "jour": "Mercredi",
    "titre": "Entendre une critique",
    "couleur": "rose",
    "gommette": "feuille",
@@ -2135,7 +3273,6 @@
   },
   {
    "id": "m2s9",
-   "jour": "Jeudi",
    "titre": "Contrat, congés, fiche de paie",
    "couleur": "jaune",
    "gommette": "maison",
@@ -2359,12 +3496,174 @@
    ]
   },
   {
+   "id": "m2-outlook-2",
+   "titre": "Ranger sans rien perdre",
+   "couleur": "orange",
+   "gommette": "etoile",
+   "resume": "Un dossier, une étiquette, une échéance et une règle qui travaille pour vous.",
+   "etapes": [
+    {
+     "id": "m2-outlook-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m2-outlook-2b",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Où en est votre boîte ?",
+     "q": [
+      {
+       "q": "Un message en gras, dans la liste, est un message ___ .",
+       "r": [
+        "non lu",
+        "pas lu",
+        "non-lu"
+       ],
+       "e": "Le gras et le chiffre à côté du dossier signalent ce qui reste à lire."
+      },
+      {
+       "q": "Vous répondez à M. Klein et Claire doit savoir ce que vous avez écrit. Où mettez-vous son adresse ?",
+       "o": [
+        "En Cc",
+        "En À",
+        "En Cci"
+       ],
+       "e": "Claire est informée, elle n’a rien à faire. En Cci, le client ne saurait pas qu’elle a lu."
+      },
+      {
+       "q": "Avant d’envoyer un fichier, quel dernier contrôle faites-vous ?",
+       "o": [
+        "J’ouvre la pièce jointe",
+        "Je relis le nom du fichier",
+        "Je regarde sa taille"
+       ],
+       "e": "Le nom peut tromper. Le contenu, non : client, numéro, montant."
+      }
+     ]
+    },
+    {
+     "id": "m2-outlook-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Ranger pour décider",
+     "texte": [
+      "Votre boîte grossit : clients, transporteur, salon, publicités. Inès se plaint de ne plus voir l’essentiel. Le but n’est pas d’avoir une belle boîte de réception, mais de savoir en un regard **ce qu’il reste à faire**.",
+      "## Quatre outils, quatre questions",
+      "- **Le dossier** répond à « où est-ce rangé ? ». Un par projet ou par type de travail. Avec trente dossiers, on ne trouve plus rien.\n- **La catégorie** répond à « c’est quoi ? » : une étiquette de couleur, comme Client.\n- **L’indicateur** répond à « pour quand ? » : un petit drapeau avec une date. Il crée aussi une tâche.\n- **La règle** range à votre place, dès que le message arrive.",
+      "> « Si le message vient du salon de Colmar, déplace-le dans le dossier Salon de Colmar. » Une règle, c’est toujours cette phrase : si…, alors…",
+      "## Le danger des règles",
+      "==Un message classé tout seul est un message que l’on risque de ne pas lire.== Gardez les règles pour les messages répétitifs, que vous pouvez lire une fois par jour. N’en créez pas pour les clients importants."
+     ]
+    },
+    {
+     "id": "m2-outlook-2d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Quel outil pour quel besoin ?",
+     "consigne": "Vos collègues vous font des demandes. Quel outil d’Outlook répond le mieux à chacune ?",
+     "cats": [
+      "Dossier",
+      "Catégorie",
+      "Indicateur avec date",
+      "Règle"
+     ],
+     "items": [
+      {
+       "t": "Garder ensemble tout ce qui concerne le salon de Colmar",
+       "c": 0,
+       "e": "Un projet, plusieurs expéditeurs : un dossier les réunit."
+      },
+      {
+       "t": "Repérer d’un coup d’œil les messages de clients, sans les déplacer",
+       "c": 1,
+       "e": "L’étiquette de couleur se voit dans la liste, et le message reste à sa place."
+      },
+      {
+       "t": "Ne pas oublier de répondre à Inès avant jeudi",
+       "c": 2,
+       "e": "Seul l’indicateur contient une date, et il apparaît dans vos tâches."
+      },
+      {
+       "t": "Ne plus voir les avis du transporteur au milieu des clients",
+       "c": 3,
+       "e": "Ces messages se ressemblent et arrivent chaque jour : la règle les range sans vous."
+      }
+     ]
+    },
+    {
+     "id": "m2-outlook-2e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "outlook",
+     "tuto": "outlook-classer",
+     "titre": "Ranger les messages du salon",
+     "consigne": "Vous créez un dossier, une règle et une échéance. Au défi, Inès n’en peut plus des messages du transporteur."
+    },
+    {
+     "id": "m2-outlook-2f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Ranger sans perdre",
+     "q": [
+      {
+       "q": "Pour quel expéditeur une règle automatique est-elle une mauvaise idée ?",
+       "o": [
+        "Un gros client qui écrit rarement",
+        "Le transporteur, qui envoie des avis chaque jour",
+        "Une lettre d’information que vous lisez le vendredi"
+       ],
+       "e": "Son message irait dans un dossier que vous n’ouvrez pas tous les jours, alors qu’il attend une réponse rapide."
+      },
+      {
+       "q": "Karim a créé un dossier par client : il en a quarante. Quel est le problème ?",
+       "o": [
+        "Il hésite à chaque message",
+        "Outlook refuse plus de trente dossiers",
+        "Les clients voient dans quel dossier ils sont"
+       ],
+       "e": "Un message sur deux clients, où le mettre ? Quelques dossiers larges suffisent, et la recherche fait le reste."
+      },
+      {
+       "q": "Vous attendez l’accord de Claire pour répondre à M. Klein. Quel geste vous protège le mieux ?",
+       "o": [
+        "Un indicateur pour demain",
+        "Une catégorie « En attente »",
+        "Un dossier « À faire plus tard »"
+       ],
+       "e": "L’étiquette et le dossier ne vous rappelleront rien. Une date revient vers vous, une couleur attend que vous la regardiez."
+      },
+      {
+       "q": "Une règle range les messages du salon. Que faites-vous chaque jour ?",
+       "o": [
+        "Je regarde le chiffre à côté du dossier",
+        "Je désactive la règle pour tout voir",
+        "J’attends que le salon me téléphone"
+       ],
+       "e": "Le chiffre indique les messages non lus. Une règle range, elle ne lit pas à votre place."
+      }
+     ]
+    },
+    {
+     "id": "m2-outlook-2g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Dossier : où. Catégorie : quoi. Indicateur : pour quand.",
+      "Une règle range les messages répétitifs, jamais les clients importants.",
+      "Un dossier rempli par une règle se vérifie chaque jour."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m2s10",
-   "jour": "Vendredi",
    "titre": "Écrire sans attendre une annonce",
    "couleur": "bleu",
    "gommette": "enveloppe",
-   "resume": "Mélanger deux semaines, puis envoyer une candidature spontanée et savoir la relancer.",
+   "resume": "Mélanger tout le module, puis envoyer une candidature spontanée et savoir la relancer.",
    "etapes": [
     {
      "id": "m2s10r",
@@ -2376,7 +3675,7 @@
      "id": "m2s10a",
      "phase": "rappel",
      "type": "quiz",
-     "titre": "Deux semaines, tout mélangé",
+     "titre": "Tout le module, mélangé",
      "intro": "Prenez le temps de chercher avant de toucher une réponse.",
      "q": [
       {
@@ -2853,6 +4152,186 @@
    "s": "m2s10",
    "q": "À la fin de ce message, que demander plutôt qu’un emploi ?",
    "a": "Un court échange, par exemple quinze minutes"
+  },
+  {
+   "id": "xl07",
+   "s": "m2-excel-1",
+   "t": "le format monétaire",
+   "def": "Un affichage avec € et deux décimales ; la cellule contient toujours un simple nombre.",
+   "ex": "J’ai choisi ce réglage : 180 devient 180,00 €."
+  },
+  {
+   "id": "xl08",
+   "s": "m2-excel-1",
+   "t": "figer les volets",
+   "def": "Garder les titres visibles pendant que l’on fait défiler une longue liste.",
+   "ex": "Pense à le faire : en ligne 60, on ne sait plus quelle colonne est le stock."
+  },
+  {
+   "id": "xl09",
+   "s": "m2-excel-1",
+   "q": "Que veulent dire les signes #### dans une cellule ?",
+   "a": "La colonne est trop étroite pour afficher le nombre ou la date. Il suffit de l’élargir."
+  },
+  {
+   "id": "xl10",
+   "s": "m2-excel-1",
+   "q": "Excel ou PDF : lequel envoyez-vous à un client, et pourquoi ?",
+   "a": "Un PDF : la mise en page ne bouge pas, et on ne partage ni les formules ni les autres données."
+  },
+  {
+   "id": "xl11",
+   "s": "m2-excel-2",
+   "t": "filtrer",
+   "def": "N’afficher que les lignes qui remplissent une condition, sans supprimer les autres.",
+   "ex": "Je garde seulement l’Espagne pour ta réunion, tout le reste est encore là."
+  },
+  {
+   "id": "xl12",
+   "s": "m2-excel-2",
+   "q": "Pourquoi choisir une seule cellule, et non toute la colonne, avant de trier ?",
+   "a": "Pour qu’Excel déplace des lignes entières. Si on trie une seule colonne, les montants changent de client."
+  },
+  {
+   "id": "xl13",
+   "s": "m2-excel-2",
+   "q": "« La commande la plus récente de chaque client espagnol » : quels gestes ?",
+   "a": "Un filtre sur le pays, puis un tri à deux niveaux : client, puis date de la plus récente à la plus ancienne."
+  },
+  {
+   "id": "xl14",
+   "s": "m2-excel-3",
+   "t": "une évolution",
+   "def": "Le changement entre deux périodes, exprimé par rapport à la valeur de départ.",
+   "ex": "De 1 180 à 1 240 €, elle est de + 5,1 %."
+  },
+  {
+   "id": "xl15",
+   "s": "m2-excel-3",
+   "q": "Dans Excel, faut-il multiplier par 100 pour obtenir un pourcentage ?",
+   "a": "Non. On écrit =(C2-B2)/B2 et on choisit le format %, qui le fait à l’affichage."
+  },
+  {
+   "id": "xl16",
+   "s": "m2-excel-3",
+   "q": "Pourquoi des parenthèses dans =(C2-B2)/B2 ?",
+   "a": "Parce qu’Excel divise avant de soustraire. Les parenthèses l’obligent à calculer d’abord l’écart."
+  },
+  {
+   "id": "m2-outlook-1-c1",
+   "s": "m2-outlook-1",
+   "t": "un créneau",
+   "def": "Un moment libre dans un agenda, avec un début et une fin.",
+   "ex": "Jeudi, il en reste un entre 14 h et 15 h."
+  },
+  {
+   "id": "m2-outlook-1-c2",
+   "s": "m2-outlook-1",
+   "t": "facultatif",
+   "def": "Se dit d’une personne ou d’une chose qui n’est pas obligatoire.",
+   "ex": "Paul peut venir, mais sa présence n’est pas nécessaire."
+  },
+  {
+   "id": "m2-outlook-1-c3",
+   "s": "m2-outlook-1",
+   "q": "Vous recevez une invitation et vous n’êtes pas sûre d’être libre. Que répondez-vous ?",
+   "a": "Provisoire, avec un mot pour dire quand vous confirmerez."
+  },
+  {
+   "id": "m2-outlook-2-c1",
+   "s": "m2-outlook-2",
+   "t": "une règle de messagerie",
+   "def": "Une instruction qui range automatiquement certains messages dès leur arrivée.",
+   "ex": "Grâce à elle, les avis de TransRhin vont dans le dossier Transport."
+  },
+  {
+   "id": "m2-outlook-2-c2",
+   "s": "m2-outlook-2",
+   "q": "Dossier, catégorie, indicateur : à quelle question répond chacun ?",
+   "a": "Où est-ce rangé ? C’est quoi ? Pour quand ?"
+  },
+  {
+   "id": "m2-outlook-2-c3",
+   "s": "m2-outlook-2",
+   "q": "Pourquoi ne pas créer de règle automatique pour un client important ?",
+   "a": "Son message irait directement dans un dossier, et vous risqueriez de le lire trop tard."
+  },
+  {
+   "id": "m2-teams-1-c1",
+   "s": "m2-teams-1",
+   "t": "un canal",
+   "def": "Dans Teams, un espace consacré à un sujet, que tous les membres de l’équipe peuvent lire.",
+   "ex": "Publie l’horaire dans le canal des livraisons."
+  },
+  {
+   "id": "m2-teams-1-c2",
+   "s": "m2-teams-1",
+   "q": "Quelle question se poser avant de choisir entre conversation et canal ?",
+   "a": "Qui a besoin de cette information, et devra-t-on la retrouver ?"
+  },
+  {
+   "id": "m2-teams-1-c3",
+   "s": "m2-teams-1",
+   "q": "Donnez un objet utile pour annoncer que les livraisons de jeudi partiront vendredi.",
+   "a": "« Livraisons de jeudi décalées à vendredi »"
+  },
+  {
+   "id": "m2-teams-2-c1",
+   "s": "m2-teams-2",
+   "t": "être en sourdine",
+   "def": "Expression : avoir son micro coupé pendant une réunion en ligne.",
+   "ex": "Karim, tu es en sourdine, on ne t’entend pas."
+  },
+  {
+   "id": "m2-teams-2-c2",
+   "s": "m2-teams-2",
+   "q": "En réunion en ligne, le son a coupé pendant une phrase. Que dites-vous ?",
+   "a": "« Pardon, le son a coupé. Vous pouvez répéter ? »"
+  },
+  {
+   "id": "m2-teams-2-c3",
+   "s": "m2-teams-2",
+   "q": "Que contient un bon message de suivi après une réunion ?",
+   "a": "La décision, puis chaque action avec un nom, un verbe et une date."
+  },
+  {
+   "id": "m2-trello-1-c1",
+   "s": "m2-trello-1",
+   "t": "une date limite",
+   "def": "Le dernier jour possible pour terminer une tâche.",
+   "ex": "La date limite pour les badges est le 12 février."
+  },
+  {
+   "id": "m2-trello-1-c2",
+   "s": "m2-trello-1",
+   "q": "Dans un tableau de tâches, que veut dire la colonne « En attente » ?",
+   "a": "La tâche dépend de quelqu’un d’autre : elle est arrêtée, mais pas oubliée."
+  },
+  {
+   "id": "m2-trello-1-c3",
+   "s": "m2-trello-1",
+   "q": "Transformez « Badges » en un bon titre de carte.",
+   "a": "« Imprimer les badges » : un verbe, puis l’objet."
+  },
+  {
+   "id": "m2-trello-2-c1",
+   "s": "m2-trello-2",
+   "t": "une checklist",
+   "def": "Une liste de petites étapes que l’on coche une par une.",
+   "ex": "Ajoute une checklist : chercher, écrire, faire relire."
+  },
+  {
+   "id": "m2-trello-2-c2",
+   "s": "m2-trello-2",
+   "t": "attribuer une tâche",
+   "def": "Expression : désigner la personne qui en est responsable.",
+   "ex": "Claire préfère attribuer une tâche à une seule personne."
+  },
+  {
+   "id": "m2-trello-2-c3",
+   "s": "m2-trello-2",
+   "q": "Claire réfléchit encore à une idée. Que mettez-vous dans le tableau ?",
+   "a": "Une carte dans « En attente », avec le nom de celle qui décide."
   }
  ],
  "examen": [

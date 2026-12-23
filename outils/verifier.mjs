@@ -6,13 +6,14 @@ const mots = s => (s.trim().match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu) ||
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9%€+=:;()]+/g, ' ').trim();
 const COUL = ['bleu', 'rose', 'rouge', 'jaune', 'vert', 'orange'], GOM = ['tasse', 'theiere', 'oiseau', 'soleil', 'feuille', 'etoile', 'telephone', 'bulle', 'colis', 'barres', 'maison', 'cible', 'enveloppe', 'crayon', 'fleur', 'citron'];
 const PH = ['rappel', 'lecon', 'mission', 'tutrice', 'bilan'];
+const dossier = new URL('../js/atelier/', import.meta.url), cacheF = {};
+const fichiers = o => cacheF[o] ||= fs.readdirSync(dossier).filter(f => f.startsWith(o)).map(f => fs.readFileSync(new URL(f, dossier), 'utf8'));
 let erreurs = 0; const ids = new Map(), travaux = new Map(), cartes = new Map();
 for (const mod of mods) {
   if (!fs.existsSync(new URL(`../data/${mod.id}.json`, import.meta.url))) continue;
   const montrer = !cible.length || cible.includes(mod.id);
   const E = (ou, t) => { if (montrer) { erreurs++; console.log(`ERREUR ${ou}: ${t}`); } }, W = (ou, t) => { if (montrer) console.log(`  avis ${ou}: ${t}`); };
-  const m = lire(mod.id), types = {}, attendu = (mod.sem[1] - mod.sem[0] + 1) * 5; let qcm = 0, longue = 0;
-  if (m.seances.length !== attendu) E(mod.id, `${m.seances.length} séances au lieu de ${attendu}`);
+  const m = lire(mod.id), types = {}; let qcm = 0, longue = 0;
   const seul = (carte, id, ou) => { if (carte.has(id)) E(ou, `identifiant déjà utilisé : ${id} (${carte.get(id)})`); carte.set(id, ou); };
   const question = (q, ou) => {
     if (!q.q || !q.e) E(ou, 'question sans texte ou sans explication');
@@ -40,18 +41,20 @@ for (const mod of mods) {
     planning: (e, ou) => { const cap = e.cases.map(c => c.cap); e.taches.forEach(t => { if (!t.ok?.length || t.ok.some(k => !(k in cap)) || !t.e || !(t.d > 0)) E(ou, `tâche : ${t.t}`); }); const libre = (i, r) => i === e.taches.length || e.taches[i].ok.some(k => r[k] >= e.taches[i].d - 1e-9 && libre(i + 1, r.map((x, j) => j === k ? x - e.taches[i].d : x))); if (!libre(0, cap)) E(ou, 'planning impossible'); },
     segment: (e, ou) => { e.lignes.forEach(l => { if (l.length !== e.colonnes.length || l.some(x => typeof x !== 'string')) E(ou, `ligne : ${l}`); e.colonnes.forEach((c, i) => { if (c.num && !Number.isFinite(+l[i])) E(ou, `nombre attendu (point décimal, sans espace) : ${l[i]}`); }); }); const g = (l, f) => f.op === '=' ? norm(l[f.c]) === norm(f.v) : f.op === '!=' ? norm(l[f.c]) !== norm(f.v) : f.op === '>=' ? +l[f.c] >= +f.v : +l[f.c] <= +f.v; const n = e.lignes.filter(l => e.solution.every(f => g(l, f))).length; if (n < 2 || n === e.lignes.length) E(ou, `la solution donne ${n} clients`); e.solution.forEach((f, i) => { if (e.lignes.filter(l => e.solution.every((h, j) => j === i || g(l, h))).length === n) W(ou, `le filtre ${i + 1} ne change rien`); }); if (!e.objectif || !e.e) E(ou, 'objectif, e'); },
     budget: (e, ou) => { const max = Math.sqrt(e.total * e.leviers.reduce((s, l) => s + l.k ** 2, 0)); if (max < e.objectif * 1.04) E(ou, `objectif trop haut (maximum ${max.toFixed(1)})`); if (Math.max(...e.leviers.map(l => l.k * Math.sqrt(e.total))) >= e.objectif) W(ou, 'un seul levier suffit'); if (!e.resultat || !e.e || e.leviers.some(l => !l.note)) E(ou, 'resultat, e, note'); },
+    outil: (e, ou) => { if (!e.tuto && !e.mission) E(ou, 'tuto ou mission'); },
     bilan: (e, ou) => { if (!(e.points?.length >= 3)) E(ou, 'trois points'); }
   };
   for (const s of m.seances) {
     seul(ids, s.id, s.id);
-    if (!COUL.includes(s.couleur) || !GOM.includes(s.gommette) || !s.resume || !s.jour || !s.titre) E(s.id, 'couleur, gommette, resume, jour ou titre');
+    if (!COUL.includes(s.couleur) || !GOM.includes(s.gommette) || !s.resume || !s.titre) E(s.id, 'couleur, gommette, resume ou titre');
     if (s.etapes.at(-1).type !== 'bilan') E(s.id, 'la séance doit finir par un bilan');
     if (s.id !== 'm0s1' && s.etapes[0].type !== 'cartes') E(s.id, 'la séance doit commencer par les cartes');
     let p = 0; const n = m.cartes.filter(c => c.s === s.id).length; if (n < 2 || n > 6) W(s.id, `${n} cartes`);
-    if (s.etapes.length < 6 || s.etapes.length > 10) W(s.id, `${s.etapes.length} étapes`);
+    const nb = s.etapes.filter(e => e.type !== 'outil').length; if (nb < 6 || nb > 10) W(s.id, `${nb} étapes`);
     for (const e of s.etapes) {
       const ou = `${s.id}/${e.id}`; seul(ids, e.id, ou); types[e.type] = (types[e.type] || 0) + 1;
       if (!FORME[e.type]) { E(ou, `type inconnu ${e.type}`); continue; }
+      if (e.outil && !fichiers(e.outil).some(t => t.includes(`'${e.tuto}'`) || t.includes(`'${e.mission || e.id}'`) || t.includes(`\n  ${e.mission || e.id}: {`)) && !['segment', 'appel'].includes(e.type)) E(ou, `introuvable dans ${e.outil} : ${e.tuto || e.mission || e.id}`);
       if (!e.titre || !PH.includes(e.phase)) E(ou, 'titre ou phase');
       if (PH.indexOf(e.phase) < p && e.phase !== 'mission') E(ou, 'ordre des phases'); p = Math.max(p, PH.indexOf(e.phase));
       for (const d of [].concat(e.document || [], e.documents || [])) if (!d.de || !d.objet || !d.texte) E(ou, 'document : de, objet, texte');

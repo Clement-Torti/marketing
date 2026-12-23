@@ -3,7 +3,6 @@
  "seances": [
   {
    "id": "m7s1",
-   "jour": "Lundi",
    "titre": "Le client que personne ne connaît",
    "couleur": "bleu",
    "gommette": "maison",
@@ -178,77 +177,8 @@
        ],
        "e": "Le 28, juste avant la fin du test."
       }
-     ]
-    },
-    {
-     "id": "m7s1f",
-     "phase": "mission",
-     "type": "fiche",
-     "titre": "Un e-mail, six champs",
-     "consigne": "Un nouveau contact écrit. Créez sa fiche en ne gardant que ce qui est dit, sans rien deviner.",
-     "document": {
-      "de": "Nadia Ferrand <contact@lepetitcomptoir.exemple>",
-      "objet": "Vos tisanes dans mon salon de thé",
-      "texte": "Bonjour,\n\nJ’ai découvert la Verveine-menthe chez Mme Lutz, qui m’a donné votre adresse. J’ouvre un salon de thé à Metz en septembre, 24 places. J’aimerais proposer trois infusions à la carte.\n\nPouvez-vous m’envoyer un tarif professionnel ? Je suis plus facile à joindre par e-mail que par téléphone, surtout le matin.\n\nCordialement,\nNadia Ferrand, gérante du Petit Comptoir"
-     },
-     "ecran": "CRM Brumelle : nouveau contact",
-     "bouton": "Créer la fiche",
-     "champs": [
-      {
-       "l": "Type de client",
-       "o": [
-        "Salon de thé",
-        "Épicerie",
-        "Particulier"
-       ],
-       "e": "C’est Mme Lutz qui tient une épicerie, pas Nadia Ferrand."
-      },
-      {
-       "l": "Fonction du contact",
-       "r": [
-        "gérante",
-        "gerante"
-       ],
-       "e": "La fonction dit si la personne peut décider : ici, oui."
-      },
-      {
-       "l": "Origine du contact",
-       "o": [
-        "Recommandation d’une cliente",
-        "Formulaire du site",
-        "Prospection de Karim"
-       ],
-       "e": "« Mme Lutz m’a donné votre adresse. » L’origine permettra de savoir quels canaux apportent de vrais clients."
-      },
-      {
-       "l": "Étape",
-       "o": [
-        "Prospect",
-        "Cliente active",
-        "Cliente inactive"
-       ],
-       "e": "Elle n’a rien acheté : elle demande un tarif."
-      },
-      {
-       "l": "Canal préféré",
-       "r": [
-        "e mail",
-        "email",
-        "mail",
-        "courriel"
-       ],
-       "e": "Elle le dit clairement. Cela évite trois appels perdus."
-      },
-      {
-       "l": "Prochaine action",
-       "o": [
-        "Envoyer le tarif professionnel",
-        "Enregistrer une commande",
-        "Rappeler en septembre"
-       ],
-       "e": "Septembre est la date d’ouverture. Le tarif, elle le veut maintenant pour choisir sa carte."
-      }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m7s1g",
@@ -271,8 +201,156 @@
    ]
   },
   {
+   "id": "m7-hubspot-1",
+   "titre": "M. Barth va rappeler",
+   "couleur": "rose",
+   "gommette": "bulle",
+   "resume": "Découvrir l’écran du CRM et comprendre un client en une minute, avant de décrocher.",
+   "etapes": [
+    {
+     "id": "m7-hubspot-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m7-hubspot-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "La note utile",
+     "consigne": "Karim a écrit : « Vu M. Barth, sympa, à rappeler. » De mémoire, qu’est-ce qui manque dans cette note pour qu’un collègue puisse s’en servir ?",
+     "reponse": "Un fait précis (ce que le client veut), une date, une prochaine action et un responsable."
+    },
+    {
+     "id": "m7-hubspot-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "HubSpot, le CRM que l’on ouvre le matin",
+     "texte": [
+      "Karim est absent et M. Barth, de l’hôtel Le Cerf, doit rappeler dans la matinée. Il parlera d’échantillons, de chambres, d’un devis. ==Vous avez une minute pour savoir de quoi il s’agit.== La réponse est dans le CRM.",
+      "Brumelle utilise **HubSpot**. L’assistante y prépare ses appels, le commercial y suit ses ventes, le marketing y choisit à qui écrire. Une autre entreprise aura peut-être **Salesforce**, **Pipedrive**, **Zoho CRM** ou **Sellsy**. Les écrans changent, les idées restent les mêmes.",
+      "## Quatre sortes de fiches",
+      "- **Contact** : une personne. M. Barth.\n- **Entreprise** : l’endroit où elle travaille. L’hôtel Le Cerf.\n- **Transaction** : une vente possible, avec un montant. On dit aussi « une affaire » ou « un deal ».\n- **Ticket** : une demande ou une réclamation à traiter.",
+      "Ces fiches sont reliées. Ce lien s’appelle une [[association|lien entre deux fiches, par exemple une personne et son entreprise]].",
+      "## Une fiche se lit en trois colonnes",
+      "- À gauche, **qui il est** : ses propriétés, c’est-à-dire une information par case.\n- Au milieu, **ce qui s’est passé** : notes, e-mails, appels, du plus récent au plus ancien.\n- À droite, **ce qui est lié** : entreprise, ventes, tickets.",
+      "Avant un appel, lisez d’abord le milieu : la dernière note répond souvent à la question.",
+      "> Sans la fiche : « Je vais me renseigner, je vous rappelle. »\n> Avec la fiche : « Bonjour monsieur Barth. Vos échantillons de Nuit calme sont bien partis. »"
+     ]
+    },
+    {
+     "id": "m7-hubspot-1d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Quelle fiche ouvrir ?",
+     "consigne": "Vos collègues vous posent des questions. Dans quelle sorte de fiche trouverez-vous la réponse le plus directement ?",
+     "cats": [
+      "Contact",
+      "Entreprise",
+      "Transaction",
+      "Ticket"
+     ],
+     "items": [
+      {
+       "t": "« Mme Roussel, elle préfère l’e-mail ou le téléphone ? »",
+       "c": 0,
+       "e": "C’est une préférence de la personne, pas de l’hôtel."
+      },
+      {
+       "t": "« Le devis des Tilleuls, on en est à quel montant ? »",
+       "c": 2,
+       "e": "Une vente en cours a sa propre fiche, avec un montant et une date prévue."
+      },
+      {
+       "t": "« Le colis incomplet de M. Vidal, quelqu’un s’en occupe ? »",
+       "c": 3,
+       "e": "Une réclamation se suit dans un ticket : on voit qui la traite et si elle est fermée."
+      },
+      {
+       "t": "« Qui connaît-on chez Casa Verde ? »",
+       "c": 1,
+       "e": "La fiche de l’entreprise montre toutes les personnes qui lui sont associées."
+      },
+      {
+       "t": "« Cette vente, on espère la signer quand ? »",
+       "c": 2,
+       "e": "La date de fermeture prévue appartient à la transaction."
+      },
+      {
+       "t": "« Mme Lutz est gérante ou responsable des achats ? »",
+       "c": 0,
+       "e": "L’intitulé du poste se trouve sur la fiche de la personne."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "hubspot",
+     "tuto": "hubspot-fiche",
+     "titre": "Premier tour dans HubSpot",
+     "consigne": "M. Barth va appeler d’un moment à l’autre. Trouvez sa fiche et lisez-la, pas à pas. Le guide vous montre chaque geste, prenez votre temps. Ensuite, Karim vous demandera deux choses et vous serez seule aux commandes."
+    },
+    {
+     "id": "m7-hubspot-1f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant de décrocher",
+     "q": [
+      {
+       "q": "Un client annonce : « Comme convenu avec votre collègue… » Que regardez-vous en premier sur sa fiche ?",
+       "o": [
+        "Les dernières notes de l’historique",
+        "Les propriétés, de la première à la dernière",
+        "Le montant total de ses commandes passées"
+       ],
+       "e": "« Convenu » renvoie à un échange récent. L’historique est daté et signé : vous saurez aussi quel collègue a parlé."
+      },
+      {
+       "q": "M. Barth quitte Le Cerf pour un autre hôtel. Pourquoi est-il utile d’avoir séparé la personne et l’entreprise ?",
+       "o": [
+        "Le Cerf garde son histoire, même sans lui",
+        "La fiche de l’hôtel sera supprimée automatiquement",
+        "On peut recopier ses données dans les deux fiches"
+       ],
+       "e": "Les ventes et les échanges restent liés à l’hôtel, et il suffit d’y associer le nouveau contact. Une donnée recopiée deux fois finit toujours par se contredire."
+      },
+      {
+       "q": "Un client vous donne son nouveau numéro pendant l’appel. Où l’écrivez-vous ?",
+       "o": [
+        "Dans la propriété « Numéro de téléphone »",
+        "Dans une note, avec le résumé de l’appel",
+        "Dans une tâche, pour le corriger plus tard"
+       ],
+       "e": "Une information stable va dans sa case : tout le monde la trouve, et l’ancien numéro disparaît. Dans une note, elle sera enterrée en deux semaines."
+      },
+      {
+       "q": "La fiche dit « préfère le téléphone », mais la dernière note dit « répond seulement aux e-mails ». Que faites-vous ?",
+       "o": [
+        "J’écris un e-mail et je corrige la propriété",
+        "Je téléphone, car une propriété est toujours plus fiable",
+        "Je laisse les deux informations, chacun choisira"
+       ],
+       "e": "Regardez la date : la note est plus récente. Et corrigez tout de suite, sinon le prochain collègue fera l’erreur."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-1g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Contact, entreprise, transaction, ticket : quatre fiches reliées entre elles.",
+      "À gauche qui il est, au milieu ce qui s’est passé, à droite ce qui est lié.",
+      "Avant un appel, une minute sur la dernière note suffit souvent."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m7s2",
-   "jour": "Mardi",
    "titre": "Trois Mme Weber",
    "couleur": "jaune",
    "gommette": "oiseau",
@@ -344,19 +422,6 @@
        "e": "On dit aussi « dédoublonner une base » : repérer et fusionner ces fiches."
       }
      ]
-    },
-    {
-     "id": "m7s2d",
-     "phase": "mission",
-     "type": "erreurs",
-     "titre": "La fiche recopiée trop vite",
-     "consigne": "Un stagiaire a créé la fiche à partir de la signature ci-dessous. Touchez ce qui ne correspond pas.",
-     "document": {
-      "de": "Marta Soler",
-      "objet": "Signature de son dernier e-mail",
-      "texte": "Marta Soler\nResponsable des achats, La Tetera\nCarrer de l’Olivera 18, 08004 Barcelona\nm.soler@latetera.exemple\nJoignable le mardi et le jeudi, avant 13 h"
-     },
-     "texte": "Nom : Marta Soler. Entreprise : La Tetera. Fonction : {{gérante|responsable des achats|La signature ne dit pas qu’elle dirige la boutique. Avec la mauvaise fonction, le prochain message n’aura pas le bon ton.}}.\n\nAdresse : Carrer de l’Olivera 18, {{80004|08004|Deux chiffres inversés : à Barcelone, les codes commencent par 08.}} Barcelona. Pays : {{ES|Espagne|La liste de Brumelle dit « Espagne ». Avec « ES », la fiche sort du filtre.}}.\n\nE-mail : {{m.soller@latetera.exemple|m.soler@latetera.exemple|Un seul « l » en trop et chaque message reviendra en erreur.}}. Langue : espagnol.\n\nNote : préfère être appelée {{après 13 h|avant 13 h|Le document dit le contraire. Relisez toujours les heures.}}, le mardi ou le jeudi."
     },
     {
      "id": "m7s2e",
@@ -600,8 +665,501 @@
    ]
   },
   {
+   "id": "m7-hubspot-2",
+   "titre": "Cherchez avant de créer",
+   "couleur": "rouge",
+   "gommette": "crayon",
+   "resume": "Créer des fiches justes, sans doublon et sans rien inventer.",
+   "etapes": [
+    {
+     "id": "m7-hubspot-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m7-hubspot-2b",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une fiche se prépare avant de s’écrire",
+     "texte": [
+      "Karim rentre du salon avec des cartes de visite. Chacune deviendra une fiche, et peut-être une vente. Mais si l’assistante, Karim et la boutique en ligne créent chacun la leur, Mme Weber existera de nouveau trois fois.",
+      "## Quatre réflexes",
+      "- **Chercher** : par le nom, puis par l’e-mail. La personne existe peut-être sous une autre adresse.\n- **Commencer par l’e-mail** : HubSpot s’en sert pour reconnaître un contact déjà présent.\n- **Remplir ce qui sert** : fonction, type de client, ville, pays, langue, origine. Ce sont les cases que l’on filtrera.\n- **Relier** : la personne à son entreprise.",
+      "## La phase du cycle de vie",
+      "HubSpot a ses propres mots pour dire où en est la relation. Trois suffisent pour commencer :",
+      "- **Abonné** : il lit nos messages, rien de plus.\n- **Lead** : il s’intéresse à nos produits, il demande un prix. On dit aussi « un prospect ».\n- **Client** : il a déjà commandé.",
+      "## Et quand on ne sait pas ?",
+      "==On laisse la case vide.== Une case vide se voit et se complète. Une information devinée ressemble à une vraie, et personne ne la vérifiera.",
+      "> La carte dit : « Julie Wagner, gérante ». Pas de téléphone.\n> Mauvais réflexe : recopier le numéro du magasin trouvé en ligne, sans le dire.\n> Bon réflexe : laisser vide et le demander au premier échange."
+     ]
+    },
+    {
+     "id": "m7-hubspot-2c",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "De la carte de visite à la fiche",
+     "consigne": "Remettez les gestes dans l’ordre.",
+     "items": [
+      "Chercher la personne dans les contacts, par son nom puis par son e-mail",
+      "Ouvrir le panneau de création, car elle n’existe pas encore",
+      "Saisir l’e-mail, puis les informations écrites sur la carte",
+      "Relier la personne à son entreprise et enregistrer la fiche",
+      "Ajouter sur la fiche une tâche pour la prochaine action"
+     ],
+     "e": "La recherche vient toujours en premier : elle prend dix secondes, une fusion prend dix minutes. Et la tâche vient en dernier, car elle s’attache à une fiche qui existe."
+    },
+    {
+     "id": "m7-hubspot-2d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "hubspot",
+     "tuto": "hubspot-creer",
+     "titre": "La carte de Julie Wagner",
+     "consigne": "Karim a posé une carte sur votre bureau. Créez la fiche de Julie Wagner, champ après champ, avec le guide. Puis Claire vous donnera deux autres cartes : attention, l’une des deux personnes n’est peut-être pas nouvelle."
+    },
+    {
+     "id": "m7s1f",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Un e-mail, six champs",
+     "consigne": "Un nouveau contact écrit. Créez sa fiche en ne gardant que ce qui est dit, sans rien deviner.",
+     "document": {
+      "de": "Nadia Ferrand <contact@lepetitcomptoir.exemple>",
+      "objet": "Vos tisanes dans mon salon de thé",
+      "texte": "Bonjour,\n\nJ’ai découvert la Verveine-menthe chez Mme Lutz, qui m’a donné votre adresse. J’ouvre un salon de thé à Metz en septembre, 24 places. J’aimerais proposer trois infusions à la carte.\n\nPouvez-vous m’envoyer un tarif professionnel ? Je suis plus facile à joindre par e-mail que par téléphone, surtout le matin.\n\nCordialement,\nNadia Ferrand, gérante du Petit Comptoir"
+     },
+     "ecran": "CRM Brumelle : nouveau contact",
+     "bouton": "Créer la fiche",
+     "champs": [
+      {
+       "l": "Type de client",
+       "o": [
+        "Salon de thé",
+        "Épicerie",
+        "Particulier"
+       ],
+       "e": "C’est Mme Lutz qui tient une épicerie, pas Nadia Ferrand."
+      },
+      {
+       "l": "Fonction du contact",
+       "r": [
+        "gérante",
+        "gerante"
+       ],
+       "e": "La fonction dit si la personne peut décider : ici, oui."
+      },
+      {
+       "l": "Origine du contact",
+       "o": [
+        "Recommandation d’une cliente",
+        "Formulaire du site",
+        "Prospection de Karim"
+       ],
+       "e": "« Mme Lutz m’a donné votre adresse. » L’origine permettra de savoir quels canaux apportent de vrais clients."
+      },
+      {
+       "l": "Étape",
+       "o": [
+        "Prospect",
+        "Cliente active",
+        "Cliente inactive"
+       ],
+       "e": "Elle n’a rien acheté : elle demande un tarif."
+      },
+      {
+       "l": "Canal préféré",
+       "r": [
+        "e mail",
+        "email",
+        "mail",
+        "courriel"
+       ],
+       "e": "Elle le dit clairement. Cela évite trois appels perdus."
+      },
+      {
+       "l": "Prochaine action",
+       "o": [
+        "Envoyer le tarif professionnel",
+        "Enregistrer une commande",
+        "Rappeler en septembre"
+       ],
+       "e": "Septembre est la date d’ouverture. Le tarif, elle le veut maintenant pour choisir sa carte."
+      }
+     ],
+     "outil": "hubspot",
+     "contexte": "Nadia Ferrand ne connaît encore personne chez Brumelle. Claire vous confie son premier message : la fiche que vous créez servira à Karim s’il la rencontre, et au marketing plus tard. Vous avez déjà créé Julie Wagner avec le guide. Ici, personne ne vous dit quoi mettre dans chaque case : relisez le message avant de remplir, puis pensez à la suite à donner."
+    },
+    {
+     "id": "m7-hubspot-2f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Créer, corriger ou laisser vide ?",
+     "q": [
+      {
+       "q": "Vous cherchez « Dumas » et trouvez une fiche avec une ancienne adresse e-mail. Que faites-vous de la nouvelle ?",
+       "o": [
+        "Je remplace l’adresse sur la fiche trouvée",
+        "Je crée une deuxième fiche avec la nouvelle adresse",
+        "Je note la nouvelle adresse dans l’historique, au cas où"
+       ],
+       "e": "C’est la même personne : une seule fiche, mise à jour. HubSpot n’aurait pas signalé le doublon, puisque l’adresse est différente. C’est votre recherche par le nom qui l’a évité."
+      },
+      {
+       "q": "Sur une carte, vous lisez : « S. Haller, direction ». Que mettez-vous dans la case « Prénom » ?",
+       "o": [
+        "Rien, tant que je ne le connais pas",
+        "« S. », en attendant de savoir",
+        "« Mme », pour rester polie"
+       ],
+       "e": "Le prénom sera peut-être repris dans un e-mail : « Bonjour S., » ou « Bonjour Mme, » font tout de suite mauvais effet."
+      },
+      {
+       "q": "Une personne demande votre tarif professionnel mais n’a jamais commandé. Quelle phase choisissez-vous ?",
+       "o": [
+        "Lead",
+        "Client",
+        "Abonné"
+       ],
+       "e": "Demander un tarif montre un intérêt réel, donc plus qu’un abonné. Mais sans commande, on n’est pas encore client."
+      },
+      {
+       "q": "Pourquoi remplir l’origine du contact, alors que le client ne la voit jamais ?",
+       "o": [
+        "Pour savoir quels canaux amènent des clients",
+        "Pour prouver au client qu’il nous a écrit",
+        "Pour calculer la remise qu’il peut obtenir"
+       ],
+       "e": "Dans six mois, Claire se demandera si le salon valait son prix. Sans cette case, impossible de répondre."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-2g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "On cherche par le nom et par l’e-mail avant de créer.",
+      "Une case vide vaut mieux qu’une information devinée.",
+      "Les champs qui servent à filtrer se remplissent dès la création."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m7-hubspot-3",
+   "titre": "Réunir sans rien perdre",
+   "couleur": "bleu",
+   "gommette": "fleur",
+   "resume": "Fusionner les doublons, garder les refus et corriger plusieurs fiches en une fois.",
+   "etapes": [
+    {
+     "id": "m7-hubspot-3a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m7-hubspot-3b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Les quatre contrôles",
+     "consigne": "Une base de contacts passe quatre contrôles. Lesquels ? Écrivez de mémoire, avec un exemple d’erreur pour chacun.",
+     "reponse": "Complète (une adresse e-mail manque), unique (Mme Weber a trois fiches), uniforme (« FR » et « France »), à jour (la personne a changé d’entreprise)."
+    },
+    {
+     "id": "m7-hubspot-3c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Fusionner, un geste sans retour",
+     "texte": [
+      "Elena Ruiz a demandé l’arrêt des e-mails. Elle en reçoit encore, car elle a deux fiches et son refus n’est écrit que sur une seule. Claire vous demande de régler le problème avant le prochain envoi.",
+      "HubSpot compare les fiches et propose des paires qui se ressemblent. D’autres CRM le font aussi. Mais le logiciel **propose**, et c’est vous qui décidez.",
+      "## Avant : est-ce la même personne ?",
+      "Deux « Paul Martin » peuvent être deux clients. Comparez la ville, le téléphone, l’historique. Dans le doute, ne fusionnez pas : demandez.",
+      "## Pendant : quelle valeur garder ?",
+      "- La fiche **principale** l’emporte, sauf si vous choisissez une autre valeur.\n- Pour l’e-mail, gardez l’adresse utilisée aujourd’hui.\n- Pour l’opposition, le refus gagne toujours. Affichez cette ligne : elle n’apparaît pas toute seule.",
+      "==Une fusion ne s’annule pas.== On relit donc l’aperçu avant de cliquer.",
+      "## Corriger plusieurs fiches à la fois",
+      "Trois clients ont « FR » comme pays ? On filtre, on sélectionne, on modifie en une fois : c’est une [[modification en masse|le même changement appliqué à plusieurs fiches ensemble]].",
+      "> Avant de valider, lisez le nombre de fiches sélectionnées.\n> 3 fiches attendues, 3 sélectionnées : on y va.\n> 3 attendues, 300 sélectionnées : on s’arrête."
+     ]
+    },
+    {
+     "id": "m7-hubspot-3d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Même personne ou pas ?",
+     "consigne": "Le CRM vous propose ces paires. Que décidez-vous ?",
+     "cats": [
+      "Je fusionne",
+      "Je garde deux fiches",
+      "Je vérifie d’abord"
+     ],
+     "items": [
+      {
+       "t": "« Anne Weber » et « Mme Weber » : même téléphone portable, même adresse à Strasbourg",
+       "c": 0,
+       "e": "Deux informations précises concordent. Le nom, lui, est seulement écrit autrement."
+      },
+      {
+       "t": "« Paul Martin, Mulhouse » et « Paul Martin, Bordeaux » : e-mails et téléphones différents",
+       "c": 2,
+       "e": "Homonymes ou déménagement ? Rien ne permet de le savoir. Un échange récent ou un appel le dira."
+      },
+      {
+       "t": "« M. Barth » et « Mme Roussel » : même hôtel, même numéro de standard",
+       "c": 1,
+       "e": "Deux personnes, deux rôles. C’est l’entreprise qui les réunit, pas une fusion."
+      },
+      {
+       "t": "« Ruiz Elena » et « Elena Ruiz » : même adresse postale, mêmes produits commandés",
+       "c": 0,
+       "e": "Le prénom et le nom ont été inversés dans une des deux fiches."
+      },
+      {
+       "t": "« contact@… » sans nom et « Lucia Ferrer » : même boutique",
+       "c": 2,
+       "e": "Une adresse générale peut être lue par plusieurs personnes. On demande à Lucia avant de réunir."
+      },
+      {
+       "t": "« Jean Keller » et « Jonas Keller » : même adresse postale, dates de naissance différentes",
+       "c": 1,
+       "e": "Probablement deux membres d’une famille. Une fusion mélangerait leurs commandes et leurs choix."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-3e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "hubspot",
+     "tuto": "hubspot-doublons",
+     "titre": "Les deux fiches d’Elena Ruiz",
+     "consigne": "Réunissez les deux fiches d’Elena sans perdre son refus, puis corrigez les pays mal écrits. Le guide vous arrête avant chaque geste délicat. Ensuite, vous retrouverez Mme Weber et ses trois fiches : elle compte sur vous."
+    },
+    {
+     "id": "m7s2d",
+     "phase": "mission",
+     "type": "erreurs",
+     "titre": "La fiche recopiée trop vite",
+     "consigne": "Un stagiaire a créé la fiche à partir de la signature ci-dessous. Touchez ce qui ne correspond pas.",
+     "document": {
+      "de": "Marta Soler",
+      "objet": "Signature de son dernier e-mail",
+      "texte": "Marta Soler\nResponsable des achats, La Tetera\nCarrer de l’Olivera 18, 08004 Barcelona\nm.soler@latetera.exemple\nJoignable le mardi et le jeudi, avant 13 h"
+     },
+     "texte": "Nom : Marta Soler. Entreprise : La Tetera. Fonction : {{gérante|responsable des achats|La signature ne dit pas qu’elle dirige la boutique. Avec la mauvaise fonction, le prochain message n’aura pas le bon ton.}}.\n\nAdresse : Carrer de l’Olivera 18, {{80004|08004|Deux chiffres inversés : à Barcelone, les codes commencent par 08.}} Barcelona. Pays : {{ES|Espagne|La liste de Brumelle dit « Espagne ». Avec « ES », la fiche sort du filtre.}}.\n\nE-mail : {{m.soller@latetera.exemple|m.soler@latetera.exemple|Un seul « l » en trop et chaque message reviendra en erreur.}}. Langue : espagnol.\n\nNote : préfère être appelée {{après 13 h|avant 13 h|Le document dit le contraire. Relisez toujours les heures.}}, le mardi ou le jeudi.",
+     "outil": "hubspot",
+     "contexte": "Pendant votre absence, un stagiaire a voulu aider et a recopié une signature un peu vite. Karim appelle cette cliente demain et Claire veut lui écrire en espagnol : la fiche doit être juste avant ce soir. Vous savez modifier une propriété et l’enregistrer. Servez-vous des quatre contrôles : complet, unique, uniforme, à jour."
+    },
+    {
+     "id": "m7-hubspot-3g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant de cliquer sur « Fusionner »",
+     "q": [
+      {
+       "q": "Vous venez de fusionner deux homonymes par erreur. Que faites-vous ?",
+       "o": [
+        "Je préviens Claire et je recrée la fiche perdue",
+        "J’annule la fusion depuis l’historique de la fiche",
+        "Je ne dis rien, les deux clients gardent leurs commandes"
+       ],
+       "e": "Une fusion ne s’annule pas. Plus vous le dites tôt, plus il est facile de retrouver ce qui appartenait à chacun, par exemple dans l’ERP."
+      },
+      {
+       "q": "La fiche principale contient une ancienne adresse e-mail. L’autre fiche a la nouvelle. Que faites-vous ?",
+       "o": [
+        "Je choisis la nouvelle adresse avant de fusionner",
+        "Je laisse faire, HubSpot prendra la plus récente",
+        "Je supprime d’abord la fiche principale, trop ancienne"
+       ],
+       "e": "La fiche principale gagne par défaut, même quand elle a tort. Supprimer une fiche ferait perdre son historique."
+      },
+      {
+       "q": "Vous corrigez le pays de quatre fiches, et l’écran annonce 412 fiches sélectionnées. Que faites-vous ?",
+       "o": [
+        "J’annule et je relis mes filtres",
+        "Je valide : les autres sont sûrement déjà en France",
+        "Je valide, puis je corrige les erreurs une par une"
+       ],
+       "e": "Une modification en masse remplace l’ancienne valeur. Les clients espagnols deviendraient français d’un seul clic, sans liste pour les retrouver."
+      },
+      {
+       "q": "Un collègue supprime les doublons au lieu de les fusionner : « C’est plus rapide. » Que perd-on ?",
+       "o": [
+        "Les échanges et les refus notés sur ces fiches",
+        "Rien, puisque l’autre fiche existe toujours",
+        "Seulement l’ancienne adresse e-mail du client"
+       ],
+       "e": "Si le refus se trouvait sur la fiche supprimée, vous recommencerez à écrire à quelqu’un qui a dit non."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-3h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "On compare au moins deux informations avant de fusionner.",
+      "Le refus gagne toujours, et une fusion ne s’annule pas.",
+      "Avant une modification en masse, on lit le nombre de fiches."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m7-hubspot-4",
+   "titre": "La question du lundi",
+   "couleur": "orange",
+   "gommette": "cible",
+   "resume": "Transformer une question en filtres et garder la réponse dans une vue.",
+   "etapes": [
+    {
+     "id": "m7-hubspot-4a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m7-hubspot-4b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Une fiche, trois colonnes",
+     "consigne": "Une fiche HubSpot a trois colonnes. Écrivez de mémoire ce que l’on trouve dans chacune.",
+     "reponse": "À gauche, les propriétés : qui il est. Au milieu, l’historique : ce qui s’est passé. À droite, les associations : entreprise, ventes, tickets."
+    },
+    {
+     "id": "m7-hubspot-4c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une vue : la bonne liste, toujours prête",
+     "texte": [
+      "« Quels hôtels Karim suit-il ? » Claire pose cette question souvent. Vous pourriez parcourir tous les contacts. Vous pouvez aussi poser la question au CRM, une seule fois, et garder la réponse.",
+      "- Un **filtre** cache les fiches qui ne correspondent pas. Il ne supprime rien.\n- Une **vue** garde vos filtres, vos colonnes et votre tri. Elle apparaît comme un onglet au-dessus de la liste.",
+      "## Traduire une question en filtres",
+      "Chaque partie de la phrase devient un critère : une propriété, une condition, une valeur.",
+      "> « Les hôtels et salons de thé suivis par Karim »\n> Type de client : Hôtel ou Salon de thé\n> Propriétaire du contact : Karim Haddad",
+      "Remarquez le piège : on dit « les hôtels **et** les salons de thé », mais chaque client est l’un **ou** l’autre.",
+      "## Attention aux vues communes",
+      "==Une vue partagée appartient à toute l’équipe.== Avant de changer ses filtres, faites-en une copie. Sinon, un collègue ouvrira « Tous les contacts » et n’en verra que six."
+     ]
+    },
+    {
+     "id": "m7-hubspot-4d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Filtre, colonne ou tri ?",
+     "consigne": "Claire précise sa demande au téléphone. Que réglez-vous pour chaque phrase ?",
+     "cats": [
+      "Un filtre",
+      "Une colonne",
+      "Un tri"
+     ],
+     "items": [
+      {
+       "t": "« Seulement ceux qui sont en Espagne. »",
+       "c": 0,
+       "e": "« Seulement » réduit la liste : c’est un filtre."
+      },
+      {
+       "t": "« Je voudrais aussi voir leur ville. »",
+       "c": 1,
+       "e": "La liste garde les mêmes clients. On affiche une information de plus."
+      },
+      {
+       "t": "« Les plus anciens achats en premier. »",
+       "c": 2,
+       "e": "L’ordre change, pas le contenu."
+      },
+      {
+       "t": "« Laisse de côté les particuliers. »",
+       "c": 0,
+       "e": "Exclure est aussi un filtre, avec une condition négative."
+      },
+      {
+       "t": "« Il me faut leur numéro à côté du nom. »",
+       "c": 1,
+       "e": "Karim pourra appeler sans ouvrir chaque fiche."
+      },
+      {
+       "t": "« Mets les plus gros clients en haut. »",
+       "c": 2,
+       "e": "Les petits clients restent dans la liste, plus bas."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-4e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "hubspot",
+     "tuto": "hubspot-vue",
+     "titre": "Une vue pour Karim",
+     "consigne": "Claire veut savoir quels clients Karim doit revoir. Construisez la liste avec le guide, puis gardez-la dans une vue. Ensuite, Karim vous en demandera une autre pour ses relances : à vous de trouver les critères."
+    },
+    {
+     "id": "m7-hubspot-4f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Une vue, plusieurs lecteurs",
+     "q": [
+      {
+       "q": "Votre vue affiche zéro contact après le quatrième filtre. Que vérifiez-vous d’abord ?",
+       "o": [
+        "Si deux filtres se contredisent",
+        "Si les fiches ont été supprimées",
+        "Si la vue est bien partagée"
+       ],
+       "e": "Un filtre ne supprime jamais rien. Deux conditions impossibles ensemble, par exemple « Hôtel » et « Salon de thé » dans deux filtres séparés, vident la liste."
+      },
+      {
+       "q": "Vous préparez une vue que Karim ouvrira en voiture, entre deux clients. Quel nom lui donnez-vous ?",
+       "o": [
+        "« Salon, jamais commandé »",
+        "« Vue Karim version 2 finale »",
+        "« Contacts filtrés pour les relances »"
+       ],
+       "e": "Le nom doit dire qui est dans la liste. « Finale » et « filtrés » ne disent rien, et la version 3 arrivera vite."
+      },
+      {
+       "q": "Un collègue s’inquiète : « Il manque douze clients dans Tous les contacts ! » Quelle est la première explication à vérifier ?",
+       "o": [
+        "Quelqu’un a enregistré un filtre dans la vue",
+        "Quelqu’un a supprimé les fiches par erreur",
+        "Le CRM n’a pas encore chargé toute la base"
+       ],
+       "e": "Une vue commune modifiée change pour tout le monde. On retire le filtre, les clients réapparaissent."
+      },
+      {
+       "q": "Vous cherchez les clients sans achat récent. Un contact sans aucune commande a la case « Dernier achat » vide. Que faites-vous ?",
+       "o": [
+        "Je décide avec Claire s’il doit être dans la liste",
+        "Je considère que son achat est très ancien",
+        "Je remplis la case avec une date inventée"
+       ],
+       "e": "Vide veut dire « pas d’information » ou « jamais ». Ce sont deux situations différentes, et souvent deux messages différents."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-4g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Un filtre cache, il ne supprime pas.",
+      "Une vue garde les filtres, les colonnes et le tri, avec un nom clair.",
+      "On copie une vue commune avant de la modifier."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m7s3",
-   "jour": "Mercredi",
    "titre": "Où en est ce client ?",
    "couleur": "vert",
    "gommette": "soleil",
@@ -856,7 +1414,9 @@
        "v": "18"
       }
      ],
-     "e": "Cinq clients. « Entre 6 et 18 mois » demande deux filtres sur la même colonne : au moins 6, au plus 18. Le produit préféré était un piège : l’objectif n’en parle pas."
+     "e": "Cinq clients. « Entre 6 et 18 mois » demande deux filtres sur la même colonne : au moins 6, au plus 18. Le produit préféré était un piège : l’objectif n’en parle pas.",
+     "outil": "hubspot",
+     "contexte": "Claire signera elle-même ces messages, un par un. Elle a donc besoin d’une liste courte et exacte : un client oublié ne reviendra peut-être pas, un client de trop recevra un « Vous nous manquez » alors qu’il vient de commander. Vous avez déjà ajouté des filtres et gardé une vue. Nouveauté ici : une même colonne peut demander deux limites."
     },
     {
      "id": "m7s3f",
@@ -975,8 +1535,141 @@
    ]
   },
   {
+   "id": "m7-hubspot-5",
+   "titre": "Après l’appel",
+   "couleur": "rose",
+   "gommette": "telephone",
+   "resume": "Laisser une trace qui servira à toute l’équipe et prévoir la suite.",
+   "etapes": [
+    {
+     "id": "m7-hubspot-5a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m7-hubspot-5b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Une vue à soi",
+     "consigne": "Vous avez posé trois filtres sur « Tous les contacts ». Comment les garder sans gêner l’équipe ?",
+     "reponse": "On copie la vue avec les filtres et on lui donne un nom clair. La vue commune, elle, reste intacte."
+    },
+    {
+     "id": "m7-hubspot-5c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Après l’appel : une trace et une suite",
+     "texte": [
+      "Vous raccrochez. Dans une heure, vous aurez oublié la moitié des détails. On **consigne** donc l’appel tout de suite : dans HubSpot, ce mot signifie enregistrer un échange qui a déjà eu lieu.",
+      "- **L’activité** regarde le passé : qui, quel résultat, quelle demande.\n- **La tâche** regarde l’avenir : quoi faire, pour qui, avant quand.",
+      "Une activité sans tâche, c’est un client qui attend. Une tâche sans activité, c’est un collègue qui ne comprend pas pourquoi.",
+      "> Titre de tâche flou : « Lutz »\n> Titre utile : « Envoyer l’offre de 80 boîtes à Mme Lutz », échéance mercredi"
+     ]
+    },
+    {
+     "id": "m7-hubspot-5d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Trois rangements pour un appel",
+     "consigne": "Vous raccrochez avec un client. Où va chaque information ?",
+     "cats": [
+      "Dans l’appel consigné",
+      "Dans une propriété",
+      "Dans une tâche"
+     ],
+     "items": [
+      {
+       "t": "Il a trouvé la dernière livraison trop tardive.",
+       "c": 0,
+       "e": "Un fait daté, utile pour comprendre la suite."
+      },
+      {
+       "t": "Il a changé d’adresse e-mail.",
+       "c": 1,
+       "e": "Une information stable remplace l’ancienne dans sa case. Écrite dans l’appel, elle serait oubliée."
+      },
+      {
+       "t": "Il attend un nouveau tarif avant vendredi.",
+       "c": 2,
+       "e": "Il y a quelque chose à faire et une date limite."
+      },
+      {
+       "t": "Il hésite entre deux infusions pour le petit-déjeuner.",
+       "c": 0,
+       "e": "Le prochain collègue saura où en est sa réflexion."
+      },
+      {
+       "t": "Il faut demander à Inès si une livraison le mardi est possible.",
+       "c": 2,
+       "e": "Sans tâche, tout le monde pensera que quelqu’un d’autre a demandé."
+      },
+      {
+       "t": "Il préfère désormais recevoir des e-mails.",
+       "c": 1,
+       "e": "C’est son canal préféré : tout le monde doit le voir dès l’ouverture de la fiche."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-5e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "hubspot",
+     "tuto": "hubspot-appel",
+     "titre": "Ce que Mme Lutz a demandé",
+     "consigne": "Vous venez de raccrocher avec Mme Lutz. Notez l’appel et prévoyez la suite, pas à pas. Puis ce sera le tour d’Andrés, à Valence : une seule conversation, mais trois choses à ranger."
+    },
+    {
+     "id": "m7-hubspot-5f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Les petites négligences",
+     "q": [
+      {
+       "q": "Karim n’a pas répondu à M. Klein, qui a laissé un message. Vous rappelez, sans succès. Faut-il consigner l’appel ?",
+       "o": [
+        "Oui, avec le résultat « Pas de réponse »",
+        "Non, puisqu’il ne s’est rien dit",
+        "Seulement si M. Klein rappelle ensuite et se plaint"
+       ],
+       "e": "Si M. Klein dit « personne ne m’a rappelé », la trace permet de répondre avec une date et une heure. Et un collègue ne rappellera pas dix minutes après vous."
+      },
+      {
+       "q": "Quelle note servira le mieux à un collègue ?",
+       "o": [
+        "« Veut 80 boîtes, offre avant vendredi »",
+        "« Très bon échange, cliente motivée et agréable »",
+        "« A appelé ce matin, à suivre rapidement »"
+       ],
+       "e": "Un chiffre, une demande, une échéance. Les deux autres notes donnent une impression, mais on ne sait pas quoi faire."
+      },
+      {
+       "q": "Le client demande une livraison le mardi. Vous ne savez pas si c’est possible. Que notez-vous ?",
+       "o": [
+        "Sa demande, et une tâche pour interroger Inès",
+        "Livraison le mardi, c’est noté et confirmé",
+        "Rien, avant d’avoir la réponse d’Inès"
+       ],
+       "e": "La demande est un fait, on la note. La réponse n’en est pas encore un. Écrire « confirmé » ferait promettre un collègue à votre place."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-5g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "On consigne tout de suite : un fait, un chiffre, une échéance.",
+      "L’activité regarde le passé, la tâche prépare la suite.",
+      "On note la demande du client, sans promettre à la place d’un collègue."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m7s4",
-   "jour": "Jeudi",
    "titre": "A-t-on le droit de lui écrire ?",
    "couleur": "rouge",
    "gommette": "enveloppe",
@@ -1170,7 +1863,6 @@
   },
   {
    "id": "m7s5",
-   "jour": "Vendredi",
    "titre": "Garder, oublier, supprimer",
    "couleur": "orange",
    "gommette": "feuille",
@@ -1197,7 +1889,7 @@
      "texte": [
       "Deux points surprennent souvent, même des collègues expérimentés.",
       "## Recevoir n’est pas être suivi",
-      "Beaucoup d’outils placent dans l’e-mail un [[pixel de suivi|image invisible qui signale l’ouverture du message]]. Depuis sa recommandation de 2026, la CNIL demande ==un accord pour mesurer les ouvertures afin d’optimiser les campagnes==, même quand l’envoi lui-même n’exige pas d’accord. D’où deux champs dans le CRM de Brumelle : « Opposition e-mail » et « Suivi accepté ». Vous y reviendrez en semaine 18.",
+      "Beaucoup d’outils placent dans l’e-mail un [[pixel de suivi|image invisible qui signale l’ouverture du message]]. Depuis sa recommandation de 2026, la CNIL demande ==un accord pour mesurer les ouvertures afin d’optimiser les campagnes==, même quand l’envoi lui-même n’exige pas d’accord. D’où deux champs dans le CRM de Brumelle : « Opposition e-mail » et « Suivi accepté ». Vous y reviendrez à la fin de ce module.",
       "## On ne garde pas pour toujours",
       "- **Prospect** : la CNIL recommande trois ans après la collecte ou le dernier contact **venant de lui**. La simple ouverture d’un e-mail ne compte pas.\n- **Client** : pendant la relation, puis trois ans pour la prospection.\n- **Refus** : on conserve le strict nécessaire pour ne plus lui écrire.",
       "Quelqu’un demande l’accès à ses données ou leur suppression ? On répond **dans un délai d’un mois**, en principe. Certaines pièces, comme les factures, restent soumises à d’autres obligations.",
@@ -1392,7 +2084,9 @@
        "v": "36"
       }
      ],
-     "e": "Cinq prospects. P-15 vient d’un concours mais a donné son accord : l’origine ne décide pas, l’accord oui. P-06 et P-13 avaient accepté, mais leur dernier contact est trop ancien."
+     "e": "Cinq prospects. P-15 vient d’un concours mais a donné son accord : l’origine ne décide pas, l’accord oui. P-06 et P-13 avaient accepté, mais leur dernier contact est trop ancien.",
+     "outil": "hubspot",
+     "contexte": "La lettre du mois part bientôt et Claire ne veut aucun risque avec le RGPD. Vous connaissez les règles, il faut maintenant les transformer en filtres. Un prospect intéressant à qui l’on n’a plus le droit d’écrire ne doit pas apparaître dans la liste. Enregistrez votre résultat à part : Claire le relira avant l’envoi."
     },
     {
      "id": "m7s5e",
@@ -1486,7 +2180,7 @@
      "phase": "mission",
      "type": "candidature",
      "titre": "Lire une offre CRM",
-     "consigne": "Cherchez une offre d’**assistante** ou d’**alternante marketing CRM** (ou « chargée de marketing relationnel »). Ne postulez pas forcément : notez dans votre suivi les outils cités, les tâches qui reviennent, et ce que vous savez déjà faire depuis cette semaine. Trois offres comparées valent mieux qu’une."
+     "consigne": "Cherchez une offre d’**assistante** ou d’**alternante marketing CRM** (ou « chargée de marketing relationnel »). Ne postulez pas forcément : notez dans votre suivi les outils cités, les tâches qui reviennent, et ce que vous savez déjà faire depuis le début du module. Trois offres comparées valent mieux qu’une."
     },
     {
      "id": "m7s5g",
@@ -1502,8 +2196,156 @@
    ]
   },
   {
+   "id": "m7-hubspot-6",
+   "titre": "Une liste qui vit, une liste figée",
+   "couleur": "vert",
+   "gommette": "etoile",
+   "resume": "Construire un segment à plusieurs critères et choisir s’il doit évoluer.",
+   "etapes": [
+    {
+     "id": "m7-hubspot-6a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m7-hubspot-6b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Vue commune",
+     "consigne": "Vous avez besoin d’une version plus courte de la vue « Tous les contacts ». Pourquoi ne faut-il pas simplement ajouter vos filtres et enregistrer ?",
+     "reponse": "La vue est partagée : toute l’équipe verrait une liste incomplète et croirait que des contacts ont disparu. On en fait d’abord une copie, avec un nom clair."
+    },
+    {
+     "id": "m7-hubspot-6c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Du filtre au segment",
+     "texte": [
+      "Une vue vous aide à travailler devant l’écran. Mais Claire veut maintenant **écrire** à un groupe de clients. Il faut une liste que l’outil d’e-mailing pourra utiliser : un **segment**. Dans HubSpot, on disait « liste » ; beaucoup de collègues le disent encore. Brevo ou Mailchimp proposent la même chose.",
+      "## ET réduit, OU élargit",
+      "- Dans un même groupe, les filtres sont reliés par **ET** : le contact doit tous les respecter.\n- Entre deux groupes, c’est **OU** : il suffit d’entrer par l’une des portes.",
+      "> « Les particuliers français, et aussi les abonnés »\n> Groupe 1 : Particulier ET France\n> OU\n> Groupe 2 : Abonné",
+      "Ne vous fiez pas au mot « et » de la demande. ==Demandez-vous si la phrase ajoute une condition ou ajoute des personnes.==",
+      "## Actif ou statique ?",
+      "- **Actif** : la liste se met à jour. Un client qui commande peut en sortir tout seul.\n- **Statique** : une photo prise aujourd’hui. Elle ne bouge plus, sauf à la main.",
+      "## Deux contrôles avant d’enregistrer",
+      "- Le **nombre** : est-il crédible ? S’il ne change pas après un nouveau filtre, demandez-vous pourquoi.\n- Les **noms** : ouvrez deux ou trois fiches. Ont-elles vraiment leur place ici ?",
+      "Et n’oubliez pas le filtre qui protège vos clients : l’opposition aux e-mails."
+     ]
+    },
+    {
+     "id": "m7-hubspot-6d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Vue, segment actif ou segment statique ?",
+     "consigne": "Choisissez la forme qui convient à chaque besoin.",
+     "cats": [
+      "Vue",
+      "Segment actif",
+      "Segment statique"
+     ],
+     "items": [
+      {
+       "t": "Voir chaque matin mes contacts à rappeler, triés par date",
+       "c": 0,
+       "e": "Vous travaillez à l’écran, sans rien envoyer : une vue suffit."
+      },
+      {
+       "t": "Écrire chaque mois aux clients qui n’ont rien acheté depuis six mois",
+       "c": 1,
+       "e": "Le groupe change tout le temps. Avec une liste figée, vous relanceriez des clients qui viennent de commander."
+      },
+      {
+       "t": "Garder la liste des personnes invitées à la dégustation du 6 mai",
+       "c": 2,
+       "e": "L’événement est unique. On doit pouvoir dire, plus tard, qui a été invité."
+      },
+      {
+       "t": "Envoyer automatiquement un message à chaque nouvel abonné",
+       "c": 1,
+       "e": "Chaque nouvel inscrit doit entrer sans que personne n’y pense."
+      },
+      {
+       "t": "Afficher les hôtels de Karim avec la colonne « Dernier achat »",
+       "c": 0,
+       "e": "Colonnes et tri servent à lire : c’est le rôle d’une vue."
+      },
+      {
+       "t": "Garder les visiteurs rencontrés au salon de cette année",
+       "c": 2,
+       "e": "Un fait passé ne change plus : ceux qui étaient là resteront ceux qui étaient là."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-6e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "hubspot",
+     "tuto": "hubspot-segment",
+     "titre": "La relance demandée par Claire",
+     "consigne": "Claire veut écrire aux particuliers français qui n’achètent plus. Ajoutez les critères un par un et regardez le nombre baisser. Puis vous préparerez seule les invités d’une dégustation : lisez bien ce que Claire dit de la liste."
+    },
+    {
+     "id": "m7-hubspot-6f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Les pièges du segment",
+     "q": [
+      {
+       "q": "« Je veux les épiceries et les boutiques de Colmar. » Que faites-vous avant de construire ?",
+       "o": [
+        "Je demande si « de Colmar » vaut pour les épiceries aussi",
+        "Je prends les épiceries et les boutiques de toute la France",
+        "Je crée un segment pour chaque sens possible et j’envoie aux deux"
+       ],
+       "e": "La phrase a deux lectures. Une question de dix secondes évite d’écrire à la moitié de la base."
+      },
+      {
+       "q": "Vous ajoutez « Abonné » dans le même groupe que « Client ». La liste tombe à zéro. Pourquoi ?",
+       "o": [
+        "Personne n’est dans les deux phases à la fois",
+        "Les abonnés ont refusé de recevoir les e-mails",
+        "Le segment actif n’a pas encore été mis à jour"
+       ],
+       "e": "Dans un groupe, tout doit être vrai en même temps. Pour ajouter des personnes, il faut un second groupe relié par OU, ou les deux valeurs cochées dans un seul filtre."
+      },
+      {
+       "q": "Votre segment est relié par OU. Où placez-vous le filtre « Opposition e-mail : Non » ?",
+       "o": [
+        "Dans chacun des groupes",
+        "Dans le premier groupe seulement",
+        "Dans un groupe à part, relié par OU"
+       ],
+       "e": "Chaque groupe est une porte d’entrée. S’il manque le filtre à une seule porte, des personnes qui ont refusé vos e-mails entrent par là. Dans un groupe à part, ce serait pire : tous ceux qui n’ont pas refusé entreraient."
+      },
+      {
+       "q": "Un segment actif comptait 212 clients le jour du brief et 208 le jour de l’envoi. Que dites-vous à Claire ?",
+       "o": [
+        "C’est normal : quatre clients ne remplissent plus les critères",
+        "Il y a une erreur : je remets les quatre clients à la main",
+        "Il faut supprimer le segment et refaire les filtres"
+       ],
+       "e": "Quelques clients ont peut-être commandé entre-temps, et ne sont plus à relancer. Si l’écart était grand, il faudrait regarder les fiches."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-6g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Dans un groupe, ET réduit la liste. Un autre groupe, relié par OU, l’élargit.",
+      "Actif si le groupe doit évoluer, statique si l’on veut une photo.",
+      "Avant d’enregistrer : un nombre crédible, quelques fiches relues, les refus écartés."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m7s6",
-   "jour": "Lundi",
    "titre": "Le bon critère",
    "couleur": "bleu",
    "gommette": "cible",
@@ -1825,7 +2667,9 @@
        "v": "Jamais"
       }
      ],
-     "e": "Cinq épiceries. E-05 n’a dépensé que 290 €, mais Claire a renoncé au critère du montant : elle reste dans la cible."
+     "e": "Cinq épiceries. E-05 n’a dépensé que 290 €, mais Claire a renoncé au critère du montant : elle reste dans la cible.",
+     "outil": "hubspot",
+     "contexte": "Claire attend cette liste pour lancer l’offre Verveine-menthe, et vous n’avez que son message vocal et vos notes. Faites comme pour la relance des particuliers : un critère à la fois, en surveillant le nombre de lignes. Un brief oral contient souvent une idée abandonnée en chemin, ne la transformez pas en filtre."
     },
     {
      "id": "m7s6g",
@@ -1849,7 +2693,6 @@
   },
   {
    "id": "m7s7",
-   "jour": "Mardi",
    "titre": "Trois notes pour un client",
    "couleur": "jaune",
    "gommette": "feuille",
@@ -2105,8 +2948,246 @@
    ]
   },
   {
+   "id": "m7-hubspot-7",
+   "titre": "Où en sont nos ventes ?",
+   "couleur": "bleu",
+   "gommette": "colis",
+   "resume": "Lire le tableau des ventes, le tenir à jour et calculer ce que l’on peut raisonnablement attendre.",
+   "etapes": [
+    {
+     "id": "m7-hubspot-7a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m7-hubspot-7b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "ET ou OU ?",
+     "consigne": "Claire demande : « Les hôtels, et aussi les salons de thé de Metz. » Combien de groupes de filtres faut-il, et pourquoi ?",
+     "reponse": "Deux groupes reliés par OU. Le premier : type Hôtel. Le second : type Salon de thé ET ville Metz. La demande ajoute des personnes, elle ne réduit pas la liste."
+    },
+    {
+     "id": "m7-hubspot-7c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le pipeline, une vente après l’autre",
+     "texte": [
+      "Claire prépare la réunion du lundi : « Combien va-t-on vendre ce mois-ci ? » L’ERP connaît les commandes passées. Pour les ventes **possibles**, on regarde le [[pipeline|le tableau des ventes en cours ; le mot anglais veut dire « tuyau »]].",
+      "## Comment le lire",
+      "- Chaque **colonne** est une phase : demande reçue, échantillons envoyés, devis envoyé, négociation, puis gagné ou perdu.\n- Chaque **carte** est une transaction : un client, un montant, une date prévue.\n- La carte avance quand le **client** a fait un pas, pas quand nous sommes optimistes.",
+      "Chaque entreprise choisit ses phases. En arrivant, demandez ce qui fait passer une vente d’une colonne à l’autre.",
+      "## Le montant pondéré",
+      "Tous les devis ne seront pas signés. On multiplie donc chaque montant par ses chances de réussir, selon la phase.",
+      "> Un devis de 1 000 €, avec 60 % de chances : 600 € pondérés.\n> Personne ne paiera 600 €. C’est une moyenne : elle n’a de sens que sur un ensemble de ventes.",
+      "## Votre rôle",
+      "Les commerciaux oublient souvent de déplacer leurs cartes. L’assistante met à jour les montants, réveille les ventes endormies et note **pourquoi** une vente est perdue. ==On ne supprime pas une vente perdue : c’est elle qui nous apprend quelque chose.=="
+     ]
+    },
+    {
+     "id": "m7-hubspot-7d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Le client a-t-il vraiment avancé ?",
+     "consigne": "Karim vous raconte ses rendez-vous. Que faites-vous de chaque carte ?",
+     "cats": [
+      "Je la fais avancer",
+      "Je la laisse en place",
+      "Je la ferme comme perdue"
+     ],
+     "items": [
+      {
+       "t": "« Ils ont goûté, ils demandent un devis, je viens de l’envoyer. »",
+       "c": 0,
+       "e": "Un acte précis a eu lieu : la vente passe en « Devis envoyé »."
+      },
+      {
+       "t": "« Je le sens très bien, celui-là ! »",
+       "c": 1,
+       "e": "Une impression n’est pas un événement. La carte bougera quand le client fera quelque chose."
+      },
+      {
+       "t": "« Ils ont signé avec un concurrent pour deux ans. »",
+       "c": 2,
+       "e": "C’est fini pour cette vente. On note la raison, et une tâche pour reprendre contact avant la fin du contrat."
+      },
+      {
+       "t": "« Finalement, ils veulent 100 boîtes au lieu de 60. »",
+       "c": 1,
+       "e": "On corrige le montant, mais la phase est la même : rien n’est signé."
+      },
+      {
+       "t": "« Bon de commande signé, reçu ce matin. »",
+       "c": 0,
+       "e": "La vente est gagnée. Elle continue sa vie dans l’ERP, avec la commande."
+      },
+      {
+       "t": "« Elle est en vacances, elle regarde le devis à son retour. »",
+       "c": 1,
+       "e": "Rien n’est perdu. On garde la phase et on prévoit une tâche à la date du retour."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-7e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "hubspot",
+     "tuto": "hubspot-pipeline",
+     "titre": "Mettre le tableau à jour",
+     "consigne": "La réunion approche et le tableau n’est pas à jour. Avec le guide, faites avancer la vente de M. Barth et créez celle de Zoé Moreau. Ensuite, Karim vous dictera trois nouvelles depuis Barcelone : une bonne, une mauvaise et une qui n’est ni l’une ni l’autre."
+    },
+    {
+     "id": "m7-hubspot-7f",
+     "phase": "mission",
+     "type": "tableur",
+     "titre": "Que peut-on annoncer à Claire ?",
+     "consigne": "Voici cinq ventes exportées du pipeline. Calculez le montant pondéré de chaque ligne (montant × chances), puis répondez. Ajoutez une colonne à votre tableur.",
+     "fichier": "pipeline.csv",
+     "colonnes": [
+      "Transaction",
+      "Phase",
+      "Montant HT (€)",
+      "Chances (%)"
+     ],
+     "lignes": [
+      [
+       "Spa, essai en cabine",
+       "Échantillons envoyés",
+       "1200",
+       "40"
+      ],
+      [
+       "Hôtel, contrat annuel",
+       "Devis envoyé",
+       "2000",
+       "60"
+      ],
+      [
+       "Épicerie, coffrets",
+       "Négociation",
+       "500",
+       "80"
+      ],
+      [
+       "Boutique, 60 boîtes",
+       "Demande reçue",
+       "270",
+       "20"
+      ],
+      [
+       "Salon de thé, commande",
+       "Fermé gagné",
+       "540",
+       "100"
+      ]
+     ],
+     "champs": [
+      {
+       "l": "Quel est le montant total des cinq ventes ?",
+       "r": 4510,
+       "tol": 0.5,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 3970,
+         "m": "Vous avez laissé de côté la vente gagnée. La question porte sur les cinq lignes."
+        }
+       ],
+       "e": "1 200 + 2 000 + 500 + 270 + 540 = 4 510 €."
+      },
+      {
+       "l": "Quel est le montant pondéré total ?",
+       "r": 2674,
+       "tol": 0.5,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 2706,
+         "m": "Vous avez multiplié le total par la moyenne des chances. Il faut pondérer ligne par ligne : une grosse vente compte davantage."
+        },
+        {
+         "v": 2134,
+         "m": "Il manque la vente gagnée : ses chances sont de 100 %."
+        }
+       ],
+       "e": "480 + 1 200 + 400 + 54 + 540 = 2 674 €."
+      },
+      {
+       "l": "L’hôtel refuse le contrat annuel. Que devient le montant pondéré total ?",
+       "r": 1474,
+       "tol": 0.5,
+       "u": "€",
+       "pieges": [
+        {
+         "v": 674,
+         "m": "Vous avez retiré 2 000 €. Dans le total pondéré, cette vente ne comptait que pour 1 200 €."
+        }
+       ],
+       "e": "2 674 − 1 200 = 1 474 €. Une seule vente portait presque la moitié de la prévision : il faut le signaler à Claire."
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-7g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "En réunion du lundi",
+     "q": [
+      {
+       "q": "Claire demande : « Ces 2 674 € pondérés, je peux les compter comme vendus ? » Que répondez-vous ?",
+       "o": [
+        "Non, seuls 540 € sont signés",
+        "Oui, les risques sont déjà déduits",
+        "Oui, si Karim confirme chaque client par téléphone"
+       ],
+       "e": "Le montant pondéré est une prévision. On annonce les deux chiffres, avec leur nom : ce qui est signé et ce qui est probable."
+      },
+      {
+       "q": "Une vente est en « Devis envoyé » depuis trois mois, sans nouvelles. Quel est le bon geste ?",
+       "o": [
+        "Une tâche pour demander au client où il en est",
+        "La supprimer, pour garder un tableau propre",
+        "La passer en « Négociation » pour la rendre visible"
+       ],
+       "e": "Une carte immobile gonfle la prévision. On demande au client, puis on ferme la vente si la réponse est non. La faire avancer sans raison fausserait encore plus les chiffres."
+      },
+      {
+       "q": "Hugo Dumas renonce à cause du prix. Pourquoi noter cette raison ?",
+       "o": [
+        "Dix refus pour le prix méritent une décision",
+        "Pour lui rappeler son erreur au prochain appel",
+        "Pour prouver que Karim a mal négocié"
+       ],
+       "e": "Un cas ne prouve rien. Mais une raison notée à chaque fois permet à Claire de voir une tendance et d’agir, sur l’offre ou sur la façon de la présenter."
+      },
+      {
+       "q": "Comment appelle-t-on, dans HubSpot en français, une vente possible avec un montant et une phase ?",
+       "e": "Le mot surprend, car au quotidien « transaction » fait penser à un paiement. Ici, rien n’est encore payé. À l’oral, vous entendrez aussi « affaire », « opportunité » ou « deal ».",
+       "r": [
+        "une transaction",
+        "transaction",
+        "transactions"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m7-hubspot-7h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une carte avance quand le client fait un pas, pas quand on y croit.",
+      "Montant pondéré : montant × chances. C’est une prévision, jamais une vente.",
+      "Une vente perdue se ferme avec sa raison, elle ne se supprime pas."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m7s8",
-   "jour": "Mercredi",
    "titre": "Une seule cible",
    "couleur": "rouge",
    "gommette": "barres",
@@ -2322,7 +3403,8 @@
        ],
        "e": "Vous confirmez le format attendu. « Ce soir » et « note » veulent dire : court."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m7s8f",
@@ -2379,7 +3461,6 @@
   },
   {
    "id": "m7s9",
-   "jour": "Jeudi",
    "titre": "Le brief en une page",
    "couleur": "vert",
    "gommette": "crayon",
@@ -2559,7 +3640,6 @@
   },
   {
    "id": "m7s10",
-   "jour": "Vendredi",
    "titre": "De 655 à 600",
    "couleur": "orange",
    "gommette": "colis",
@@ -2819,7 +3899,9 @@
        "v": "Non"
       }
      ],
-     "e": "Six clients. Vous n’avez pas filtré « Suivi accepté », et c’est juste : ces clients peuvent recevoir le message même s’ils refusent la mesure des ouvertures. On ne mesurera simplement pas les leurs."
+     "e": "Six clients. Vous n’avez pas filtré « Suivi accepté », et c’est juste : ces clients peuvent recevoir le message même s’ils refusent la mesure des ouvertures. On ne mesurera simplement pas les leurs.",
+     "outil": "hubspot",
+     "contexte": "Le brief est validé, Sofia prépare déjà les images. Avant de toucher à toute la base, vous faites un essai sur vingt clients : une erreur se voit tout de suite dans une petite liste. Vous réutilisez les filtres de limites et celui de l’opposition. Demandez-vous, pour chaque colonne, si elle décide vraiment qui reçoit l’e-mail."
     },
     {
      "id": "m7s10d",
@@ -2871,7 +3953,9 @@
        ],
        "e": "On bloque l’e-mail, mais le client existe toujours : on garde ses commandes et on lui demande son adresse au prochain contact."
       }
-     ]
+     ],
+     "outil": "hubspot",
+     "contexte": "Paul paie l’envoi et Claire a promis 600 destinataires : tous deux veulent comprendre pourquoi votre première liste en compte 655. Vous travaillez cette fois sur une base de 800 contacts, impossible à vérifier ligne par ligne. Vous savez construire un segment, choisir entre actif et statique et garder une vue. Avancez une cause à la fois et comparez chaque nombre avec le journal."
     },
     {
      "id": "m7s10e",
@@ -2918,7 +4002,8 @@
        ],
        "e": "Voilà l’autre avantage d’une image sans texte : une seule création pour deux pays."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m7s10f",
@@ -2941,8 +4026,155 @@
    ]
   },
   {
+   "id": "m7-brevo-1",
+   "titre": "Bienvenue dans Brevo",
+   "couleur": "bleu",
+   "gommette": "oiseau",
+   "resume": "Découvrir l’outil d’e-mails de Brumelle et y faire entrer les bonnes personnes.",
+   "etapes": [
+    {
+     "id": "m7-brevo-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m7-brevo-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Avant d’importer un fichier",
+     "consigne": "Karim vous envoie un tableau de contacts et écrit : « Ajoute-les, c’est urgent. » Que devez-vous savoir avant de leur envoyer un e-mail commercial ? Citez quatre points de mémoire.",
+     "reponse": "D’où viennent ces personnes, et quand. Ont-elles accepté nos e-mails, ou sont-elles déjà clientes pour des produits semblables ? Se sont-elles déjà désinscrites ? Peut-on prouver leur accord ? Ajoutez une question pratique : le fichier contient-il des doublons ou des adresses mal écrites ?"
+    },
+    {
+     "id": "m7-brevo-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "À quoi sert Brevo ?",
+     "texte": [
+      "Votre liste de 600 clients est prête, sur le papier. Il faut maintenant leur écrire. Depuis Outlook ? Impossible : pas de désinscription automatique, pas de résultats, et un risque de finir dans les indésirables. Il faut un [[outil d’emailing|logiciel qui envoie un même message à une liste et mesure les résultats]].",
+      "## Qui l’utilise chez Brumelle ?",
+      "- **Vous** : préparer les listes et les campagnes.\n- **Sofia** : dessiner les modèles d’e-mails.\n- **Claire** : valider, puis lire les résultats.",
+      "**Brevo** est un outil français, longtemps appelé Sendinblue. Beaucoup de PME s’en servent. Ailleurs, vous trouverez Mailchimp, HubSpot ou ActiveCampaign. Les mots changent un peu, ==le raisonnement reste le même : qui, quoi, quand, puis quel résultat==.",
+      "## Les mots de l’écran",
+      "- **Contact** : une personne, reconnue par son adresse e-mail.\n- **Attribut** : une information sur elle, comme PRENOM ou VILLE.\n- **Liste** : un groupe que l’on remplit soi-même.\n- **Segment** : un groupe défini par une règle, qui se met à jour seul.\n- **Statut** : abonné ou désinscrit.",
+      "## Importer, un geste qui engage",
+      "Un import dure deux minutes. Pourtant, l’outil vous demande de **certifier** que ces personnes sont d’accord. Il ne vérifie pas à votre place : c’est vous qui répondez.",
+      "> « J’ai 200 contacts du salon. » Avant l’import, on demande : « Lesquels ont coché la case ? »"
+     ]
+    },
+    {
+     "id": "m7-brevo-1d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Liste, segment ou attribut ?",
+     "consigne": "Vous préparez le rangement des contacts. De quoi a-t-on besoin ?",
+     "cats": [
+      "Une liste",
+      "Un segment",
+      "Un attribut"
+     ],
+     "items": [
+      {
+       "t": "Les inscrits du marché de mai, importés aujourd’hui",
+       "c": 0,
+       "e": "Un groupe fixe, qui vient d’un fichier. Il ne changera pas tout seul."
+      },
+      {
+       "t": "Toutes les personnes qui ont cliqué au cours des 90 derniers jours",
+       "c": 1,
+       "e": "La réponse change chaque jour. Une règle la recalcule, une liste serait vite fausse."
+      },
+      {
+       "t": "La ville de chaque personne",
+       "c": 2,
+       "e": "Une information attachée à la fiche. On s’en sert ensuite pour filtrer."
+      },
+      {
+       "t": "Les douze invités choisis par Karim pour une dégustation",
+       "c": 0,
+       "e": "Aucune règle n’explique ce choix : on les ajoute à la main."
+      },
+      {
+       "t": "Les clients sans commande depuis six mois",
+       "c": 1,
+       "e": "Des gens y entrent et en sortent en permanence."
+      },
+      {
+       "t": "Le dernier produit acheté",
+       "c": 2,
+       "e": "Une colonne de la fiche, utile pour personnaliser un message."
+      }
+     ]
+    },
+    {
+     "id": "m7-brevo-1e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "brevo",
+     "tuto": "brevo-liste",
+     "titre": "Premiers pas : importer et trier",
+     "consigne": "Karim a tenu un stand au marché et rapporte un fichier d’inscrits. Vous allez les importer, vérifier leur statut, puis isoler ceux de Strasbourg pour un atelier. Prenez votre temps : c’est votre première visite. Ensuite, à vous avec les fichiers du salon de Colmar."
+    },
+    {
+     "id": "m7-brevo-1f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Décider avant d’importer",
+     "q": [
+      {
+       "q": "Un fichier importé contient une personne qui s’était désinscrite l’an dernier. Que doit-il se passer ?",
+       "o": [
+        "Elle reste désinscrite, malgré l’import",
+        "Elle redevient abonnée, puisque le fichier est plus récent que son refus",
+        "On supprime sa fiche pour repartir proprement"
+       ],
+       "e": "Un import n’efface pas un refus. Si elle change d’avis, elle doit se réinscrire elle-même."
+      },
+      {
+       "q": "Vous avez deux fichiers du même salon : 7 visiteurs au total, dont 5 avec accord écrit. Lequel importez-vous pour une campagne ?",
+       "o": [
+        "Celui des 5 personnes d’accord",
+        "Celui des 7, en écrivant un message d’excuse au début",
+        "Celui des 7, puis on retirera ceux qui se plaignent"
+       ],
+       "e": "Les deux autres n’ont rien demandé. Une plainte coûte plus cher que deux contacts de moins."
+      },
+      {
+       "q": "L’outil refuse une adresse « marc@mail,exemple ». Que faites-vous ?",
+       "o": [
+        "Je retrouve la bonne adresse dans le formulaire d’origine",
+        "Je remplace la virgule par un point et je relance l’import",
+        "Je crée le contact avec l’adresse de Karim en attendant"
+       ],
+       "e": "La virgule est une faute de frappe probable, mais vous ne pouvez pas en être sûre. On vérifie à la source."
+      },
+      {
+       "q": "Pourquoi associer correctement la colonne « Commune » à l’attribut VILLE ?",
+       "o": [
+        "Pour pouvoir filtrer par ville plus tard",
+        "Pour que l’import accepte le fichier sans message d’erreur",
+        "Pour que les doublons soient détectés automatiquement"
+       ],
+       "e": "Une colonne ignorée est une information perdue : plus de filtre possible ensuite."
+      }
+     ]
+    },
+    {
+     "id": "m7-brevo-1g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Contact, attribut, liste, segment : les quatre mots à connaître.",
+      "L’outil demande de certifier l’accord, il ne le vérifie pas.",
+      "Un import ne réabonne jamais une personne désinscrite."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m7s11",
-   "jour": "Lundi",
    "titre": "Quarante caractères pour exister",
    "couleur": "rose",
    "gommette": "enveloppe",
@@ -3028,49 +4260,6 @@
      ]
     },
     {
-     "id": "m7s11e",
-     "phase": "mission",
-     "type": "fiche",
-     "titre": "Trouver le bon duo",
-     "consigne": "Trois objets sont prêts. Associez à chacun le pré-en-tête qui **ajoute** une information au lieu de répéter.",
-     "document": {
-      "de": "Vous",
-      "objet": "Notes pour la campagne",
-      "texte": "Offre : 3 boîtes achetées, 1 Verveine-menthe offerte. Jusqu’au dimanche 23 inclus.\n\nCible : anciens acheteurs de Nuit calme.\n\nRappel de Claire : « Le pré-en-tête n’est pas un deuxième objet. »"
-     },
-     "ecran": "Aperçu dans la boîte de réception",
-     "bouton": "Vérifier l’aperçu",
-     "champs": [
-      {
-       "l": "Objet : « Une boîte offerte pour votre rituel du soir »",
-       "o": [
-        "Dès 3 boîtes achetées, jusqu’au dimanche 23.",
-        "Votre rituel du soir vous réserve une boîte offerte.",
-        "Voir ce message dans votre navigateur."
-       ],
-       "e": "L’objet donne l’avantage ; le pré-en-tête donne la condition et la date."
-      },
-      {
-       "l": "Objet : « Nuit calme : votre boîte est-elle finie ? »",
-       "o": [
-        "Une Verveine-menthe offerte avec les trois suivantes.",
-        "Nuit calme est une infusion mélangée près de Strasbourg.",
-        "Répondez-nous vite, l’offre se termine dans une heure !"
-       ],
-       "e": "La question ouvre, la suite répond. Ce client connaît déjà le produit : inutile de le lui présenter."
-      },
-      {
-       "l": "Objet : « 3 achetées, 1 offerte : jusqu’au dimanche 23 »",
-       "o": [
-        "Et si vous retrouviez votre moment du soir ?",
-        "Trois boîtes achetées, une boîte offerte.",
-        "Offre soumise à conditions, voir nos mentions légales."
-       ],
-       "e": "L’objet a déjà donné l’offre et la date. Il manquait l’envie : le moment du soir."
-      }
-     ]
-    },
-    {
      "id": "m7s11f",
      "phase": "mission",
      "type": "redaction",
@@ -3111,8 +4300,154 @@
    ]
   },
   {
+   "id": "m7-brevo-2",
+   "titre": "Une campagne de A à Z",
+   "couleur": "jaune",
+   "gommette": "cible",
+   "resume": "Suivre la liste de contrôle d’une campagne, de l’expéditeur à la programmation.",
+   "etapes": [
+    {
+     "id": "m7-brevo-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m7-brevo-2b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Ce que l’on voit avant d’ouvrir",
+     "consigne": "Dans la boîte de réception, le client voit trois choses. Lesquelles, et à quoi sert chacune ?",
+     "reponse": "L’expéditeur : qui m’écrit, puis-je lui faire confiance ? L’objet : une seule idée, l’essentiel au début. Le pré-en-tête : il complète l’objet avec la condition ou un détail, sans le répéter."
+    },
+    {
+     "id": "m7-brevo-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une campagne, quatre questions",
+     "texte": [
+      "Claire veut inviter les clients à un atelier, samedi 22 mai. Le texte et l’image existent déjà. Il reste à les réunir dans une **campagne**. Dans Brevo, comme dans la plupart des outils, elle se présente sous la forme d’une [[liste de contrôle|étapes à cocher avant de pouvoir envoyer]].",
+      "- **Expéditeur** : qui écrit ? Un nom connu et une adresse qui accepte les réponses.\n- **Destinataires** : à qui, et surtout ==à qui on n’écrit pas==.\n- **Objet** : l’objet et le « texte d’aperçu ». C’est le nom que Brevo donne au pré-en-tête.\n- **Design** : le contenu de l’e-mail.",
+      "## L’exclusion, la case que l’on saute",
+      "Un même contact peut figurer dans plusieurs listes. Mme Weber est cliente **et** gérante d’un salon de thé. Si l’atelier est réservé aux particuliers, il ne suffit pas de choisir la bonne liste : il faut aussi exclure celle des professionnels.",
+      "## Tester, puis programmer",
+      "On s’envoie toujours un e-mail de **test** : il montre les vrais liens, sur un vrai téléphone. Ensuite, on **programme** au lieu d’envoyer tout de suite. Ce délai laisse une chance de tout arrêter.",
+      "> « C’est envoyé ! » Trop tard pour corriger.\n> « C’est programmé pour mardi, 10 h. Claire peut relire jusqu’à lundi soir. »"
+     ]
+    },
+    {
+     "id": "m7-brevo-2d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "brevo",
+     "tuto": "brevo-campagne",
+     "titre": "L’invitation à l’atelier",
+     "consigne": "Vous préparez l’invitation à l’atelier du 22 mai, de la création à la programmation. Lisez chaque message : il explique pourquoi l’étape existe. Le défi reprend les mêmes gestes pour la lettre mensuelle ; vous pouvez le faire maintenant ou le garder pour une prochaine visite."
+    },
+    {
+     "id": "m7s11e",
+     "phase": "mission",
+     "type": "fiche",
+     "titre": "Trouver le bon duo",
+     "consigne": "Trois objets sont prêts. Associez à chacun le pré-en-tête qui **ajoute** une information au lieu de répéter.",
+     "document": {
+      "de": "Vous",
+      "objet": "Notes pour la campagne",
+      "texte": "Offre : 3 boîtes achetées, 1 Verveine-menthe offerte. Jusqu’au dimanche 23 inclus.\n\nCible : anciens acheteurs de Nuit calme.\n\nRappel de Claire : « Le pré-en-tête n’est pas un deuxième objet. »"
+     },
+     "ecran": "Aperçu dans la boîte de réception",
+     "bouton": "Vérifier l’aperçu",
+     "champs": [
+      {
+       "l": "Objet : « Une boîte offerte pour votre rituel du soir »",
+       "o": [
+        "Dès 3 boîtes achetées, jusqu’au dimanche 23.",
+        "Votre rituel du soir vous réserve une boîte offerte.",
+        "Voir ce message dans votre navigateur."
+       ],
+       "e": "L’objet donne l’avantage ; le pré-en-tête donne la condition et la date."
+      },
+      {
+       "l": "Objet : « Nuit calme : votre boîte est-elle finie ? »",
+       "o": [
+        "Une Verveine-menthe offerte avec les trois suivantes.",
+        "Nuit calme est une infusion mélangée près de Strasbourg.",
+        "Répondez-nous vite, l’offre se termine dans une heure !"
+       ],
+       "e": "La question ouvre, la suite répond. Ce client connaît déjà le produit : inutile de le lui présenter."
+      },
+      {
+       "l": "Objet : « 3 achetées, 1 offerte : jusqu’au dimanche 23 »",
+       "o": [
+        "Et si vous retrouviez votre moment du soir ?",
+        "Trois boîtes achetées, une boîte offerte.",
+        "Offre soumise à conditions, voir nos mentions légales."
+       ],
+       "e": "L’objet a déjà donné l’offre et la date. Il manquait l’envie : le moment du soir."
+      }
+     ],
+     "outil": "brevo",
+     "contexte": "Sofia a préparé trois campagnes d’essai pour « Rituel du soir », et Claire veut les comparer avant de choisir. Les objets sont écrits, mais les textes d’aperçu sont vides : le client verrait les premiers mots du message. Vous connaissez déjà l’écran **Objet** et son téléphone de démonstration. Servez-vous-en pour lire chaque duo comme un client pressé."
+    },
+    {
+     "id": "m7-brevo-2e",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Juste avant de programmer",
+     "q": [
+      {
+       "q": "La liste « Clients France » compte 2 000 contacts. Vous excluez « Professionnels France », qui en compte 240, tous présents dans la première liste. Combien de personnes recevront l’e-mail ?",
+       "o": [
+        "1 760",
+        "2 240",
+        "2 000"
+       ],
+       "e": "2 000 − 240 = 1 760. Vérifiez toujours ce total : s’il ne bouge pas après une exclusion, un réglage manque."
+      },
+      {
+       "q": "Pourquoi éviter l’expéditeur « noreply@brumelle.exemple » ?",
+       "o": [
+        "Le client ne peut pas répondre et le nom inspire peu confiance",
+        "L’outil refuse d’envoyer depuis cette adresse",
+        "Le nom est trop long pour l’écran d’un téléphone"
+       ],
+       "e": "Le client qui a une question se heurte à un mur. Une réponse est pourtant un contact précieux."
+      },
+      {
+       "q": "Votre e-mail de test est arrivé. Que vérifiez-vous en premier ?",
+       "o": [
+        "Que chaque lien mène à la bonne page",
+        "Que le taux d’ouverture du test est correct",
+        "Que l’e-mail se trouve au-dessus des autres messages"
+       ],
+       "e": "Un mauvais lien rend toute la campagne inutile, même avec un beau texte. L’ouverture de votre propre test, elle, n’apprend rien."
+      },
+      {
+       "q": "Une campagne est programmée pour mardi, et Claire trouve une erreur lundi. Que faites-vous ?",
+       "o": [
+        "J’annule la programmation, je corrige et je refais un test",
+        "J’envoie tout de suite, puis un second message d’excuse",
+        "Je laisse partir et je corrigerai le rapport"
+       ],
+       "e": "Tant que l’heure n’est pas passée, rien n’est parti. Après correction, on refait un test."
+      }
+     ]
+    },
+    {
+     "id": "m7-brevo-2f",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Expéditeur, destinataires, objet, design : quatre ronds verts avant l’envoi.",
+      "On choisit qui reçoit, puis qui ne reçoit pas.",
+      "Un test, une date : programmer laisse le temps de corriger."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m7s12",
-   "jour": "Mardi",
    "titre": "Un message, un bouton",
    "couleur": "bleu",
    "gommette": "crayon",
@@ -3264,8 +4599,146 @@
    ]
   },
   {
+   "id": "m7-brevo-3",
+   "titre": "Un e-mail, bloc par bloc",
+   "couleur": "rouge",
+   "gommette": "fleur",
+   "resume": "Mettre en page un e-mail lisible sur téléphone, avec un prénom qui ne tombe jamais à plat.",
+   "etapes": [
+    {
+     "id": "m7-brevo-3a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m7-brevo-3b",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Retour sur les campagnes",
+     "q": [
+      {
+       "q": "Dans Brevo, comment s’appelle le pré-en-tête ?",
+       "o": [
+        "Le texte d’aperçu",
+        "Le pied de page",
+        "Le titre de l’e-mail"
+       ],
+       "e": "Même rôle, autre nom : la phrase affichée après l’objet."
+      },
+      {
+       "q": "Un bouton « Cliquez ici » : quel est le problème ?",
+       "o": [
+        "Il ne dit pas ce que le client obtient",
+        "Il est trop court pour un téléphone",
+        "Il ressemble à une promesse commerciale"
+       ],
+       "e": "Il décrit le geste. Le client veut savoir ce qu’il va obtenir."
+      }
+     ]
+    },
+    {
+     "id": "m7-brevo-3c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Un texte ne suffit pas",
+     "texte": [
+      "Vous savez écrire l’e-mail. Il faut maintenant le mettre en page, et c’est rarement un métier à part dans une PME : Sofia prépare les modèles, l’assistante marketing les remplit. L’**éditeur** fonctionne par [[blocs|éléments que l’on empile de haut en bas : image, titre, texte, bouton]], sans code.",
+      "## Le téléphone d’abord",
+      "Une seule colonne, des phrases courtes, un bouton facile à toucher. Un bel e-mail sur grand écran peut devenir illisible dans le tram.",
+      "## Des images qui peuvent disparaître",
+      "Certaines messageries bloquent les images. Donnez à chacune un **texte alternatif**, et ==n’écrivez jamais l’offre seulement dans une image==. Ce texte sert aussi aux personnes aveugles, dont le téléphone lit l’écran.",
+      "## Le prénom, avec un filet",
+      "Une [[variable de personnalisation|emplacement remplacé par une donnée du contact au moment de l’envoi]] affiche le prénom de chacun. Mais une partie des fiches n’en a pas. On règle donc une **valeur par défaut**, puis on lit la phrase dans les deux cas.",
+      "> Sans valeur par défaut : « Bonjour , il fait chaud ? »\n> Avec « à vous » : « Bonjour à vous, il fait chaud ? »",
+      "## Le pied de page",
+      "Qui écrit, pourquoi on reçoit ce message, et le lien de désinscription. Il est obligatoire dans un e-mail commercial, et il protège votre réputation."
+     ]
+    },
+    {
+     "id": "m7-brevo-3d",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "De haut en bas",
+     "consigne": "Vous préparez un e-mail qui présente une recette. Empilez les blocs dans l’ordre où le client en a besoin.",
+     "items": [
+      "Logo : je sais qui m’écrit",
+      "Image : un verre d’infusion glacée",
+      "Titre : « Fraîche en cinq minutes »",
+      "Texte : la promesse et l’essentiel de la recette",
+      "Bouton : « Voir la recette »",
+      "Pied de page : pourquoi ce message, comment se désinscrire"
+     ],
+     "e": "L’image attire, le titre dit de quoi il s’agit, le texte donne la raison, le bouton propose l’action. Un bouton placé avant toute explication demande un effort sans dire pourquoi."
+    },
+    {
+     "id": "m7-brevo-3e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "brevo",
+     "tuto": "brevo-editeur",
+     "titre": "La recette glacée",
+     "consigne": "Claire veut envoyer une recette d’infusion glacée aux clients. Le logo est en place, à vous de construire le reste. Soignez surtout l’étape du prénom : c’est là que naissent les « Bonjour , » de tant de campagnes. Ensuite, vous terminerez seule un e-mail commencé par Sofia."
+    },
+    {
+     "id": "m7-brevo-3f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Ce qui casse un e-mail",
+     "q": [
+      {
+       "q": "L’offre « une boîte offerte » apparaît seulement dans la photo. Quel est le risque ?",
+       "o": [
+        "Une partie des clients ne la verra pas",
+        "L’e-mail dépassera la taille autorisée",
+        "L’objet et l’image se contrediront"
+       ],
+       "e": "L’image peut être bloquée, et un lecteur d’écran ne lit que le texte alternatif."
+      },
+      {
+       "q": "Quel texte alternatif convient à la photo d’une tasse et d’une boîte de Nuit calme ?",
+       "o": [
+        "Une tasse fumante et une boîte de Nuit calme",
+        "tasse-nuit-calme-v3-finale.jpg",
+        "Image de la campagne du mois de mai"
+       ],
+       "e": "On décrit ce que l’image montre, simplement. Le nom du fichier n’aide personne."
+      },
+      {
+       "q": "Vous avez relu l’e-mail en vous plaçant à la place de Nadia : tout est parfait. Que manque-t-il ?",
+       "o": [
+        "Le relire comme un contact sans prénom",
+        "Le relire comme un contact qui habite Strasbourg",
+        "L’envoyer d’abord à la moitié de la liste"
+       ],
+       "e": "Le cas idéal ne prouve rien. C’est la fiche incomplète qui montre les erreurs."
+      },
+      {
+       "q": "Sofia propose deux boutons de même taille : « Voir la recette » et « Commander ». Que répondez-vous ?",
+       "o": [
+        "Gardons un bouton principal, l’autre en simple lien",
+        "Gardons les deux, le client choisira selon son humeur",
+        "Ajoutons un troisième bouton pour équilibrer la mise en page"
+       ],
+       "e": "Deux actions concurrentes divisent l’attention. L’autre lien peut rester, mais discret, dans le texte."
+      }
+     ]
+    },
+    {
+     "id": "m7-brevo-3g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une colonne, des blocs, un bouton principal.",
+      "Un texte alternatif pour chaque image, jamais l’offre seulement en photo.",
+      "Une variable a toujours une valeur par défaut, et on la teste."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m7s13",
-   "jour": "Mercredi",
    "titre": "Parti, mais arrivé où ?",
    "couleur": "jaune",
    "gommette": "colis",
@@ -3536,7 +5009,8 @@
        ],
        "e": "Un test réel coûte dix minutes."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m7s13g",
@@ -3567,7 +5041,6 @@
   },
   {
    "id": "m7s14",
-   "jour": "Jeudi",
    "titre": "Adapter, pas traduire",
    "couleur": "rouge",
    "gommette": "soleil",
@@ -3706,7 +5179,6 @@
   },
   {
    "id": "m7s15",
-   "jour": "Vendredi",
    "titre": "Le doigt sur « Envoyer »",
    "couleur": "vert",
    "gommette": "etoile",
@@ -3736,7 +5208,9 @@
       "objet": "Campagne « Rituel du soir », France",
       "texte": "Offre : trois boîtes achetées, une Verveine-menthe offerte. Une fois par client, sur le site. Livraison : 4,90 €.\n\nDates : du mardi 11 au dimanche 23 inclus.\n\nInterdits : promesse de sommeil ou de santé."
      },
-     "texte": "Objet : Votre rituel du soir vous attend\n\nBonjour {{PRENOM,|Camille,|La personnalisation n’a pas fonctionné. Prévoyez aussi une formule de secours : un simple « Bonjour, » quand le prénom manque.}}\n\nLa journée est finie, la cuisine est rangée. C’est l’heure de votre Nuit calme, l’infusion {{qui vous endort.|de vos soirées.|Une promesse de sommeil, interdite par le brief.}}\n\nPour {{deux|trois|Le client qui en achète deux réclamera sa boîte, et il aura raison.}} boîtes achetées, nous vous offrons une boîte de {{Tisane des Vosges.|Verveine-menthe.|Ce n’est pas le produit prévu : Inès a préparé un autre stock.}}\n\n[Je choisis mes trois boîtes]\n\nOffre {{valables|valable|« Offre » est au singulier.}} une fois par client, sur notre site, jusqu’au dimanche {{20|23|Vérifiez toujours le jour avec la date : le brief dit dimanche 23.}} inclus. Livraison : 4,90 €.\n\nUne question ? Répondez à ce message, nous le lirons.\n\nVous recevez cet e-mail parce que vous avez commandé sur notre site. {{Désinscription : lien à ajouter|Se désinscrire en un clic|Une note de travail oubliée, et surtout un message sans moyen de refuser. À elle seule, cette ligne bloque l’envoi.}}"
+     "texte": "Objet : Votre rituel du soir vous attend\n\nBonjour {{PRENOM,|Camille,|La personnalisation n’a pas fonctionné. Prévoyez aussi une formule de secours : un simple « Bonjour, » quand le prénom manque.}}\n\nLa journée est finie, la cuisine est rangée. C’est l’heure de votre Nuit calme, l’infusion {{qui vous endort.|de vos soirées.|Une promesse de sommeil, interdite par le brief.}}\n\nPour {{deux|trois|Le client qui en achète deux réclamera sa boîte, et il aura raison.}} boîtes achetées, nous vous offrons une boîte de {{Tisane des Vosges.|Verveine-menthe.|Ce n’est pas le produit prévu : Inès a préparé un autre stock.}}\n\n[Je choisis mes trois boîtes]\n\nOffre {{valables|valable|« Offre » est au singulier.}} une fois par client, sur notre site, jusqu’au dimanche {{20|23|Vérifiez toujours le jour avec la date : le brief dit dimanche 23.}} inclus. Livraison : 4,90 €.\n\nUne question ? Répondez à ce message, nous le lirons.\n\nVous recevez cet e-mail parce que vous avez commandé sur notre site. {{Désinscription : lien à ajouter|Se désinscrire en un clic|Une note de travail oubliée, et surtout un message sans moyen de refuser. À elle seule, cette ligne bloque l’envoi.}}",
+     "outil": "brevo",
+     "contexte": "C’est le bon à tirer de votre campagne : après la réponse de Claire, 600 clients recevront ce message, et personne ne pourra le rappeler. L’e-mail a été monté dans l’éditeur que vous connaissez : un clic sur un bloc ouvre ses réglages. Comparez phrase par phrase avec le brief, puis pensez aux fiches sans prénom et à la fin obligatoire."
     },
     {
      "id": "m7s15d",
@@ -3876,14 +5350,15 @@
        ],
        "e": "Une heure, un contenu précis : Claire n’aura pas à demander."
       }
-     ]
+     ],
+     "outil": "teams"
     },
     {
      "id": "m7s15f",
      "phase": "mission",
      "type": "candidature",
      "titre": "Votre campagne, preuve à l’appui",
-     "consigne": "Reprenez une offre notée il y a deux semaines ou trouvez-en une nouvelle. Dans « Ce que l’offre demande et que j’ai déjà », écrivez une phrase honnête sur ce projet, par exemple : « J’ai préparé une campagne e-mail en français et en espagnol **dans le cadre d’une formation, pour une entreprise fictive** : ciblage, brief, rédaction, contrôle avant envoi. » Ne présentez jamais Brumelle comme un employeur."
+     "consigne": "Reprenez une offre déjà notée dans votre suivi ou trouvez-en une nouvelle. Dans « Ce que l’offre demande et que j’ai déjà », écrivez une phrase honnête sur ce projet, par exemple : « J’ai préparé une campagne e-mail en français et en espagnol **dans le cadre d’une formation, pour une entreprise fictive** : ciblage, brief, rédaction, contrôle avant envoi. » Ne présentez jamais Brumelle comme un employeur."
     },
     {
      "id": "m7s15g",
@@ -3900,7 +5375,6 @@
   },
   {
    "id": "m7s16",
-   "jour": "Lundi",
    "titre": "Le chiffre qui flatte",
    "couleur": "rose",
    "gommette": "barres",
@@ -4101,7 +5575,6 @@
   },
   {
    "id": "m7s17",
-   "jour": "Mardi",
    "titre": "Ouvert, vraiment ?",
    "couleur": "jaune",
    "gommette": "telephone",
@@ -4314,8 +5787,149 @@
    ]
   },
   {
+   "id": "m7-brevo-4",
+   "titre": "Faire parler un rapport",
+   "couleur": "vert",
+   "gommette": "barres",
+   "resume": "Lire un rapport de campagne dans l’outil, vérifier ses divisions et décider de la suite.",
+   "etapes": [
+    {
+     "id": "m7-brevo-4a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m7-brevo-4b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Diviser par quoi ?",
+     "consigne": "Donnez de mémoire la division pour le taux d’ouverture, le taux de clic et le taux de désabonnement. Puis dites pourquoi, chez Brumelle, on corrige le premier.",
+     "reponse": "Les trois se divisent par les messages délivrés : ouvertures uniques, clics uniques, désabonnements. Pour l’ouverture, on ne garde que les clients qui ont accepté le suivi : pour les autres, on ne mesure rien, et « non mesuré » ne veut pas dire « non ouvert »."
+    },
+    {
+     "id": "m7-brevo-4c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Le rapport répond, mais à quelle question ?",
+     "texte": [
+      "« Rituel du soir » est terminée. Jusqu’ici, vous avez travaillé sur des tableaux préparés. Dans la vraie vie, vous ouvrez le **rapport** de la campagne, et l’outil a déjà tout calculé. Pratique, à une condition : savoir ce qu’il a calculé.",
+      "## Le même envoi, deux taux",
+      "Brevo affiche 164 ouvertures pour 590 délivrés, soit 27,8 %. Vous aviez trouvé 41 %, soit 164 ÷ 400. Personne ne se trompe : ==l’outil divise par tous les délivrés, vous par les seuls clients mesurés==. Dans un bilan, écrivez toujours lequel vous utilisez.",
+      "## Un ordre de lecture",
+      "- **Délivrabilité** : le message est-il arrivé ? Sinon, le reste ne veut rien dire.\n- **Clics** : qu’est-ce qui a intéressé ? La [[carte des clics|l’e-mail affiché avec le nombre de clics sur chaque élément]] le montre.\n- **Désinscriptions et plaintes** : avons-nous fatigué quelqu’un ?\n- **Ouvertures** : en dernier, et avec prudence.",
+      "## Un rapport sert à agir",
+      "Ceux qui ont cliqué forment une liste intéressante pour la suite. Pour les « non-ouvreurs », l’outil propose un renvoi avec un nouvel objet. Attention : certains ont peut-être lu sans être mesurés. Un renvoi, pas trois.",
+      "> « Le taux est de 27,8 %. »\n> « Sur les 400 clients mesurés, 41 % des messages ont été comptés comme ouverts. Je retiens surtout 29 personnes qui ont cliqué. »"
+     ]
+    },
+    {
+     "id": "m7-brevo-4d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Où chercher la réponse ?",
+     "consigne": "Claire vous pose des questions. Quelle partie du rapport ouvrez-vous ?",
+     "cats": [
+      "Délivrabilité",
+      "Clics",
+      "Désinscriptions et plaintes"
+     ],
+     "items": [
+      {
+       "t": "« Pourquoi seulement 590 personnes, alors que la liste en comptait 600 ? »",
+       "c": 0,
+       "e": "Dix adresses ont renvoyé une erreur, définitive ou temporaire."
+      },
+      {
+       "t": "« Les gens ont-ils préféré la photo ou le bouton ? »",
+       "c": 1,
+       "e": "La carte des clics compare les éléments de l’e-mail."
+      },
+      {
+       "t": "« Avons-nous agacé nos clients ? »",
+       "c": 2,
+       "e": "Un départ est un signal, une plainte en est un plus grave encore."
+      },
+      {
+       "t": "« Qui pourrait-on inviter en priorité à l’atelier ? »",
+       "c": 1,
+       "e": "Une personne qui clique a montré un intérêt réel."
+      },
+      {
+       "t": "« Notre fichier contient-il de vieilles adresses ? »",
+       "c": 0,
+       "e": "Beaucoup d’erreurs définitives révèlent une base mal entretenue."
+      }
+     ]
+    },
+    {
+     "id": "m7-brevo-4e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "brevo",
+     "tuto": "brevo-rapport",
+     "titre": "Les résultats de « Rituel du soir »",
+     "consigne": "Claire vous attend dans une heure avec trois questions : le message est-il arrivé, qu’est-ce qui a plu, et que fait-on maintenant ? Trouvez les réponses dans le rapport. Vous analyserez ensuite seule la campagne sur les infusions glacées."
+    },
+    {
+     "id": "m7-brevo-4f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Que dites-vous à Claire ?",
+     "q": [
+      {
+       "q": "Un outil annonce 27,8 % d’ouverture et votre tableau 41 %, pour le même envoi. Que faites-vous ?",
+       "o": [
+        "Je précise par quoi chacun est divisé",
+        "Je garde le plus élevé, plus motivant pour l’équipe",
+        "J’écris la moyenne des deux dans le bilan"
+       ],
+       "e": "Deux divisions différentes donnent deux taux justes. Ce qui serait faux, c’est de les comparer sans le dire."
+      },
+      {
+       "q": "Sept adresses sont en erreur définitive. Que faire ?",
+       "o": [
+        "Les écarter et chercher la bonne adresse si le client est important",
+        "Leur renvoyer le message une semaine plus tard, à une autre heure",
+        "Les garder : elles ne coûtent rien et la liste paraît plus grande"
+       ],
+       "e": "L’adresse n’existe pas. Insister abîme la réputation de l’expéditeur."
+      },
+      {
+       "q": "Karim propose de renvoyer l’e-mail trois fois aux non-ouvreurs. Votre réponse ?",
+       "o": [
+        "Un seul renvoi, avec un nouvel objet",
+        "D’accord, jusqu’à ce que chacun ait ouvert",
+        "Aucun : renvoyer un message est interdit"
+       ],
+       "e": "Une partie d’entre eux a peut-être lu sans être mesurée. Un seul renvoi, avec un objet différent, reste raisonnable."
+      },
+      {
+       "q": "Le bouton a reçu 26 clics, l’image 7 et le logo 3. Que peut-on en tirer pour le prochain e-mail ?",
+       "o": [
+        "Le bouton fonctionne, et l’image mérite un bon lien",
+        "Il faut supprimer l’image, qui détourne du bouton",
+        "La campagne a obtenu 36 commandes"
+       ],
+       "e": "Le lien principal a joué son rôle, et l’image attire aussi : autant qu’elle mène à une page utile. Le reste serait une supposition."
+      }
+     ]
+    },
+    {
+     "id": "m7-brevo-4g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Arrivé, cliqué, désinscrit, ouvert : on lit dans cet ordre.",
+      "Deux taux différents peuvent être justes : dites par quoi vous divisez.",
+      "Un rapport se termine par une action, pas par un pourcentage."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m7s18",
-   "jour": "Mercredi",
    "titre": "B a gagné ? Pas si vite",
    "couleur": "bleu",
    "gommette": "etoile",
@@ -4549,8 +6163,156 @@
    ]
   },
   {
+   "id": "m7-brevo-5",
+   "titre": "Un test honnête",
+   "couleur": "orange",
+   "gommette": "bulle",
+   "resume": "Régler un test A/B dans l’outil sans laisser le hasard ou l’impatience décider.",
+   "etapes": [
+    {
+     "id": "m7-brevo-5a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m7-brevo-5b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Un test propre",
+     "consigne": "Citez de mémoire les quatre règles d’un test A/B propre.",
+     "reponse": "Une seule différence entre les versions. Des groupes tirés au hasard, envoyés au même moment. Un critère choisi avant. Une durée fixée avant, que l’on respecte même si le début nous plaît."
+    },
+    {
+     "id": "m7-brevo-5c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Trois réglages, trois décisions",
+     "texte": [
+      "Le premier test, « moment » contre « offre », n’a pas permis de conclure. Vous avez proposé d’en refaire un au prochain envoi : nous y sommes. Nuit calme est de nouveau en stock, et Claire hésite entre deux objets. L’outil tire les groupes au sort à votre place. ==Il vous laisse trois décisions.==",
+      "## 1. La taille des groupes",
+      "On peut tester sur une partie de la liste, puis envoyer la gagnante aux autres.",
+      "- **Grande liste** : 2 000 contacts, test sur 40 %. A et B partent chacun à 400 personnes, la meilleure aux 1 200 restantes.\n- **Petite liste** : 600 contacts. Avec 20 % par version, on aurait 120 personnes : trop peu. On teste donc sur tout le monde, et on apprend pour la fois suivante.",
+      "## 2. Le critère",
+      "Ouvertures ou clics ? Vous connaissez les défauts de l’ouverture. Le clic est plus rare, mais plus solide.",
+      "## 3. La durée",
+      "Beaucoup de clients lisent le soir ou le lendemain. Une heure de test ne mesure que les plus rapides.",
+      "## « Gagnante » ne veut pas dire « prouvée »",
+      "À la fin, l’outil désigne toujours une gagnante, même pour un clic d’écart. C’est une règle d’envoi, pas une conclusion. Vous gardez votre repère : l’écart dépasse-t-il le bruit ?",
+      "> L’outil : « Version gagnante : B. »\n> Vous : « B a été envoyée au reste de la liste. L’écart est trop petit pour en faire une règle. »"
+     ]
+    },
+    {
+     "id": "m7-brevo-5d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Test propre ou faussé ?",
+     "consigne": "Vos collègues proposent des tests. Lesquels peuvent répondre à leur question ?",
+     "cats": [
+      "Propre",
+      "Faussé"
+     ],
+     "items": [
+      {
+       "t": "Deux objets, le même texte d’aperçu, le même jour",
+       "c": 0,
+       "e": "Une seule chose change : l’écart, s’il est grand, vient de l’objet."
+      },
+      {
+       "t": "Un nouvel objet et une nouvelle photo dans la version B",
+       "c": 1,
+       "e": "Deux changements : on ne saura pas lequel a joué."
+      },
+      {
+       "t": "La version A mardi matin, la version B dimanche soir",
+       "c": 1,
+       "e": "Le moment change aussi. On testerait le jour autant que le message."
+      },
+      {
+       "t": "Deux boutons différents, groupes tirés au sort, jugés sur les clics",
+       "c": 0,
+       "e": "Le critère correspond à ce que l’on modifie."
+      },
+      {
+       "t": "La version A pour les meilleurs clients, B pour les autres",
+       "c": 1,
+       "e": "Les groupes ne se ressemblent pas : les meilleurs clients cliquent déjà davantage."
+      },
+      {
+       "t": "On arrête dès que B passe devant",
+       "c": 1,
+       "e": "On choisirait un instant favorable. La durée se fixe avant."
+      }
+     ]
+    },
+    {
+     "id": "m7-brevo-5e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "brevo",
+     "tuto": "brevo-ab",
+     "titre": "Deux objets, une question",
+     "consigne": "La campagne s’adresse aux anciens acheteurs de Nuit calme, soit 600 personnes. Une seule question : quel objet obtient le plus de clics ? Tout le reste doit donc être identique. Le défi porte sur une liste plus grande : la bonne répartition ne sera plus la même."
+    },
+    {
+     "id": "m7-brevo-5f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Régler, puis se méfier",
+     "q": [
+      {
+       "q": "Liste de 2 000 contacts, test sur 40 %. Combien de personnes reçoivent la version A pendant le test ?",
+       "o": [
+        "400",
+        "800",
+        "1 000"
+       ],
+       "e": "40 % de 2 000 = 800 personnes, partagées en deux groupes de 400. Les 1 200 autres attendent la gagnante."
+      },
+      {
+       "q": "Pourquoi tester sur toute la liste quand elle ne compte que 600 contacts ?",
+       "o": [
+        "Pour que chaque groupe soit assez grand",
+        "Pour que tous les clients reçoivent la gagnante",
+        "Pour raccourcir la durée du test"
+       ],
+       "e": "De petits groupes ne montrent que d’énormes écarts. On renonce à envoyer la gagnante, on gagne une information un peu plus solide."
+      },
+      {
+       "q": "Le test doit durer deux jours. Après trois heures, B mène de quatre clics. Que faites-vous ?",
+       "o": [
+        "J’attends la fin prévue",
+        "J’arrête et j’envoie B, pour gagner du temps",
+        "Je prolonge à une semaine, l’écart grandira"
+       ],
+       "e": "Les premiers lecteurs ne ressemblent pas forcément aux autres. S’arrêter quand le résultat plaît, c’est choisir le résultat."
+      },
+      {
+       "q": "L’outil affiche « gagnante : B », avec 15 clics contre 14. Que notez-vous dans le bilan ?",
+       "o": [
+        "15 clics contre 14, on ne peut pas conclure",
+        "B est meilleure, l’outil l’a confirmé",
+        "A et B sont exactement aussi bonnes l’une que l’autre"
+       ],
+       "e": "Un clic peut venir du hasard. Noter le nombre évite de tromper le lecteur avec un pourcentage."
+      }
+     ]
+    },
+    {
+     "id": "m7-brevo-5g",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Taille, critère, durée : trois décisions prises avant l’envoi.",
+      "Petite liste : on teste sur tout le monde.",
+      "L’outil désigne une gagnante, il ne prouve rien."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m7s19",
-   "jour": "Jeudi",
    "titre": "Le bilan que l’on relira",
    "couleur": "vert",
    "gommette": "theiere",
@@ -4708,7 +6470,6 @@
   },
   {
    "id": "m7s20",
-   "jour": "Vendredi",
    "titre": "Du brief au bilan, seule",
    "couleur": "orange",
    "gommette": "maison",
@@ -4724,7 +6485,7 @@
      "id": "m7s20b",
      "phase": "rappel",
      "type": "melange",
-     "titre": "Quatre semaines dans le désordre",
+     "titre": "Tout le module, dans le désordre",
      "n": 8
     },
     {
@@ -4914,7 +6675,9 @@
        "v": "Non"
       }
      ],
-     "e": "Quatre clients. C-405 a cliqué puis s’est opposé aux e-mails : on respecte son choix, même pour une question aimable. « Non mesuré » n’est pas « non » : on n’en déduit rien."
+     "e": "Quatre clients. C-405 a cliqué puis s’est opposé aux e-mails : on respecte son choix, même pour une question aimable. « Non mesuré » n’est pas « non » : on n’en déduit rien.",
+     "outil": "hubspot",
+     "contexte": "La campagne est terminée et Claire veut comprendre, pas vendre. Elle écrira elle-même à quelques clients : la liste doit être courte et irréprochable. C’est votre dernière liste du module, vous la construisez sans aide. Méfiez-vous d’une information absente : elle ne veut pas dire « non »."
     },
     {
      "id": "m7s20d",
@@ -5429,6 +7192,226 @@
    "s": "m7s20",
    "q": "En entretien, on vous demande si vous maîtrisez HubSpot. Que répondre après un seul essai ?",
    "a": "La vérité : ce que vous avez essayé, et que ce n’était pas en entreprise."
+  },
+  {
+   "id": "m7hub1a",
+   "s": "m7-hubspot-1",
+   "t": "une propriété",
+   "def": "Dans HubSpot, une case de la fiche, qui contient une seule information.",
+   "ex": "La langue de contact est une propriété, pas une note."
+  },
+  {
+   "id": "m7hub1b",
+   "s": "m7-hubspot-1",
+   "q": "Un client va rappeler. Que lisez-vous en premier sur sa fiche ?",
+   "a": "La dernière note de l’historique."
+  },
+  {
+   "id": "m7hub1c",
+   "s": "m7-hubspot-1",
+   "q": "Contact ou entreprise : quelle différence dans un CRM ?",
+   "a": "Le contact est une personne ; l’entreprise est l’endroit où elle travaille. Les deux fiches sont reliées."
+  },
+  {
+   "id": "m7hub2a",
+   "s": "m7-hubspot-2",
+   "q": "Que faites-vous toujours avant de créer un contact ?",
+   "a": "Je le cherche, par son nom puis par son e-mail."
+  },
+  {
+   "id": "m7hub2b",
+   "s": "m7-hubspot-2",
+   "t": "un lead",
+   "def": "Une personne qui montre un intérêt réel, mais qui n’a encore rien commandé.",
+   "ex": "Nadia Ferrand demande un tarif : c’est un lead."
+  },
+  {
+   "id": "m7hub2c",
+   "s": "m7-hubspot-2",
+   "q": "Vous ne connaissez pas le téléphone d’un contact. Que mettez-vous dans la case ?",
+   "a": "Rien. Une case vide se voit, une information inventée trompe tout le monde."
+  },
+  {
+   "id": "m7hub5a",
+   "s": "m7-hubspot-5",
+   "t": "consigner un appel",
+   "def": "Enregistrer dans le CRM un échange téléphonique qui a déjà eu lieu.",
+   "ex": "Je consigne l’échange avec Mme Lutz avant de passer au dossier suivant."
+  },
+  {
+   "id": "m7hub5b",
+   "s": "m7-hubspot-5",
+   "q": "Activité ou tâche : laquelle regarde l’avenir ?",
+   "a": "La tâche : quoi faire, pour qui, avant quand."
+  },
+  {
+   "id": "m7hub4a",
+   "s": "m7-hubspot-4",
+   "q": "Que garde une vue enregistrée ?",
+   "a": "Les filtres, les colonnes et le tri."
+  },
+  {
+   "id": "m7hub6a",
+   "s": "m7-hubspot-6",
+   "q": "Dans un segment, que fait un filtre ajouté au même groupe ? Et un nouveau groupe ?",
+   "a": "Le filtre ajouté réduit la liste (ET). Le nouveau groupe l’élargit (OU)."
+  },
+  {
+   "id": "m7hub6b",
+   "s": "m7-hubspot-6",
+   "t": "un segment actif",
+   "def": "Une liste qui se met à jour toute seule quand les fiches changent.",
+   "ex": "Le client a commandé : il est sorti du segment actif « À relancer »."
+  },
+  {
+   "id": "m7hub6c",
+   "s": "m7-hubspot-6",
+   "q": "Quand préférer un segment statique ?",
+   "a": "Pour garder une photo : les invités d’un événement, les visiteurs d’un salon."
+  },
+  {
+   "id": "m7hub7a",
+   "s": "m7-hubspot-7",
+   "t": "un pipeline",
+   "def": "Le tableau des ventes en cours, rangées par phase.",
+   "ex": "Lundi, nous passons en revue le pipeline avec Claire."
+  },
+  {
+   "id": "m7hub7b",
+   "s": "m7-hubspot-7",
+   "q": "Un devis de 500 € a 60 % de chances d’être signé. Quel est son montant pondéré ?",
+   "a": "300 € (500 × 0,6)."
+  },
+  {
+   "id": "m7hub7c",
+   "s": "m7-hubspot-7",
+   "q": "Que faut-il noter quand on ferme une vente perdue ?",
+   "a": "La raison de l’échec."
+  },
+  {
+   "id": "m7hub3a",
+   "s": "m7-hubspot-3",
+   "q": "Quelles vérifications avant de fusionner deux fiches du même nom ?",
+   "a": "Comparer la ville, le téléphone et l’historique. Dans le doute, on demande."
+  },
+  {
+   "id": "m7hub3b",
+   "s": "m7-hubspot-3",
+   "t": "une modification en masse",
+   "def": "Le même changement appliqué à plusieurs fiches en une seule fois.",
+   "ex": "J’ai remplacé « FR » par « France » sur trois fiches d’un coup."
+  },
+  {
+   "id": "m7hub3c",
+   "s": "m7-hubspot-3",
+   "q": "Pourquoi relire l’aperçu avant une fusion ?",
+   "a": "Parce qu’une fusion ne s’annule pas."
+  },
+  {
+   "id": "m7hub4b",
+   "s": "m7-hubspot-4",
+   "q": "« Les hôtels et les salons de thé » : dans un filtre, faut-il ET ou OU ?",
+   "a": "OU : un client est soit un hôtel, soit un salon de thé."
+  },
+  {
+   "id": "m7hub4c",
+   "s": "m7-hubspot-4",
+   "q": "Pourquoi copier une vue commune avant de la modifier ?",
+   "a": "Toute l’équipe la voit : vos filtres cacheraient des clients à tout le monde."
+  },
+  {
+   "id": "brevo-c01",
+   "s": "m7-brevo-1",
+   "q": "Dans un outil d’emailing, quelle différence entre une liste et un segment ?",
+   "a": "La liste est remplie à la main ou par import ; le segment suit une règle et se met à jour seul."
+  },
+  {
+   "id": "brevo-c02",
+   "s": "m7-brevo-1",
+   "t": "un attribut",
+   "def": "Une information enregistrée sur la fiche d’un contact, comme la ville ou le prénom.",
+   "ex": "Nous avons ajouté VILLE pour inviter seulement les Strasbourgeois."
+  },
+  {
+   "id": "brevo-c03",
+   "s": "m7-brevo-1",
+   "q": "Un fichier importé contient une personne désinscrite. Que devient son statut ?",
+   "a": "Il ne change pas : elle reste désinscrite tant qu’elle ne se réinscrit pas elle-même."
+  },
+  {
+   "id": "brevo-c04",
+   "s": "m7-brevo-2",
+   "q": "Quelles sont les quatre parties à remplir avant d’envoyer une campagne ?",
+   "a": "Expéditeur, destinataires, objet (avec texte d’aperçu), design."
+  },
+  {
+   "id": "brevo-c05",
+   "s": "m7-brevo-2",
+   "q": "Un client figure dans deux listes et l’une ne doit rien recevoir. Que règle-t-on ?",
+   "a": "L’exclusion : « Ne pas envoyer à » la seconde liste."
+  },
+  {
+   "id": "brevo-c06",
+   "s": "m7-brevo-2",
+   "t": "programmer un envoi",
+   "def": "Fixer la date et l’heure de départ au lieu de l’expédier tout de suite.",
+   "ex": "La campagne est programmée pour mardi à 10 h ; on peut encore l’annuler."
+  },
+  {
+   "id": "brevo-c07",
+   "s": "m7-brevo-3",
+   "t": "le texte alternatif",
+   "def": "La courte description affichée quand l’image ne se charge pas, et lue à voix haute aux personnes aveugles.",
+   "ex": "J’ai écrit « Un verre d’infusion glacée » pour la photo."
+  },
+  {
+   "id": "brevo-c08",
+   "s": "m7-brevo-3",
+   "q": "« Bonjour , il fait chaud ? » : quel réglage a-t-on oublié ?",
+   "a": "La valeur par défaut de la variable PRENOM, pour les fiches sans prénom."
+  },
+  {
+   "id": "brevo-c09",
+   "s": "m7-brevo-3",
+   "q": "Quels sont les trois éléments d’un bon pied de page ?",
+   "a": "Qui écrit, pourquoi la personne reçoit ce message, et le lien de désinscription."
+  },
+  {
+   "id": "brevo-c10",
+   "s": "m7-brevo-4",
+   "q": "Dans quel ordre lire un rapport de campagne ?",
+   "a": "Délivrabilité, clics, désinscriptions et plaintes, puis ouvertures, avec prudence."
+  },
+  {
+   "id": "brevo-c11",
+   "s": "m7-brevo-4",
+   "t": "la carte des clics",
+   "def": "L’e-mail affiché avec, sur chaque élément, la part des personnes qui l’ont touché.",
+   "ex": "On y voit que le bouton attire plus que la photo."
+  },
+  {
+   "id": "brevo-c12",
+   "s": "m7-brevo-4",
+   "q": "164 ouvertures, 590 délivrés, dont 400 mesurés. Quel taux écrire dans le bilan ?",
+   "a": "41 % des 400 messages mesurés, en le précisant. L’outil, lui, affiche 27,8 % des délivrés."
+  },
+  {
+   "id": "brevo-c13",
+   "s": "m7-brevo-5",
+   "q": "Test A/B sur 40 % d’une liste de 2 000 contacts : qui reçoit quoi ?",
+   "a": "400 reçoivent A, 400 reçoivent B, puis 1 200 reçoivent la version gagnante."
+  },
+  {
+   "id": "brevo-c14",
+   "s": "m7-brevo-5",
+   "q": "Pourquoi ne pas tester pendant une heure seulement ?",
+   "a": "On ne mesurerait que les lecteurs les plus rapides, pas ceux du soir ou du lendemain."
+  },
+  {
+   "id": "brevo-c15",
+   "s": "m7-brevo-5",
+   "q": "L’outil annonce une version gagnante. Est-ce une preuve ?",
+   "a": "Non : il désigne toujours la première, même pour un clic d’écart. On compare l’écart au bruit."
   }
  ],
  "examen": [
