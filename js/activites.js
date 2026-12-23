@@ -260,7 +260,7 @@ export const A = {
 
   tutrice(el, e, ctx) {
     const t = S.travaux[e.travail];
-    if (!t) { el.innerHTML = '<p>Le travail à corriger n’existe pas encore. Revenez à l’étape précédente pour l’écrire.</p>'; return ctx.ok(); }
+    if (!t) { el.innerHTML = '<p>Le travail à corriger n’existe pas encore. Écrivez-le d’abord dans l’étape de rédaction, puis revenez ici.</p>'; return ctx.ok(); }
     el.innerHTML = `${e.premiere ? `<div class="lecture-page">${md(['La plateforme n’est pas reliée à une IA. ==C’est vous qui faites passer les messages== : vous copiez, vous collez, vous rapportez la réponse.', '> L’IA peut se tromper. Si une correction vous semble étrange, demandez-lui la règle ou un exemple. Et ne lui donnez jamais de vraies données de clients : ici, tout est fictif.'])}</div>` : ''}<div class="ia"></div><div class="v2"></div>`;
     const ecrireV2 = () => {
       if (e.travail === 'cv') { $('.v2', el).innerHTML = '<h3>Votre version 2</h3><p>Appliquez les corrections directement dans votre CV.</p>'; const z = document.createElement('div'); $('.v2', el).append(z); editerCV(z, () => { S.travaux.cv.v2 = texteCV(); garder(); ctx.ok(); }); ctx.ok(); return; }

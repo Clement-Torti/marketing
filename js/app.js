@@ -66,18 +66,23 @@ function etape(id) { for (const { s, m } of seances()) { const e = s.etapes.find
 function seance(id) {
   const x = seances().find(x => x.s.id === id); if (!x) return introuvable();
   const { s, m } = x; let n = Math.min(S.pos[id] || 0, s.etapes.length - 1);
+  const faites = new Set([...s.etapes.keys()].filter(k => k < n || S.fait[id]));
   const aller = k => {
     nettoyer(); n = k; S.pos[id] = k; garder();
     const e = s.etapes[n], ordre = PHASES.map(p => p[0]), ici = ordre.indexOf(e.phase);
-    page.innerHTML = `<div class="seance ${s.couleur}"><div class="phases">${PHASES.map((p, i) => `<div style="flex:${p[2] + 5}" class="${p[0] === e.phase ? 'ici' : s.etapes.findLastIndex(z => z.phase === p[0]) < n ? 'ok' : ''}" ${i === ici ? 'aria-current="step"' : ''}><b>${p[1]}</b><span>${p[2]} min</span></div>`).join('')}</div>
+    page.innerHTML = `<div class="seance ${s.couleur}"><nav class="phases" aria-label="Étapes de la séance">${PHASES.map((p, i) => {
+      const l = s.etapes.map((z, k) => ({ z, k })).filter(x => x.z.phase === p[0]); if (!l.length) return '';
+      return `<div style="flex:${p[2] + 5}" class="${i === ici ? 'ici' : ''}"><div class="pas">${l.map(({ z, k }) => `<button type="button" data-k="${k}" class="${k === n ? 'ici' : faites.has(k) ? 'ok' : ''}" title="${esc(z.titre)}" aria-label="Étape ${k + 1} : ${esc(z.titre)}" ${k === n ? 'aria-current="step"' : ''}></button>`).join('')}</div><button type="button" class="nom" data-k="${l[0].k}"><b>${p[1]}</b><span>${p[2]} min</span></button></div>`;
+    }).join('')}</nav>
       <p class="petit fil">${esc(s.titre)}, étape ${n + 1} sur ${s.etapes.length}</p><div class="titre"><h1 tabindex="-1">${esc(e.titre)}</h1>${dessin({ rappel: 'fleur', lecon: 'crayon', mission: s.gommette, tutrice: 'bulle', bilan: 'soleil' }[e.phase])}</div><div class="act"></div>
       <div class="pied"><button class="btn clair prec" ${n ? '' : 'hidden'}>Étape précédente</button><span class="petit pourquoi" role="status"></span><button class="btn clair tard" hidden>Garder pour demain</button><button class="btn grand suiv" disabled>Continuer</button></div></div>`;
     const suiv = $('.suiv', page), pq = $('.pourquoi', page);
     $('.prec', page).onclick = () => aller(n - 1);
     suiv.onclick = () => aller(n + 1);
+    $$('.phases [data-k]', page).forEach(b => b.onclick = () => aller(+b.dataset.k));
     monter($('.act', page), e, {
       module: m, seance: s, carte,
-      ok: focus => { suiv.disabled = false; pq.textContent = ''; if (focus) suiv.focus({ preventScroll: true }); },
+      ok: focus => { faites.add(n); suiv.disabled = false; pq.textContent = ''; if (focus) suiv.focus({ preventScroll: true }); },
       attendre: t => { suiv.disabled = true; pq.textContent = t; },
       plusTard: f => { const b = $('.tard', page); b.hidden = !f; b.onclick = () => { f(); aller(n + 1); }; },
       finir: () => { $('.prec', page).hidden = true; suiv.outerHTML = '<a class="btn grand" href="#/">Terminer</a>'; }
