@@ -3992,6 +3992,608 @@
    ]
   },
   {
+   "id": "m8-powerbi-1",
+   "titre": "Trente chiffres, aucune réponse",
+   "couleur": "bleu",
+   "gommette": "cible",
+   "resume": "Choisir quelques indicateurs utiles et lire un premier rapport dans Power BI.",
+   "etapes": [
+    {
+     "id": "m8-powerbi-1a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m8-powerbi-1b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "Un chiffre qui sert à décider",
+     "consigne": "Sans regarder vos notes : qu’est-ce qu’un indicateur de vanité ? Donnez un exemple, puis un indicateur qui aiderait vraiment Claire à choisir ses prochains contenus.",
+     "reponse": "Un indicateur de vanité est un chiffre flatteur qui ne change aucune décision. Les 10 400 vues du reel de l’atelier en sont un exemple si l’on cherche des ventes. Pour choisir ses contenus, Claire a plutôt besoin des commandes passées après un clic, ou des commandes par heure de travail."
+    },
+    {
+     "id": "m8-powerbi-1c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "La première page de Claire",
+     "texte": [
+      "Chaque début de mois, Claire réunit l’équipe pendant quinze minutes. Jusqu’ici, elle projetait un fichier Excel de trente colonnes. Karim cherchait ses clients, Inès cherchait ses boîtes, et la réunion finissait avant la première décision.",
+      "Elle veut le remplacer par un **tableau de bord** : une page que l’on consulte régulièrement pour savoir si tout va bien, et où regarder si quelque chose change.",
+      "## Quatre ou cinq indicateurs, pas trente",
+      "Un indicateur gagne sa place sur la première page s’il passe trois questions :",
+      "- **Quelle question pose-t-il ?** « Vendons-nous plus que le mois dernier ? »\n- **Que ferions-nous s’il baissait ?** Sans réponse, il part ailleurs.\n- **Avec quoi le comparer ?** Le mois d’avant, l’an dernier, un objectif.",
+      "Les autres chiffres ne sont pas supprimés. On les range dans une page de détail, pour les jours où l’on cherche une cause.",
+      "## Se lire de haut en bas",
+      "En haut, les chiffres clés. Au milieu, leur évolution. En bas, ce qui les explique : par canal, par produit. ==Un bon tableau de bord répond à la première question et donne envie de poser la deuxième.==",
+      "> « Voici nos trente indicateurs, tout est vert ou presque. »\n> « 210 commandes en mai, contre 176 en avril. Le détail par canal est juste en dessous. »"
+     ]
+    },
+    {
+     "id": "m8-powerbi-1d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Que met-on sur la première page ?",
+     "consigne": "La page de Claire suit la boutique en ligne, une fois par mois. Où rangez-vous chaque chiffre ?",
+     "cats": [
+      "Première page",
+      "Page de détail",
+      "À laisser de côté"
+     ],
+     "items": [
+      {
+       "t": "Nombre de commandes du mois",
+       "c": 0,
+       "e": "C’est la question d’ouverture de la réunion, et on la compare facilement au mois précédent."
+      },
+      {
+       "t": "Taux de conversion du site",
+       "c": 0,
+       "e": "S’il baisse, on agit : page produit, livraison, paiement. Il relie les visites aux commandes."
+      },
+      {
+       "t": "Panier moyen",
+       "c": 0,
+       "e": "Avec les commandes, il explique le chiffre d’affaires : plus de commandes, ou des commandes plus grosses ?"
+      },
+      {
+       "t": "Commandes par produit et par canal",
+       "c": 1,
+       "e": "Très utile quand un chiffre bouge. Tous les mois en réunion, c’est trop."
+      },
+      {
+       "t": "Liste des 210 commandes de mai",
+       "c": 1,
+       "e": "On l’ouvre pour vérifier un cas précis. Elle ne se lit pas en quinze minutes."
+      },
+      {
+       "t": "Total des visites depuis la création du site",
+       "c": 2,
+       "e": "Un cumul monte toujours, même quand tout va mal. Il ne déclenche aucune décision."
+      },
+      {
+       "t": "Couleur de bouton préférée de Karim",
+       "c": 2,
+       "e": "Un avis ne se suit pas dans un tableau de bord. Si la question compte, on fait un test."
+      }
+     ]
+    },
+    {
+     "id": "m8-powerbi-1e",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Power BI, et pourquoi dans le navigateur",
+     "texte": [
+      "Claire a choisi **Power BI**, l’outil de Microsoft pour transformer des données en pages interactives. On le rencontre souvent dans les entreprises qui utilisent déjà Excel et Teams. D’autres choisissent Tableau ou Qlik : les gestes se ressemblent.",
+      "## Deux versions",
+      "- **Power BI Desktop** : un logiciel à installer, pour préparer les données et créer des rapports complexes. Il n’existe que ==pour Windows==.\n- **Le service Power BI** : la version web, dans un navigateur. On y lit, on y explore et on y modifie les rapports, ==sur Mac comme sur PC==.",
+      "Vous apprendrez la version web. C’est aussi celle qu’ouvrent la plupart des collègues qui consultent un rapport sans le construire.",
+      "## Les mots de l’écran",
+      "- **Espace de travail** : le dossier partagé d’une équipe.\n- **Rapport** : un ensemble de pages.\n- **Visuel** : un graphique, un tableau ou une carte.\n- **Carte** : un seul chiffre, affiché en grand.\n- **Modèle sémantique** : les données derrière le rapport. Vous les utilisez, vous ne les corrigez pas ici.",
+      "Un piège de vocabulaire : dans Power BI, un « tableau de bord » est une page spéciale, où l’on épingle des visuels venus de plusieurs rapports. Au bureau, on emploie souvent ce mot pour n’importe quelle page de suivi, et nous ferons pareil.",
+      "> « Tu peux ouvrir le tableau de bord ? »\n> En pratique : ouvrir le rapport « Ventes Brumelle », à la page « Vue d’ensemble »."
+     ]
+    },
+    {
+     "id": "m8-powerbi-1f",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "powerbi",
+     "tuto": "powerbi-lire",
+     "titre": "Ouvrir le rapport de l’équipe",
+     "consigne": "Claire vous a donné accès au rapport « Ventes Brumelle ». Avant la réunion, elle veut que vous sachiez vous y déplacer sans aide : ouvrir, lire, changer de page, agrandir un tableau. En mode Lecture, vous ne pouvez rien casser."
+    },
+    {
+     "id": "m8-powerbi-1g",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Ce que la page dit, et ce qu’elle ne dit pas",
+     "document": {
+      "de": "Rapport Ventes Brumelle",
+      "objet": "De janvier à mai, boutique en ligne",
+      "texte": "**Vue d’ensemble** : 19 242 € de chiffre d’affaires, 1 001 commandes, panier moyen de 19,22 €, taux de conversion de 2,33 %.\n\n**Commandes par mois** : janvier 230, février 198, mars 187, avril 176, mai 210.\n\n**Par canal** : moteur de recherche 391 commandes pour 18 150 visites (2,15 %) ; e-mail 271 pour 5 350 (5,07 %) ; accès direct 207 pour 8 500 (2,44 %) ; réseaux sociaux 132 pour 10 900 (1,21 %)."
+     },
+     "q": [
+      {
+       "q": "D’après ce rapport, quel canal transforme le mieux ses visites en commandes ?",
+       "o": [
+        "L’e-mail, avec 5,07 %",
+        "Le moteur de recherche, avec 391 commandes",
+        "L’accès direct, car ces clients nous connaissent"
+       ],
+       "e": "« Transformer » renvoie au taux de conversion. Le moteur de recherche apporte plus de commandes parce qu’il amène trois fois plus de visites."
+      },
+      {
+       "q": "Comment présentez-vous mai en réunion ?",
+       "o": [
+        "Mieux qu’avril, mais encore sous janvier",
+        "Le meilleur mois depuis le début de l’année",
+        "Un mois moyen, proche des quatre autres"
+       ],
+       "e": "210 commandes : 34 de plus qu’en avril, 20 de moins qu’en janvier. Une seule comparaison raconterait une histoire incomplète."
+      },
+      {
+       "q": "Karim conclut : « Les réseaux sociaux ne servent à rien. » Que manque-t-il à son raisonnement ?",
+       "o": [
+        "Le rôle que l’on a donné à ce canal",
+        "Le nombre exact d’abonnés du compte",
+        "Le prix moyen des boîtes vendues"
+       ],
+       "e": "Ce canal peut servir à faire connaître la marque. On le juge sur ce rôle, comme on l’a vu avec le reel de l’atelier."
+      },
+      {
+       "q": "La date de mise à jour du rapport est le 1er juin et nous sommes le 12. Que faites-vous avant de citer un chiffre ?",
+       "o": [
+        "Je précise qu’il s’arrête au 31 mai",
+        "J’ajoute une estimation pour juin",
+        "Je cite le chiffre sans commentaire"
+       ],
+       "e": "Le chiffre reste juste pour sa période. C’est la période qu’il faut annoncer."
+      }
+     ]
+    },
+    {
+     "id": "m8-powerbi-1h",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Un indicateur mérite la première page s’il aide à décider.",
+      "On lit de haut en bas : chiffre clé, évolution, explication.",
+      "Sur Mac, Power BI s’utilise dans le navigateur.",
+      "Avant de citer un chiffre : sa période et sa date de mise à jour."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m8-powerbi-2",
+   "titre": "D’où vient la hausse ?",
+   "couleur": "vert",
+   "gommette": "feuille",
+   "resume": "Explorer un rapport pour répondre à une question précise, sans dire plus que les données.",
+   "etapes": [
+    {
+     "id": "m8-powerbi-2a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m8-powerbi-2b",
+     "phase": "rappel",
+     "type": "quiz",
+     "titre": "Avant d’ouvrir le rapport",
+     "q": [
+      {
+       "q": "Dans Power BI, comment appelle-t-on un visuel qui affiche un seul chiffre en grand ?",
+       "o": [
+        "Une carte",
+        "Un segment",
+        "Une jauge"
+       ],
+       "e": "La carte donne le chiffre clé. Le segment, lui, sert à filtrer la page."
+      },
+      {
+       "q": "Un collègue sur Mac veut consulter un rapport Power BI. Que lui conseillez-vous ?",
+       "o": [
+        "D’ouvrir la version web",
+        "D’installer Power BI Desktop",
+        "D’attendre un PC Windows"
+       ],
+       "e": "Power BI Desktop existe seulement pour Windows. Le service web suffit pour lire, explorer et modifier un rapport."
+      },
+      {
+       "q": "Une part passe de 24,6 % à 33,3 %. Comment décrivez-vous l’écart ?",
+       "o": [
+        "Elle gagne 8,7 points",
+        "Elle augmente de 8,7 %",
+        "Elle atteint 8,7 points"
+       ],
+       "e": "La différence entre deux pourcentages se dit en points."
+      }
+     ]
+    },
+    {
+     "id": "m8-powerbi-2c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une question, puis un filtre à la fois",
+     "texte": [
+      "Vous vous souvenez de la phrase inventée par l’IA : « grâce à la campagne Instagram » ? À l’époque, le tableau ne donnait pas l’origine des commandes. Depuis, Claire a fait ajouter le **canal** de chaque commande dans le rapport. On peut enfin vérifier.",
+      "## La méthode",
+      "- **Écrire la question.** « Quel canal explique la hausse entre mars et mai ? »\n- **Changer une seule chose à la fois.** Mars, puis mai, avec le même visuel.\n- **Noter les deux valeurs.** L’écran oublie, votre feuille non.\n- **Descendre d’un niveau.** Dans ce canal, quel produit ?\n- **Remettre à zéro.** Le filtre oublié est un grand classique.",
+      "## Trois façons de filtrer",
+      "- **Cliquer sur une barre** : les autres visuels réagissent.\n- **Le segment** : des cases posées sur la page, pour les choix fréquents.\n- **Le volet Filtres** : à droite, pour le reste.",
+      "Ces filtres ==s’additionnent==. Mai, plus e-mail, plus verveine-menthe : le chiffre devient petit, donc fragile.",
+      "## Où n’est pas pourquoi",
+      "Le rapport peut montrer que la hausse se trouve dans l’e-mail. Il ne dit pas si elle vient du message, de la chaleur ou d’une promotion. Ce « canal » est celui du dernier clic : la cliente a peut-être découvert la marque ailleurs.",
+      "> « L’e-mail a fait monter les ventes. »\n> « La hausse se trouve surtout dans les commandes venues de l’e-mail. La cause reste à vérifier. »"
+     ]
+    },
+    {
+     "id": "m8-powerbi-2d",
+     "phase": "lecon",
+     "type": "ordre",
+     "titre": "Dans quel ordre chercher ?",
+     "consigne": "Claire demande pourquoi les commandes de Nuit calme baissent depuis janvier. Remettez votre recherche dans l’ordre.",
+     "items": [
+      "Écrire la question avec le produit et la période",
+      "Vérifier la baisse mois par mois, tous canaux réunis",
+      "Comparer les canaux pour trouver où elle se concentre",
+      "Noter les valeurs, puis enlever tous les filtres",
+      "Répondre à Claire avec les chiffres et une limite"
+     ],
+     "e": "On vérifie d’abord que le phénomène existe, on cherche ensuite où il se trouve. Les filtres s’enlèvent avant de répondre, pour que Claire ouvre un rapport propre."
+    },
+    {
+     "id": "m8-powerbi-2e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "powerbi",
+     "tuto": "powerbi-explorer",
+     "titre": "Interroger les visuels",
+     "consigne": "Claire prépare une réunion sur l’e-mail et vous pose une première question facile. Vous allez y répondre avec trois moyens différents : un clic sur une barre, un segment, puis le volet Filtres. Si vous manquez de temps, gardez le défi final pour plus tard."
+    },
+    {
+     "id": "m8-powerbi-2f",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "powerbi",
+     "mission": "powerbi-question",
+     "titre": "La question de Claire",
+     "consigne": "Cette fois, personne ne vous indique où cliquer. Claire veut savoir où se trouve la hausse entre mars et mai avant de décider du budget de juin. Notez vos valeurs sur une feuille : il faut comparer deux mois, puis descendre jusqu’au produit."
+    },
+    {
+     "id": "m8-powerbi-2g",
+     "phase": "mission",
+     "type": "oral",
+     "titre": "Répondre à Claire en 45 secondes",
+     "consigne": "Claire passe devant votre bureau : « Alors, cette hausse, c’est Instagram ? » Répondez à l’oral, sans lire : la réponse d’abord, deux chiffres, ce que vous ne savez pas, puis une proposition.",
+     "modele": "Non, pas d’après le rapport. Entre mars et mai, nous gagnons 23 commandes. Celles qui viennent de l’e-mail passent de 46 à 70, soit 24 de plus, surtout sur la verveine-menthe. Les réseaux sociaux, eux, reculent un peu, de 27 à 22. Attention, le rapport retient seulement le dernier clic : une cliente a pu nous découvrir sur Instagram, puis commander depuis un e-mail. Avant de changer le budget, je te propose de regarder juin et de comparer avec les dates de nos envois. Je peux te préparer cela pour le début du mois.",
+     "grille": [
+      "La réponse arrive dans la première phrase",
+      "Deux chiffres exacts, avec leur période",
+      "Une limite expliquée simplement",
+      "Une proposition concrète"
+     ]
+    },
+    {
+     "id": "m8-powerbi-2h",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Jusqu’où peut-on conclure ?",
+     "q": [
+      {
+       "q": "Dans le rapport, l’e-mail gagne 24 commandes entre mars et mai, alors que le total en gagne 23. Est-ce une erreur ?",
+       "o": [
+        "Non, d’autres canaux ont un peu baissé",
+        "Oui, un canal ne peut pas dépasser le total",
+        "Oui, une commande a été comptée deux fois"
+       ],
+       "e": "E-mail + 24, moteur de recherche + 5, réseaux sociaux − 5, accès direct − 1 : le total fait bien + 23."
+      },
+      {
+       "q": "Un collègue filtre sur mai, e-mail et Nuit calme, puis trouve 16 commandes. Que lui rappelez-vous ?",
+       "o": [
+        "Sur 16 commandes, deux ou trois de plus changent la tendance",
+        "Il faut toujours enlever le filtre sur le mois pour avoir un taux",
+        "Un filtre sur trois champs donne un résultat faux dans Power BI"
+       ],
+       "e": "Chaque filtre réduit le nombre de lignes. Le chiffre reste exact, mais la conclusion devient fragile."
+      },
+      {
+       "q": "Vous ouvrez un rapport Power BI et la carte affiche 210 commandes au lieu de 1 001. Quel est votre premier réflexe ?",
+       "o": [
+        "Regarder quels filtres sont actifs",
+        "Demander si des données ont disparu",
+        "Actualiser la page du navigateur"
+       ],
+       "e": "Vos sélections sont gardées d’une visite à l’autre. 210, c’est exactement le mois de mai : un segment est sans doute resté coché."
+      },
+      {
+       "q": "Quelle phrase va le plus loin que ce que permet un rapport de ventes par canal ?",
+       "o": [
+        "« L’e-mail a convaincu nos clientes. »",
+        "« L’e-mail apporte un tiers des commandes. »",
+        "« L’e-mail progresse depuis mars. »"
+       ],
+       "e": "« Convaincu » affirme une cause. Les deux autres phrases décrivent ce que l’on voit : 70 commandes sur 210 en mai, et 46 en mars."
+      }
+     ]
+    },
+    {
+     "id": "m8-powerbi-2i",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Une question écrite, un seul changement à la fois, deux valeurs notées.",
+      "Barre, segment et volet Filtres s’additionnent.",
+      "Le rapport montre où se trouve la hausse, pas pourquoi.",
+      "On remet les filtres à zéro avant de partir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m8-powerbi-3",
+   "titre": "Vos premiers visuels",
+   "couleur": "orange",
+   "gommette": "barres",
+   "resume": "Choisir la bonne forme pour chaque question, puis construire deux visuels et vérifier leur résultat.",
+   "etapes": [
+    {
+     "id": "m8-powerbi-3a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m8-powerbi-3b",
+     "phase": "rappel",
+     "type": "melange",
+     "titre": "Quelques questions anciennes",
+     "n": 5
+    },
+    {
+     "id": "m8-powerbi-3c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "À chaque question, sa forme",
+     "texte": [
+      "Claire a apprécié votre réponse. Elle vous confiera la page de la prochaine réunion. Avant cela, vous apprenez à créer un visuel vous-même : aujourd’hui, vous passez en **mode Édition**, sur une page d’essai.",
+      "## La forme suit la question",
+      "- **Combien ?** Une carte.\n- **Comment cela évolue-t-il ?** Une courbe, avec les mois de gauche à droite.\n- **Qui est devant ?** Des barres, de la plus longue à la plus courte.\n- **Quelle est la valeur exacte de chaque ligne ?** Une table.\n- **Et si je ne regarde que… ?** Un segment.",
+      "## Le bon calcul",
+      "Power BI additionne par défaut. Cela convient pour un chiffre d’affaires, pas pour un panier moyen. Dans notre rapport, une ligne est une commande : la **moyenne** des montants donne donc le panier moyen. ==Comparez toujours votre premier résultat à un chiffre connu.==",
+      "> « Montre-moi les canaux » : des barres, du plus fort au plus faible.\n> « Montre-moi l’année » : une courbe, mois par mois."
+     ]
+    },
+    {
+     "id": "m8-powerbi-3d",
+     "phase": "lecon",
+     "type": "tri",
+     "titre": "Quelle forme pour quelle question ?",
+     "consigne": "Six demandes arrivent de l’équipe. Choisissez le visuel qui répond le plus vite.",
+     "cats": [
+      "Carte",
+      "Courbe",
+      "Barres",
+      "Table"
+     ],
+     "items": [
+      {
+       "t": "« Où en est le chiffre d’affaires, là, en un coup d’œil ? »",
+       "c": 0,
+       "e": "Un seul chiffre, donc une carte. Un graphique ferait chercher."
+      },
+      {
+       "t": "« Les commandes remontent-elles depuis le début de l’année ? »",
+       "c": 1,
+       "e": "Une évolution dans le temps se lit de gauche à droite."
+      },
+      {
+       "t": "« Quel canal nous apporte le plus de commandes ? »",
+       "c": 2,
+       "e": "Un classement : les longueurs se comparent très bien."
+      },
+      {
+       "t": "« J’appelle mes clients : il me faut le montant exact de chacun. »",
+       "c": 3,
+       "e": "Karim a besoin de noms et de valeurs précises, ligne par ligne."
+      },
+      {
+       "t": "« Des trois produits, lequel se vend le moins ? »",
+       "c": 2,
+       "e": "Encore une comparaison entre catégories, cette fois en partant du bas."
+      },
+      {
+       "t": "« Le taux de conversion a-t-il chuté un mois précis ? »",
+       "c": 1,
+       "e": "La courbe montre le moment où cela change."
+      }
+     ]
+    },
+    {
+     "id": "m8-powerbi-3e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "powerbi",
+     "tuto": "powerbi-creer",
+     "titre": "Vos deux premiers visuels",
+     "consigne": "Vous vous entraînez sur une page à part, sans toucher à celles de Claire. L’objectif : un graphique par canal et une carte du panier moyen. Vous connaissez déjà le bon résultat, 19,22 €, et vous pourrez donc vérifier votre travail."
+    },
+    {
+     "id": "m8-powerbi-3f",
+     "phase": "mission",
+     "type": "quiz",
+     "titre": "Avant de montrer votre écran",
+     "q": [
+      {
+       "q": "Votre carte « Panier moyen » affiche 19 242 €. Que s’est-il passé ?",
+       "o": [
+        "Elle additionne les montants",
+        "Elle compte les commandes",
+        "Elle garde un ancien filtre"
+       ],
+       "e": "Un panier de plusieurs milliers d’euros est impossible ici : c’est une somme. On choisit la moyenne, puis on compare avec 19,22 €."
+      },
+      {
+       "q": "Un graphique par canal montre une seule barre. Que vérifiez-vous d’abord ?",
+       "o": [
+        "Les filtres actifs",
+        "La couleur du graphique",
+        "La taille de la police"
+       ],
+       "e": "Un filtre, ou un clic sur un autre visuel, cache souvent les autres catégories. Les données sont toujours là."
+      },
+      {
+       "q": "Karim veut le montant exact de ses 22 clients. Que créez-vous ?",
+       "o": [
+        "Une table",
+        "Une courbe",
+        "Une carte"
+       ],
+       "e": "Il cherche des valeurs précises, ligne par ligne. Une courbe servirait à suivre une évolution."
+      },
+      {
+       "q": "Vous essayez une idée qui abîme la page de Claire. Quelle habitude évite ce problème ?",
+       "o": [
+        "Travailler sur une page d’essai",
+        "Travailler plus vite",
+        "Travailler en mode Lecture"
+       ],
+       "e": "Une page d’essai se supprime sans conséquence. En mode Lecture, on ne peut pas créer de visuel."
+      }
+     ]
+    },
+    {
+     "id": "m8-powerbi-3z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "La question choisit la forme : carte, courbe, barres, table ou segment.",
+      "Somme ou moyenne : on vérifie avec un chiffre connu.",
+      "On essaie sur une page à part, puis on construit la vraie."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m8-powerbi-4",
+   "titre": "Une page, puis trois phrases",
+   "couleur": "vert",
+   "gommette": "cible",
+   "resume": "Construire un petit tableau de bord et écrire le commentaire que Claire pourra lire en réunion.",
+   "etapes": [
+    {
+     "id": "m8-powerbi-4a",
+     "phase": "rappel",
+     "type": "cartes",
+     "titre": "Rappel du jour"
+    },
+    {
+     "id": "m8-powerbi-4b",
+     "phase": "rappel",
+     "type": "libre",
+     "titre": "De mémoire",
+     "consigne": "Vous préparez une page sur les ventes en ligne. Quel visuel pour le chiffre d’affaires total ? Pour les commandes mois par mois ? Pour comparer les canaux ? Et comment vérifiez-vous un premier résultat ?",
+     "reponse": "Une carte pour le total, une courbe pour les mois, des barres triées pour les canaux. Je compare le premier résultat à un chiffre déjà connu, par exemple le panier moyen de 19,22 €."
+    },
+    {
+     "id": "m8-powerbi-4c",
+     "phase": "lecon",
+     "type": "info",
+     "titre": "Une page que l’on comprend sans vous",
+     "texte": [
+      "Claire vous confie la page de la prochaine réunion : cinq visuels, et un commentaire de trois phrases pour les absents. Vous savez créer un visuel. Il reste à le rendre lisible, puis à l’envoyer aux bonnes personnes.",
+      "## Un titre qui informe",
+      "Un bon titre dit ==quoi, par quoi, et sur quelle période==. « Commandes par canal, janvier à mai » évite trois questions.",
+      "## Partager, mais à qui ?",
+      "Un rapport contient des noms de clients et des chiffres internes. On choisit donc les personnes une par une, et l’on vérifie ce qu’elles pourront faire : lire, modifier ou repartager.",
+      "## Trois phrases, trois rôles",
+      "- **Le constat** : un chiffre, une période, une comparaison.\n- **L’explication prudente** : où se trouve le changement, et ce que l’on ne sait pas.\n- **La suite** : qui fait quoi, et quand.",
+      "> « On voit que les commandes montent en mai et que l’e-mail est haut. »\n> « Avec 210 commandes en mai, nous dépassons mars de 12,3 %. La hausse vient surtout de l’e-mail, sans que l’on sache encore pourquoi. Je compare les dates d’envoi d’ici le 10 juin. »"
+     ]
+    },
+    {
+     "id": "m8-powerbi-4d",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "powerbi",
+     "tuto": "powerbi-partager",
+     "titre": "Un titre clair et un lien à la bonne personne",
+     "consigne": "Un visuel juste peut rester illisible, et un bon rapport peut partir chez trop de monde. Vous soignez le titre, puis vous réglez le partage."
+    },
+    {
+     "id": "m8-powerbi-4e",
+     "phase": "mission",
+     "type": "outil",
+     "outil": "powerbi",
+     "mission": "powerbi-tableau",
+     "titre": "La page « Point de juin »",
+     "consigne": "Claire a posé les deux chiffres clés et vous laisse le reste. L’équipe verra cette page sur un écran de réunion : chaque visuel doit se comprendre sans vous. Pensez à cliquer sur une zone vide avant chaque nouveau visuel."
+    },
+    {
+     "id": "m8-powerbi-4f",
+     "phase": "mission",
+     "type": "redaction",
+     "titre": "Le commentaire de la page",
+     "travail": "m8-powerbi-commentaire",
+     "nom": "Tableau de bord : commentaire en trois phrases",
+     "document": {
+      "de": "Page « Point de juin »",
+      "objet": "Boutique en ligne, de janvier à mai",
+      "texte": "**Commandes par mois** : janvier 230, février 198, mars 187, avril 176, mai 210.\n\n**Commandes venues de l’e-mail** : 46 en mars, 70 en mai. **Des réseaux sociaux** : 27 en mars, 22 en mai.\n\n**Verveine-menthe commandée par e-mail** : 14 en mars, 40 en mai.\n\n**Panier moyen sur la période** : 19,22 €."
+     },
+     "consigne": "Écrivez le commentaire placé sous la page, pour les collègues absents. Trois phrases seulement : le constat, l’explication prudente, la suite. Choisissez vos chiffres : tout citer serait répéter la page. De 45 à 85 mots.",
+     "aide": "De mars à mai : + 12,3 %. Mai reste 8,7 % sous janvier. E-mail : + 24 commandes. Le canal est celui du dernier clic, et rien dans le rapport ne donne la cause.",
+     "amorces": [
+      "En mai, la boutique en ligne…",
+      "Cette hausse se trouve surtout…, mais…",
+      "D’ici le…, je…"
+     ],
+     "min": 45,
+     "max": 85,
+     "verifs": [
+      "Il y a exactement trois phrases",
+      "Le premier chiffre a une période et une comparaison",
+      "La cause n’est pas affirmée",
+      "La suite nomme une action et une date"
+     ],
+     "depart": "Point de juin : ",
+     "modele": "Point de juin : en mai, la boutique en ligne a reçu 210 commandes, soit 12,3 % de plus qu’en mars, sans retrouver le niveau de janvier. Cette hausse se trouve surtout dans les commandes venues de l’e-mail, en particulier sur la verveine-menthe, mais le rapport ne permet pas d’en connaître la cause. D’ici le 10 juin, je compare ces commandes aux dates de nos envois et je vous propose un calendrier pour l’été."
+    },
+    {
+     "id": "m8-powerbi-4g",
+     "phase": "tutrice",
+     "type": "tutrice",
+     "titre": "Compréhensible sans la page ?",
+     "travail": "m8-powerbi-commentaire",
+     "sujet": "commentaire de tableau de bord en trois phrases pour des collègues absents : constat, explication prudente, suite. Données exactes : commandes 230 en janvier, 198 en février, 187 en mars, 176 en avril, 210 en mai (+ 12,3 % par rapport à mars, + 19,3 % par rapport à avril, − 8,7 % par rapport à janvier) ; e-mail 46 en mars et 70 en mai ; réseaux sociaux 27 et 22 ; verveine-menthe par e-mail 14 et 40 ; panier moyen 19,22 €. Le canal est celui du dernier clic ; le rapport ne donne aucune cause",
+     "criteres": {
+      "constat": "Constat chiffré et comparé",
+      "prudence": "Cause non affirmée",
+      "suite": "Action et date",
+      "francais": "Français"
+     }
+    },
+    {
+     "id": "m8-powerbi-4z",
+     "phase": "bilan",
+     "type": "bilan",
+     "titre": "Bilan",
+     "points": [
+      "Un titre dit quoi, par quoi et sur quelle période.",
+      "On partage avec des personnes précises, avec le minimum de droits utiles.",
+      "Constat, explication prudente, suite : trois phrases suffisent."
+     ]
+    }
+   ]
+  },
+  {
    "id": "m8s20",
    "titre": "Ce que vous savez faire, preuves à l’appui",
    "couleur": "jaune",
@@ -4671,6 +5273,83 @@
    "t": "une séparation conditionnelle",
    "def": "Une étape qui pose une question et envoie la personne vers le chemin Oui ou Non.",
    "ex": "« A passé une commande ? » Non : on envoie l’e-mail de réachat."
+  },
+  {
+   "id": "m8-powerbi-1-k1",
+   "s": "m8-powerbi-1",
+   "t": "un tableau de bord",
+   "def": "Une page de suivi, consultée régulièrement, qui réunit quelques indicateurs utiles pour décider.",
+   "ex": "Le tableau de bord de Claire tient sur un seul écran."
+  },
+  {
+   "id": "m8-powerbi-1-k2",
+   "s": "m8-powerbi-1",
+   "q": "Quelles trois questions posez-vous à un indicateur avant de le mettre en première page ?",
+   "a": "Quelle question pose-t-il ? Que ferions-nous s’il baissait ? Avec quoi le comparer ?"
+  },
+  {
+   "id": "m8-powerbi-1-k3",
+   "s": "m8-powerbi-1",
+   "t": "un visuel",
+   "def": "Dans un rapport, chaque élément affiché : graphique, table, carte ou segment.",
+   "ex": "Agrandis ce visuel avec le mode Focus, on ne voit rien d’ici."
+  },
+  {
+   "id": "m8-powerbi-1-k4",
+   "s": "m8-powerbi-1",
+   "q": "Sur un Mac, comment utiliser Power BI ?",
+   "a": "Dans le navigateur, avec le service web. Power BI Desktop s’installe seulement sur Windows."
+  },
+  {
+   "id": "m8-powerbi-2-k1",
+   "s": "m8-powerbi-2",
+   "t": "un segment",
+   "def": "Un filtre posé directement sur la page d’un rapport, avec des valeurs à cocher.",
+   "ex": "Coche « Mai » dans le segment des mois."
+  },
+  {
+   "id": "m8-powerbi-2-k2",
+   "s": "m8-powerbi-2",
+   "t": "le canal",
+   "def": "Le chemin par lequel une cliente arrive : e-mail, moteur de recherche, réseaux sociaux…",
+   "ex": "Le canal e-mail apporte un tiers des commandes de mai."
+  },
+  {
+   "id": "m8-powerbi-2-k3",
+   "s": "m8-powerbi-2",
+   "q": "Un rapport affiche un chiffre étrange, beaucoup trop petit. Que vérifiez-vous d’abord ?",
+   "a": "Les filtres actifs : segment, volet Filtres et sélection dans un visuel. Puis on réinitialise."
+  },
+  {
+   "id": "m8-powerbi-2-k4",
+   "s": "m8-powerbi-2",
+   "q": "Comment dire où se trouve une hausse sans affirmer sa cause ?",
+   "a": "« La hausse se trouve surtout dans… La cause reste à vérifier. »"
+  },
+  {
+   "id": "m8-powerbi-3-k1",
+   "s": "m8-powerbi-3",
+   "q": "Carte, courbe, barres : à quelle question répond chacune ?",
+   "a": "La carte : combien ? La courbe : comment cela évolue-t-il ? Les barres : qui est devant ?"
+  },
+  {
+   "id": "m8-powerbi-4-k2",
+   "s": "m8-powerbi-4",
+   "t": "une étiquette de données",
+   "def": "La valeur écrite directement à côté d’une barre ou d’un point.",
+   "ex": "Active les étiquettes de données, on ne devine pas la valeur sur l’axe."
+  },
+  {
+   "id": "m8-powerbi-4-k3",
+   "s": "m8-powerbi-4",
+   "q": "Quels sont les trois rôles d’un commentaire de tableau de bord en trois phrases ?",
+   "a": "Le constat chiffré, l’explication prudente, la suite avec une action et une date."
+  },
+  {
+   "id": "m8-powerbi-3-k4",
+   "s": "m8-powerbi-3",
+   "q": "Dans Power BI, comment obtenir un panier moyen à partir des montants de commandes ?",
+   "a": "En remplaçant la somme par la moyenne, si chaque ligne correspond à une commande."
   }
  ],
  "examen": [
