@@ -49,11 +49,42 @@ export function relecture(page, f, jusqua, suite) {
   dire(); b.onclick = suite;
   return () => clearInterval(t);
 }
+// Un crayon écrit le bloc ligne par ligne, puis le surligneur passe et les mots importants s'entourent. Un clic termine tout de suite.
+const crayon = '<svg class="crayon" viewBox="0 0 46 46" aria-hidden="true"><path d="M2 44L6 31L33 4L42 13L15 40Z" fill="#f9c433" stroke="#1f1a3d" stroke-width="2.5" stroke-linejoin="round"/><path d="M28 9L33 4L42 13L37 18Z" fill="#f6a6bc" stroke="#1f1a3d" stroke-width="2.5" stroke-linejoin="round"/><path d="M6 31L15 40L2 44Z" fill="#fff1dc" stroke="#1f1a3d" stroke-width="2.5" stroke-linejoin="round"/><path d="M2 44L4 38L8 42Z" fill="#1f1a3d"/></svg>';
+function ecrire(memo, premier) {
+  const bloc = $('.neuf', memo);
+  if (!bloc?.animate || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  const UNITES = 'h3,h4,li,td,th,p,dl>div', lignes = $$(UNITES, bloc).filter(x => !x.querySelector(UNITES));
+  const marques = $$('mark', bloc), ronds = $$('.rond path', bloc), image = $(':scope>.dessin', bloc), anims = [];
+  // « backwards » : chaque élément reste invisible jusqu'à son tour
+  const jouer = (x, k, delay, duration, easing = 'ease-in-out') => anims.push(x.animate(k, { delay, duration, easing, fill: 'backwards' }));
+  // Position dans le bloc à plat : offsetLeft/Top ignorent les rotations et l'animation d'arrivée
+  const place = x => { let l = 0, t = 0, e = x; while (e && e !== bloc) { l += e.offsetLeft; t += e.offsetTop; e = e.offsetParent; } return [l, t, x.offsetWidth, x.offsetHeight]; };
+  const cadre = m => `inset(-12px ${m} -12px -12px)`;
+  if (premier) jouer($('header', memo), [{ clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0 0 0)' }], 0, 600);
+  const debut = premier ? 900 : 750, pas = Math.min(480, 3600 / lignes.length), points = [];
+  lignes.forEach((x, i) => {
+    const t = debut + i * pas, [l, h, w, ht] = place(x);
+    jouer(x, [{ clipPath: cadre('100%') }, { clipPath: cadre('-12px') }], t, pas * .85);
+    points.push([t, l, h + ht], [t + pas * .85, l + w, h + ht]);
+  });
+  let t = debut + lignes.length * pas + 100;
+  const pm = Math.min(260, 1200 / Math.max(1, marques.length));
+  marques.forEach((x, i) => jouer(x, [{ backgroundSize: '0% 100%' }, { backgroundSize: '100% 100%' }], t + i * pm, pm * 1.2, 'ease-out'));
+  t += marques.length * pm + 100;
+  ronds.forEach((x, i) => jouer(x, [{ strokeDasharray: '900', strokeDashoffset: '900' }, { strokeDasharray: '900', strokeDashoffset: '0' }], t + i * 200, 650));
+  if (image) jouer(image, [{ opacity: 0, transform: 'scale(.3) rotate(-30deg)' }, { opacity: 1, transform: 'scale(1.15) rotate(6deg)', offset: .7 }, { opacity: 1, transform: 'none' }], t, 500);
+  bloc.insertAdjacentHTML('beforeend', crayon);
+  const c = $('.crayon', bloc), duree = points.at(-1)[0] - debut + 350, pos = ([, x, y]) => `translate(${x}px,${y - 46}px)`;
+  const trajet = c.animate([...points.map(p => ({ offset: (p[0] - debut) / duree, transform: pos(p), opacity: 1 })), { offset: 1, transform: `${pos(points.at(-1))} translate(40px,-30px) rotate(25deg)`, opacity: 0 }], { delay: debut, duration: duree, fill: 'both' });
+  anims.push(trajet); trajet.onfinish = () => c.remove();
+  memo.addEventListener('click', () => anims.forEach(a => a.finish()), { once: true });
+}
 // Fin de séance : le nouveau bloc rejoint la fiche
 export function complement(page, f, id) {
   const premier = f.blocs[0].s === id;
   page.innerHTML = `<h1 tabindex="-1">${premier ? 'Une nouvelle fiche commence' : 'Votre fiche s’enrichit'}</h1><p class="chapo">${premier ? 'Nouveau thème, nouvelle fiche.' : 'Le bloc de cette séance vient de s’ajouter.'} Vous la relirez au début de la prochaine séance.</p>${rendre(f, { jusqua: id, neuf: id })}<div class="pied"><a class="btn clair" href="#/parcours/fiches">Toutes mes fiches</a><a class="btn grand" href="#/">Terminer</a></div>`;
-  $('.neuf', page)?.scrollIntoView({ block: 'nearest' });
+  $('.neuf', page)?.scrollIntoView({ block: 'nearest' }); ecrire($('.memo', page), premier);
 }
 export function galerie(modules, contenus) {
   return modules.map((x, i) => { const l = contenus[x.id]?.fiches || []; return l.length ? `<section class="galerie"><h2>${esc(x.titre)}</h2><p class="petit">Module ${i}, ${l.length} fiche${l.length > 1 ? 's' : ''}</p><ul>${l.map(f => `<li><a href="#/fiche/${f.id}"><div class="apercu" inert aria-hidden="true">${rendre(f, { titre: 'p' })}</div><b>${esc(typo(f.titre))}</b></a></li>`).join('')}</ul></section>` : ''; }).join('');
