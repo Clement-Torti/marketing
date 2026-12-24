@@ -29,6 +29,7 @@ const ETAPES = [
   { p: '#/', c: '.affiche .btn', va: PREMIERE, t: 'Entrons dans la première séance. **Cliquez sur le bouton.**' },
   { p: PREMIERE, c: '.phases', t: 'Une séance avance toujours de la même façon : **rappel, leçon, mission, tutrice, bilan**. Cette barre montre où vous êtes, et un clic sur un trait vous y emmène.' },
   { p: PREMIERE, c: '.pied', t: 'Quand une étape est faite, **« Continuer »** s’active. Vous pouvez vous arrêter à tout moment : le site garde votre place.' },
+  { p: PREMIERE, c: '.n-ouvrir', t: '**Votre bloc-notes.** Ouvrez-le quand vous voulez, surtout pendant un appel ou une réunion. Chaque séance a sa page, et tout est enregistré.' },
   { p: PREMIERE, titre: 'À vous de jouer', fin: true, t: 'Répondez toujours **avant** de regarder la solution, même si vous hésitez. Se tromper ici ne coûte rien, et c’est ainsi que l’on retient.' }
 ];
 
@@ -62,7 +63,8 @@ export function visiter(rafraichir = () => { }) {
     const c = cible();
     if (c) {
       const r = c.getBoundingClientRect(), haut = r.height > innerHeight * .5;
-      if (c.closest('.menu')) { scrollTo(0, 0); c.scrollIntoView({ block: 'nearest', inline: 'center' }); }
+      if (c.closest('.n-flottant')) scrollTo(0, 0);
+      else if (c.closest('.menu')) { scrollTo(0, 0); c.scrollIntoView({ block: 'nearest', inline: 'center' }); }
       else scrollTo(0, Math.max(0, r.top + scrollY - (haut ? 90 : (innerHeight - r.height) / 2)));
     }
     placer();

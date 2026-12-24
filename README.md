@@ -17,6 +17,7 @@ Después, abrir http://localhost:8000
 - `js/activites.js` y `js/simulateurs.js`: tipos de actividad y simuladores (teléfono, chat, ERP, planning, segmentos, presupuesto). `js/tutrice.js`: prompts y lectura de respuestas de la IA.
 - `js/atelier/` y `css/atelier/`: programas simulados (Excel, Outlook, Teams, SAP, HubSpot, Brevo, Trello, Power BI, Google Ads, Meta Ads, Google Analytics), tutoriales con cursor guiado y misiones. Contrato en `docs/guide-outils.md`. Son simulaciones para aprender, sin relación con sus editores.
 - `js/fiches.js` y la clave `fiches` de cada módulo: fichas recapitulativas a mano, un bloque por sesión. Formato en `docs/guide-fiches.md`. Si una sesión cambia, `node outils/verifier.mjs` avisa de que hay que releer su bloque.
+- `js/notes.js` : bloc-notes flottant, une note par séance (`S.notes`), synchronisé comme le reste.
 - `js/visite.js` : visite guidée de la première ouverture (à revoir depuis « Réglages »). Si une page ou un onglet change, adapter ses étapes.
 - `js/store.js`: progreso en `localStorage` y repasos espaciados (FSRS-5).
 

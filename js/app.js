@@ -8,6 +8,7 @@ import { ROLES, promptRole, blocIA, rendreRetour } from './tutrice.js';
 import { rendre, relecture, complement, galerie, brancherCache, boutonCache } from './fiches.js';
 import * as sync from './sync.js';
 import { visiter, aProposer } from './visite.js';
+import { situer } from './notes.js';
 
 const page = $('#page');
 let modules, contenus = {}, menage = [];
@@ -282,13 +283,15 @@ function alleger() {
   const l = Object.keys(S.cartes).filter(id => id.startsWith('q-') || (carte(id) && !carte(id).memo && !S.cartes[id].ex));
   if (l.length) { l.forEach(id => delete S.cartes[id]); garder(); }
 }
+const titreSeance = id => seances().find(x => x.s.id === id)?.s.titre;
 function router() {
   nettoyer();
-  if (!sync.aChoisi()) { bienvenue(); document.title = 'Bienvenue | Brumelle'; haut(); return; }
+  if (!sync.aChoisi()) { situer('', titreSeance, false); bienvenue(); document.title = 'Bienvenue | Brumelle'; haut(); return; }
   sync.integrer(); alleger();
   const [r, a, b] = location.hash.replace(/^#\/?/, '').split('/');
   $$('.menu a').forEach(x => { const h = x.getAttribute('href').slice(2), ici = h === r || (h === 'parcours' && r === 'fiche') || (h === '' && ['seance', 'reviser', 'correction'].includes(r)); ici ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'); });
   (Object.hasOwn(ROUTES, r) ? ROUTES[r] : introuvable)(a, b);
+  situer(r === 'seance' && titreSeance(a) ? a : '', titreSeance, true);
   document.title = `${(r ? $('h1', page)?.textContent : '') || 'Aujourd’hui'} | Brumelle`;
   $('.menu [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   haut();
